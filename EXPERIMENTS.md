@@ -1,0 +1,67 @@
+# Conformal-Multimodal-TTA | Sổ thực nghiệm
+
+## Tiếp tục từ đây
+
+- **G2 đang mở · HOLD cho tuyên bố phương pháp.** G0 và G1 đã đạt. Lần gần nhất E005 tái lập E004, không thêm bằng chứng độc lập. Chưa kiểm chứng dữ liệu thật, novelty hay SOTA.
+- **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **Tiếp theo E006** kiểm tra mask quan sát được theo ca và mô phỏng cùng mask trên calibration nguồn. Tách hai yếu tố bằng thiết kế 2×2. Đảo nhánh bị mất, thêm thiếu một phần và đối chứng không thiếu. Dùng seed phát triển 6001–6030. Chưa mở seed xác nhận.
+- **Mốc R5** graph chỉ đạt 81,80% coverage với calibration nguồn, nhánh 1 đạt 90,47%. Phương sai gộp 0,2313 vượt ngưỡng phát hiện thiếu 0,05. Đây là giả thuyết cơ chế. Graph là ablation tùy kết quả.
+- **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
+
+## Các giai đoạn và tiêu chí nghiệm thu
+
+| Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
+|---|---|---|
+| G0 · Sàng lọc | ĐẠT | Có ít nhất một tín hiệu cải thiện và một tình huống thất bại có thể kiểm tra. E001–E003 chỉ dùng phát triển giả thuyết. |
+| G1 · Tái lập | ĐẠT | Mã, phiên bản, seed, phép ghép cặp train/test và quantile rõ ràng. E005 khớp toàn bộ CSV của E004. |
+| G2 · Kiểm tra cơ chế | ĐANG LÀM | Chạy E006. Kiểm thử mask loại đúng nhánh, không dùng nhãn test, hoán vị hàng không đổi dự đoán sau hoàn vị ngược, kiểm tra rank và trường hợp thiếu hết. Với R5 mất nhánh 2, khi ép cả hai tập dùng nhánh 1, gate không graph phải khớp nhánh 1 trong 1e-6. Báo riêng coverage, kích thước và AUROC cho từng ô. Nếu fallback đơn giản đủ tốt, bỏ claim về lợi ích của graph/gate chưa được chứng minh. |
+| G3 · Tính mới và dữ liệu | CHỜ | Đối chiếu phương trình với ≥5 công trình gần nhất gồm conformal với dữ liệu thiếu, Mondrian, TTA đối xứng và hiệu chuẩn dưới shift. Xác định ≥1 đóng góp phân biệt được. Kiểm tra giấy phép, nhãn chung, metadata, ID bệnh nhân, số ca từng lớp/site và cỡ mẫu cần cho CI trên ≥2 nguồn độc lập. ISIC và PAD-UFES-20 chỉ là ứng viên. Khóa giao thức trước G4. |
+| G4 · Xác nhận mô phỏng | CHỜ | ≥30 seed chưa xem, ≥2 họ sinh, gồm thiếu phụ thuộc đặc trưng và đổi tỷ lệ lớp. Dùng tiêu chí v1 bên dưới. Đối chiếu implementation gốc hoặc đánh dấu proxy. Không dùng kết quả proxy để tuyên bố vượt SOTA. |
+| G5 · Pilot dữ liệu thật | CHỜ | Chia theo bệnh nhân trước tiền xử lý. Kiểm tra rò rỉ qua metadata/site, trùng ảnh và nguồn pretrain. Báo số ca, tỷ lệ thiếu tự nhiên, thời gian và RAM/VRAM đỉnh. Chạy đủ đối chứng trong ngân sách, khóa mô hình trên validation. Giữ riêng site ngoài. |
+| G6 · Xác nhận ngoài viện | CHỜ | Mở holdout một lần, áp dụng tiêu chí đã khóa, CI theo bệnh nhân, báo kết quả từng site/lớp/mask, cả thất bại. Tái lập từ checkout sạch. Chỉ công bố claim được dữ liệu hỗ trợ. |
+
+### Tiêu chí v1 đề xuất cho G4 và G6
+
+Đây là ngưỡng quyết định nghiên cứu, chưa phải chuẩn an toàn lâm sàng. Trước khi xác nhận, ghi ID giao thức, nhóm chính, comparator, số mẫu, cách xử lý thiếu hết và ngưỡng cuối cùng vào sổ. Nếu thiếu lực thống kê thì HOLD. Không suy ra bảo đảm dưới dịch chuyển tùy ý.
+
+- Chính là hiệu chuẩn nguồn, không nhãn đích. Hiệu chuẩn đích có nhãn là đối chứng riêng. Đánh giá cả thiếu tự nhiên và thiếu mô phỏng riêng biệt. Chỉ cấp mask có thể quan sát khi triển khai, không cấp cờ nhiễu ẩn.
+- Mốc so sánh gồm từng nhánh khả dụng, trung bình có mask, fallback theo validation, hiệu chuẩn nguồn khớp mask, gate, gate + graph và phương pháp gần nhất. Cùng ngân sách nhãn, preprocessing và test. Chọn comparator trên validation.
+- Độ phủ mục tiêu 90%. Yêu cầu cận dưới CI 95% ≥88% từng nhóm chính và tỷ lệ tập rỗng ≤1%. Báo thêm coverage theo lớp, đặc biệt lớp ác tính. Nếu không có comparator đạt độ phủ, chưa kết luận về hiệu quả kích thước.
+- So với comparator đạt độ phủ, giảm ≥5% số nhãn trung bình, cận dưới CI 95% của mức giảm >0 và cận dưới CI chênh AUROC ≥−0,01. Không coi tập rỗng là dự báo đúng. Dùng bootstrap ghép cặp ≥5.000 lượt theo seed hoặc bệnh nhân, hiệu chỉnh Holm cho nhiều kiểm định xác nhận. Khi phụ thuộc cả batch, lấy mẫu lại và tính lại toàn bộ pipeline.
+- Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
+
+## Nhật ký · mới nhất trước
+
+Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E005 · 2026-12-23 UTC · G1 · DONE
+
+Chạy lại E004 trong thư mục tạm bằng lệnh bên dưới. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0. So sánh bằng cmp trả 0, đủ 1.200 dòng kết quả trùng từng byte. G1 đạt. Chuyển G2. Không dùng đây như 30 seed mới.
+
+### E004 · G1 · DONE · pilot ghép cặp
+
+[Mã](pilot.py) · [Kết quả tổng hợp theo seed](paired.csv). Lệnh từ thư mục gốc để không ghi đè bản chuẩn:
+
+```bash
+repo="$PWD"
+out=$(mktemp -d)
+(cd "$out" && OPENBLAS_NUM_THREADS=1 python "$repo/pilot.py") && cmp "$out/paired.csv" paired.csv
+```
+
+SHA-256 mã `ce266271f991d14bf93f0b427fe269cdf9852c1874ca4efb301db8b17ed6f13b`, CSV `a4873b8d44d80c37908b0f9ab9f7a20640dbf7e461704d36263aaf8388dd3277`. 30 seed 6001–6030 × 5 tình huống × 2 calibration × 4 phương pháp. 300 train, 60 calibration, 200 test mỗi seed, riêng R3 80 calibration và 250 test. Cùng train/test, đổi calibration cũng đổi thống kê gộp và đồ thị. Lấy hạng ceil((n+1)×0,9) đánh số từ 1. Trung bình thăm dò, chưa có CI.
+
+| Kịch bản | AUROC gate nguồn | AUROC graph nguồn | Coverage graph nguồn | Coverage graph đích |
+|---|---:|---:|---:|---:|
+| R1 nhiễu bất đối xứng | 0,9458 | 0,9441 | 91,15% | 91,67% |
+| R2 nhiễu xung | 0,9403 | 0,9386 | 90,93% | 90,12% |
+| R3 mất cân bằng lớp | 0,9388 | 0,9356 | 82,72% | 90,15% |
+| R4 cả hai nhiễu | 0,9057 | 0,9065 | 86,18% | 91,32% |
+| R5 thiếu nhánh 2 | 0,9291 | 0,9283 | 81,80% | 91,40% |
+
+### E001–E003 · G0 · Hồi cứu
+
+Các dòng này là tóm tắt lịch sử, thiếu thời điểm, hash và artifact gốc trong Git. Không dùng để nghiệm thu xác nhận.
+
+- E003 · 5001–5030. Thử calibration nguồn, R5 coverage 79,65%. Khác seed so với E002, dẫn đến E004.
+- E002 · 4001–4030. Stress test R1–R5, gate bỏ graph tăng AUROC trung bình ở 4/5 tình huống. Quantile gốc lệch một hạng. Lần kiểm tra thêm đã đọc xong 5 nhóm rồi lỗi khi coi elapsed_sec là nhóm dữ liệu.
+- E001 · 3001–3030. Sàng lọc Idea 4, AUROC 0,9515 so với 0,8665 của source-only trên dữ liệu mô phỏng. Không chứng minh hiệu quả lâm sàng.
