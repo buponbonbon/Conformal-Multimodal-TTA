@@ -1,4 +1,4 @@
-"""E015: verify binary balanced AUROC gadgets by sensitivity/specificity counts."""
+"""E017: verify binary balanced AUROC gadgets by sensitivity/specificity counts."""
 import csv
 from itertools import combinations, chain, islice
 from pathlib import Path
@@ -9,7 +9,7 @@ def subsets(n, k):
     return chain.from_iterable(combinations(range(n),i) for i in range(k+1))
 
 
-def build(v, edges, k, r):
+def build(v, edges, k, r, strict):
     # Vertex, common, then edge-specific positive cases.
     width = k-2-r
     m = v+r+width*len(edges)
@@ -34,15 +34,15 @@ def build(v, edges, k, r):
     for i in range(2*k):
         swap([2*m+i],[h+i])
     for block in blocks:
-        u = [m+i for i in block]+[2*m]
-        d = list(block)+[h]
+        u = [m+i for i in block]+([2*m] if strict else [])
+        d = list(block)+([h] if strict else [])
         swap(u,d)
         swap(d,u)
     return y,np.array(a),np.array(b),blocks,m
 
 
-def check(v,edges,k,r):
-    y,a,b,blocks,m = build(v,edges,k,r)
+def check(v,edges,k,r,strict):
+    y,a,b,blocks,m = build(v,edges,k,r,strict)
     bad = {}
     trials = 0
     errors = subsets(len(y),k)
@@ -62,8 +62,7 @@ def check(v,edges,k,r):
         total = delta.sum(1,keepdims=True)
         assert (total>0).all()
         loo = total-delta
-        assert not (loo==0).any()
-        for i,j in zip(*np.where(loo<0)):
+        for i,j in zip(*np.where(loo<0 if strict else loo<=0)):
             assert batch[i] not in bad
             bad[batch[i]]=j
     assert bad=={block:1+2*k+2*j for j,block in enumerate(blocks)}
@@ -77,17 +76,18 @@ def check(v,edges,k,r):
 
 if __name__=='__main__':
     results = []
-    for k in (2,3,4):
-        for r in range(k-1):
-            for v in range(2,8-k):
-                edges = list(combinations(range(v),2))
-                counts = [check(v,[edges[j] for j in s],k,r)
-                          for s in subsets(len(edges),len(edges)) if s]
-                results.append([k,r,v,len(counts),sum(counts)])
-    out = Path('results/E015')
+    for strict in (False,True):
+        for k in (2,3,4):
+            for r in range(k-1):
+                for v in range(2,8-k):
+                    edges = list(combinations(range(v),2))
+                    counts = [check(v,[edges[j] for j in s],k,r,strict)
+                              for s in subsets(len(edges),len(edges)) if s]
+                    results.append([strict,k,r,v,len(counts),sum(counts)])
+    out = Path('results/E017')
     out.mkdir(parents=True,exist_ok=False)
     with (out/'checks.csv').open('w',newline='') as f:
         writer = csv.writer(f,lineterminator='\n')
-        writer.writerow(['k','r','vertices','graphs','error_sets'])
+        writer.writerow(['strict_reversal','k','r','vertices','graphs','error_sets'])
         writer.writerows(results)
-    print(np.sum(np.array(results)[:,3:],axis=0))
+    print(np.sum(np.array(results)[:,4:],axis=0))

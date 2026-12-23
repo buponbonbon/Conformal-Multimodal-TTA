@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E017 đạt kiểm tra lý thuyết** [Chứng minh](BINARY_BOUNDARY.md). Tiếp theo phản biện độc lập và tra cứu quy dẫn tương đương trước quyết định chọn đề tài.
 - E015 thất bại ở giả thiết loại hòa. E016 dừng do CI chứa 0, xem cuối sổ.
 - **Rank audit E010–E014 · HOLD** [thẩm định](RANK_REVIEW.md). Quy dẫn mở rộng được cho 3 mức, nhưng đối chứng bỏ dư hòa 12/12. Không chọn làm đề tài chính khi chưa xác minh novelty lý thuyết và dữ liệu tái thẩm định.
 - **E007** R5 khớp mask nguồn khôi phục gate về 90,47%, ngang nhánh còn lại. Với thiếu một phần, coverage chung 90,67% che khuất nhóm thiếu nhánh 1 chỉ đạt 87,33%.
@@ -34,6 +35,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E017 · 2026-12-23T19:06:45Z · Rank audit · DONE
+
+Base efa48f2. Cùng lệnh, lưới và tiêu chí optimum E015. Hai thiết kế riêng cho lỗi biên <0 và ≤0. Đạt khi họ lỗi đúng bằng các khối trong từng thiết kế, đúng panel, chi phí đúng r+τ ở mọi đồ thị.
+Đạt 2.520 cấu hình đồ thị × k,r × quy ước, 7.504.848 lượt xét tập lỗi, không sai khác. [Mã](binary_boundary.py) · [CSV](results/E017/checks.csv). Không đo lợi ích lâm sàng.
 
 ### E015 · 2026-12-23T19:05:14Z · Rank audit · FAILED
 
