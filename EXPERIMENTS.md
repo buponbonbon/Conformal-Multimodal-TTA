@@ -4,7 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
-- **Đề tài riêng E010–E011** [đề cương](RANK_AUDIT.md). Thẩm định trước khi chọn, chưa xác nhận novelty. Bước tiếp là phản biện quy dẫn và tra cứu bài toán kiểm toán tối thiểu. Không mở lại Idea 4.
+- **Rank audit E010–E014 · HOLD** [thẩm định](RANK_REVIEW.md). Quy dẫn mở rộng được cho 3 mức, nhưng đối chứng bỏ dư hòa 12/12. Không chọn làm đề tài chính khi chưa xác minh novelty lý thuyết và dữ liệu tái thẩm định.
 - **E007** R5 khớp mask nguồn khôi phục gate về 90,47%, ngang nhánh còn lại. Với thiếu một phần, coverage chung 90,67% che khuất nhóm thiếu nhánh 1 chỉ đạt 87,33%.
 - **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
 
@@ -33,6 +33,13 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E014 · 2026-12-23T18:58:08Z · Đối chứng · DONE
+[Mã](prune_controls.py) · [kết quả](results/E014/prune.csv). Đối chứng bỏ dư theo thứ tự cố định khớp optimum ở 12/12 ô, gồm 3 ô chi phí 0. Không có lợi thế chi phí quan sát. Không phải ngoại kiểm. Cùng môi trường E010.
+
+
+Base 5ae251d. PYTHONPATH=/tmp/rd10 python prune_controls.py /tmp. Kiểm 12 ô E011. Bắt đầu từ hợp tập từng nhóm, duyệt bỏ ca rủi ro tương đối thấp nhất trước nếu vẫn an toàn. So nghiệm đúng, thêm 100 thứ tự bỏ ngẫu nhiên (seed 914) tách riêng. Không dùng optimum để chọn thứ tự. Không mở cohort mới.
+
 
 ### E013 · 2026-12-23T18:57:02Z · Rà soát thư mục · DONE
 [43 tệp](results/E013/sources.csv), 83.239 bản ghi có tiêu đề, 81.499 có trường tóm tắt không rỗng, [29 trúng](results/E013/hits.csv). Cả bài bị từ chối và trùng lặp có thể xuất hiện. Không bao phủ tạp chí. Không áp dụng CI.
