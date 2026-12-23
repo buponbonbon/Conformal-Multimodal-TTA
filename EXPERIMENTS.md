@@ -4,7 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
-- **Bước tiếp** chỉ mở lại khi có dữ liệu thiếu tự nhiên đủ nhóm và giả thuyết phân biệt với đối chứng khớp mask. Nếu tìm đề tài mới, kiểm tra prior art và dữ liệu trước mô phỏng.
+- **Đề tài riêng E010** thăm dò kiểm tra lại nhãn trong so sánh AUROC nhiều người đọc. Không mở lại Idea 4. Chưa xác nhận novelty.
 - **E007** R5 khớp mask nguồn khôi phục gate về 90,47%, ngang nhánh còn lại. Với thiếu một phần, coverage chung 90,67% che khuất nhóm thiếu nhánh 1 chỉ đạt 87,33%.
 - **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
 
@@ -33,6 +33,12 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E010 · 2026-12-23T18:46:08Z · Đề tài mới · DONE
+[32 cấu hình](results/E010/budget.csv) · [mã](audit_rank.py). rdata 1.1.0, scipy 1.17.0, pandas 2.2.3. Kiểm tra 24 bài toán nhỏ khớp vét cạn và AUROC từng người đọc khớp so cặp. Dấu trung bình có thể mất sau 1/3 thay đổi ở Franken/VanDyke. Chỉ bảo vệ trung bình thì sắp xếp ngang tối ưu. Bảo vệ thêm khi bỏ từng người đọc, k=3, VanDyke r=1 cần 14 so 29, Franken r=0 cần 43 so 52. Ô trống là bất khả thi. Phân tích hữu hạn, không có CI quần thể. Tiếp theo thử baseline mạnh hơn.
+
+Khảo sát trước chọn đề tài, không mở lại Idea 4. Base c0e9e36. Kiểm tra dữ liệu Franken và VanDyke từ MRMCaov, dấu chênh AUROC trung bình và bỏ từng người đọc. Đếm số nhãn ít nhất có thể xóa thứ hạng và chi phí kiểm tra tối thiểu để bảo vệ dấu khi tối đa k=1,2,3,5 nhãn sai trong đó tối đa r=0 hoặc 1 bị phát hiện trong tập kiểm. Chỉ xét k nhỏ hơn số ca lớp nhỏ hơn. So sánh thứ tự theo trung bình, kiểm tra công thức bằng vét cạn cỡ nhỏ. Không suy ra lỗi nhãn thật hay ý nghĩa thống kê. Lệnh PYTHONPATH=/tmp/rd10 python audit_rank.py /tmp.
+
 
 ### E009 · 2026-12-23T18:34:28Z · G3 · DONE
 Kết thúc 4.200 hàng. Không đạt ngưỡng hai chiều. STOP cho đề xuất hiện tại.
