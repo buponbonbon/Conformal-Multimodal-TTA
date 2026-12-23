@@ -34,6 +34,12 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E013 · 2026-12-23T18:57:02Z · Rà soát thư mục · DONE
+[43 tệp](results/E013/sources.csv), 83.239 bản ghi có tiêu đề, 81.499 có trường tóm tắt không rỗng, [29 trúng](results/E013/hits.csv). Cả bài bị từ chối và trùng lặp có thể xuất hiện. Không bao phủ tạp chí. Không áp dụng CI.
+
+Base 0c144eb. python screen_rank.py /tmp/venues. Sàng lọc theo cụm từ cố định trên tiêu đề và tóm tắt có sẵn từ PaperCopilot, không suy ra tính mới từ kết quả rỗng. Ghi danh sách nguồn, số bản ghi và tiêu đề trúng, không có seed.
+
+
 ### E012 · 2026-12-23T18:55:42Z · Rank audit · DONE
 [Script](verify_reduction.py) · [bảng](results/E012/checks.csv). Đạt toàn bộ 1.099 đồ thị × 2 dạng điểm. Xác nhận hữu hạn, không thay chứng minh tổng quát. Không khẳng định ưu tiên công bố.
 
