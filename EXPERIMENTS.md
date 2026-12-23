@@ -4,7 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
-- **E020 đạt**. Cận đúng m người cho m khối rời, m≥4. Chưa xác nhận quyền ưu tiên, giữ quyết định E019.
+- [**E020 đạt**](READER_COUNT.md). Cận đúng m người cho m khối rời, m≥4. Chưa xác nhận quyền ưu tiên, giữ quyết định E019.
 - **Quyết định sau E019** [Giữ mệnh đề lý thuyết, chưa chọn làm bài chính JBHI](NOVELTY.md). Không tiếp tục dò k,r trên hai bộ cũ.
 - **E019 đạt kiểm tra hữu hạn**. DP cố định số panel và phản ví dụ cho E014, xem [quyết định](NOVELTY.md).
 - **E018 không đạt lợi ích thực nghiệm**. Dừng claim tiết kiệm đáng kể, xem lại lý thuyết với số người đọc cố định.
