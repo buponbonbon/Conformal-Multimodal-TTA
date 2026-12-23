@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E020 đạt**. Cận đúng m người cho m khối rời, m≥4. Chưa xác nhận quyền ưu tiên, giữ quyết định E019.
 - **Quyết định sau E019** [Giữ mệnh đề lý thuyết, chưa chọn làm bài chính JBHI](NOVELTY.md). Không tiếp tục dò k,r trên hai bộ cũ.
 - **E019 đạt kiểm tra hữu hạn**. DP cố định số panel và phản ví dụ cho E014, xem [quyết định](NOVELTY.md).
 - **E018 không đạt lợi ích thực nghiệm**. Dừng claim tiết kiệm đáng kể, xem lại lý thuyết với số người đọc cố định.
@@ -39,6 +40,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E020 · 2026-12-23 · Số người đọc · DONE
+
+Base db3347b. python matching20.py. m=4..8, k=2,3, hai quy ước. Vét mọi tập lật ≤k bằng đếm độ nhạy và độ đặc hiệu trực tiếp. Đạt nếu toàn nhóm an toàn và mỗi nhóm bỏ một người có duy nhất khối lỗi dự kiến, điểm và nhãn cân bằng. Dừng khi khác.
+[Mã](matching20.py) · [CSV](results/E020/checks.csv). 20/20 cấu hình đạt, 2.478.080 lượt xét tập lỗi, 120 cặp tập lỗi và nhóm vi phạm đúng dự kiến. Dữ liệu tổng hợp, kiểm chiều xây dựng.
 ### E019 · 2026-12-23 · Rank audit · DONE
 
 Base 021614e. PYTHONPATH=/tmp/rd10 python verify19.py. DP theo hai ngưỡng so với vét cạn cho 40 ma trận tổn thất tổng hợp 2×6 seed 1901, k=1..3 mọi r≤k. Kiểm tra E014 trên sao 2..32 lá k=2,r=0 theo hai thứ tự. Đạt khi DP khớp mọi ô, bỏ dư chọn toàn lá khi tâm cuối và đúng tâm khi tâm đầu.
