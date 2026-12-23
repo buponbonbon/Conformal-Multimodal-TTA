@@ -1,0 +1,11 @@
+vertices,ratings,cases,graphs,flip_sets_per_graph
+1,strict,13,1,92
+1,three_levels,15,1,121
+2,strict,14,2,106
+2,three_levels,15,2,121
+3,strict,15,8,121
+3,three_levels,15,8,121
+4,strict,16,64,137
+4,three_levels,18,64,172
+5,strict,17,1024,154
+5,three_levels,18,1024,172

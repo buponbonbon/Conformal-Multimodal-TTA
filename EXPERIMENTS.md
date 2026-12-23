@@ -34,6 +34,12 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E012 · 2026-12-23T18:55:42Z · Rank audit · DONE
+[Script](verify_reduction.py) · [bảng](results/E012/checks.csv). Đạt toàn bộ 1.099 đồ thị × 2 dạng điểm. Xác nhận hữu hạn, không thay chứng minh tổng quát. Không khẳng định ưu tiên công bố.
+
+Base 388dbda. python verify_reduction.py. Xét mọi đồ thị đơn có nhãn 1–5 đỉnh. Kiểm tra mọi tập 0–2 lỗi bằng so cặp AUROC trực tiếp cho cả hai thiết kế không đồng hạng và ba mức bằng nhau. Yêu cầu các tập phá dấu chính xác là các cạnh, đúng tập con người đọc và cùng optimum với phủ đỉnh. Dừng khi có phản ví dụ. Không seed, không suy luận quần thể.
+
+
 ### E011 · 2026-12-23T18:47:26Z · Đề tài mới · DONE
 [Mã](audit_controls.py) · [12 ô khả thi](results/E011/controls.csv). Vượt đối chứng tốt nhất trong ba cách xếp ở 4/12 ô, tối đa 2 ca. Kiểm tra cạnh đạt. Cùng môi trường E010. Không kết luận hiệu quả thực địa hoặc tính mới từ hai bộ dữ liệu nhỏ.
 
