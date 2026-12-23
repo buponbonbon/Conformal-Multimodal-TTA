@@ -1,0 +1,37 @@
+metadata 14d145235cedb022548257acb0d84dcd949e2c916f65d2baa7c38ed5339e9527
+train_set 5d6b3663dc776ad145c2241664f2cf102517e65fa42e4aff0a35207ded562914
+val_set e76b28d0e9cfc7d261552c5b8f248d2bdb343f268e4b728f04c1495eef3c4ade
+ISIC mirror split patient intersection 0
+PAD rows 2298 unique images 2298 missing patient ID 0
+missing fields {'age': 0, 'gender': 804, 'region': 0}
+group images patients patients_with_positive
+all 2298 1373 36
+complete 1494 794 36
+any_missing 804 579 0
+all_missing 0 0 0
+positive 52 36 36
+negative 2246 1348 0
+            size  nunique
+diagnostic
+ACK          730      525
+BCC          845      513
+MEL           52       36
+NEV          244      185
+SCC          192      133
+SEK          235      176
+both labels 11
+ISIC rows 33126 unique images 33126 missing patient ID 0
+missing fields {'age_approx': 68, 'sex': 65, 'anatom_site_general_challenge': 527}
+group images patients patients_with_positive
+all 33126 2056 428
+complete 32531 2051 423
+any_missing 595 223 8
+all_missing 0 0 0
+positive 584 428 428
+negative 32542 2055 0
+         size  nunique
+target
+0       32542     2055
+1         584      428
+both labels 427
+Wilson lower >=.88 for exactly 90%, multiples of ten 1020
