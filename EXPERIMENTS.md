@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E018 không đạt lợi ích thực nghiệm**. Dừng claim tiết kiệm đáng kể, xem lại lý thuyết với số người đọc cố định.
 - **E017 đạt kiểm tra lý thuyết** [Chứng minh](BINARY_BOUNDARY.md). Tiếp theo phản biện độc lập và tra cứu quy dẫn tương đương trước quyết định chọn đề tài.
 - E015 thất bại ở giả thiết loại hòa. E016 dừng do CI chứa 0, xem cuối sổ.
 - **Rank audit E010–E014 · HOLD** [thẩm định](RANK_REVIEW.md). Quy dẫn mở rộng được cho 3 mức, nhưng đối chứng bỏ dư hòa 12/12. Không chọn làm đề tài chính khi chưa xác minh novelty lý thuyết và dữ liệu tái thẩm định.
@@ -35,6 +36,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E018 · 2026-12-23 · Rank audit · DONE
+
+Base 5156d91. PYTHONPATH=/tmp/rd10 python grid18.py /tmp. Hai bộ E010, k=1..10, r=0..min(2,k), giữ đối chứng E014, báo mọi ô. Thăm dò, tín hiệu đáng theo tiếp nếu mỗi bộ có ít nhất một ô giảm ≥10% so với bỏ dư có thứ tự. Không thay ngoại kiểm.
+[CSV](results/E018/grid.csv) · [Mã](grid18.py). Tổng 58 ô, 28 vô nghiệm, 26 hòa, 4 giảm từ 52 còn 51 trên Franken k=7..10 r=0 (1,92%). VanDyke hòa cả 20 ô khả thi. Không đạt. Các ô phụ thuộc, có lặp E014, không diễn giải thành tỷ lệ quần thể.
 
 ### E017 · 2026-12-23T19:06:45Z · Rank audit · DONE
 
