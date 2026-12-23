@@ -2,9 +2,9 @@
 
 ## Tiếp tục từ đây
 
-- **G3 HOLD sau E008.** G0–G2 đã đạt. [Kiểm toán và nguồn](G3.md). Khớp mask và phân tầng đã có tiền lệ. Hai bản metadata không chứng minh mất toàn bộ nhánh tự nhiên.
+- **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
-- **Tiếp theo G3** xác minh bản gốc và giấy phép, đọc LATA, tìm cohort đủ ca. Kiểm tra câu hỏi về thành phần batch so với CP-MDA Exact cố định trước khi khóa G4. Chưa dùng seed xác nhận.
+- **Bước tiếp** chỉ mở lại khi có dữ liệu thiếu tự nhiên đủ nhóm và giả thuyết phân biệt với đối chứng khớp mask. Nếu tìm đề tài mới, kiểm tra prior art và dữ liệu trước mô phỏng.
 - **E007** R5 khớp mask nguồn khôi phục gate về 90,47%, ngang nhánh còn lại. Với thiếu một phần, coverage chung 90,67% che khuất nhóm thiếu nhánh 1 chỉ đạt 87,33%.
 - **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
 
@@ -15,7 +15,7 @@
 | G0 · Sàng lọc | ĐẠT | Có ít nhất một tín hiệu cải thiện và một tình huống thất bại có thể kiểm tra. E001–E003 chỉ dùng phát triển giả thuyết. |
 | G1 · Tái lập | ĐẠT | Mã, phiên bản, seed, phép ghép cặp train/test và quantile rõ ràng. E005 khớp toàn bộ CSV của E004. |
 | G2 · Kiểm tra cơ chế | ĐẠT | E007 chạy lại E006. Kiểm thử mask loại đúng nhánh, không dùng nhãn test, hoán vị hàng không đổi dự đoán sau hoàn vị ngược, kiểm tra rank và trường hợp thiếu hết. Với R5 mất nhánh 2, khi ép cả hai tập dùng nhánh 1, gate không graph phải khớp nhánh 1 trong 1e-6. Báo riêng coverage, kích thước và AUROC cho từng ô. Nếu fallback đơn giản đủ tốt, bỏ claim về lợi ích của graph/gate chưa được chứng minh. |
-| G3 · Tính mới và dữ liệu | HOLD | Đối chiếu phương trình với ≥5 công trình gần nhất gồm conformal với dữ liệu thiếu, Mondrian, TTA đối xứng và hiệu chuẩn dưới shift. Xác định ≥1 đóng góp phân biệt được. Kiểm tra giấy phép, nhãn chung, metadata, ID bệnh nhân, số ca từng lớp/site và cỡ mẫu cần cho CI trên ≥2 nguồn độc lập. ISIC và PAD-UFES-20 chỉ là ứng viên. Khóa giao thức trước G4. |
+| G3 · Tính mới và dữ liệu | STOP | Đối chiếu phương trình với ≥5 công trình gần nhất gồm conformal với dữ liệu thiếu, Mondrian, TTA đối xứng và hiệu chuẩn dưới shift. Xác định ≥1 đóng góp phân biệt được. Kiểm tra giấy phép, nhãn chung, metadata, ID bệnh nhân, số ca từng lớp/site và cỡ mẫu cần cho CI trên ≥2 nguồn độc lập. ISIC và PAD-UFES-20 chỉ là ứng viên. Khóa giao thức trước G4. |
 | G4 · Xác nhận mô phỏng | CHỜ | ≥30 seed chưa xem, ≥2 họ sinh, gồm thiếu phụ thuộc đặc trưng và đổi tỷ lệ lớp. Dùng tiêu chí v1 bên dưới. Đối chiếu implementation gốc hoặc đánh dấu proxy. Không dùng kết quả proxy để tuyên bố vượt SOTA. |
 | G5 · Pilot dữ liệu thật | CHỜ | Chia theo bệnh nhân trước tiền xử lý. Kiểm tra rò rỉ qua metadata/site, trùng ảnh và nguồn pretrain. Báo số ca, tỷ lệ thiếu tự nhiên, thời gian và RAM/VRAM đỉnh. Chạy đủ đối chứng trong ngân sách, khóa mô hình trên validation. Giữ riêng site ngoài. |
 | G6 · Xác nhận ngoài viện | CHỜ | Mở holdout một lần, áp dụng tiêu chí đã khóa, CI theo bệnh nhân, báo kết quả từng site/lớp/mask, cả thất bại. Tái lập từ checkout sạch. Chỉ công bố claim được dữ liệu hỗ trợ. |
@@ -33,6 +33,12 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E009 · 2026-12-23T18:34:28Z · G3 · DONE
+Kết thúc 4.200 hàng. Không đạt ngưỡng hai chiều. STOP cho đề xuất hiện tại.
+[Mã](e009.py) · [raw](results/E009/raw.csv) · [tổng hợp](results/E009/summary.csv) · [CI](results/E009/effects.csv) · [phân tích](E009.md). Python 3.12, NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3. Graph đổi tập 6–8,83% nhưng cận dưới khi che nhánh 1 chỉ 3,67–4,83%. Đối chứng tĩnh bất biến. Không đạt ngưỡng, không mở G4.
+
+Base b36c712. python e009.py với OPENBLAS_NUM_THREADS=1. Dùng dữ liệu phát triển E007, 6001–6030. Giữ cố định train, 60 calibration nguồn, 40 ca chỉ số (20 đủ, 20 thiếu), 160 ca xung quanh. Che 0/20/50/80/100% ca xung quanh theo thứ tự ngẫu nhiên cố định, đảo nhánh. So frozen, BN trung bình, gate, graph, gate với calibration khớp từng mask và đối chứng che tương thích cố định kiểu Exact. Đo tỷ lệ tập thay đổi 0→100%, thay đổi xác suất, coverage, size, empty theo nhóm, giữ q ban đầu để chẩn đoán. Bootstrap theo seed. Tín hiệu thăm dò đáng theo tiếp nếu cận dưới CI 95% tỷ lệ đổi tập graph >5% ở cùng nhóm cho cả hai chiều thiếu và đối chứng cố định bất biến. Chỉ PIVOT sang audit nếu hiệu ứng đặc thù graph, không suy ra novelty hoặc mở G4.
 
 ### E008 · 2026-12-23T18:26:08Z · G3 · DONE
 [Đếm tổng hợp](results/E008/counts.txt) · python audit_metadata.py /tmp/g3meta · pandas 2.2.3. Không dùng seed hay huấn luyện. PAD có 36 bệnh nhân MEL, nhóm thiếu trường có 0 MEL. ISIC 2020 có 428 bệnh nhân dương tính. Không nguồn nào có hàng thiếu toàn bộ ba trường. HOLD G3.
