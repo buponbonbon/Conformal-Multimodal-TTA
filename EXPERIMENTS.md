@@ -4,7 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
-- **Đề tài riêng E010** thăm dò kiểm tra lại nhãn trong so sánh AUROC nhiều người đọc. Không mở lại Idea 4. Chưa xác nhận novelty.
+- **Đề tài riêng E010–E011** [đề cương](RANK_AUDIT.md). Thẩm định trước khi chọn, chưa xác nhận novelty. Bước tiếp là phản biện quy dẫn và tra cứu bài toán kiểm toán tối thiểu. Không mở lại Idea 4.
 - **E007** R5 khớp mask nguồn khôi phục gate về 90,47%, ngang nhánh còn lại. Với thiếu một phần, coverage chung 90,67% che khuất nhóm thiếu nhánh 1 chỉ đạt 87,33%.
 - **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
 
@@ -33,6 +33,12 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E011 · 2026-12-23T18:47:26Z · Đề tài mới · DONE
+[Mã](audit_controls.py) · [12 ô khả thi](results/E011/controls.csv). Vượt đối chứng tốt nhất trong ba cách xếp ở 4/12 ô, tối đa 2 ca. Kiểm tra cạnh đạt. Cùng môi trường E010. Không kết luận hiệu quả thực địa hoặc tính mới từ hai bộ dữ liệu nhỏ.
+
+Base ba07eec. Dùng lại dữ liệu và lưới E010, so thứ tự rủi ro lớn nhất chia biên và hợp các tập tối ưu đơn lẻ với nghiệm chung. Đối chiếu kết quả E010, kiểm tra cấu trúc cặp thứ hạng cho phép quy dẫn phủ đỉnh. PYTHONPATH=/tmp/rd10 python audit_controls.py /tmp. Không sử dụng dữ liệu xác nhận.
+
 
 ### E010 · 2026-12-23T18:46:08Z · Đề tài mới · DONE
 [32 cấu hình](results/E010/budget.csv) · [mã](audit_rank.py). rdata 1.1.0, scipy 1.17.0, pandas 2.2.3. Kiểm tra 24 bài toán nhỏ khớp vét cạn và AUROC từng người đọc khớp so cặp. Dấu trung bình có thể mất sau 1/3 thay đổi ở Franken/VanDyke. Chỉ bảo vệ trung bình thì sắp xếp ngang tối ưu. Bảo vệ thêm khi bỏ từng người đọc, k=3, VanDyke r=1 cần 14 so 29, Franken r=0 cần 43 so 52. Ô trống là bất khả thi. Phân tích hữu hạn, không có CI quần thể. Tiếp theo thử baseline mạnh hơn.
