@@ -2,10 +2,10 @@
 
 ## Tiếp tục từ đây
 
-- **G2 đang mở · HOLD cho tuyên bố phương pháp.** G0 và G1 đã đạt. Lần gần nhất E005 tái lập E004, không thêm bằng chứng độc lập. Chưa kiểm chứng dữ liệu thật, novelty hay SOTA.
+- **G3 đang mở · HOLD cho tuyên bố phương pháp.** G0–G2 đã đạt. E007 hoàn thành kiểm tra cơ chế trên dữ liệu phát triển. Chưa kiểm chứng novelty, dữ liệu thật hay SOTA.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
-- **E006 lỗi tái lập, E007 chạy lại sau sửa nhiễu** kiểm tra mask quan sát được theo ca và mô phỏng cùng mask trên calibration nguồn. Tách hai yếu tố bằng thiết kế 2×2. Đảo nhánh bị mất, thêm thiếu một phần và đối chứng không thiếu. Dùng seed phát triển 6001–6030. Chưa mở seed xác nhận.
-- **Mốc R5** graph chỉ đạt 81,80% coverage với calibration nguồn, nhánh 1 đạt 90,47%. Phương sai gộp 0,2313 vượt ngưỡng phát hiện thiếu 0,05. Đây là giả thuyết cơ chế. Graph là ablation tùy kết quả.
+- **Tiếp theo G3** đối chiếu prior art về coverage theo mẫu thiếu, Mondrian và mask-matched calibration, xác minh hai cohort. Chỉ khóa G4 sau khi tìm được đóng góp phân biệt với fallback. Chưa mở seed xác nhận.
+- **E007** R5 khớp mask nguồn khôi phục gate về 90,47%, ngang nhánh còn lại. Với thiếu một phần, coverage chung 90,67% che khuất nhóm thiếu nhánh 1 chỉ đạt 87,33%.
 - **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
 
 ## Các giai đoạn và tiêu chí nghiệm thu
@@ -14,8 +14,8 @@
 |---|---|---|
 | G0 · Sàng lọc | ĐẠT | Có ít nhất một tín hiệu cải thiện và một tình huống thất bại có thể kiểm tra. E001–E003 chỉ dùng phát triển giả thuyết. |
 | G1 · Tái lập | ĐẠT | Mã, phiên bản, seed, phép ghép cặp train/test và quantile rõ ràng. E005 khớp toàn bộ CSV của E004. |
-| G2 · Kiểm tra cơ chế | ĐANG LÀM | Chạy E006. Kiểm thử mask loại đúng nhánh, không dùng nhãn test, hoán vị hàng không đổi dự đoán sau hoàn vị ngược, kiểm tra rank và trường hợp thiếu hết. Với R5 mất nhánh 2, khi ép cả hai tập dùng nhánh 1, gate không graph phải khớp nhánh 1 trong 1e-6. Báo riêng coverage, kích thước và AUROC cho từng ô. Nếu fallback đơn giản đủ tốt, bỏ claim về lợi ích của graph/gate chưa được chứng minh. |
-| G3 · Tính mới và dữ liệu | CHỜ | Đối chiếu phương trình với ≥5 công trình gần nhất gồm conformal với dữ liệu thiếu, Mondrian, TTA đối xứng và hiệu chuẩn dưới shift. Xác định ≥1 đóng góp phân biệt được. Kiểm tra giấy phép, nhãn chung, metadata, ID bệnh nhân, số ca từng lớp/site và cỡ mẫu cần cho CI trên ≥2 nguồn độc lập. ISIC và PAD-UFES-20 chỉ là ứng viên. Khóa giao thức trước G4. |
+| G2 · Kiểm tra cơ chế | ĐẠT | E007 chạy lại E006. Kiểm thử mask loại đúng nhánh, không dùng nhãn test, hoán vị hàng không đổi dự đoán sau hoàn vị ngược, kiểm tra rank và trường hợp thiếu hết. Với R5 mất nhánh 2, khi ép cả hai tập dùng nhánh 1, gate không graph phải khớp nhánh 1 trong 1e-6. Báo riêng coverage, kích thước và AUROC cho từng ô. Nếu fallback đơn giản đủ tốt, bỏ claim về lợi ích của graph/gate chưa được chứng minh. |
+| G3 · Tính mới và dữ liệu | ĐANG LÀM | Đối chiếu phương trình với ≥5 công trình gần nhất gồm conformal với dữ liệu thiếu, Mondrian, TTA đối xứng và hiệu chuẩn dưới shift. Xác định ≥1 đóng góp phân biệt được. Kiểm tra giấy phép, nhãn chung, metadata, ID bệnh nhân, số ca từng lớp/site và cỡ mẫu cần cho CI trên ≥2 nguồn độc lập. ISIC và PAD-UFES-20 chỉ là ứng viên. Khóa giao thức trước G4. |
 | G4 · Xác nhận mô phỏng | CHỜ | ≥30 seed chưa xem, ≥2 họ sinh, gồm thiếu phụ thuộc đặc trưng và đổi tỷ lệ lớp. Dùng tiêu chí v1 bên dưới. Đối chiếu implementation gốc hoặc đánh dấu proxy. Không dùng kết quả proxy để tuyên bố vượt SOTA. |
 | G5 · Pilot dữ liệu thật | CHỜ | Chia theo bệnh nhân trước tiền xử lý. Kiểm tra rò rỉ qua metadata/site, trùng ảnh và nguồn pretrain. Báo số ca, tỷ lệ thiếu tự nhiên, thời gian và RAM/VRAM đỉnh. Chạy đủ đối chứng trong ngân sách, khóa mô hình trên validation. Giữ riêng site ngoài. |
 | G6 · Xác nhận ngoài viện | CHỜ | Mở holdout một lần, áp dụng tiêu chí đã khóa, CI theo bệnh nhân, báo kết quả từng site/lớp/mask, cả thất bại. Tái lập từ checkout sạch. Chỉ công bố claim được dữ liệu hỗ trợ. |
@@ -33,6 +33,24 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E007 · 2026-12-23T18:21:52Z · G2 · DONE
+
+Giữ giao thức E006, dùng đúng nhiễu R5. OPENBLAS_NUM_THREADS=1 python e006.py. SHA-256 44bdaa4a5ddf3f2f10640c830647a9ebe6bae92f8b015d7ddfa4dbb088a0b719.
+
+[Script](e006.py) · [3.600 hàng theo seed và nhóm](results/E007/raw.csv) · [120 ô trung bình](results/E007/summary.csv). Môi trường E005, cùng split E004 R5. Chạy từ gốc checkout, dùng bản sao thư mục chỉ chứa hai script và paired.csv khi tái lập vì chương trình từ chối ghi đè. Không dùng nhãn test để tính dự đoán hay ngưỡng. CI chưa tính ở vòng phát triển.
+
+| R5 | Gate AUROC | Coverage gate | Số nhãn TB gate | Coverage graph |
+|---|---:|---:|---:|---:|
+| A gốc | 0,9291 | 82,72% | 1,096 | 81,80% |
+| B mask | 0,9303 | 84,27% | 1,002 | 85,80% |
+| C khớp calibration | 0,9303 | 90,47% | 1,155 | 91,13% |
+| D cả hai | 0,9303 | 90,47% | 1,155 | 91,13% |
+
+A khớp paired.csv từng seed cho 3 mô hình. D khi mất hẳn một nhánh ở cả hai chiều khớp logit sau sigmoid của nhánh còn lại trong 1e-6. Đạt kiểm tra hạng 55/60, hoán vị và thay giá trị ẩn (seed 6001 trên ma trận), thiếu hết trả cả hai nhãn khi có mask. Mất hết chỉ là kiểm tra an toàn, coverage 100% không hữu ích. G2 đạt về chẩn đoán. Bỏ tuyên bố gate/graph vượt fallback ở R5. C tự nhận ra nhánh mất qua phương sai thấp. Khớp mask cũng đổi thống kê gộp nên chưa quy hết hiệu ứng cho quantile.
+
+D dùng một ngưỡng chung, khớp 50% ca thiếu ngẫu nhiên độc lập nhãn ở cả nguồn lẫn đích. Gate khi thiếu nhánh 1 có coverage chung 90,67%, nhóm thiếu 87,33% (1,90% tập rỗng), nhóm đủ 94,00%. Khi thiếu nhánh 2 tương ứng 91,68%, 88,83%, 94,53%. Đây là tín hiệu để kiểm tra hiệu chuẩn theo nhóm ở G3, chưa phải kết quả xác nhận hay bảo đảm lâm sàng.
+
 ### E006 · 2026-12-23T18:21:34Z · G2 · FAILED
 Dừng tại assert E004 seed 6001, sai coverage 0,010 do sinh lại nhiễu thay thế nhánh 2 bằng RNG khác. Không xuất CSV. G2 vẫn mở.
 

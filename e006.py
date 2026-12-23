@@ -12,11 +12,17 @@ def data(seed):
     w = rng.normal(size=(2, 12))
     w /= np.linalg.norm(w, axis=1, keepdims=True)
 
+    target_noise = []
     def draw(n, target=False):
         y = (rng.random(n) < .5).astype(int)
         s = (2*y-1)[:, None]
         first = s*(1.05*w[0]) + (.5 if target else 0) + rng.normal(0, 1 if target else .95, (n,12))
-        second = s*w[1] + rng.normal(0, .95, (n,12))
+        if target:
+            noise = rng.normal(0, .01, (n,12))
+            target_noise.append(noise)
+            second = s*w[1] + 95*noise
+        else:
+            second = s*w[1] + rng.normal(0, .95, (n,12))
         return np.stack([first, second], axis=1), y
 
     train, labels = draw(300)
@@ -25,7 +31,7 @@ def data(seed):
     draw(60, True)
     test, yt = draw(200, True)
     cal, yc = draw(60)
-    return np.concatenate([cal,test]), np.r_[yc,yt], (mu,sd,models)
+    return np.concatenate([cal,test]), np.r_[yc,yt],  (mu,sd,models), target_noise[-1]
 
 
 def predict(x, available, params):
@@ -71,9 +77,10 @@ def run():
             if row['regime'].startswith('R5') and row['calibration']=='source':
                 ref[int(row['seed']), row['method']] = [float(row[k]) for k in ('auc','coverage','size','empty')]
     for seed in range(6001,6031):
-        x,y,params = data(seed)
+        x,y,params,original = data(seed)
         rng = np.random.default_rng(seed+90000)
         noise = rng.normal(0,.01,x.shape)
+        noise[60:,1] = original
         order = rng.permutation(260)
         # Fixed MCAR subsets shared across methods and branches.
         half = np.r_[rng.permutation(60)<30, rng.permutation(200)<100]
@@ -119,7 +126,7 @@ if __name__=='__main__':
     assert sets(np.arange(60)/60,np.zeros(60),np.ones((60,2),bool))[:,0].sum()==55
     rows = list(run())
     assert len(rows)==3600
-    path = Path('results/E006')
+    path = Path('results/E007')
     path.mkdir(parents=True, exist_ok=False)
     metrics = ['auc','coverage','size','empty']
     with (path/'raw.csv').open('w',newline='') as f:
