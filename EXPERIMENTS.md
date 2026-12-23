@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E019 đạt kiểm tra hữu hạn**. DP cố định số panel và phản ví dụ cho E014, xem [quyết định](NOVELTY.md).
 - **E018 không đạt lợi ích thực nghiệm**. Dừng claim tiết kiệm đáng kể, xem lại lý thuyết với số người đọc cố định.
 - **E017 đạt kiểm tra lý thuyết** [Chứng minh](BINARY_BOUNDARY.md). Tiếp theo phản biện độc lập và tra cứu quy dẫn tương đương trước quyết định chọn đề tài.
 - E015 thất bại ở giả thiết loại hòa. E016 dừng do CI chứa 0, xem cuối sổ.
@@ -36,6 +37,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E019 · 2026-12-23 · Rank audit · DONE
+
+Base 021614e. PYTHONPATH=/tmp/rd10 python verify19.py. DP theo hai ngưỡng so với vét cạn cho 40 ma trận tổn thất tổng hợp 2×6 seed 1901, k=1..3 mọi r≤k. Kiểm tra E014 trên sao 2..32 lá k=2,r=0 theo hai thứ tự. Đạt khi DP khớp mọi ô, bỏ dư chọn toàn lá khi tâm cuối và đúng tâm khi tâm đầu.
+[DP](results/E019/dp.csv) khớp 360/360, kể cả vô nghiệm. [Sao](results/E019/stars.csv) khớp cả 31 cỡ, tệ nhất 32 so với 1. [Mã](verify19.py). Dữ liệu tổng hợp.
 
 ### E018 · 2026-12-23 · Rank audit · DONE
 
