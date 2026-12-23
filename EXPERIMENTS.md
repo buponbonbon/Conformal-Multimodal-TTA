@@ -4,7 +4,7 @@
 
 - **G2 đang mở · HOLD cho tuyên bố phương pháp.** G0 và G1 đã đạt. Lần gần nhất E005 tái lập E004, không thêm bằng chứng độc lập. Chưa kiểm chứng dữ liệu thật, novelty hay SOTA.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
-- **Tiếp theo E006** kiểm tra mask quan sát được theo ca và mô phỏng cùng mask trên calibration nguồn. Tách hai yếu tố bằng thiết kế 2×2. Đảo nhánh bị mất, thêm thiếu một phần và đối chứng không thiếu. Dùng seed phát triển 6001–6030. Chưa mở seed xác nhận.
+- **E006 lỗi tái lập, E007 chạy lại sau sửa nhiễu** kiểm tra mask quan sát được theo ca và mô phỏng cùng mask trên calibration nguồn. Tách hai yếu tố bằng thiết kế 2×2. Đảo nhánh bị mất, thêm thiếu một phần và đối chứng không thiếu. Dùng seed phát triển 6001–6030. Chưa mở seed xác nhận.
 - **Mốc R5** graph chỉ đạt 81,80% coverage với calibration nguồn, nhánh 1 đạt 90,47%. Phương sai gộp 0,2313 vượt ngưỡng phát hiện thiếu 0,05. Đây là giả thuyết cơ chế. Graph là ablation tùy kết quả.
 - **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
 
@@ -33,6 +33,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+### E006 · 2026-12-23T18:21:34Z · G2 · FAILED
+Dừng tại assert E004 seed 6001, sai coverage 0,010 do sinh lại nhiễu thay thế nhánh 2 bằng RNG khác. Không xuất CSV. G2 vẫn mở.
+
+Base f182a3d, SHA-256 e006.py 1bf9c69887b46ee3f85e90a75dce3491a5741e01c14c7fa035a54f43cf7501e5. OPENBLAS_NUM_THREADS=1 python e006.py. Cùng split R5, seeds 6001–6030. Giả thuyết kiểm tra khả năng phục hồi coverage nhờ áp mask tương ứng cho nguồn. A nguyên bản, B mask theo ca, C khớp tỷ lệ thiếu trên calibration, D cả hai. So mean, gate và graph trên đủ, mất từng nhánh, thiếu 50% MCAR và thiếu hết. Đo AUROC, coverage, size, empty theo ô và nhóm. Dữ liệu phát triển.
+
 
 ### E005 · 2026-12-23 UTC · G1 · DONE
 
