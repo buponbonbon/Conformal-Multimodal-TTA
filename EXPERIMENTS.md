@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- E015 thất bại ở giả thiết loại hòa. E016 dừng do CI chứa 0, xem cuối sổ.
 - **Rank audit E010–E014 · HOLD** [thẩm định](RANK_REVIEW.md). Quy dẫn mở rộng được cho 3 mức, nhưng đối chứng bỏ dư hòa 12/12. Không chọn làm đề tài chính khi chưa xác minh novelty lý thuyết và dữ liệu tái thẩm định.
 - **E007** R5 khớp mask nguồn khôi phục gate về 90,47%, ngang nhánh còn lại. Với thiếu một phần, coverage chung 90,67% che khuất nhóm thiếu nhánh 1 chỉ đạt 87,33%.
 - **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
@@ -33,6 +34,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E015 · 2026-12-23T19:05:14Z · Rank audit · FAILED
+
+Không có CSV. Điều kiện cấm hòa sai về toán học. Đảo k−1 ca trong khối và một ca bảo vệ khác có thể làm biên bằng 0. Tách hai quy ước ở lần sau.
+Base 52edbe7. OPENBLAS_NUM_THREADS=1 python binary_boundary.py. Trước chạy, giả thuyết mạnh hơn E012: điểm nhị phân cân bằng, mọi k cố định ≥2 và 0≤r≤k−2, tồn tại thiết kế có optimum r+τ(G), với τ là số đỉnh phủ tối thiểu. Kiểm tra vét cạn đồ thị đơn có nhãn ít nhất một cạnh, 2–5 đỉnh cho k=2, 2–4 cho k=3, 2–3 cho k=4. Xét mọi lỗi ≤k, panel đầy đủ và bỏ từng người đọc, đối chiếu cả hòa và đảo nghiêm ngặt. Dừng khi sai. Không có seed hoặc CI thống kê.
 
 ### E014 · 2026-12-23T18:58:08Z · Đối chứng · DONE
 [Mã](prune_controls.py) · [kết quả](results/E014/prune.csv). Đối chứng bỏ dư theo thứ tự cố định khớp optimum ở 12/12 ô, gồm 3 ô chi phí 0. Không có lợi thế chi phí quan sát. Không phải ngoại kiểm. Cùng môi trường E010.
@@ -131,3 +137,9 @@ Các dòng này là tóm tắt lịch sử, thiếu thời điểm, hash và art
 - E003 · 5001–5030. Thử calibration nguồn, R5 coverage 79,65%. Khác seed so với E002, dẫn đến E004.
 - E002 · 4001–4030. Stress test R1–R5, gate bỏ graph tăng AUROC trung bình ở 4/5 tình huống. Quantile gốc lệch một hạng. Lần kiểm tra thêm đã đọc xong 5 nhóm rồi lỗi khi coi elapsed_sec là nhóm dữ liệu.
 - E001 · 3001–3030. Sàng lọc Idea 4, AUROC 0,9515 so với 0,8665 của source-only trên dữ liệu mô phỏng. Không chứng minh hiệu quả lâm sàng.
+
+### E016 · 2026-12-23T19:04:59Z · Đề tài mới độc lập · DONE · KHÔNG ĐẠT
+
+Base 52edbe7. Python candidate2/pilot.py /tmp/g3meta. SIIM-ISIC 2020 hai CSV của E008 giữ nguyên tập train và val theo bệnh nhân. Endpoint có ít nhất một ảnh melanoma trong bộ ảnh đã thu nhận. Mô hình mỗi ảnh logistic chỉ dùng tuổi, giới, vị trí. So sánh chính patient log loss của noisy-OR hiệu chỉnh logistic với cùng mô hình thêm log số ảnh mỗi bệnh nhân. Cross-fit 5 fold theo bệnh nhân trong train, seed 16001. Tín hiệu dương khi gain ≥0,005 nat/bệnh nhân và cận dưới CI 95% paired bootstrap theo bệnh nhân test >0 (5.000 lượt, seed 16002). Đối chứng raw noisy-OR, max, mean, count-only, max + count. Không coi là phương pháp vượt đối thủ mạnh nếu chưa hơn max + count. Giới hạn một lần chạy, không tuning trên val, không gộp vào AUROC hay TTA.
+
+E016 kết thúc 19:06 UTC. Train 1.645 người (343 dương), val 411 (85 dương). Log loss 0,48833 so với 0,50144 của noisy-OR đã hiệu chỉnh, gain 0,01311 với CI 95% [−0,00440, 0,03094]. Không đạt do CI qua 0. Mean 0,48881 và max + count 0,48924 gần ngang bằng. Gain 0,07960 [0,04169, 0,12072] trước noisy-OR thô chỉ là so sánh phụ. Dừng đề xuất thuật toán này. [Thiết kế](candidate2/README.md) · [Mã](candidate2/pilot.py) · [Kết quả](candidate2/E016/summary.json).
