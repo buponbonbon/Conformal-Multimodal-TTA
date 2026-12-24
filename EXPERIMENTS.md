@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E032 đạt** web cho phép bỏ trần lỗi, chỉ kết luận khi đã khóa hai lớp. Đề xuất một bước chỉ ở chế độ k hữu hạn.
 - **E031** cận số nguyên 546 loại mốc 508 độc lập với MILP.
 - **E030 đạt** cận 550/810 ảnh với cùng điều kiện NIH, tối đa giảm 13,39% từ 635. Không thay thế tiêu chí thời gian người dùng.
 - **E029** chứng nhận không cần trần lỗi trên NIH, giảm 14/635 ảnh so với đối chứng mạnh nhất. Không đạt 20%.
@@ -50,6 +51,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E032 · 2026-12-24 · A3 · DONE
+
+python audit_web/test_ui.py. Kiểm lại E026 và chế độ bỏ trần tại hai chiều rộng, chặn khi thiếu lớp. So cực trị và nhân chứng JS với đếm cặp mọi cách gán đủ lớp ở 100 trạng thái 8 ca seed 3201, hai thiết kế, sai số ≤1e−10.
+[Kết quả](results/E032/unrestricted.json). Đạt 100/100 và cả hai chiều rộng trong Chromium ngoại tuyến nạp nội dung HTML. Đóng gói lại AUROC.html.
 
 ### E031 · 2026-12-24 · A3 · DONE
 

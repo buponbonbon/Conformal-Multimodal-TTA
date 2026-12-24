@@ -7,7 +7,7 @@
 <header><span>AUROC / 01</span><span>● XỬ LÝ CỤC BỘ</span></header>
 <h1>Ưu thế có còn khi sửa nhãn?</h1>
 <p>Đánh giá cùng bộ ca trên toàn nhóm và khi bỏ lần lượt từng người đọc.</p>
-<nav><label class="file">Mở JSON<input hidden type="file" id="file" accept=".json"></label><button id="demo">Mẫu giả lập</button><label>Trần lỗi k <input id="k" type="number" min="0" step="1" value="2"></label><label>Ngưỡng Δ <input id="threshold" type="number" step=".005" value="0.01"></label></nav>
+<nav><label class="file">Mở JSON<input hidden type="file" id="file" accept=".json"></label><button id="demo">Mẫu giả lập</button><label><input style="width:auto" type="checkbox" id="free"> Không giả định trần lỗi</label><label>Trần lỗi k <input id="k" type="number" min="0" step="1" value="2"></label><label>Ngưỡng Δ <input id="threshold" type="number" step=".005" value="0.01"></label></nav>
 <p id="warn" role="alert"></p><p id="meta"></p>
 <main><article><h2 id="heading"></h2><div id="status" aria-live="polite"></div><div id="span"></div><div id="chart"></div>
 <small>Vạch vàng là ngưỡng cần vượt. Đây là khoảng cực trị trên mẫu, không phải khoảng tin cậy.</small></article>
@@ -38,13 +38,14 @@ function render(){
   $('case').replaceChildren()
   try{
     if(!data)throw Error('Tệp không hợp lệ. Hãy mở lại hoặc chọn mẫu.')
-    const k=$('k').valueAsNumber,t=$('threshold').valueAsNumber
+    $('k').disabled=$('free').checked
+    const k=$('free').checked?null:$('k').valueAsNumber,t=$('threshold').valueAsNumber
     if(!Number.isFinite(t)||t<0||t>1)throw Error('Ngưỡng phải thuộc [0,1].')
     const locked=Object.fromEntries(log),r=audit(data,k,locked)
     const {lo,hi,sepLo,sepHi,full}=r
     $('meta').textContent=source+' · '+data.y.length+' ca · A/B '+data.A.length+'/'+data.B.length+' người đọc · '+(data.paired?'Ghép cặp':'Hai nhóm riêng')
     $('heading').textContent='Chênh AUROC '+(r.sign===1?'B − A':'A − B')+' · ban đầu '+fmt(Math.abs(r.initial))
-    const status=lo.value>t+1e-10?'Vượt ngưỡng trong mọi kịch bản':hi.value<t-1e-10?'Dưới ngưỡng trong mọi kịch bản':'Chưa chứng nhận vượt ngưỡng'
+    const status=!r.guaranteed?'Chưa xác minh đủ hai lớp. Chỉ hiện khoảng cho các cách gán đủ lớp.':lo.value>t+1e-10?'Vượt ngưỡng trong mọi kịch bản':hi.value<t-1e-10?'Dưới ngưỡng trong mọi kịch bản':'Chưa chứng nhận vượt ngưỡng'
     $('status').textContent=status
     $('span').textContent=fmt(lo.value)+' → '+fmt(hi.value)
     const low=Math.min(t,sepLo)-.01,high=Math.max(t,sepHi)+.01,pos=x=>100*(x-low)/(high-low)
@@ -64,12 +65,12 @@ function render(){
       $('proof').append(p)
       return {group,ids,value:v.value}
     })
-    $('budget').textContent=log.length+' ca đã kiểm · còn tối đa '+r.left+' lỗi'
+    $('budget').textContent=k===null?log.length+' ca đã kiểm. Xét mọi nhãn còn lại. Đề xuất một bước chỉ dùng khi có k.':log.length+' ca đã kiểm · còn tối đa '+r.left+' lỗi'
     for(const [i,v] of data.y.entries())if(!Object.hasOwn(locked,i))$('case').add(new Option('Ca '+(i+1)+' · nhãn '+v,i))
     $('keep').disabled=$('fix').disabled=log.length===data.y.length
-    $('suggest').disabled=false
+    $('suggest').disabled=k===null
     $('save').disabled=false
-    report={source,k,threshold:t,status,contrast:$('heading').textContent,witnesses,full,sepLo,sepHi,review:log.map(([i,corrected])=>({id:i+1,corrected}))}
+    report={source,k,unrestricted:k===null,bothClassesGuaranteed:r.guaranteed,threshold:t,status,contrast:$('heading').textContent,witnesses,full,sepLo,sepHi,review:log.map(([i,corrected])=>({id:i+1,corrected}))}
     document.querySelector('main article').hidden=false
   }catch(e){$('warn').textContent=e.message}
 }
@@ -80,9 +81,9 @@ $('suggest').onclick=()=>{
   $('reason').textContent=r.index===null?'Không có ca đơn lẻ bảo đảm thu hẹp khoảng.':'Ca '+(r.index+1)+' · độ rộng còn tối đa '+fmt(r.best)+' thay vì '+fmt(r.width)+'. Xét cả hai kết quả xác minh. Đây không phải xác suất nhãn sai.'
 }
 $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;let d;try{d=JSON.parse(await f.text())}catch{}load(d,'Tệp cục bộ');e.target.value=''}
-$('demo').onclick=()=>{$('k').value=2;$('threshold').value=.01;load(demoData,'Giả lập')}
+$('demo').onclick=()=>{$('free').checked=false;$('k').value=2;$('threshold').value=.01;load(demoData,'Giả lập')}
 $('format').textContent=JSON.stringify(demoData)
-for(const id of ['k','threshold'])$(id).oninput=render
+for(const id of ['k','threshold','free'])$(id).oninput=render
 for(const id of ['keep','fix'])$(id).onclick=()=>{log.push([+$('case').value,id==='fix']);render()}
 $('undo').onclick=()=>{log.pop();render()}
 $('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));a.download='auroc.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}

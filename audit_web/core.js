@@ -5,14 +5,15 @@ function audit(data,k,locked={}){
   const fail=s=>{throw Error(s)}
   if(!Array.isArray(y)||!y.length||!y.every(x=>x===0||x===1))fail("Nhãn phải là 0 hoặc 1.")
   const n=y.length, sum=a=>a.reduce((x,z)=>x+z,0)
-  if(!Number.isInteger(k)||k<0||k>=Math.min(sum(y),n-sum(y)))fail("k phải nhỏ hơn cỡ mỗi lớp.")
+  if(!sum(y)||sum(y)===n)fail("Cần hai lớp ban đầu.")
+  if(k!==null&&(!Number.isInteger(k)||k<0||k>=Math.min(sum(y),n-sum(y))))fail("k phải nhỏ hơn cỡ mỗi lớp.")
   for(const a of [A,B])if(!Array.isArray(a)||a.length<2||!a.every(row=>Array.isArray(row)&&row.length===n&&row.every(Number.isFinite)))fail("Cần ≥2 người mỗi nhóm và đủ điểm số hữu hạn.")
   if(typeof paired!=="boolean"||(paired&&A.length!==B.length))fail("Kiểm tra thiết kế ghép cặp.")
   const labels=y.slice()
   let left=k
   for(const [i,x] of Object.entries(locked)){
     if(!Object.hasOwn(y,i)||!Number.isInteger(+i)||typeof x!=="boolean")fail("Ca không hợp lệ.")
-    if(x){labels[i]^=1;left--}
+    if(x){labels[i]^=1;if(k!==null)left--}
   }
   if(left<0)fail("Vượt ngân sách lỗi. Dừng chứng nhận.")
   function rank(row){
@@ -30,7 +31,22 @@ function audit(data,k,locked={}){
   if(!paired)b.forEach((_,i)=>panels.push([-1,i]))
   const dot=(r,z)=>sum(r.map((x,i)=>x*z[i]))
   const P=sum(labels),N=n-P
+  const free=y.map((_,i)=>i).filter(i=>!Object.hasOwn(locked,i))
+  const fixed=labels.map((v,i)=>Object.hasOwn(locked,i)?v:0),q=sum(fixed)
+  if(k===null&&(q===n||q+free.length===0))fail("Sau thẩm định không còn đủ hai lớp.")
   function range(r,single){
+    if(k===null)return [1,-1].map(dir=>{
+      const ids=free.slice().sort((i,j)=>dir*(r[i]-r[j]))
+      let best=dir*Infinity,take=0,total=dot(r,fixed)
+      for(let s=0;s<=ids.length;s++){
+        if(s)total+=r[ids[s-1]]
+        const p=q+s
+        if(!p||p===n)continue
+        const v=(total-(single?p*(p+1)/2:0))/(p*(n-p))
+        if(dir*v<dir*best){best=v;take=s}
+      }
+      return {value:best,flip:ids.filter((i,s)=>Number(s<take)!==y[i])}
+    })
     const pool=[[],[]],base=dot(r,labels)
     labels.forEach((v,i)=>{if(!Object.hasOwn(locked,i))pool[v].push(i)})
     return [1,-1].map(dir=>{
@@ -61,11 +77,12 @@ function audit(data,k,locked={}){
     if(!lo||l.value<lo.value)lo={...l,panel,omit:[i,j]}
     if(!hi||h.value>hi.value)hi={...h,panel,omit:[i,j]}
   })
-  return {initial,sign,full,lo,hi,sepLo,sepHi,left}
+  return {initial,sign,full,lo,hi,sepLo,sepHi,left,guaranteed:k!==null||(q>0&&q+free.length<n)}
 }
 if(typeof module!=="undefined")module.exports=audit
 
 function nextCase(data,k,locked={}){
+  if(k===null)throw Error("Đề xuất một bước yêu cầu k hữu hạn.")
   const r=audit(data,k,locked)
   const candidates=[...r.lo.flip,...r.hi.flip].filter(i=>r.lo.flip.includes(i)!==r.hi.flip.includes(i)).sort((a,b)=>a-b)
   const width=r.hi.value-r.lo.value

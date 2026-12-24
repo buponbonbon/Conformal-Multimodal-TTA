@@ -7,7 +7,7 @@
 <header><span>AUROC / 01</span><span>● XỬ LÝ CỤC BỘ</span></header>
 <h1>Ưu thế có còn khi sửa nhãn?</h1>
 <p>Đánh giá cùng bộ ca trên toàn nhóm và khi bỏ lần lượt từng người đọc.</p>
-<nav><label class="file">Mở JSON<input hidden type="file" id="file" accept=".json"></label><button id="demo">Mẫu giả lập</button><label>Trần lỗi k <input id="k" type="number" min="0" step="1" value="2"></label><label>Ngưỡng Δ <input id="threshold" type="number" step=".005" value="0.01"></label></nav>
+<nav><label class="file">Mở JSON<input hidden type="file" id="file" accept=".json"></label><button id="demo">Mẫu giả lập</button><label><input style="width:auto" type="checkbox" id="free"> Không giả định trần lỗi</label><label>Trần lỗi k <input id="k" type="number" min="0" step="1" value="2"></label><label>Ngưỡng Δ <input id="threshold" type="number" step=".005" value="0.01"></label></nav>
 <p id="warn" role="alert"></p><p id="meta"></p>
 <main><article><h2 id="heading"></h2><div id="status" aria-live="polite"></div><div id="span"></div><div id="chart"></div>
 <small>Vạch vàng là ngưỡng cần vượt. Đây là khoảng cực trị trên mẫu, không phải khoảng tin cậy.</small></article>
@@ -24,14 +24,15 @@ function audit(data,k,locked={}){
   const fail=s=>{throw Error(s)}
   if(!Array.isArray(y)||!y.length||!y.every(x=>x===0||x===1))fail("Nhãn phải là 0 hoặc 1.")
   const n=y.length, sum=a=>a.reduce((x,z)=>x+z,0)
-  if(!Number.isInteger(k)||k<0||k>=Math.min(sum(y),n-sum(y)))fail("k phải nhỏ hơn cỡ mỗi lớp.")
+  if(!sum(y)||sum(y)===n)fail("Cần hai lớp ban đầu.")
+  if(k!==null&&(!Number.isInteger(k)||k<0||k>=Math.min(sum(y),n-sum(y))))fail("k phải nhỏ hơn cỡ mỗi lớp.")
   for(const a of [A,B])if(!Array.isArray(a)||a.length<2||!a.every(row=>Array.isArray(row)&&row.length===n&&row.every(Number.isFinite)))fail("Cần ≥2 người mỗi nhóm và đủ điểm số hữu hạn.")
   if(typeof paired!=="boolean"||(paired&&A.length!==B.length))fail("Kiểm tra thiết kế ghép cặp.")
   const labels=y.slice()
   let left=k
   for(const [i,x] of Object.entries(locked)){
     if(!Object.hasOwn(y,i)||!Number.isInteger(+i)||typeof x!=="boolean")fail("Ca không hợp lệ.")
-    if(x){labels[i]^=1;left--}
+    if(x){labels[i]^=1;if(k!==null)left--}
   }
   if(left<0)fail("Vượt ngân sách lỗi. Dừng chứng nhận.")
   function rank(row){
@@ -49,7 +50,22 @@ function audit(data,k,locked={}){
   if(!paired)b.forEach((_,i)=>panels.push([-1,i]))
   const dot=(r,z)=>sum(r.map((x,i)=>x*z[i]))
   const P=sum(labels),N=n-P
+  const free=y.map((_,i)=>i).filter(i=>!Object.hasOwn(locked,i))
+  const fixed=labels.map((v,i)=>Object.hasOwn(locked,i)?v:0),q=sum(fixed)
+  if(k===null&&(q===n||q+free.length===0))fail("Sau thẩm định không còn đủ hai lớp.")
   function range(r,single){
+    if(k===null)return [1,-1].map(dir=>{
+      const ids=free.slice().sort((i,j)=>dir*(r[i]-r[j]))
+      let best=dir*Infinity,take=0,total=dot(r,fixed)
+      for(let s=0;s<=ids.length;s++){
+        if(s)total+=r[ids[s-1]]
+        const p=q+s
+        if(!p||p===n)continue
+        const v=(total-(single?p*(p+1)/2:0))/(p*(n-p))
+        if(dir*v<dir*best){best=v;take=s}
+      }
+      return {value:best,flip:ids.filter((i,s)=>Number(s<take)!==y[i])}
+    })
     const pool=[[],[]],base=dot(r,labels)
     labels.forEach((v,i)=>{if(!Object.hasOwn(locked,i))pool[v].push(i)})
     return [1,-1].map(dir=>{
@@ -80,11 +96,12 @@ function audit(data,k,locked={}){
     if(!lo||l.value<lo.value)lo={...l,panel,omit:[i,j]}
     if(!hi||h.value>hi.value)hi={...h,panel,omit:[i,j]}
   })
-  return {initial,sign,full,lo,hi,sepLo,sepHi,left}
+  return {initial,sign,full,lo,hi,sepLo,sepHi,left,guaranteed:k!==null||(q>0&&q+free.length<n)}
 }
 if(typeof module!=="undefined")module.exports=audit
 
 function nextCase(data,k,locked={}){
+  if(k===null)throw Error("Đề xuất một bước yêu cầu k hữu hạn.")
   const r=audit(data,k,locked)
   const candidates=[...r.lo.flip,...r.hi.flip].filter(i=>r.lo.flip.includes(i)!==r.hi.flip.includes(i)).sort((a,b)=>a-b)
   const width=r.hi.value-r.lo.value
@@ -120,13 +137,14 @@ function render(){
   $('case').replaceChildren()
   try{
     if(!data)throw Error('Tệp không hợp lệ. Hãy mở lại hoặc chọn mẫu.')
-    const k=$('k').valueAsNumber,t=$('threshold').valueAsNumber
+    $('k').disabled=$('free').checked
+    const k=$('free').checked?null:$('k').valueAsNumber,t=$('threshold').valueAsNumber
     if(!Number.isFinite(t)||t<0||t>1)throw Error('Ngưỡng phải thuộc [0,1].')
     const locked=Object.fromEntries(log),r=audit(data,k,locked)
     const {lo,hi,sepLo,sepHi,full}=r
     $('meta').textContent=source+' · '+data.y.length+' ca · A/B '+data.A.length+'/'+data.B.length+' người đọc · '+(data.paired?'Ghép cặp':'Hai nhóm riêng')
     $('heading').textContent='Chênh AUROC '+(r.sign===1?'B − A':'A − B')+' · ban đầu '+fmt(Math.abs(r.initial))
-    const status=lo.value>t+1e-10?'Vượt ngưỡng trong mọi kịch bản':hi.value<t-1e-10?'Dưới ngưỡng trong mọi kịch bản':'Chưa chứng nhận vượt ngưỡng'
+    const status=!r.guaranteed?'Chưa xác minh đủ hai lớp. Chỉ hiện khoảng cho các cách gán đủ lớp.':lo.value>t+1e-10?'Vượt ngưỡng trong mọi kịch bản':hi.value<t-1e-10?'Dưới ngưỡng trong mọi kịch bản':'Chưa chứng nhận vượt ngưỡng'
     $('status').textContent=status
     $('span').textContent=fmt(lo.value)+' → '+fmt(hi.value)
     const low=Math.min(t,sepLo)-.01,high=Math.max(t,sepHi)+.01,pos=x=>100*(x-low)/(high-low)
@@ -146,12 +164,12 @@ function render(){
       $('proof').append(p)
       return {group,ids,value:v.value}
     })
-    $('budget').textContent=log.length+' ca đã kiểm · còn tối đa '+r.left+' lỗi'
+    $('budget').textContent=k===null?log.length+' ca đã kiểm. Xét mọi nhãn còn lại. Đề xuất một bước chỉ dùng khi có k.':log.length+' ca đã kiểm · còn tối đa '+r.left+' lỗi'
     for(const [i,v] of data.y.entries())if(!Object.hasOwn(locked,i))$('case').add(new Option('Ca '+(i+1)+' · nhãn '+v,i))
     $('keep').disabled=$('fix').disabled=log.length===data.y.length
-    $('suggest').disabled=false
+    $('suggest').disabled=k===null
     $('save').disabled=false
-    report={source,k,threshold:t,status,contrast:$('heading').textContent,witnesses,full,sepLo,sepHi,review:log.map(([i,corrected])=>({id:i+1,corrected}))}
+    report={source,k,unrestricted:k===null,bothClassesGuaranteed:r.guaranteed,threshold:t,status,contrast:$('heading').textContent,witnesses,full,sepLo,sepHi,review:log.map(([i,corrected])=>({id:i+1,corrected}))}
     document.querySelector('main article').hidden=false
   }catch(e){$('warn').textContent=e.message}
 }
@@ -162,9 +180,9 @@ $('suggest').onclick=()=>{
   $('reason').textContent=r.index===null?'Không có ca đơn lẻ bảo đảm thu hẹp khoảng.':'Ca '+(r.index+1)+' · độ rộng còn tối đa '+fmt(r.best)+' thay vì '+fmt(r.width)+'. Xét cả hai kết quả xác minh. Đây không phải xác suất nhãn sai.'
 }
 $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;let d;try{d=JSON.parse(await f.text())}catch{}load(d,'Tệp cục bộ');e.target.value=''}
-$('demo').onclick=()=>{$('k').value=2;$('threshold').value=.01;load(demoData,'Giả lập')}
+$('demo').onclick=()=>{$('free').checked=false;$('k').value=2;$('threshold').value=.01;load(demoData,'Giả lập')}
 $('format').textContent=JSON.stringify(demoData)
-for(const id of ['k','threshold'])$(id).oninput=render
+for(const id of ['k','threshold','free'])$(id).oninput=render
 for(const id of ['keep','fix'])$(id).onclick=()=>{log.push([+$('case').value,id==='fix']);render()}
 $('undo').onclick=()=>{log.pop();render()}
 $('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));a.download='auroc.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
