@@ -64,3 +64,19 @@ function audit(data,k,locked={}){
   return {initial,sign,full,lo,hi,sepLo,sepHi,left}
 }
 if(typeof module!=="undefined")module.exports=audit
+
+function nextCase(data,k,locked={}){
+  const r=audit(data,k,locked)
+  const candidates=[...r.lo.flip,...r.hi.flip].filter(i=>r.lo.flip.includes(i)!==r.hi.flip.includes(i)).sort((a,b)=>a-b)
+  const width=r.hi.value-r.lo.value
+  let best=width,index=null
+  for(const i of candidates){
+    const worst=Math.max(...[false,true].map(value=>{
+      const branch=audit(data,k,{...locked,[i]:value})
+      return branch.hi.value-branch.lo.value
+    }))
+    if(worst<best-1e-12){best=worst;index=i}
+  }
+  return {index,width,best,count:candidates.length}
+}
+if(typeof module!=="undefined")module.exports.nextCase=nextCase

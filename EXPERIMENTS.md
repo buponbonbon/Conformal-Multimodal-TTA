@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E025** đúng tối ưu một bước, hòa đối chứng cả 3 bộ.
 - **A2 E024 đạt kiểm tra trong bộ nhớ**, chưa xác minh mở trực tiếp trên máy người dùng.
 - **E023 lỗi kiểm thử** chưa đọc được mẫu trong mục đóng.
 - **E022 bị chặn** Chromium chặn file://, kiểm lại nội dung HTML ngoại tuyến trong bộ nhớ.
@@ -43,6 +44,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E025 · 2026-12-24 · A2b · DONE
+
+[Khóa A2b](APPLICATION.md). PYTHONPATH=/tmp/rd10 python audit_web/next.py /tmp.
+[CSV](results/E025/next.csv). 4 ứng viên mỗi bộ thay cho 100,114,55. Sai số 0, 20–204 ms, giảm độ rộng xấu nhất 14–18% so với chưa kiểm. Đồng hạng đối chứng 3/3. Không đạt tín hiệu ứng dụng.
 
 ### E024 · 2026-12-24 · A2 · DONE
 

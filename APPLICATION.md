@@ -16,3 +16,7 @@ Mở HTML cục bộ, nạp dữ liệu giả lập và tệp JSON, hiển thị
 ## A3 · Điều kiện để đổi quyết định chọn đề tài
 
 Cần đồng thời rà soát toàn văn về extrema of paired AUC under label uncertainty, partial identification, imperfect reference, ROC sensitivity analysis và MRMC, phản biện chứng minh độc lập, so sánh với đối chứng mạnh dùng chung nhãn, xác nhận ngoài trên ≥2 nghiên cứu có nhãn tái thẩm định và ngưỡng do chuyên gia đặt trước. Đánh giá workflow bằng thử nghiệm có người dùng, tiêu chí đề xuất giảm ≥20% thời gian trung vị với CI ghép cặp 95% có cận dưới >0 và không tăng chứng nhận sai. Không coi giao diện hoặc độ hẹp so với khoảng riêng là bằng chứng vượt SOTA. Dừng dò trên cùng mẫu khi hết tiêu chí, giữ cả kết quả âm.
+
+## A2b · E025 khóa trước chạy, thăm dò sau E021
+
+Mục tiêu là chọn một ca sao cho độ rộng lớn nhất sau hai kết quả thẩm định là nhỏ nhất. k=2, trạng thái đầu ba bộ A1. Chỉ xét hiệu đối xứng của hai nhân chứng cực trị. So với duyệt mọi ca và cả hai kết quả bằng cùng lõi đã kiểm A1. Yêu cầu sai số giá trị ≤1e−10, ≤2k ứng viên, không tăng độ rộng. Đối chứng chọn ca có |chênh hạng trung bình| lớn nhất toàn nhóm, phá hòa theo chỉ số nhỏ. Tín hiệu thực hành nếu giảm thêm ≥5 điểm phần trăm độ rộng ban đầu ở ≥2/3 bộ so với đối chứng. Không thay tiêu chí A1. Kiểm lại giao diện ngoại tuyến A2 sau tích hợp.
