@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **Bản thảo AUROC sau E045** · [Bài chính](paper/main.pdf) · [Phụ lục](paper/supplementary.pdf) · [Nguồn và kiểm tra DOI](paper/README.md). Chỉ biên tập và biên dịch, không chạy thêm thực nghiệm. 47 DOI đã đối chiếu qua nguồn thư mục, chưa xác minh trực tiếp qua Crossref.
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
 - **E045** [Bổ sung lý thuyết và thực nghiệm](joint/PAPER.md) · [Kiểm tra trùng lặp](claims/OVERLAP42.md). Ranh giới với nhiều đối chứng ở δ=0,01, chưa kết luận cho đúng hai đối chứng. Chưa xác nhận ưu tiên.

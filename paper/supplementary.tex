@@ -1,0 +1,273 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.92in,top=.93in,bottom=.92in,headheight=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx,amsmath,amssymb,booktabs,tabularx,array,fancyhdr,microtype,xcolor,cite}
+\usepackage[hyphens]{url}
+\definecolor{navy}{HTML}{163D50}
+\definecolor{sea}{HTML}{006D67}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=navy,citecolor=sea]{hyperref}
+\hypersetup{pdftitle={Supplementary Material: How Much Reference Review Is Enough?},pdfauthor={Anonymous research manuscript}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{navy}\textsf{REFERENCE REVIEW FOR AUROC CLAIMS}}
+\fancyhead[R]{\small\color{sea}\textsf{SUPPLEMENTARY MATERIAL}}
+\fancyfoot[R]{\small S\thepage}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\newcommand{\head}[1]{\par\medskip{\color{navy}\bfseries #1}\par}
+\newcommand{\K}{K_{\star}}
+\newcommand{\dvec}{\boldsymbol d}
+\newcommand{\Rset}{\mathcal R}
+\newcommand{\Uset}{\mathcal U}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\begin{document}
+{\color{sea}\sffamily\bfseries SUPPLEMENT TO THE RESEARCH MANUSCRIPT}\par
+{\huge\bfseries\color{navy}How Much Reference Review Is Enough?}\par
+{\large Certifying Simultaneous AUROC Advantages Under Imperfect Labels}
+
+\section{Estimand, class existence and adverse assignments}
+The main text concerns empirical area under the receiver operating characteristic curve (AUROC) for fixed paired predictions. A case is one row in the supplied table. We assume all rows have the same review cost. Repeated images in one patient may therefore carry multiple units of cost. The guarantee is conditional on the score vectors, cohort, review answers, error cap and margin.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Symbol & Definition\\
+\midrule
+$n,m,q$ & Number of rows, unreviewed rows and comparisons, respectively.\\
+$\Rset,\Uset$ & Reviewed and unreviewed indices. Their disjoint union is the full table.\\
+$a,z$ & Recorded review answers and a candidate latent binary reference.\\
+$r,\delta$ & Absolute cap on reviewed disagreements and required strict advantage.\\
+$d_{ji}$ & Twice the midrank of candidate B minus twice the midrank of comparator $A_j$ at row $i$.\\
+$M_j(z)$ & Signed decision margin $\dvec_j^\top z-2\delta p(n-p)$, with $p=\sum_i z_i$.\\
+$\K,K(a)$ & Fewest further reviews under favorable answers, or under specified answers $a$.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\head{S1.1. Rank derivation}
+Let $R_i(X)$ be an ascending midrank. For binary $z$ containing both classes, summing the pairwise wins and half of the ties for score vector $X$ gives \cite{mann,hanley}
+\begin{equation}
+ p(n-p)\operatorname{AUC}(X,z)
+ =\sum_i R_i(X)z_i-\frac{p(p+1)}{2}.
+\end{equation}
+The second term counts positive-versus-positive contributions, including self positions. It cancels on subtracting the paired comparator. When averaging $J$ fixed contrasts on the same cases, replace $d$ by their sum and $2\delta$ by $2J\delta$. A different case set or a score update after rereading invalidates the cancellation used here.
+
+\head{S1.2. Endpoints and witness selection}
+For a reviewed set with $a$ positive answers, the number of positive labels can range from $\max(0,a-r)$ to $m+\min(|\Rset|,a+r)$. Thus both classes exist for all assignments exactly when both reviewed class counts exceed $r$. The algorithm still evaluates the endpoints. At either endpoint the rank margin is zero. A failed guarantee can therefore mean that AUROC is undefined in a feasible scenario.
+
+For fixed reviewed changes $(u,v)$, let $s$ be the number of additional positives among unreviewed cases. Prefix sums give the minimum margin and the first $s$ unreviewed cases realizing it. We retain both the global minimum and a violating vector with the fewest reviewed differences. These need not coincide. If there are no failures, certification is immediate. Otherwise, a vector using $h$ reviewed disagreements remains feasible after any $r-h$ new reviews, as each answer consumes at most one unit of slack. Changing $r$ after a query would break this argument.
+
+\clearpage
+\section{Exact budget for one comparison}
+\head{S2.1. Exchange proof, including tied coefficients}
+Index two unreviewed positions by $i,j$ with $d_i\leq d_j$. A plan assigns status 0, unknown, or 1. An inversion is a pair of statuses ordered oppositely to $0 < {?} < 1$. Let $S'$ be the plan after sorting that pair. For every truth feasible under $S'$, construct a truth feasible under the original plan $S$ as follows.
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+Truth in $S'$ & Action when returning to $S$ & Change in rank term\\
+\midrule
+$(0,0)$ or $(1,1)$ & Leave unchanged. The mismatch count is unchanged. & 0\\
+$(0,1)$ & Exchange both truth entries. Disagreements follow the statuses. & $d_i-d_j\leq0$\\
+$(1,0)$ & Leave unchanged. Mismatches decrease by 1, 1 or 2 for the three inversions. & 0\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The total positive count never changes, including at ties. Consequently $\min_z M_S(z)\leq\min_z M_{S'}(z)$. Repeating the operation leaves $x$ new zeros at the low end and $y$ new ones at the high end. For prescribed answers, move each selected zero only to a lower unselected eligible zero, and analogously for a one. The two eligible lists are disjoint in that case.
+
+\head{S2.2. Boundary scan}
+Let $l$ and $h$ be the lengths of the two eligible lists. In the optimistic case both equal $m$. Write $T(x,y)$ for success after adding the two prefixes. Each extra review with a fixed answer intersects the previous admissible set with another constraint. The old feasible label set cannot grow. Thus the following scan is exact.
+\begin{quote}\small\ttfamily
+best = infinity, y = h\\
+for x = 0,...,l\\
+\hspace*{1em}y = min(y, m-x)\\
+\hspace*{1em}if T(x,y) fails, continue\\
+\hspace*{1em}while y > 0 and T(x,y-1) passes, decrease y by 1\\
+\hspace*{1em}retain x,y if x+y improves best\\
+return best and the retained prefixes, if any
+\end{quote}
+A failed test rules out smaller $y$ at that $x$. Moving to larger $x$ never requires a larger successful $y$ than one already found, provided that point is in the domain. Clipping to $m-x$ handles the remaining boundary. The pointer $y$ moves down at most $h$ times.
+
+\head{S2.3. Avoiding repeated sorting}
+Precompute original prefix sums $F$ in ascending order, and eligible prefix sums $L$ ascending for zeros and $H$ descending for ones. Let $l_j,h_j$ count eligible zeros and ones in the first $j$ original positions. Of these, $\alpha=\min(x,l_j)$ and $\beta=\max(0,h_j-h+y)$ were removed. The retained prefix length is $j-\alpha-\beta$, with sum $F(j)-L(\alpha)-H(y)+H(y-\beta)$. These expressions apply to the optimistic case because $x+y\leq m$. The forward difference evaluated over original positions is nondecreasing even across deletions, as both coefficient and retained count are nondecreasing. Binary search therefore recovers the minimizing retained prefix. Only the first $r$ entries of the merged reviewed lists matter for adverse flips. This gives the stated $O(n\log n+(m+1)(r+1)^2\log(m+2))$ time and $O(n)$ space.
+
+\clearpage
+\section{Simultaneous claims and the complexity boundary}
+\head{S3.1. Quantifiers and common order}
+For any fixed plan, $\forall z\,\forall j$ is equivalent to $\forall j\,\forall z$. In contrast, requiring one plan that works for all comparisons is stronger than allowing a different plan for each. If all rows admit a common weak coefficient order, every exchange in Section S2 works on every row. Sorting by the sum of coefficients discovers a candidate order. Under coordinatewise comparability, equal sums imply identical vectors. Check monotonicity on each row before using this shortcut. Total time is at most $q$ times the single-contrast bound, including the search for a common order.
+
+\head{S3.2. Hardness at a positive margin}
+Consider a Set Cover instance \cite{k} with $s\geq1$ sets $S_i$, each universe element contained in at least one set, and budget $k\leq s$. There is one comparator per element. Fix any nonnegative integer $r$ and set $L=s+r+1$, $n=20L$. Give B distinct scores $1,\ldots,n$. The following disjoint swaps of B's ranks define each comparator $A_j$.
+\begin{enumerate}
+\item In positions 1 through $2L$, exchange $i$ with $i+L$ for $i=1,\ldots,L$. In positions $2L+1$ through $4L$, exchange $2L+i$ with $3L+i$ for $i=1,\ldots,r$. All these long swaps occur for every comparator. Each lower position is reviewed 0 and its upper partner reviewed 1.
+\item For set $S_i$, reserve positions $4L+2i-1$ and $4L+2i$. The first is reviewed 0 and the second unreviewed. Exchange the two in comparator $j$ exactly when $j\in S_i$.
+\item Other positions are unreviewed and inert. For the fixed-answer problem prescribe 1 on unreviewed set positions and 0 on inert ones.
+\end{enumerate}
+In units of $M_j/2$, a long swap contributes $L$ times the difference of its upper and lower labels. An adjacent swap contributes the difference itself. Let $t_j$ count selected upper set positions with answer 1 covering $j$. With zero disagreements, the rank term is at least $L(L+r)+t_j$. Any disagreement reduces it by at most $L$. Since $0.01p(n-p)\leq L^2$, every cover reviewed positive gives strict success for every comparator.
+
+Conversely, suppose $t_j=0$ for some element. Set free upper set positions to zero, retain newly reviewed answers, and reverse $r$ positive long-swap anchors. The rank term becomes $L^2$. At most $L+s$ positives have been assigned, and at least $16L-2s-k$ inert positions after the set block are still free. Fill enough of these as positive to reach $p=10L$. This makes the penalty exactly $L^2$, so strict success fails. This construction accommodates arbitrary new inert reviews even in the optimistic problem. Thus the selected positive set positions must cover the universe. The reduction is polynomial. A proposed list of reviews and answers is verifiable by the exact decision oracle. Both decision problems are NP-complete under the stated restrictions.
+
+\head{S3.3. Scope and finite checks}
+The reduction requires existing reviews and a variable number of comparators. It gives no hardness result for exactly two. For three sets and three elements, the construction was checked for $r=0,1,2$. Across all nonempty row patterns and selected set masks, 168 distinct rows were checked using direct pair counts. Combining rows gave $3\cdot7^3\cdot 8=8{,}232$ logical cases. These reuse row results and are not independent trials.
+
+\clearpage
+\section{Bounds for the shared two-comparator plan}
+\head{S4.1. Logical cover formulation}
+If a truth $z$ violates at least one claim and uses $h(z)\leq r$ disagreements on previously reviewed cases, it must be excluded by the new plan. With $x_{ib}=1$ if case $i$ is newly reviewed with answer $b$, the exact family of constraints is
+\begin{equation}
+ \sum_{i\in\Uset} x_{i,1-z_i}\geq r+1-h(z),\qquad x_{i0}+x_{i1}\leq1 .
+\end{equation}
+The exclusivity constraint applies separately to each case. With fixed answers only the allowed variable remains. This is a covering formulation related to sufficient reasons and classical cover algorithms \cite{gorji,chvatal}. The family may be exponentially large. Our two-row relaxation instead uses two unconstrained margin minimizers.
+
+\head{S4.2. Chord inequality}
+This implementation starts with no reviewed cases and a specified future vector $a$. Write $f(p)=-2\delta p(n-p)$, and fix an unconstrained minimizer $z_j$ with count $p_j$. Let $z'_j$ equal $z_j$ except for substitution of $a_i$ at selected indices outside a fixed set $E_j$, $|E_j|\leq r$. Regardless of the selected set $S$, $z'_j$ is feasible. On the segment containing $p'_j=\sum_i z'_{ji}$, the chord bound yields
+\begin{align}
+ f(p'_j)-f(p_j)&\leq t_j(p'_j-p_j),\quad
+ t_j\in\{-2\delta(n-p_j),\,2\delta p_j\},\\
+ M_j(z'_j)&\leq M_j(z_j)+\sum_{i\in S\setminus E_j}(d_{ji}+t_j)(a_i-z_{ji}).
+\end{align}
+The second line remains valid when negative summands are replaced by zero. For each successful plan at least one pair of slopes works. We cannot require every pair to work. The slopes remain valid at counts 0 and $n$ by using the nondegenerate chord.
+
+\head{S4.3. Integer implementation and constructive upper bound}
+Multiply margins and gains by 10,000. The required gain becomes $1-10{,}000 M_j(z_j)$. Use the $r$ largest positive-part gains at the tangent slope $2\delta(2p_j-n)$ to select $E_j$, with stable ties. This choice affects tightness only. For each slope pair take weights $(w,10-w)$ for integer $w=0,\ldots,10$. Sort cases by decreasing combined gain, and count the prefix reaching the weighted requirement. If all gains fall short use infinity. Maximize over weights, minimize over the four slope pairs, then take the maximum with the two single-comparison costs.
+
+For the upper bound take the union of the two exact single plans. Normalize each row's tangent gains by its required gain. Visit cases in increasing order of the larger normalized gain, in blocks of $\max(1,\lceil |S|/128\rceil)$, restoring a block if deletion invalidates either claim. This is the pruned control. Also test decreasing weighted sums of normalized gains on the same weight grid, using binary search for a shorter successful prefix. Apply the same pruning operation to an improved prefix. Recheck both margins using the general oracle. This is a feasible upper bound, with no universal approximation ratio asserted.
+
+For RSNA at $r=1$, the gain over the raw union was $1{,}305/14{,}221=9.18\%$ and over the pruned union $185/13{,}101=1.41\%$. On Kermany the corresponding values were $10/313=3.19\%$ and $1/304=0.33\%$.
+
+\clearpage
+\section{Prediction tables, endpoints and additional results}
+\head{S5.1. Secondary analysis}
+We used public predictions from Pan \cite{pan}. Kermany test predictions were joined by unique basename after normalizing path separators, with a common binary label across the three files. RSNA predictions were joined by patientId to the target table with exactly matching keys. All scores were finite. The internal label was pneumonia \cite{kermany}. The primary RSNA label was lung opacity versus all other rows \cite{shih}. The subset omitted 11,821 rows designated abnormal without lung opacity. The underlying repository reports different pretraining for DenseNet and the other networks. An empirical winner was selected separately per pair. The common candidate for the later joint analysis was chosen after seeing these contrasts. No analysis was blinded to earlier phases.
+
+For distance to loss of advantage, enumerate total changes $k$ in increasing order. For each feasible split into $u$ changes from 0 to 1 and $v=k-u$ changes in the opposite direction, use the ordered sums in the main text. Exclude $p=0,n$ from this distance and record the separate distance to undefined AUROC as the smaller initial class size. Verify the first failure by counting positive--negative comparisons directly. This distinction matters when the first possible failure is loss of a class.
+
+\begin{table}[h]
+\centering\small
+\caption{Single claims at $\delta=0.01$ and $r=1$, before any reviews}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Source & Pair & Single witness & $\K$ & $K(a_{\rm old})$ & Rank order & Rows\\
+\midrule
+Kermany & D/E & 2 & 109 & 233 & 435 & 502\\
+Kermany & D/R & 2 & 109 & 233 & 435 & 502\\
+Kermany & R/E & 2 & 110 & $\infty$ & $\infty$ & 502\\
+RSNA & D/E & 2 & 6,467 & 9,979 & 17,688 & 26,684\\
+RSNA & D/R & 2 & 6,295 & 9,876 & 18,306 & 26,684\\
+RSNA & R/E & 2 & 6,303 & $\infty$ & $\infty$ & 26,684\\
+\bottomrule
+\end{tabular*}
+\end{table}
+D, E and R denote DenseNet-121, EfficientNet-B0 and ResNet-50. Rank order means a decreasing absolute rank difference. The answers for the last two cost columns are the historical labels. Infinity means that even complete review with those answers cannot certify the specified margin. The favorable lower bound may remain finite because a different answer vector could support the claim.
+
+\head{S5.2. Residual-error sensitivity after assuming full review}
+At radii $0,1,2,5$, the two Kermany DenseNet leads passed at 0 and 1 only. The full RSNA and restricted-subset DenseNet leads passed at all four radii. ResNet versus EfficientNet failed at all four radii on both primary tables. It passed only at radius zero in the restricted subset. Every one of the 36 decisions agreed with the distance-to-failure calculation. In this analysis, treating supplied labels as reviewed answers is hypothetical.
+
+\head{S5.3. Interpretation of a negative result}
+For the two primary samples, the largest permitted integer counts at 1\% were five and 266. Only Kermany met the criterion. The single change on the RSNA subset is an informative illustration of a near-threshold claim, but it cannot be used to replace the negative result on full RSNA. Candidate upper budgets need not improve substantially on existing heuristic plans to give informative lower bounds.
+
+\clearpage
+\section{Reader replay and a separate multi-panel check}
+\head{S6.1. Review sources and design}
+We matched 810 posteroanterior images for 532 people between the four-finding test set and the all-finding reader table \cite{labels,maj,nab}. We used pneumothorax, present as a separate binary field in both resources. The initial reference was the Pneumothorax token in NIH Finding Labels. Adjudication changed 43 negatives to positive and 57 positives to negative, giving 100 positives instead of 114. The references differ in construction, so these differences cannot all be interpreted as proven errors.
+
+For each of the five readers, A was the binary call and B the sum of the other four calls. The full contrast averaged the five AUROC differences. A leave-one-pair-out analysis omitted one fixed contrast at a time. A reader omitted in this way could still contribute to other vote scores. These are dependent contrasts and do not represent five independent replications.
+
+\begin{table}[h]
+\centering\small
+\caption{Change of reference and extrema conditional on the observed directional counts}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Omitted pair & Initial $\Delta$ & Adjudicated $\Delta$ & Minimum & Maximum\\
+\midrule
+None & .08177 & .09440 & $-.01700$ & .18335\\
+1 & .07110 & .09378 & $-.01706$ & .17457\\
+2 & .07971 & .08459 & $-.02214$ & .19070\\
+3 & .08449 & .09315 & $-.02338$ & .19441\\
+4 & .08103 & .09643 & $-.02257$ & .22268\\
+5 & .09254 & .10406 & $-.02544$ & .24057\\
+\bottomrule
+\end{tabular*}
+\end{table}
+The extrema hold 43 and 57 fixed and vary the affected rows. They are neither confidence limits nor the intervals after observing the actual adjudicated answers. The observed decision did not change at either zero or 0.01. After conditioning on all adjudicated answers, every contrast passed at all four residual radii in Section S5.2.
+
+\head{S6.2. Single-panel replay at one residual disagreement}
+Starting from no verified cases, recompute a minimum fixed-answer plan using the remaining historical labels after each query. Select its largest absolute rank difference, retaining stable order for ties. If no forecast is feasible, use the single-blocker rule. That rule prioritizes the product of the historical answer minus the witness label and the local derivative of the signed margin at the witness count. Reveal only the selected adjudicated answer before the next step. All policies use the same exact stopping rule. The initial static plan was also tested by exhausting its cases and then continuing in absolute-rank order. Replanning, the blocker rule, absolute-rank order and the static continuation required 616, 627, 644 and 645 reviews, respectively. The policies exposed 30, 33, 77 and 78 historical disagreements. Counts of discovered differences were not the optimization objective.
+
+\head{S6.3. Six simultaneous panels with zero residual disagreements}
+An earlier, distinct cost check used all six panels and $r=0$. For undoubled rank difference $c$ and a given panel define $h(t)=\min_{p=0,\ldots,n}\{tp-\delta p(n-p)\}$. The exact worst margin for a fixed verified set $S$ is
+\begin{equation}
+\max_{|t|\leq\delta n}\left[h(t)+\sum_{i\in S}(c_i-t)a_i+
+\sum_{i\notin S}\min(0,c_i-t)\right].
+\end{equation}
+The derivation and numerical validation continue on the following page.
+
+\clearpage
+\head{S6.4. Dual identity and hindsight computation}
+Let $q_0$ be the number of verified positives, $s$ a minimizing count of additional positives and $c_{(i)}$ the ordered unreviewed coefficients. With $p=q_0+s$, a price attaining equality belongs to
+\begin{equation}
+ [c_{(s)},c_{(s+1)}]\ \cap\
+ [\delta(n-2p-1),\delta(n-2p+1)] .
+\end{equation}
+Use infinite endpoints where a neighbor is missing. The intersection is nonempty by comparison with the two neighboring feasible counts. The first interval selects a minimizing prefix and the second makes $p$ minimize the integer conjugate expression. Outside $[-\delta n,\delta n]$ further movement cannot increase the dual objective. Thus the maximum equals the primal minimum.
+
+One binary variable per reviewed case is shared by all panels. For each panel the linear implementation bounds $h$ by all $n+1$ lines and uses one contribution per case with upper bounds 0 and $c_i-t$. A selected positive relaxes the first bound and a selected negative relaxes the second, using the endpoints of the price interval. The margin was scaled by 1,000 so strict positivity became a unit lower bound for these five-reader and four-reader panel means. The HiGHS backend through SciPy \cite{highs,scipy} reported a 550-image optimum and zero gap. The chosen set passed a separate prefix check. An integer calculation maximizing the largest fixed-price gains over individual panel breakpoints gave a lower bound of 546. This experiment uses a different panel set and cap from Section S6.2.
+
+\section{Reproduction record}
+\head{S7.1. Source revisions and artifacts}
+The score repository and the annotation mirror are distinct from their associated clinical publications. Use the indicated commit for each dataset rather than the current default branch. Respect the original data terms. The release contains aggregate results only.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Resource & Repository and revision\\
+\midrule
+CNN tables & \url{https://github.com/xulinpan/cxr-densenet121}\\
+& \code{61e12a6c6e6ce6372f29c8cfb2b0d5b8ee4b48a8}\\
+NIH annotations & \url{https://github.com/iachas/nih-chest-xray-labels}\\
+& \code{e5597f2abc6c8dcb0fb6e4884720cd5965e2ddd4}\\
+Study code & \url{https://github.com/buponbonbon/Conformal-Multimodal-TTA}\\
+& Analysis snapshot \code{22a0c4d}. See \code{EXPERIMENTS.md} and \code{claims/inputs.sha256}.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\head{S7.2. Computational checks}
+The prediction-table analysis used Python, NumPy, SciPy, Node.js and Chromium \cite{numpy,scipy}. Independent pair counts assign two units per win and one per tie. The first combined implementation check (E035) multiplied this doubled count by two again. That assertion failed. The corrected checker (E036) changed the multiplicative factor from 20,000 to 10,000 without changing the decision engine. In E039 a budget input did not refresh the display. The corrected handler was verified in E040. The event log distinguishes failed checks from completed experiments.
+
+\clearpage
+\head{S7.3. Experiment map and interpretation}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}p{.16\linewidth}p{.30\linewidth}X@{}}
+\toprule
+Run & Purpose & Verification or result\\
+\midrule
+E028 & NIH reference change & All six contrasts checked by rank and pair comparisons.\\
+E029--031 & Separate six-panel problem & 328,050 partial states for the price identity. Thirty small optimization instances. Integer lower bound 546 and solver optimum 550.\\
+E034 & Minimum changes & Three decision thresholds on 100 synthetic eight-case tables, seed 3401. All 300 agreed with enumeration.\\
+E035--036 & Uncertain review & 100 synthetic tables, three review states and three radii, seed 3501. All 900 matched after the checker correction.\\
+E037 & Exact costs & 60 eight-case tables, four review states, three radii and three thresholds, seed 3701. All 4,320 cost comparisons agreed.\\
+E038 & Conditional planning & Fixed and optimistic answers on the primary tables. No optimization over thresholds.\\
+E039--040 & Web implementation & Two offline viewports. Tested budget changes, undo, report mismatch and version compatibility.\\
+E041 & NIH replay & One full panel, four deterministic policies, retrospective access to answers one case at a time.\\
+E042 & Joint verification & 200 eight-case sets, seed 4201, three radii. Among 199 feasible settings, 47 tightened the individual lower bound and 15 improved on the pruned union.\\
+E043--044 & Joint planning and web & Both primary tables, $r=1$ main and $r=0$ secondary. Browser checks used $r=1$.\\
+E045 & Reduction checks & 168 distinct row checks plus 8,232 recombinations, described in Section S3.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\head{S7.4. Software boundaries}
+The single-claim application computes a current certificate, a most adverse assignment and a minimum-disagreement blocker. Its budget module displays both the optimistic requirement and a conditional forecast. It suppresses expensive forecasts when the unreviewed count times $(r+1)^2$ exceeds two million. Its report replay checks the input digest and recomputes results. A digest cannot authenticate reviewers or rule out a consistent fabricated record. The two-claim application fixes $r=1$ and $\delta=0.01$, accepts at most 30,000 cases and uses a fixed initial forecast. Its export is a log, not a signed certificate. Both interfaces were tested on locally supplied HTML at 390 and 1,280 pixels. Neither test measured clinician behavior, time or patient outcomes.
+
+\head{S7.5. Reproducibility and governance}
+Start with the pinned data and scripts in a fresh analysis checkout. Follow the source-file checks in \code{a3/replay.py} and \code{claims/fragility.py}. Historical analyses used different outcome assumptions, so results should be joined by run identifier, panel definition and residual cap. Use only de-identified inputs with appropriate permissions. Ethical review status, author disclosures, funding and institutional data-use determinations must be confirmed by the authors before submission.
+
+\begingroup
+\small
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\endgroup
+\end{document}
