@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E064–069 RUNNING** · [Giao thức](gate/PLAN.md) · kiểm tra GO/PIVOT/STOP trước ESWA.
 - **E057–063 DONE · [Đánh giá và nguồn](results/E063/decision.md) · RSNA 1,61–1,70%, ưu tiên Statistics in Medicine, chưa nộp** · xác minh thư mục và biên RSNA.
 - **Kết luận sau E056 · HOLD JBHI** · [Đánh giá và tái lập](stress/README.md) · [Web](stress/RateAudit.html) · [Bản chính 6 trang](paper/main.pdf) · [Phụ lục 13 trang](paper/supplementary.pdf). Giữ hướng kiểm toán ngân sách theo tỷ lệ lỗi.
 - **E056 DONE** · tái kiểm chéo và tích hợp tỷ lệ vào web.
@@ -50,6 +51,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E064–069 | RUNNING | [Tiêu chí khóa trước](gate/PLAN.md) |
 | E057–063 | ĐẠT có giới hạn | Kiểm chứng DOI, novelty, biên 155–195 bp và quyết định |
 | E056 | ĐẠT kỹ thuật | Kiểm chéo JS và Python, biên tỷ lệ |
 | E055 | ĐẠT | Cận đa giá và kiểm trực tiếp |
@@ -76,6 +78,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E064–069 · 2026-12-24 UTC · RUNNING
+
+Nền 339c21e, bash gate/run.sh, một ma trận theo [kế hoạch](gate/PLAN.md).
 
 ### E057–063 · 2026-12-24 UTC · DONE
 
