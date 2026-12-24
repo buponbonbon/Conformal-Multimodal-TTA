@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E028** 810 ảnh NIH, 100 khác biệt chuẩn. Đúng kỹ thuật, không đổi quyết định. Chỉ một quần thể.
 - **Sau E027 · HOLD JBHI**. [Kết luận và chứng minh](APPLICATION.md) · [Web một tệp](audit_web/AUROC.html). A1 đúng kỹ thuật, A2 đạt nội dung offline, A2b/c không hơn đối chứng mạnh về độ rộng trên dữ liệu thật. A3 cần nhãn tái thẩm định, người dùng và đối chiếu toàn văn. Dừng dò trên 3 bộ cũ.
 - **E026** bản web có đề xuất một bước đạt kiểm thử nội dung ngoại tuyến.
 - **E025** đúng tối ưu một bước, hòa đối chứng cả 3 bộ.
@@ -47,9 +48,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
-### E028 · 2026-12-24 · A3 · RUNNING
+### E028 · 2026-12-24 · A3 · DONE
 
 Base 81d215b. [Khóa E028](a3/PROTOCOL.md). python a3/replay.py /tmp/nih28. Không lưu ID hay dữ liệu từng ảnh.
+[Kết quả](results/E028/summary.json). 532 người, 43 tăng và 57 giảm. B−A toàn nhóm 0,08177 lên 0,09440. Cả 6 nhóm vẫn trên 0,01 và 0. Xác nhận đối chiếu hạng, LP và đếm trực tiếp. Không đạt đổi quyết định.
 
 ### E027 · 2026-12-24 · A2c · DONE
 
