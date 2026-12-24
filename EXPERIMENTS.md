@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **A3 sau E033 · HOLD JBHI**. [Báo cáo và bước còn thiếu](a3/STATUS.md). Không dùng số ảnh làm thời gian. Không mở rộng tham số NIH để tìm kết quả dương.
 - **E032 đạt** web cho phép bỏ trần lỗi, chỉ kết luận khi đã khóa hai lớp. Đề xuất một bước chỉ ở chế độ k hữu hạn.
 - **E031** cận số nguyên 546 loại mốc 508 độc lập với MILP.
 - **E030 đạt** cận 550/810 ảnh với cùng điều kiện NIH, tối đa giảm 13,39% từ 635. Không thay thế tiêu chí thời gian người dùng.
@@ -51,6 +52,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E033 · 2026-12-24 · A3 · DONE
+
+python a3/study/analyze.py --self-test. Chỉ kiểm phần mềm với dữ liệu giả, yêu cầu phân biệt giảm 25%, giảm 10%, có chứng nhận sai và thiếu cặp. Không tính vào nghiệm thu người thật.
+[Kiểm thử](results/E033/checks.json) đạt 4/4 trên dữ liệu giả. Số người dùng thật bằng 0.
 
 ### E032 · 2026-12-24 · A3 · DONE
 
