@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E038** Không đạt mốc 25% đã khóa. Kế hoạch theo nhãn cũ NIH không chứng nhận sau khi mở 521 ảnh.
 - **E037 đạt** chi phí tối thiểu theo ngân sách rà soát với r cố định, hai chế độ lạc quan và biết trước nhãn.
 - **E034–E036 hoàn tất**. [Bản thảo](claims/MANUSCRIPT.md) · [Web kiểm toán](claims/ClaimAudit.html). Đạt kiểm tra toán và web, không đạt tiêu chí 1% ở cả hai mẫu. A3 vẫn thiếu xác nhận ngoài, phản biện và thời gian người thật.
 - **E035 lỗi** thang đo của kiểm tra đếm cặp nhân đôi. Xác minh lại trong ma trận cuối.
@@ -56,6 +57,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E038 · 2026-12-24 · DONE
+
+[Khóa E038](claims/FRONTIER_PLAN.md). python claims/measure.py /tmp/cxr34 /tmp/nih28.
+[CSV](results/E038/budgets.csv). Khớp E034. Hai tìm kiếm tối đa 336,803 ms. r=1 cận lạc quan Kermany 109–110, RSNA 6295–6467, không loại ngân sách 25%. NIH lạc quan 211, biết trước đáp án 544, thứ tự |d| 644, kế hoạch cũ 521 không đạt.
 
 ### E037 · 2026-12-24 · DONE
 
