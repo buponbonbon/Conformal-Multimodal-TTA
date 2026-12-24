@@ -11,7 +11,7 @@
 <p id="warn" role="alert"></p><p id="meta"></p>
 <main><article><h2 id="heading"></h2><div id="status" aria-live="polite"></div><div id="span"></div><div id="chart"></div>
 <small>Vạch vàng là ngưỡng cần vượt. Đây là khoảng cực trị trên mẫu, không phải khoảng tin cậy.</small></article>
-<aside><h2>Xác minh ca</h2><p id="budget"></p><select aria-label="Chọn ca" id="case"></select>
+<aside><h2>Xác minh ca</h2><p id="budget"></p><button id="suggest">Đề xuất ca tiếp theo</button><p id="reason" aria-live="polite"></p><select aria-label="Chọn ca" id="case"></select>
 <div class="actions"><button id="keep" class="primary">Nhãn đúng</button><button id="fix">Sửa nhãn</button><button id="undo">Hoàn tác</button></div>
 <p id="history"></p><button id="save">Xuất báo cáo JSON</button></aside></main>
 <details open><summary>Kịch bản đạt hai đầu mút</summary><div id="proof"></div><small>Đây là các thay đổi giả định bổ sung. Chỉ sửa nhãn sau thẩm định độc lập. Nếu số lỗi thực vượt k, dừng sử dụng kết luận.</small></details>
@@ -23,6 +23,8 @@ const $=id=>document.getElementById(id),demoData={paired:true,y:[0,1,0,1,0,1,0,1
 let data,log=[],report,source
 const fmt=x=>x.toFixed(5)
 function render(){
+  $('suggest').disabled=true
+  $('reason').textContent=''
   report=null
   $('save').disabled=true
   $('warn').textContent=''
@@ -65,12 +67,18 @@ function render(){
     $('budget').textContent=log.length+' ca đã kiểm · còn tối đa '+r.left+' lỗi'
     for(const [i,v] of data.y.entries())if(!Object.hasOwn(locked,i))$('case').add(new Option('Ca '+(i+1)+' · nhãn '+v,i))
     $('keep').disabled=$('fix').disabled=log.length===data.y.length
+    $('suggest').disabled=false
     $('save').disabled=false
     report={source,k,threshold:t,status,contrast:$('heading').textContent,witnesses,full,sepLo,sepHi,review:log.map(([i,corrected])=>({id:i+1,corrected}))}
     document.querySelector('main article').hidden=false
   }catch(e){$('warn').textContent=e.message}
 }
 function load(d,name){data=d;source=name;log=[];render()}
+$('suggest').onclick=()=>{
+  const r=nextCase(data,report.k,Object.fromEntries(log))
+  if(r.index!==null)$('case').value=r.index
+  $('reason').textContent=r.index===null?'Không có ca đơn lẻ bảo đảm thu hẹp khoảng.':'Ca '+(r.index+1)+' · độ rộng còn tối đa '+fmt(r.best)+' thay vì '+fmt(r.width)+'. Xét cả hai kết quả xác minh. Đây không phải xác suất nhãn sai.'
+}
 $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;let d;try{d=JSON.parse(await f.text())}catch{}load(d,'Tệp cục bộ');e.target.value=''}
 $('demo').onclick=()=>{$('k').value=2;$('threshold').value=.01;load(demoData,'Giả lập')}
 $('format').textContent=JSON.stringify(demoData)
