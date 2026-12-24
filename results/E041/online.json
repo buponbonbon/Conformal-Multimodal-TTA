@@ -1,0 +1,26 @@
+[
+  {
+    "policy": "web2",
+    "images": 616,
+    "disagreements": 30,
+    "failedForecasts": 0
+  },
+  {
+    "policy": "rank",
+    "images": 644,
+    "disagreements": 77,
+    "failedForecasts": 0
+  },
+  {
+    "policy": "web1",
+    "images": 627,
+    "disagreements": 33,
+    "failedForecasts": 0
+  },
+  {
+    "policy": "batch",
+    "images": 645,
+    "disagreements": 78,
+    "failedForecasts": 0
+  }
+]

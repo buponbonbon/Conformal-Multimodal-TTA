@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E041** NIH v2 tốt nhất trong 4 quy tắc, nhưng vượt mục tiêu cách trần 5%. [Phương pháp và giới hạn](claims/FRONTIER.md). Không suy ra thời gian người thật. HOLD JBHI.
 - **E040 đạt** [Claim Audit V2](claims/ClaimAudit-v2.html) kiểm tra ngân sách và tái lập báo cáo.
 - **E039 lỗi UI** đổi ngân sách không cập nhật trạng thái. Sửa trước phát hành.
 - **E038** Không đạt mốc 25% đã khóa. Kế hoạch theo nhãn cũ NIH không chứng nhận sau khi mở 521 ảnh.
@@ -59,6 +60,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E041 · 2026-12-24 · DONE
+
+python claims/online.py /tmp/nih28. Thăm dò sau E038. Cùng NIH, r=1, δ=0,01 toàn nhóm. Dùng đúng quy tắc web v2 lập lại sau mỗi ca, so với |d| giảm dần, tác động phản ví dụ v1 và lập lô ban đầu rồi tiếp tục theo |d|. Nếu thành công ≤5% trên mức biết trước 544 và ít hơn cả ba đối chứng thì tín hiệu ứng dụng. Không đánh giá thời gian. Mỗi chính sách chỉ xem nhãn mới khi truy vấn, cùng luật dừng, không dò tham số.
+[Kết quả](results/E041/online.json). 616 ảnh so với 627 cho v1, 644 theo |d| và 645 cho lô cũ. Vượt 544 tới 13,24%, không đạt khóa 5%. Chỉ toàn nhóm, không so trực tiếp E029.
 
 ### E040 · 2026-12-24 · DONE
 
