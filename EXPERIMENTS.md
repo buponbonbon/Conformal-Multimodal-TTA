@@ -49,6 +49,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E030 · 2026-12-24 · A3 · RUNNING
+
+[Khóa E030](a3/PROTOCOL.md). python a3/oracle.py /tmp/nih28.
+
 ### E029 · 2026-12-24 · A3 · DONE
 
 [Khóa E029](a3/PROTOCOL.md). python a3/free.py /tmp/nih28.
