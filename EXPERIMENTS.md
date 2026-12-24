@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E034** Kermany đạt điều kiện 1%, RSNA toàn bộ không đạt. Không dùng tập con thay mẫu chính.
 - **A3 sau E033 · HOLD JBHI**. [Báo cáo và bước còn thiếu](a3/STATUS.md). Không dùng số ảnh làm thời gian. Không mở rộng tham số NIH để tìm kết quả dương.
 - **E032 đạt** web cho phép bỏ trần lỗi, chỉ kết luận khi đã khóa hai lớp. Đề xuất một bước chỉ ở chế độ k hữu hạn.
 - **E031** cận số nguyên 546 loại mốc 508 độc lập với MILP.
@@ -53,9 +54,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
-### E034 · 2026-12-24 · RUNNING
+### E034 · 2026-12-24 · DONE
 
 [Ba lượt đã khóa](claims/PLAN.md). python claims/fragility.py /tmp/cxr34. Base 51b0a9b.
+[Kết quả](results/E034/pairs.csv). 300 đối chiếu vét cạn khớp. Tối thiểu 2/502 và 286/26684 để một cặp đang vượt 0,01 mất mức này. Không đạt cả hai bộ. RSNA clean là phụ.
 
 ### E033 · 2026-12-24 · A3 · DONE
 
