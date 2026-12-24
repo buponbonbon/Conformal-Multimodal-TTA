@@ -56,6 +56,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E037 · 2026-12-24 · RUNNING
+
+Base 571bf21. [Khóa E037–39](claims/FRONTIER_PLAN.md). python claims/check_frontier.py.
+
 ### E036 · 2026-12-24 · DONE
 
 [Khóa E036](claims/PLAN.md). python claims/final.py /tmp/cxr34 /tmp/nih28. Ma trận gồm kiểm E035 sửa hệ số đếm cặp, đầy đủ tiêu chí web, chỉ một lần đọc bộ chính, không đổi ngưỡng.
