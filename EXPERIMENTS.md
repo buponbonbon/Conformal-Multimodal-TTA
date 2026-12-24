@@ -40,6 +40,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E021 · 2026-12-24 · A1 · RUNNING
+
+Base 7ee46a5. [Giao thức](APPLICATION.md). PYTHONPATH=/tmp/rd10 python audit_web/check.py /tmp. Kết quả tổng hợp duy nhất, không seed.
+
 ### E020 · 2026-12-23 · Số người đọc · DONE
 
 Base db3347b. python matching20.py. m=4..8, k=2,3, hai quy ước. Vét mọi tập lật ≤k bằng đếm độ nhạy và độ đặc hiệu trực tiếp. Đạt nếu toàn nhóm an toàn và mỗi nhóm bỏ một người có duy nhất khối lỗi dự kiến, điểm và nhãn cân bằng. Dừng khi khác.
