@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E054 DONE** · mở rộng kiểm tra E048–50.
 - **E046–053 DONE, một phần** · [Giao thức](stress/PLAN.md) · giữ HOLD JBHI.
 - **Bản thảo AUROC sau E045** · [Bài chính](paper/main.pdf) · [Phụ lục](paper/supplementary.pdf) · [Nguồn và kiểm tra DOI](paper/README.md). Chỉ biên tập và biên dịch, không chạy thêm thực nghiệm. 47 DOI đã đối chiếu qua nguồn thư mục, chưa xác minh trực tiếp qua Crossref.
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
@@ -45,6 +46,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E054 | PARTIAL | ViT, Swin, LURE và kế hoạch theo tỷ lệ lỗi |
 | E046–053 | MỘT PHẦN | [Kiểm tra sau phản biện](stress/PLAN.md) |
 | G0 · Sàng lọc | ĐẠT | Có ít nhất một tín hiệu cải thiện và một tình huống thất bại có thể kiểm tra. E001–E003 chỉ dùng phát triển giả thuyết. |
 | G1 · Tái lập | ĐẠT | Mã, phiên bản, seed, phép ghép cặp train/test và quantile rõ ràng. E005 khớp toàn bộ CSV của E004. |
@@ -67,6 +69,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E054 · 2026-12-24 UTC · DONE
+
+python stress/extended.py trên nền b6aaf6a. Thăm dò sau E048, không sửa tiêu chí cũ. Cố định ViT và Swin là ứng viên so DenseNet và EfficientNet, NIH dùng cả 14 nhãn. Báo mọi dấu, khóa duy nhất, nhãn đồng nhất, không đảo người thắng. LURE không hoàn lại NIH 500 lần seed 5401, 100/300/600/810 ảnh, đối chứng đều, biên 0,01 và 0,10. Kiểm kế hoạch E043 mở rộng theo hạng trên RSNA với tỷ lệ 0,1/0,5/1/2/5%, tìm phương án hoặc chứng minh loại trừ, nếu thiếu ghi chưa rõ.
+[E054](results/E054/summary.json) · RSNA tìm được 16916, 21916, 25416 ảnh ở 0,1/0,5/1%, 2% chưa rõ, loại 5% (cận r=0 đã là 12442). ViT 16128 ảnh trùng 129 ảnh NIH, 12/14 nhãn đạt hai chênh >0,01 khi r=0, Swin 624 không đạt. Không xác nhận độc lập. NIH LURE 300 lượt vượt sai 0,10 ở 184/500 lần, không phải kiểm định.
 
 ### E046–E053 · 2026-12-24 UTC · DONE
 
