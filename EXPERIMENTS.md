@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E074 DONE** · kiểm định độc lập theo số dương chẵn/lẻ, rà soát tài liệu.
 - **E064–073 · PIVOT phương pháp, NO-GO nộp ESWA hiện tại** · [Quyết định](gate/README.md) · [Ghi chú toán](gate/note.pdf) · [Web](gate/ReviewLab.html). E071 9/90 so 8/90, thêm một bộ so với yêu cầu hai và +5 điểm %. E073 chốt lưới 166/167 bp RSNA. Chưa đổi tạp chí, chưa khẳng định ưu tiên.
 - **E073 DONE** · sửa lời gọi và k=0.
 - **E072 FAILED** · kiểm công thức giá trị chính xác và cận tăng cường.
@@ -57,6 +58,7 @@
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
 | Tổng kết E064–073 | PIVOT | Không đạt cổng ứng dụng. Rà soát độc lập chứng minh trước khi thay bản thảo. |
+| E074 | ĐẠT kỹ thuật | Đối chiếu từng giá trị với so sánh cặp trực tiếp, không chấp nhận sai lệch |
 | E073 | ĐẠT kỹ thuật | Giữ cổng E072 |
 | E072 | FAILED | Không sai giá trị khi vét cạn, loại trừ chỉ bằng cận hợp lệ |
 | E071 | ĐẠT tái lập | Khớp E070, kiểm chéo nếu tìm được phương án ở 167 bp |
@@ -88,6 +90,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E074 · 2026-12-24 UTC · DONE
+
+Nền d4da687. python review/audit.py. Không nhập mã cũ. Seed 7401, vét cạn mọi trạng thái chưa/đã đọc trên n=6 với điểm hòa, r thay đổi và 5 biên gồm 0, 1/100, 1/37, 1/2, 1. Kiểm tối ưu cục bộ theo chẵn lẻ, hiệu chỉnh giá và kiểm riêng RSNA trên dữ liệu gốc. Nếu sai dừng claim liên quan. Tra cứu thư mục là rà soát, không đổi gate E069.
+E074 khớp 218700 giá trị, 639 hiệu chỉnh trên 43740 phép thử ở 0,01. Tái tạo hai biên 798350 và 128611 tại 17228 ảnh, kiểm đủ mất bảo đảm ở 286. Không thay kết luận ứng dụng.
 
 ### E073 · 2026-12-24 UTC · DONE
 
