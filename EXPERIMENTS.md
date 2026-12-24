@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E040 đạt** [Claim Audit V2](claims/ClaimAudit-v2.html) kiểm tra ngân sách và tái lập báo cáo.
 - **E039 lỗi UI** đổi ngân sách không cập nhật trạng thái. Sửa trước phát hành.
 - **E038** Không đạt mốc 25% đã khóa. Kế hoạch theo nhãn cũ NIH không chứng nhận sau khi mở 521 ảnh.
 - **E037 đạt** chi phí tối thiểu theo ngân sách rà soát với r cố định, hai chế độ lạc quan và biết trước nhãn.
@@ -58,6 +59,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E040 · 2026-12-24 · DONE
+
+Cùng khóa và lệnh E039 sau khi gắn sự kiện nhập ngân sách.
+[390](results/E040/web390.json) và [1280](results/E040/web1280.json) đều đạt 6 cặp ngân sách, 14 kiểm ngưỡng mỗi chiều rộng. Đọc lại v1, từ chối sửa kết quả và dự toán.
 
 ### E039 · 2026-12-24 · FAILED
 

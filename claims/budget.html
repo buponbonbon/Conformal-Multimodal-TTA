@@ -177,7 +177,7 @@ $('undo').onclick=()=>{log.pop();render()}
 $('suggest').onclick=()=>{$('id').value=choice+1;select()}
 for(const [key,x] of [['zero',0],['one',1]])$(key).onclick=()=>{log.push([$('id').valueAsNumber,x]);render()}
 $('id').oninput=select
-$('r').oninput=$('bp').oninput=render
+$('capacity').oninput=$('r').oninput=$('bp').oninput=render
 $('format').textContent=JSON.stringify(demo)
 $('demo').click()
 </script></body></html>

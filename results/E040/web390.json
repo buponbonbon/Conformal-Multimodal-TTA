@@ -1,0 +1,11 @@
+{
+  "chromium": "156.0.8078.79",
+  "width": 390,
+  "budget_cases": 6,
+  "v1_replay": true,
+  "threshold_checks": 14,
+  "offline": true,
+  "errors": [],
+  "tamper_and_recomputed_checksum_rejected": true,
+  "sha256": "c99546f956f37dbf33ac5225f9a699951713bd424a2e86259f2cd9928bb6c3ae"
+}

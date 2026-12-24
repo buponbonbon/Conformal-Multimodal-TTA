@@ -1,0 +1,322 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>V2 · Kiểm toán ưu thế AUROC</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:26px;background:#f6f5ef;color:#153539;font:16px/1.5 system-ui}
+header,nav,.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid #baccc5;font: bold 13px monospace;letter-spacing:1px;padding-bottom:16px}
+h1{font:normal clamp(32px,4vw,51px) Georgia;margin:28px 0 5px}h2{font-size:18px;margin:0 0 12px}
+p{margin:8px 0 16px}button,input,.file{border:1px solid #a5bab6;border-radius:8px;background:white;padding:9px 13px;cursor:pointer;color:inherit;font:inherit;max-width:100%}
+input{width:90px}button:hover,.file:hover{background:#e3f4f0}button:disabled{opacity:.45;cursor:default}
+nav,.row{justify-content:flex-start}.go{background:#026258;color:white}.go:hover{background:#004d44}
+main{display:grid;grid-template-columns:1.35fr 1fr;gap:15px;margin:18px 0}
+section,aside,details{border-radius:16px;border:1px solid #d4ded9;background:white;min-width:0;padding:22px}
+section{background:#0e3b3b;color:#ecfff5}#decision{font:normal 29px Georgia;color:#ffd295}
+#meters{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0}#meters div{background:#20504e;flex:1;padding:12px;border-radius:8px;min-width:106px}strong{display:block;font:26px Georgia}
+small,details{font-size:14px}details{margin-top:14px}summary{cursor:pointer;font-weight:650}
+#notice{font-weight:600;color:#92380d}pre,#history,#summary{white-space:pre-wrap;overflow-wrap:anywhere;max-height:210px;overflow:auto}
+#bar{height:7px;background:#dfebe5;border-radius:6px;margin:10px 0}#fill{height:100%;background:#0b8374}
+@media(max-width:760px){main{grid-template-columns:1fr}body{padding:14px}section,aside,details{padding:16px}button,.file{padding:8px}}
+</style></head><body>
+<header><span>CLAIM AUDIT / 02</span><span>● TẠI THIẾT BỊ</span></header>
+<h1>Ưu thế của B có đứng vững?</h1>
+<p>Cho phép mọi nhãn chưa kiểm thay đổi và tối đa r nhãn đã kiểm còn sai. Hướng so sánh luôn là B trừ A.</p>
+<nav><label class="file">Mở dữ liệu<input type="file" hidden id="file" accept=".json"></label><button id="demo">Mẫu giả lập</button>
+<label>Trần sai còn lại r <input type="number" id="r" min="0" value="1"></label>
+<label>Ngưỡng × 10⁻⁴ <input id="bp" type="number" min="0" max="10000" value="100"></label></nav>
+<p id="notice" role="alert"></p><p id="source"></p>
+<details open id="planner"><summary>Ngân sách thẩm định</summary>
+<p>Đặt tổng số lượt đọc mới cho phiên này. Mỗi ca được tính một lượt. Hệ thống trừ các lượt đã nhập khi tính lại.</p>
+<label>Tổng lượt <input id="capacity" type="number" min="0" max="100000" value="5"></label>
+<b id="budgetStatus" aria-live="polite"></b>
+<div id="planLine"></div>
+<small>Chi phí lạc quan giả định kết quả thuận lợi nhất. Dự toán còn lại giả định các nhãn cũ chưa mở đều đúng. Cả hai đều giữ nguyên trần r. Chỉ dùng kết quả đọc độc lập để xác nhận.</small></details>
+<main><section><h2 id="headline"></h2><div id="decision" aria-live="polite"></div><div id="meters"></div><p id="why"></p>
+<small>Đây là điều kiện tất định trên mẫu cố định. Trần r do người dùng đặt cần có căn cứ ngoài dữ liệu. Kịch bản bất lợi không cho biết ca nào thực sự sai.</small></section>
+<aside><h2>Hàng đợi thẩm định</h2><div id="progress"></div><div id="bar"><div id="fill"></div></div>
+<div class="row"><label>Ca số <input id="id" type="number" min="1"></label><button id="suggest">Gợi ý</button></div>
+<p id="case"></p><div class="row"><button class="go" id="zero">Xác minh 0</button><button class="go" id="one">Xác minh 1</button><button id="undo">Hoàn tác</button></div>
+<p><small>Ưu tiên ca có chênh hạng lớn trong kế hoạch theo nhãn cũ. Nếu không có kế hoạch, dùng mức ảnh hưởng trong phản ví dụ. Chỉ nhập kết quả đọc thực tế. Mỗi ca được khóa một lần.</small></p></aside></main>
+<nav><button class="go" id="save">Xuất bằng chứng</button><label class="file">Kiểm lại báo cáo<input hidden id="replay" type="file" accept=".json"></label></nav>
+<details open><summary>Vì sao chưa thể kết luận?</summary><p id="summary"></p><small>Phản ví dụ dùng ít lỗi tồn dư nhất. Số lần cần thêm là cận dưới để loại riêng phản ví dụ này, chưa bảo đảm đủ để chứng nhận. Biên kiểm tra là tử số đã trừ ngưỡng, không phải cực trị của chính Δ.</small></details>
+<details><summary>Nhật ký phiên</summary><pre id="history"></pre></details>
+<details><summary>Hướng dẫn, định dạng và giới hạn</summary><p>Mỗi dòng tương ứng một ca, theo cùng thứ tự trong ba mảng. A và B là điểm hữu hạn, điểm lớn hơn biểu thị nghi dương. y là nhãn cũ, chỉ dùng tính chênh ban đầu và gợi ý. Mảng reviewed tùy chọn gồm nhãn sau thẩm định, null nếu chưa đọc. Không dùng nhãn cũ làm nhãn đã kiểm trừ khi mô phỏng và ghi rõ. 100 đơn vị ngưỡng bằng 0,01. Tối đa 100.000 ca, r tối đa 500. Không hỗ trợ nhóm nhiều người đọc ở màn hình này.</p>
+<pre id="format"></pre><p>Mở tệp mới thay phiên hiện tại. Để kiểm lại, mở đúng dữ liệu gốc rồi chọn báo cáo. Trình duyệt đối chiếu SHA-256 và tính lại từ nhật ký. Không có chữ ký xác thực người lập. Báo cáo chứa chỉ số ca và thông tin về nhãn, cần lưu trữ an toàn. Chỉ dùng dữ liệu khử định danh. Mục đích nghiên cứu.</p></details>
+<script>"use strict";
+// Integer margins in units of 1 / (2 * basis * P * N).
+function twiceRanks(scores) {
+  const ids=scores.map((_,i)=>i).sort((i,j)=>scores[i]-scores[j]), ranks=[]
+  for(let i=0,j;i<ids.length;i=j){
+    j=i+1
+    while(j<ids.length && scores[ids[j]]===scores[ids[i]])j++
+    for(let s=i;s<j;s++)ranks[ids[s]]=i+j+1
+  }
+  return ranks
+}
+function contrast(data){
+  const {A,B,y}=data
+  if(!Array.isArray(y)||y.length<2||y.length>100000||!y.includes(0)||!y.includes(1)||!y.every(x=>x===0||x===1))
+    throw Error('Cần 2 đến 100.000 ca, có cả hai lớp 0 và 1.')
+  for(const s of [A,B])if(!Array.isArray(s)||s.length!==y.length||!s.every(Number.isFinite))
+    throw Error('A và B phải có một điểm hữu hạn cho mỗi nhãn.')
+  const a=twiceRanks(A)
+  return twiceRanks(B).map((v,i)=>v-a[i])
+}
+// d: twice the rank difference, or the sum for several paired readers.
+function assess(d,labels,r,bp=100,readers=1){
+  const n=d.length, free=[],neg=[],pos=[]
+  if(!Number.isInteger(r)||r<0||r>n||!Number.isInteger(bp)||bp<0||bp>10000||
+     labels.length!==n||!labels.every(v=>v===null||v===0||v===1))throw Error('Ngân sách hoặc nhãn không hợp lệ.')
+  if(50000*readers*n*n>Number.MAX_SAFE_INTEGER)throw Error('Vượt miền số nguyên chính xác.')
+  labels.forEach((v,i)=>(v===null?free:v===1?pos:neg).push(i))
+  free.sort((i,j)=>d[i]-d[j])
+  neg.sort((i,j)=>d[i]-d[j])
+  pos.sort((i,j)=>d[j]-d[i])
+  function prefix(arr){
+    const z=[0]
+    for(const i of arr)z.push(z.at(-1)+d[i])
+    return z
+  }
+  const F=prefix(free),U=prefix(neg),V=prefix(pos)
+  const scale=2*readers*bp
+  let best=null,first=null
+  for(let u=0;u<=Math.min(neg.length,r);u++){
+    for(let v=0;v<=Math.min(pos.length,r-u);v++){
+      const q=pos.length+u-v
+      let l=0,h=free.length
+      while(l<h){
+        const s=(l+h)>>1
+        if(10000*d[free[s]]-scale*(n-2*(q+s)-1)>=0)h=s
+        else l=s+1
+      }
+      const p=q+l
+      const margin=10000*(V.at(-1)+U[u]-V[v]+F[l])-scale*p*(n-p)
+      const w={u,v,s:l,p,margin}
+      if(!best||margin<best.margin)best=w
+      if(margin<=0&&(!first||u+v<first.u+first.v))first=w
+    }
+  }
+  function materialize(w){
+    const z=labels.slice()
+    free.forEach((i,j)=>z[i]=Number(j<w.s))
+    for(const i of neg.slice(0,w.u))z[i]=1
+    for(const i of pos.slice(0,w.v))z[i]=0
+    return {...w,z}
+  }
+  return {best:materialize(best),blocker:first?materialize(first):null,
+    guaranteedClasses:Math.min(pos.length,neg.length)>r,
+    minChecks:first?r-first.u-first.v+1:0,
+    remaining:free.length}
+}
+if(typeof module!=='undefined')module.exports={contrast,assess}
+
+"use strict";
+// plan=null permits any future answers. Otherwise plan is a binary response table.
+// This optimizer is a bound, not an instruction to reviewers.
+function frontier(d,labels,r,bp,plan=null,readers=1){
+  const n=d.length,scale=2*bp*readers
+  if(labels.length!==n||!labels.every(x=>x===null||x===0||x===1)||
+     !Number.isInteger(r)||r<0||r>n||!Number.isInteger(bp)||bp<0||bp>10000||
+     (plan!==null&&(plan.length!==n||!plan.every(x=>x===0||x===1)))||
+     50000*readers*n*n>Number.MAX_SAFE_INTEGER)throw Error("Invalid frontier input")
+  const free=[],old0=[],old1=[]
+  labels.forEach((v,i)=>(v===null?free:v===0?old0:old1).push(i))
+  free.sort((i,j)=>d[i]-d[j])
+  old0.sort((i,j)=>d[i]-d[j])
+  old1.sort((i,j)=>d[j]-d[i])
+  const m=free.length,low=[],high=[],lc=[0],hc=[0]
+  for(const i of free){
+    if(!plan||plan[i]===0)low.push(i)
+    if(!plan||plan[i]===1)high.push(i)
+    lc.push(low.length);hc.push(high.length)
+  }
+  high.reverse()
+  function prefix(ids){
+    const s=[0]
+    for(const i of ids)s.push(s.at(-1)+d[i])
+    return s
+  }
+  const L=prefix(low),H=prefix(high),F=prefix(free),base=prefix(old1).at(-1)
+  function merge(old,add,size,sign){
+    const sums=[0]
+    let i=0,j=0
+    while(sums.length<=r&&(i<old.length||j<size)){
+      const fromOld=j===size||(i<old.length&&sign*d[old[i]]<=sign*d[add[j]])
+      sums.push(sums.at(-1)+d[fromOld?old[i++]:add[j++]])
+    }
+    return sums
+  }
+  let nodes=0
+  function passes(x,y){
+    nodes++
+    if(old0.length+x<=r||old1.length+y<=r)return false
+    const U=merge(old0,low,x,1),V=merge(old1,high,y,-1)
+    for(let u=0;u<U.length;u++)for(let v=0;v<V.length&&u+v<=r;v++){
+      const q=old1.length+y+u-v
+      // Binary search over original sorted indices, including removed elements.
+      // The derivative extended across removed positions stays nondecreasing.
+      let l=0,h=m
+      while(l<h){
+        const k=(l+h)>>1
+        const s=k-Math.min(lc[k],x)-Math.max(0,hc[k]-high.length+y)
+        if(10000*d[free[k]]-scale*(n-2*(q+s)-1)>=0)h=k
+        else l=k+1
+      }
+      const left=Math.min(lc[l],x),right=Math.max(0,hc[l]-high.length+y)
+      const p=q+l-left-right
+      const sum=base+H[y-right]+U[u]-V[v]+F[l]-L[left]
+      if(10000*sum<=scale*p*(n-p))return false
+    }
+    return true
+  }
+  let best=null,y=high.length
+  for(let x=0;x<=low.length;x++){
+    y=Math.min(y,m-x)
+    if(!passes(x,y))continue
+    while(y>0&&passes(x,y-1))y--
+    if(!best||x+y<best.cost)best={cost:x+y,x,y}
+    if(y===0)break
+  }
+  if(!best)return {cost:null,nodes}
+  return {...best,nodes,zero:low.slice(0,best.x),one:high.slice(0,best.y)}
+}
+if(typeof module!=='undefined')module.exports=frontier
+</script>
+<script>
+const $=id=>document.getElementById(id)
+const demo={A:[2,4,1,5,3,2,6,3,4,2],B:[1,8,2,7,1,6,3,7,2,9],y:[0,1,0,1,0,1,0,1,0,1],reviewed:[0,1,null,null,0,null,null,1,null,null]}
+let data,d,log,base,current,labels,source,choice
+const sum=x=>x.reduce((a,b)=>a+b,0)
+function compute(events,r,bp){
+ if(!Number.isInteger(r)||r>500||r<0||!Array.isArray(events))throw Error('Kiểm tra r và nhật ký.')
+ const l=base.slice()
+ for(const item of events){
+   if(!Array.isArray(item)||item.length!==2)throw Error('Sai nhật ký.')
+   const [i,v]=item
+   if(!Number.isInteger(i)||l[i-1]!==null||![0,1].includes(v))throw Error('Ca không hợp lệ hoặc đã được kiểm.')
+   l[i-1]=v
+ }
+ return {labels:l,result:assess(d,l,r,bp)}
+}
+function planAudit(l,r,bp){
+  const m=l.filter(v=>v===null).length
+  if(m*(r+1)**2>2000000)return {summary:{limited:true}}
+  const best=frontier(d,l,r,bp)
+  const prior=frontier(d,l,r,bp,data.y)
+  const queue=prior.cost?[...prior.zero,...prior.one].sort((a,b)=>Math.abs(d[b])-Math.abs(d[a])||a-b):[]
+  return {summary:{limited:false,best:best.cost,prior:prior.cost},next:queue[0]}
+}
+function budget(){
+  const size=$('capacity').valueAsNumber
+  if(!Number.isInteger(size)||size<0||size>100000)throw Error('Tổng lượt cần là số nguyên từ 0 đến 100.000.')
+  return size
+}
+function showBudget(){
+  $('budgetStatus').textContent=''
+  $('planLine').textContent=''
+  if(!current)return
+  const s=current.plan
+  const remaining=current.capacity-current.events.length
+  if(s.limited){
+    $('budgetStatus').textContent=' Tạm ẩn dự toán vì số ca chưa đọc × (r+1)² vượt 2 triệu. Chứng nhận chính vẫn chạy.'
+    return
+  }
+  const status=s.best===0?'Đã đủ bằng chứng':s.best===null?'Không thể đạt dù đọc hết':remaining<s.best?'Không đủ ngân sách ngay cả khi thuận lợi':'Có thể đạt, chưa bảo đảm'
+  $('budgetStatus').textContent=' · '+status
+  $('planLine').textContent='Còn '+Math.max(0,remaining)+' lượt'+(remaining<0?' (đã vượt '+(-remaining)+')':'')+' · Tối thiểu lạc quan: '+(s.best??'bất khả thi')+' · Cần thêm nếu nhãn cũ đúng: '+(s.prior??'bất khả thi')
+}
+function select(){
+ const i=$('id').valueAsNumber-1,ok=!!current&&Number.isInteger(i)&&labels[i]===null
+ $('one').disabled=$('zero').disabled=!ok
+ $('case').textContent=ok?'Nhãn cũ '+data.y[i]+' · A '+data.A[i].toPrecision(4)+' · B '+data.B[i].toPrecision(4):'Chọn một ca chưa kiểm.'
+}
+function render(){
+ current=null
+ showBudget()
+ $('notice').textContent=''
+ for(const key of ['headline','decision','meters','why','summary','source','progress','history'])$(key).textContent=''
+ $('fill').style.width='0%'
+ $('save').disabled=$('replay').disabled=$('suggest').disabled=true
+ $('undo').disabled=!log.length
+ try{
+   if(!data)throw Error('Không đọc được dữ liệu. Hãy mở lại tệp.')
+   const r=$('r').valueAsNumber,bp=$('bp').valueAsNumber
+   const result=compute(log,r,bp)
+   labels=result.labels
+   const o=result.result,n=d.length,p=sum(data.y),delta=sum(d.map((x,i)=>x*data.y[i]))/(2*p*(n-p))
+   const w=o.blocker
+   const checked=n-o.remaining
+   $('source').textContent=source+' · '+n+' ca · Δ theo nhãn ban đầu '+delta.toFixed(5)
+   $('headline').textContent='Kiểm tra Δ AUROC > '+(bp/10000).toFixed(4)
+   $('decision').textContent=!o.guaranteedClasses?'Chưa bảo đảm đủ hai lớp':!w?'Đủ bằng chứng theo giả định':'Chưa chứng nhận được ưu thế'
+   $('meters').innerHTML=[['Đã kiểm',checked],['Còn lại',o.remaining],['Cận một phản ví dụ',o.minChecks]].map(([k,v])=>'<div><strong>'+v+'</strong>'+k+'</div>').join('')
+   $('why').textContent=!w?'Mọi kịch bản cho phép đều vượt ngưỡng.':o.minChecks>o.remaining?'Không thể đạt bằng cách kiểm thêm ca chưa đọc với r hiện tại. Cần bằng chứng đáng tin cậy hơn.':'Dù kết quả thuận lợi, dưới '+o.minChecks+' lượt kiểm bổ sung vẫn còn phản ví dụ.'
+   $('progress').textContent=checked+' / '+n+' ca'
+   $('fill').style.width=100*checked/n+'%'
+   const changes=w?labels.flatMap((v,i)=>v!==null&&v!==w.z[i]?[i+1]:[]):[]
+   $('summary').textContent=w?'Kịch bản có '+w.p+' ca dương, thay đổi '+changes.length+' nhãn đã kiểm. '+(changes.length?'Ca đã kiểm khác kết quả đọc: '+changes.join(', ')+'. ':'')+(w.p===0||w.p===n?'AUROC không xác định.':'Δ = '+(sum(d.map((v,i)=>v*w.z[i]))/(2*w.p*(n-w.p))).toFixed(6)+'.')+' Tệp xuất lưu toàn bộ kịch bản.':'Không có phản ví dụ. Biên nguyên nhỏ nhất '+o.best.margin+'.'
+   $('history').textContent=log.map(([i,v])=>'Ca '+i+' → '+v).join('\n')||'Chưa có thao tác mới.'
+   const pool=labels.flatMap((v,i)=>v===null?[i]:[])
+   const impact=i=>!w?0:(data.y[i]-w.z[i])*(10000*d[i]-2*bp*(n-2*w.p))
+   const capacity=budget(),projection=planAudit(labels,r,bp)
+   choice=projection.next??pool.sort((a,b)=>impact(b)-impact(a)||a-b)[0]
+   $('id').value=choice===undefined?'':choice+1
+   $('suggest').disabled=choice===undefined||!w
+   $('save').disabled=$('replay').disabled=false
+   current={version:2,r,bp,events:log.slice(),result:o,capacity,plan:projection.summary}
+   showBudget()
+ }catch(e){$('notice').textContent=e.message}
+ select()
+}
+function load(x,name){
+ data=null;log=[];source=name
+ try{
+  d=contrast(x)
+  base=x.reviewed===undefined?Array(d.length).fill(null):x.reviewed
+  if(!Array.isArray(base)||base.length!==d.length||!base.every(v=>v===null||v===0||v===1))throw Error('Sai mảng reviewed.')
+  data={A:x.A,B:x.B,y:x.y,reviewed:base}
+  render()
+ }catch(e){render();$('notice').textContent=e.message}
+}
+async function digest(x){
+ if(!globalThis.crypto?.subtle)throw Error('Cần trình duyệt hỗ trợ SHA-256 trong ngữ cảnh an toàn.')
+ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(x)))
+ return Array.from(new Uint8Array(b),v=>v.toString(16).padStart(2,'0')).join('')
+}
+$('save').onclick=async()=>{
+ try{
+   const state=current,input=data
+   const report={...state,inputHash:await digest(input)}
+   report.checksum=await digest(report)
+   const a=document.createElement('a')
+   a.href=URL.createObjectURL(new Blob([JSON.stringify(report)],{type:'application/json'}))
+   a.download='claim.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+ }catch(e){$('notice').textContent=e.message}
+}
+$('replay').onchange=async e=>{
+ try{
+   const input=data
+   const {checksum,...report}=JSON.parse(await e.target.files[0].text())
+   if(await digest(report)!==checksum)throw Error('Báo cáo bị thay đổi.')
+   if(report.inputHash!==await digest(input)||input!==data)throw Error('Khác dữ liệu gốc.')
+   const o=compute(report.events,report.r,report.bp)
+   if(![1,2].includes(report.version)||JSON.stringify(o.result)!==JSON.stringify(report.result))throw Error('Kết quả không khớp khi tính lại.')
+   if(report.version===2&&(!Number.isInteger(report.capacity)||report.capacity<0||report.capacity>100000||JSON.stringify(report.plan)!==JSON.stringify(planAudit(o.labels,report.r,report.bp).summary)))throw Error('Dự toán không khớp.')
+   $('notice').textContent='Khớp báo cáo đã nạp · r='+report.r+' · ngưỡng '+report.bp/10000+' · '+(o.result.blocker?'chưa chứng nhận':'đủ theo giả định')+'. Phiên trên màn hình giữ nguyên.'
+ }catch(e){$('notice').textContent='Không xác minh được. '+e.message}
+ finally{e.target.value=''}
+}
+$('file').onchange=async e=>{
+ let x
+ try{x=JSON.parse(await e.target.files[0].text())}catch{}
+ load(x,'Dữ liệu cục bộ');e.target.value=''
+}
+$('demo').onclick=()=>{$('capacity').value=5;$('r').value=1;$('bp').value=100;load(demo,'Mẫu giả lập')}
+$('undo').onclick=()=>{log.pop();render()}
+$('suggest').onclick=()=>{$('id').value=choice+1;select()}
+for(const [key,x] of [['zero',0],['one',1]])$(key).onclick=()=>{log.push([$('id').valueAsNumber,x]);render()}
+$('id').oninput=select
+$('capacity').oninput=$('r').oninput=$('bp').oninput=render
+$('format').textContent=JSON.stringify(demo)
+$('demo').click()
+</script></body></html>

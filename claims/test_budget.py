@@ -1,10 +1,10 @@
-"""Combined E039 runner. Run once at project root after registering a new ID."""
+"""Combined E040 runner. Run once at project root after registering a new ID."""
 from pathlib import Path
 import json,sys,subprocess,csv,hashlib
 from playwright.sync_api import sync_playwright
 from fragility import claims
 
-out=Path('results/E039')
+out=Path('results/E040')
 out.mkdir()
 html=Path('claims/budget.html').read_text().replace('/*ENGINE*/',Path('claims/engine.js').read_text()+'\n'+Path('claims/frontier.js').read_text())
 Path('claims/ClaimAudit-v2.html').write_text(html)
