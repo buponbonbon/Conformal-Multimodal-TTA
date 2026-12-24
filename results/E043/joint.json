@@ -1,0 +1,70 @@
+[
+  {
+    "possible": true,
+    "single": [
+      233,
+      233
+    ],
+    "union": 313,
+    "control": 304,
+    "cutLower": 287,
+    "lower": 287,
+    "upper": 303,
+    "dataset": "Kermany",
+    "r": 1,
+    "vs_union": 0.03194888178913735,
+    "vs_pruned": 0.003289473684210509,
+    "gap": 0.052805280528052806
+  },
+  {
+    "possible": true,
+    "single": [
+      213,
+      213
+    ],
+    "union": 291,
+    "control": 276,
+    "cutLower": 263,
+    "lower": 263,
+    "upper": 276,
+    "dataset": "Kermany",
+    "r": 0,
+    "vs_union": 0.05154639175257736,
+    "vs_pruned": 0.0,
+    "gap": 0.04710144927536232
+  },
+  {
+    "possible": true,
+    "single": [
+      9979,
+      9876
+    ],
+    "union": 14221,
+    "control": 13101,
+    "cutLower": 12454,
+    "lower": 12454,
+    "upper": 12916,
+    "dataset": "RSNA",
+    "r": 1,
+    "vs_union": 0.09176569861472472,
+    "vs_pruned": 0.014121059461109864,
+    "gap": 0.0357695881077733
+  },
+  {
+    "possible": true,
+    "single": [
+      9970,
+      9866
+    ],
+    "union": 14209,
+    "control": 13089,
+    "cutLower": 12442,
+    "lower": 12442,
+    "upper": 12902,
+    "dataset": "RSNA",
+    "r": 0,
+    "vs_union": 0.09198395383207825,
+    "vs_pruned": 0.014286805714722295,
+    "gap": 0.03565338707177182
+  }
+]

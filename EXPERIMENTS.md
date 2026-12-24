@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E043** Cận chi phí chung Kermany 287–303, RSNA 12454–12916. Chỉ RSNA đạt điều kiện chính.
 - **E042 đạt** hai tuyên bố, cận kẹp chi phí khi biết trước câu trả lời.
 - **E041** NIH v2 tốt nhất trong 4 quy tắc, nhưng vượt mục tiêu cách trần 5%. [Phương pháp và giới hạn](claims/FRONTIER.md). Không suy ra thời gian người thật. HOLD JBHI.
 - **E040 đạt** [Claim Audit V2](claims/ClaimAudit-v2.html) kiểm tra ngân sách và tái lập báo cáo.
@@ -61,6 +62,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E043 · 2026-12-24 · DONE
+
+[Khóa E043](joint/PLAN.md). python joint/measure_joint.py /tmp/cxr34.
+[Kết quả](results/E043/joint.json). r=1 giảm 3,19% và 9,18% từ hợp thô, 0,33% và 1,41% từ hợp đã rút gọn. Khoảng tương đối 5,28% và 3,58%. Chi phí riêng khớp E038. Không đạt trên cả hai bộ. Dự toán giả định nhãn cũ đúng.
 
 ### E042 · 2026-12-24 · DONE
 
