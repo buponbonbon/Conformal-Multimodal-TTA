@@ -2,7 +2,7 @@
 
 ## A finite-sample certificate and a replayable audit for paired AUROC comparisons
 
-Working methods paper, E034–E041. Secondary analysis of public prediction tables. Clinical deployment and priority claims remain open.
+Working methods paper, E034–E045. Secondary analysis of public prediction tables. Clinical deployment and priority claims remain open.
 
 ### Abstract
 
@@ -39,6 +39,10 @@ over feasible nonnegative u,v,s with u+v≤r. Here u and v count reviewed labels
 ### 2.1. Sharp cost of a possible certificate
 
 [Theorem 3 and proof](FRONTIER.md) replace the single-witness bound with an exact test for whether *any* future review outcomes could suffice for one fixed contrast. An exchange argument and a monotone scan solve both this optimistic problem and the known-answer problem in O(n log n) time for fixed residual cap. In 4,320 comparisons both costs agreed with exhaustive search. On NIH a historical-label forecast of 521 images failed under adjudicated responses. Sequential replanning used 616 images versus 627 for the strongest tested control, missing the target of at most 5% overhead over the hindsight optimum of 544. The prespecified 25% budget exclusion criterion also failed on both primary CNN samples. See the linked supplement for all costs and assumptions.
+
+### 2.2. Simultaneous comparisons
+
+[Shared review supplement](../joint/PAPER.md) extends certification to a fixed winner against multiple competitors. It gives a tractable common-order case, a proposed hardness proof for a variable number of competitors at margin 0.01, and lower and upper cost bounds for two competitors. With one residual error, the RSNA maximum individual requirement of 9979 understates the joint requirement by at least 2475 cases if future answers match historical labels. Only RSNA met the joint planning targets. The supplementary application distinguishes fixed forecasts from verified outcomes.
 
 ### 3. Design
 
