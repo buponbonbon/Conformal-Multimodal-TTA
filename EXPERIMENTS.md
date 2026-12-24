@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E056 DONE** · tái kiểm chéo và tích hợp tỷ lệ vào web.
 - **E055 DONE** · cận loại trừ tỷ lệ và phương án theo trọng số.
 - **E054 DONE** · mở rộng kiểm tra E048–50.
 - **E046–053 DONE, một phần** · [Giao thức](stress/PLAN.md) · giữ HOLD JBHI.
@@ -47,6 +48,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E056 | ĐẠT kỹ thuật | Kiểm chéo JS và Python, biên tỷ lệ |
 | E055 | ĐẠT | Cận đa giá và kiểm trực tiếp |
 | E054 | PARTIAL | ViT, Swin, LURE và kế hoạch theo tỷ lệ lỗi |
 | E046–053 | MỘT PHẦN | [Kiểm tra sau phản biện](stress/PLAN.md) |
@@ -71,6 +73,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E056 · 2026-12-24 UTC · DONE
+
+python stress/validate.py nền 333ae10. RSNA, ngưỡng 0,01, kiểm lại độc lập JS và Chromium 390/1280, bắt buộc phương án 14688 qua kiểm 1%, loại 2% bằng cận. Quét tỷ lệ 100–200 bp bước 5 để định vị biên, báo khoảng chưa giải quyết. Kermany đối chứng âm. Kiểm trên 100 ví dụ vét cạn.
+[E056](results/E056/summary.json) · [RateAudit](stress/RateAudit.html) · 100 vét cạn, Chromium 390/1280, Python kiểm phương án xuất JSON. RSNA 1,55% đạt 17546 ảnh (271 lỗi) nhưng toàn bộ trượt (413 lỗi). 1,60–1,90% chưa rõ, loại từ 1,95%. Kermany loại 1%. Không diễn giải là hiệu quả lâm sàng.
 
 ### E055 · 2026-12-24 UTC · DONE
 
