@@ -81,7 +81,7 @@ def check():
                     count+=1
     return dict(tables=len(tables),margins_checked=count,gaps=gaps)
 
-def rsna():
+def rsna(raw=False):
     tables={}
     for line in Path('claims/inputs.sha256').read_text().splitlines():
         digest,name=line.split()
@@ -100,6 +100,7 @@ def rsna():
         return ranks([float(v[i]['score']) for i in ids])
     b=read('densenet121')
     D=[[j-k for j,k in zip(b,read(name))] for name in ['efficientnet_b0','resnet50']]
+    if raw:return y,D
     def gain(d,i):return max(0,(2*y[i]-1)*(50*d[i]-14660))
     S=set(sorted(range(len(y)),key=lambda i:-467*gain(D[0],i)-9533*gain(D[1],i))[:17228])
     state=[v if i in S else -1 for i,v in enumerate(y)]

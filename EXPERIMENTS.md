@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E075 DONE** · dựng chứng cứ độc lập cho phía bất khả thi.
 - **E074 DONE** · kiểm định độc lập theo số dương chẵn/lẻ, rà soát tài liệu.
 - **E064–073 · PIVOT phương pháp, NO-GO nộp ESWA hiện tại** · [Quyết định](gate/README.md) · [Ghi chú toán](gate/note.pdf) · [Web](gate/ReviewLab.html). E071 9/90 so 8/90, thêm một bộ so với yêu cầu hai và +5 điểm %. E073 chốt lưới 166/167 bp RSNA. Chưa đổi tạp chí, chưa khẳng định ưu tiên.
 - **E073 DONE** · sửa lời gọi và k=0.
@@ -58,6 +59,7 @@
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
 | Tổng kết E064–073 | PIVOT | Không đạt cổng ứng dụng. Rà soát độc lập chứng minh trước khi thay bản thảo. |
+| E075 | ĐẠT | Phủ hết miền giá, kiểm từng lá và từng đoạn ngân sách |
 | E074 | ĐẠT kỹ thuật | Đối chiếu từng giá trị với so sánh cặp trực tiếp, không chấp nhận sai lệch |
 | E073 | ĐẠT kỹ thuật | Giữ cổng E072 |
 | E072 | FAILED | Không sai giá trị khi vét cạn, loại trừ chỉ bằng cận hợp lệ |
@@ -90,6 +92,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E075 · 2026-12-24 UTC · DONE
+
+Nền f8d2c00, python review/certificate.py. Dùng duy nhất danh sách đoạn E073 và nguồn E074, không gọi price hoặc gate. Xác minh hai phía bằng số nguyên. Không chấp nhận lá chưa loại trừ.
+E075 loại 0–17125 bằng 19 đoạn và 309 lá, kiểm lại tổng bằng sắp toàn bộ. Từ 17126 cho phép 286 sai lệch, mất bảo đảm khi kiểm toàn bộ. [Cây](results/E075/certificate.json). Không phải xác nhận độc lập trên quần thể khác.
 
 ### E074 · 2026-12-24 UTC · DONE
 
