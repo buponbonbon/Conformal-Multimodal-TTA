@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- **E064–073 · PIVOT phương pháp, NO-GO nộp ESWA hiện tại** · [Quyết định](gate/README.md) · [Ghi chú toán](gate/note.pdf) · [Web](gate/ReviewLab.html). E071 9/90 so 8/90, thêm một bộ so với yêu cầu hai và +5 điểm %. E073 chốt lưới 166/167 bp RSNA. Chưa đổi tạp chí, chưa khẳng định ưu tiên.
+- **E073 DONE** · sửa lời gọi và k=0.
 - **E072 FAILED** · kiểm công thức giá trị chính xác và cận tăng cường.
 - **E071 DONE** · xác nhận E070 và kiểm điểm 167 bp.
 - **E070 PARTIAL** · kiểm thử lại E069 giữ CSP.
@@ -54,6 +56,8 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| Tổng kết E064–073 | PIVOT | Không đạt cổng ứng dụng. Rà soát độc lập chứng minh trước khi thay bản thảo. |
+| E073 | ĐẠT kỹ thuật | Giữ cổng E072 |
 | E072 | FAILED | Không sai giá trị khi vét cạn, loại trừ chỉ bằng cận hợp lệ |
 | E071 | ĐẠT tái lập | Khớp E070, kiểm chéo nếu tìm được phương án ở 167 bp |
 | E070 | PARTIAL | Giữ toàn bộ tiêu chí E069 |
@@ -84,6 +88,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E073 · 2026-12-24 UTC · DONE
+
+PYTHONPATH=stress python gate/exact.py. Giữ ma trận E072, tham số hóa bảng và chọn rỗng khi k=0.
+[E073](results/E073/summary.json) 460800 giá trị khớp vét cạn, 2720 hiệu chỉnh. 842 loại trừ trong 900 bài nhỏ, không loại nhầm. RSNA chặn 167 bp bằng 17 đoạn và 597 lượt xét hình chữ nhật. 166 bp đạt 17228 ảnh, r=285. Chưa biết ngưỡng liên tục. [Chứng minh dự thảo](gate/note.pdf).
 
 ### E072 · 2026-12-24 UTC · FAILED
 

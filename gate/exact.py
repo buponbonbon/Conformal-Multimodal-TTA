@@ -29,7 +29,8 @@ class Strength(Price):
         for _,g in box:g[F]=0
         return box
 
-def veto(r,k):
+def veto(r,k,D=D,y=y):
+    n=len(y)
     A,B=[Strength(d,y,r) for d in D]
     stack=[(1-n,n-1,1-n,n-1)]
     nodes=0
@@ -45,7 +46,7 @@ def veto(r,k):
             w=(left+right)//2
             for (a,g),(b,f) in corners:
                 vals=w*g+(10000-w)*f
-                pick=np.argpartition(vals,n-k)[n-k:]
+                pick=np.argpartition(vals,n-k)[n-k:] if k else np.array([],int)
                 A1=a+g[pick].sum()
                 B1=b+f[pick].sum()
                 if w*A1+(10000-w)*B1>=0:
@@ -116,7 +117,7 @@ for i in range(100):
         worst=np.where((distance<=r)[:,:,None],costs,10**9).min(axis=1)
         vals.append(worst.tolist())
         k=(i+r)%9
-        if veto(rows,y0,r,k)[0]:
+        if veto(r,k,rows,y0)[0]:
             blocked+=1
             assert not ((p<=k)&(worst.min(1)>0)).any()
     batch.append([dict(zip('BAC',s0.tolist()),y=y0.tolist()),vals])
@@ -138,4 +139,4 @@ out.update(rejections=blocked,budget_checks=900)
 print(out,flush=True)
 out['trace']=exclude_rate(167)
 print('excluded',bool(out['trace']),flush=True)
-save(72,out)
+save(73,out)

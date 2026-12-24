@@ -1,0 +1,111 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,mathptmx,microtype,xcolor}
+\usepackage[colorlinks=true,urlcolor=teal]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+{\small\color{teal} RESEARCH NOTE \quad / \quad FIXED-SCORE EVALUATION \quad / \quad DRAFT FOR CHECKING}
+\section*{An integer correction for robust paired AUROC}
+\textbf{Question.} With two or any fixed number of competitors, can one select a minimum shared set of labels that forces a strict empirical AUROC advantage, even if some reviewed answers are wrong? We give a polynomial existence argument at margin $0.01$ and a much cheaper verification procedure. The polynomial has a large exponent. It does not imply that practical planning is solved.
+
+For one contrast let $d_i$ denote twice the difference of candidate and comparator midranks (increasing score order), $c_i=50d_i$, and $p=\sum_i z_i$. Each feasible label vector $z$ is binary and differs from fixed answers $y$ on at most $r$ selected indices in $S$. Other labels are free. The rank-sum identity gives the strict test
+\[
+ M=\min_{z}\big[c^\top z-p(n-p)\big]>0.
+\]
+A one-class completion has value zero and prevents certification. Fix a real price $t$. Write
+\begin{align*}
+ h(t)&=\min_{j\in\{0,\ldots,n\}}[tj-j(n-j)],\\
+ G(t)&=h(t)+\min_z(c-t\mathbf{1})^\top z,\qquad G_* = \max_{1-n\le t\le n-1}G(t),\\
+ g_i(t)&=[(2y_i-1)(c_i-t)]_+.
+\end{align*}
+The second minimum is $\sum_i\min(0,c_i-t)+\sum_{i\in S}g_i(t)$ minus the sum of the largest $r$ selected gains (pad with zeros). Freeing a selected label yields exactly its nonnegative gain as a reduction. Sort or select the largest gains. At any price let $P(t)$ be the set of counts attained in this second minimum, and $H(t)$ the integers attaining $h(t)$.
+
+\begin{theorem}
+For any maximizing integer price $t_*$,
+\[
+ M=G_*+\mathbf{1}\{P(t_*)\cap H(t_*)=\varnothing\}.
+\]
+Such a price exists. This also holds for margins $1/(4m)$, with fixed positive integer $m$ and $c_i=2m d_i$.
+\end{theorem}
+\textbf{Proof.} The lower envelope $G$ is concave and piecewise affine. The first term changes slopes at integer prices. The linear minimum can change slope only at $c_i$ or at a tie between oppositely sloped positive gains, hence at $(c_i+c_j)/2$. These are integers because every $c_i$ is even. Outside the stated interval $h$ selects $n$ on the left and zero on the right, so moving inwards cannot decrease $G$. Thus an integer maximizer on the interval is also a real global maximizer.
+
+At a maximum the convex hull of active slopes contains zero. The slopes here are $j-p$ for $j\in H$ and $p\in P$, so the two count intervals after taking convex hulls intersect. The next page establishes the discrete structure needed to recover the exact minimum.
+\newpage
+\section*{Why the correction is at most one}
+At the chosen price, unselected ties $c_i=t$ contribute any number of positives from zero to their count. Among selected cases, if there are at most $r$ positive gains, all profitable flips are mandatory. Optional zero-cost flips at $c_i=t$ give consecutive counts up to the remaining budget in each direction. If more than $r$ gains are positive, all gains above the cutoff must be taken. The remaining flips select a fixed number within the cutoff tie. Swapping one addition for a removal changes the count by two. For $r=0$ no flip is needed. Thus $P$ is a consecutive range or a step-two progression. An unselected tie fills gaps of two.
+
+At an integer price, $H$ consists of the nearest integers to $(n-t)/2$, with both retained in a tie. A common count gives equality in the lower bound. If there is no common count, hull intersection forces $H=\{j\}$ and both $j-1,j+1\in P$. At either neighbor the first term exceeds $h(t)$ by exactly one. This realizes $G_*+1$. Conversely equality to $G_*$ would require a common count, and all original objective values and $G_*$ are integers. This proves the formula. \hfill$\square$
+
+\textbf{A counterexample to ignoring the correction.} Use 20 rows. Comparator scores are as follows.\par $(0,0,2,2,4,4,6,7,\ldots,19)$. The candidate replaces the first six scores by $(1,0,3,2,5,4)$. The first six answers are $(1,0,1,0,1,0)$, followed by seven ones and seven zeros. Review everything, with $r=1$. The initial scaled rank sum is 150. Either type of damaging flip leaves 100 at a positive count of 9 or 11, hence $M=1$. At $t=0$, $P=\{9,11\}$ and $H=\{10\}$. The relaxed bound is zero. A rule requiring a strictly positive relaxed bound would incorrectly withhold certification.
+
+\textbf{Verification cost.} Binary search on the adjacent values of the concave sequence finds a maximizing integer price in $O(\log n)$ evaluations. A linear selection algorithm and one tie scan suffice at each price, for $O(n\log n)$ time including ranking, independent of the magnitude of $r$. The browser uses sorting for transparency, with an extra logarithmic factor. It only inspects count gaps when the relaxed sign is ambiguous.
+
+\textbf{Why this differs from fixed weights.} On 16 rows choose a rank contrast $d=(1,-1,0,\ldots,0)$ by breaking the bottom tie. Fix the first three labels to $(1,0,1)$ and the last to zero. On the 12 remaining rows, all zeros and all ones both pass (margin 22). Complementary six-one assignments both fail (margin $-14$). The two passing vectors sum to the same vector as the two failing ones. No single affine threshold on the original bits realizes this predicate. This does not exclude nonlinear lifting or multiple inequalities.
+\newpage
+\section*{Planning when the number of contrasts is fixed}
+\begin{theorem}
+With fixed $q$ and fixed margin $1/(4m)$, minimum review size under a common error budget can be found in polynomial time in $n$ for unit costs, including $r$ supplied as input. The same existence argument allows enumerating review sizes with a size-dependent cap.
+\end{theorem}
+\textbf{Construction.} Fix a size $k$ and its cap. Certification of a conjunction is equivalent to certification of every row with the full cap. Prices need not coincide across rows. Enumerate an integer price per row and a cutoff $\lambda$ from zero and the possible positive gains at that price. For each row accumulate the capped linear sum $\sum_{i\in S}\min(g_i,\lambda)$. If $\lambda>0$, require
+\[
+ \#\{i\in S:g_i>\lambda\}\le r\le\#\{i\in S:g_i\ge\lambda\}.
+\]
+Then subtracting $r\lambda$ from the capped sum gives the trimmed gain exactly. At zero cutoff require at most $r$ positive gains. This also covers the case $r=0$ using the maximum gain when necessary.
+
+Process cases in order. Record the shared selection size. For each contrast retain the capped sum, the number of selected positives, the counts of free indices below and at price, and the counts of selected indices above and at cutoff by answer bit. At zero cutoff separately track selected price ties by answer bit. These are additive integer statistics. They recover the linear minimum and $P$ by the counting argument above. At a terminal state require $G(t)>0$, or $G(t)=0$ and no count intersection, separately in every row. Either is sufficient at any price by integrality. Completeness follows by choosing maximizing prices for a feasible plan. Backpointers recover a plan.
+
+Each sum is $O(mn^2)$, every count is at most $n$, and there are $O(n)$ prices and $O(n)$ cutoffs per row for fixed $m$. A table of reachable states with the two choices per case thus costs $n^{O(q)}$ for fixed $m$. Forced prior reviews restrict choices. If the question allows favorable future answers, branch on a common answer bit when selecting a new case. This is a complexity upper bound only. The practical planner searches a subset of orders and always rechecks the resulting set.
+
+\textbf{Exact critical rate on finite tables.} Write $F(S)$ for the minimum number of disagreements on $S$ among completions violating at least one claim. Single-class completions guarantee the minimum is defined. With no prior reviews, the supremum at capacity $K\ge 1$ is
+\[
+ \rho_* = \max_{1\le |S|\le K} F(S)/|S|.
+\]
+Indeed, $\lfloor\rho |S|\rfloor<F(S)$ iff $\rho<F(S)/|S|$. Equality fails. A zero maximum means no nonnegative rate works. One may enumerate sizes and integer caps using the preceding algorithm. This does not identify the exact large-table optimum without executing an exact search.
+\newpage
+\section*{Excluding all review sizes at a specified rate}
+The following test uses the necessary condition $G_*\ge0$, retaining the zero case. For one price interval $I$, let $B(t)=h(t)+\sum_i\min(0,c_i-t)$. Select an active affine upper bound $U$ for this concave base at the midpoint, rounded down to an integer price. Each gain is convex. Choose a group $D$ of at least $r$ cases such that all their gains are at least $\lambda\ge0$ throughout $I$. Check
+\[
+ U(t)+\sum_{i\notin D}g_i(t)<0
+\]
+at both endpoints, which suffices by convexity. Then any selection attaining a nonnegative value at a price in this interval must select at least $r$ members of $D$. Otherwise the adversary can ignore all selected members of $D$.
+
+Fix any $F\subseteq D$ of size $r$. Remove the gains on $S\cap F$, then remove another $r-|S\cap F|$ selected gains in $D$, each worth at least $\lambda$. Thus for any plan passing at this price,
+\[
+ 0\le G(t)\le U(t)-r\lambda+\sum_{i\in S}\tilde g_i(t),\qquad
+ \tilde g_i(t)=\begin{cases}\lambda&i\in F,\\g_i(t)&i\notin F.\end{cases}
+\]
+Without the group precondition one may always use $\lambda=0$ and any $r$ indices. The implementation orders the candidate group by descending minimum endpoint gain, valid since each gain is monotone on the interval.
+
+For two comparisons, use separate intervals and a common nonnegative weight pair. The weighted sum of these upper bounds for any fixed selection is convex on the rectangle. At each corner maximize over selections of size $k$ by taking the $k$ largest combined gains. If all four maxima are strictly negative, exclude the rectangle. Otherwise subdivide or return unresolved. One weight pair must work at all four corners of each excluded rectangle. Failure to find such weights is inconclusive.
+
+\textbf{RSNA calculation.} We condition on the historical label table, 26,684 images, DenseNet versus EfficientNet and ResNet, and strict margin 0.01. At 166 basis points the first 17,228 cases ranked by $467g_1(14660)+9533g_2(14660)$, descending with stable row ties, pass at 285 errors by both price and prefix checks. At 167 basis points the zero-error bound 12,442 forces at least one error of tolerance, giving the earlier one-error lower bound 12,454. E073 partitions 12,454 through 17,125 into 17 integer intervals and rejects each using the largest size and the smallest cap in the interval (597 rectangle visits in total). This is valid by monotonicity at a fixed cap. For larger sizes the cap is at least 286, which defeats complete review. The supremum lies in $[286/17228,0.0167]$. This identifies the last feasible integer basis point, not the exact real-valued supremum.
+\newpage
+\section*{Evidence and decision}
+\textbf{Scope of novelty.} \href{https://arxiv.org/abs/2609.18622}{Kuboyama} studies label budgets and sufficient sets for selective model choice. \href{https://doi.org/10.5281/zenodo.23812960}{Goyal} studies simultaneous accuracy reversals with shared label corrections. A direct combination of sufficient evidence and bounded corrections already gives an exact generic formulation: every violating completion must disagree with the chosen answers on at least $r+1$ selected cases. This can require exponentially many rows. We do not claim priority for label budgeting, linear covering, or sorting adverse changes. The narrower claims requiring independent review are the exact count correction, its use in fixed-comparator planning and the exclusion test.
+
+\textbf{Checks.} For 100 eight-case tables, joint verification matched enumeration for every selection at caps zero through two (76,800 decisions). A second seed tested both individual scaled margins at every cap from zero to eight and every selection on 100 tables. All 460,800 values agreed, with 2,720 one-unit corrections. These counts include related cases. Among 900 small budget checks the strengthened bound excluded 842 and no feasible budget was excluded. An implementation can be numerically correct without establishing novelty.
+
+\textbf{Transfer gate.} On five public nonmedical datasets, we used 18 tasks, including ten one-versus-rest digit tasks and three each from wine and iris. Histogram gradient boosting was fixed as candidate against logistic regression and a depth-three tree. Each task used one stratified 40\% test split (seed 6901). Rates were 0, 0.5, 1, 2 and 5 percent. At 75\% capacity the number of joint plans found was:
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Dataset & Cells & Absolute rank & Equal gains & Portfolio\\
+\midrule
+Digits &50&0&1&1\\
+Wine &15&0&0&0\\
+Iris &15&0&0&0\\
+Ionosphere &5&2&4&4\\
+Sonar &5&0&3&4\\
+\midrule
+Total &90&2&8&9\\
+\bottomrule
+\end{tabular}
+\end{center}
+The portfolio includes both controls. In 75 cells the historical joint margin failed even at full review with no errors. The sole additional success was Sonar at 2\%, where 48 selected cases still permit zero errors after rounding. At full capacity, complete review and each prefix control succeeded in eight cells versus nine for the portfolio. The cells are not independent replicates.
+
+\textbf{Decision.} The prespecified application criterion required improvement on two datasets and at least five percentage points overall at 75\% capacity. The observed gain was one dataset and 1.11 points. The application criterion failed. The defensible next step is independent scrutiny of the method and its relationship to existing optimization results. These experiments do not establish savings in clinical work.
+\end{document}
