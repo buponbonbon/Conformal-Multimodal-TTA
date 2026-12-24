@@ -61,6 +61,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E042 · 2026-12-24 · RUNNING
+
+[Khóa E042–44](joint/PLAN.md). Base 5fad4e2. python joint/check.py.
+
 ### E041 · 2026-12-24 · DONE
 
 python claims/online.py /tmp/nih28. Thăm dò sau E038. Cùng NIH, r=1, δ=0,01 toàn nhóm. Dùng đúng quy tắc web v2 lập lại sau mỗi ca, so với |d| giảm dần, tác động phản ví dụ v1 và lập lô ban đầu rồi tiếp tục theo |d|. Nếu thành công ≤5% trên mức biết trước 544 và ít hơn cả ba đối chứng thì tín hiệu ứng dụng. Không đánh giá thời gian. Mỗi chính sách chỉ xem nhãn mới khi truy vấn, cùng luật dừng, không dò tham số.

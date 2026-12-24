@@ -1,0 +1,7 @@
+# E042–44 · Kiểm toán chung hai tuyên bố
+
+Khóa trước chạy. Câu hỏi là liệu một tập ca duy nhất chứng nhận B vượt cả A và C trên cùng mẫu, cùng nhãn và cùng trần r. Điểm cố định, δ=0,01. Kế hoạch chỉ là dự toán khi coi câu trả lời tương lai khớp bảng y. Không thay tiêu chí cũ hoặc diễn giải thành thời gian lâm sàng.
+
+- E042. Cận dưới bằng cực đại của hai chi phí riêng và bất đẳng thức cần từ cặp phản ví dụ với các trọng số nguyên (j,10−j), j=0..10. Cận trên từ hợp hai kế hoạch đơn, các tiền tố lợi ích gộp và rút gọn theo khối. Duyệt 200 bộ 8 ca seed 4201, điểm rời rạc 0..5, cả trường hợp B lấy dương theo nhãn có nhiễu và điểm ngẫu nhiên, r=0,1,2. Trạng thái đầu chưa kiểm. So với vét cạn mọi tập và mọi cách gán nhãn bằng đếm so cặp độc lập. Đạt nếu không sai khả thi, cận kẹp đúng tối ưu và mọi tập trả về đều an toàn. Báo cả khi không cải thiện. 
+- E043. Kermany và RSNA toàn bộ từ E034, DenseNet-121 so với EfficientNet-B0 và ResNet-50 đồng thời, r=1 chính, r=0 phụ. Đây là tái phân tích sau khi đọc E034 và E038. Kiểm chi phí riêng khớp E038, cận trên theo cùng luật phải đạt. So với hợp hai nghiệm đơn và đối chứng mạnh rút gọn chính hợp đó bằng cùng thuật toán. Tín hiệu nếu trên cả hai bảng chính giảm ≥5% so với hợp thô và ≥1% so với hợp rút gọn. Đánh giá thêm cận dưới mạnh hơn max đơn và độ rộng tương đối (U−L)/U ≤5%. Không thay ngưỡng sau chạy.
+- E044. Giao diện ngoại tuyến chuyên cho hai tuyên bố, phân biệt chi phí dự toán và trạng thái thực sau đọc. Kiểm Chromium hai kích cỡ, đối chiếu hai bảng r=1 và kiểm tra không chứng nhận nhầm từ dự toán.
