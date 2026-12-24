@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E042 đạt** hai tuyên bố, cận kẹp chi phí khi biết trước câu trả lời.
 - **E041** NIH v2 tốt nhất trong 4 quy tắc, nhưng vượt mục tiêu cách trần 5%. [Phương pháp và giới hạn](claims/FRONTIER.md). Không suy ra thời gian người thật. HOLD JBHI.
 - **E040 đạt** [Claim Audit V2](claims/ClaimAudit-v2.html) kiểm tra ngân sách và tái lập báo cáo.
 - **E039 lỗi UI** đổi ngân sách không cập nhật trạng thái. Sửa trước phát hành.
@@ -61,9 +62,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
-### E042 · 2026-12-24 · RUNNING
+### E042 · 2026-12-24 · DONE
 
 [Khóa E042–44](joint/PLAN.md). Base 5fad4e2. python joint/check.py.
+[Tổng hợp](results/E042/summary.json). 600/600 khớp khả thi. 199 khả thi, 121 khép khoảng, 47 tăng cận dưới, 15 giảm thêm so với đối chứng rút gọn. Các cấu hình phụ thuộc.
 
 ### E041 · 2026-12-24 · DONE
 
