@@ -7,7 +7,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.tree import DecisionTreeClassifier
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright,expect
 
 def tables():
     for name,fn in [('digits',load_digits),('wine',load_wine),('iris',load_iris)]:
@@ -80,19 +80,19 @@ with sync_playwright() as pw,tempfile.TemporaryDirectory() as tmp:
         r=json.loads(dest.read_text())
         verify(data,r)
         p.set_input_files('#replay',dest)
-        p.wait_for_function("document.querySelector('#check').textContent.startsWith('Khớp')")
+        expect(p.locator("#check")).to_have_text("Khớp kết quả tính lại.")
         r['adaptive']=-1
         fake=Path(tmp)/'fake.json'
         fake.write_text(json.dumps(r))
         p.set_input_files('#replay',fake)
-        p.wait_for_function("document.querySelector('#check').textContent.startsWith('Không')")
+        expect(p.locator("#check")).to_have_text("Không khớp.")
         p.fill('#cap','0')
         assert p.is_disabled('#save')
         p.close()
     b.close()
 def counts(R):
     return dict(cells=len(R),excluded=sum(x['status']=='excluded' for x in R),**{k:sum(bool(x[k]) for x in R) for k in ['full','absolute','equal','adaptive']},extra=sum(bool(x['adaptive']) and not (x['absolute'] or x['equal'] or x['full']) for x in R))
-save(69,dict(versions=[sklearn.__version__,np.__version__],sources=sources,ui=[390,1280],**{str(b):{name:counts([x for x in rows if (x['n']==x['limit'])==b and name in ['all',x['dataset']]]) for name in sorted({'all'}|{x['dataset'] for x in rows})} for b in [False,True]}))
-with open('results/E069/tasks.csv','w') as f:
+save(70,dict(versions=[sklearn.__version__,np.__version__],sources=sources,ui=[390,1280],**{str(b):{name:counts([x for x in rows if (x['n']==x['limit'])==b and name in ['all',x['dataset']]]) for name in sorted({'all'}|{x['dataset'] for x in rows})} for b in [False,True]}))
+with open('results/E070/tasks.csv','w') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
     w.writeheader();w.writerows(rows)
