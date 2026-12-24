@@ -1,0 +1,61 @@
+2026	FedGSCA: Medical Federated Learning With Global Sample Selector and Client Adaptive Adjuster Under Label Noise.	10.1109/jbhi.2026.3663219	IEEE J Biomed Health Inform
+2026	NoTAC: A Noise-Tolerance Automatic Cleaning Framework for Bone Marrow Karyotyping Data.	10.1109/jbhi.2025.3594369	IEEE J Biomed Health Inform
+2026	Harnessing Instance Pseudo Labeling and Feature Mining for EGFR Mutation Prediction via Tumor CT Image.	10.1109/jbhi.2026.3759180	IEEE J Biomed Health Inform
+2026	When Does Curriculum Learning Help Downstream Classification with Pathology Foundation Models? Evidence from Three Multi-Annotated Cohorts. 	10.1109/jbhi.2026.3767478	IEEE J Biomed Health Inform
+2026	ACEA-Net: Weakly Supervised Prostate 3D MRI Image Segmentation via Advanced Prompt Points.	10.1109/jbhi.2025.3543444	IEEE J Biomed Health Inform
+2026	Prior-Guided Selective Parameter Fine-Tuning for Source-Free Domain Adaptive Medical Image Segmentation.	10.1109/jbhi.2025.3650166	IEEE J Biomed Health Inform
+2026	CoDrag: Coupled Label and Feature Prototype Dragging via Confidence-Aware Estimation for EEG-based Emotion Decoding.	10.1109/jbhi.2026.3738945	IEEE J Biomed Health Inform
+2026	CoMIL: A Contrastive CNN-Transformer Framework With Multi-Instance Learning for Whole-Slide Pathology Image Classification.	10.1109/jbhi.2026.3669663	IEEE J Biomed Health Inform
+2026	BECM-Net: A Multi-Granularity Collaborative Framework for Semi-Supervised Fetal Ultrasound Segmentation.	10.1109/jbhi.2026.3689198	IEEE J Biomed Health Inform
+2026	Template-Anchored Signal Decomposition and Label Refinement for Impairment Categorization on Noisy Visual Electrophysiological Data.	10.1109/jbhi.2026.3744319	IEEE J Biomed Health Inform
+2026	Cell-Level Free Cervical Lesion Detection in Cytology Images via Weakly Supervised Self-Correction.	10.1109/jbhi.2025.3646371	IEEE J Biomed Health Inform
+2026	Learning From Target-Level Incomplete Annotation: A Novel Perspective for Weakly-Supervised Multi-Lesion Segmentation.	10.1109/jbhi.2024.3523219	IEEE J Biomed Health Inform
+2026	Semi-supervised Prostate Multi-Regional Semantic Segmentation with Patch-Based Plug-and-Play Correction Guidance.	10.1109/jbhi.2026.3732085	IEEE J Biomed Health Inform
+2026	Consistency-based Semi-supervised Evidential Active Learning Framework for Robust Classification of Radiology Images.	10.1109/jbhi.2026.3696868	IEEE J Biomed Health Inform
+2025	Active-Supervised Model for Intestinal Ulcers Segmentation Using Fuzzy Labeling.	10.1109/jbhi.2025.3611004	IEEE J Biomed Health Inform
+2026	Global Explainability of A Deep Abstaining Classifier for Cancer Pathology Reports.	10.1109/jbhi.2026.3703343	IEEE J Biomed Health Inform
+2025	Multi-Objective Evolutionary Optimization Boosted Deep Neural Networks for Few-Shot Medical Segmentation With Noisy Labels.	10.1109/jbhi.2025.3541849	IEEE J Biomed Health Inform
+2023	Meta-Probability Weighting for Improving Reliability of DNNs to Label Noise.	10.1109/jbhi.2023.3237033	IEEE J Biomed Health Inform
+2024	Learning From Alarms: A Robust Learning Approach for Accurate Photoplethysmography-Based Atrial Fibrillation Detection Using Eight Million Samples Labeled With Imprecise Arrhythmia Alarms.	10.1109/jbhi.2024.3360952	IEEE J Biomed Health Inform
+2025	Partial-Label Contrastive Representation Learning for Fine-Grained Biomarkers Prediction From Histopathology Whole Slide Images.	10.1109/jbhi.2024.3429188	IEEE J Biomed Health Inform
+2022	sEMG-Based Gesture Recognition Using Deep Learning From Noisy Labels.	10.1109/jbhi.2022.3179630	IEEE J Biomed Health Inform
+2022	A Fully Deep Learning Paradigm for Pneumoconiosis Staging on Chest Radiographs.	10.1109/jbhi.2022.3190923	IEEE J Biomed Health Inform
+2023	Self-Aware SGD: Reliable Incremental Adaptation Framework for Clinical AI Models.	10.1109/jbhi.2023.3237592	IEEE J Biomed Health Inform
+2022	An End-to-End Human Abnormal Behavior Recognition Framework for Crowds With Mentally Disordered Individuals.	10.1109/jbhi.2021.3122463	IEEE J Biomed Health Inform
+2022	Learning COVID-19 Pneumonia Lesion Segmentation From Imperfect Annotations via Divergence-Aware Selective Training.	10.1109/jbhi.2022.3172978	IEEE J Biomed Health Inform
+2022	Sequence to Sequence ECG Cardiac Rhythm Classification Using Convolutional Recurrent Neural Networks.	10.1109/jbhi.2021.3098662	IEEE J Biomed Health Inform
+2021	Kidney Level Lupus Nephritis Classification Using Uncertainty Guided Bayesian Convolutional Neural Networks.	10.1109/jbhi.2020.3039162	IEEE J Biomed Health Inform
+2026	Integrating Protein Language Models and Graph Neural Networks with Geometric Bias for Enhanced Antimicrobial Peptide Prediction.	10.1109/jbhi.2026.3761894	IEEE J Biomed Health Inform
+2026	Advances in Machine Learning for Drug Repurposing: From Methodologies to Precision Medicine with Case Studies in COVID-19, Parkinson's Disease, and Cancer.	10.1109/jbhi.2026.3737030	IEEE J Biomed Health Inform
+2026	TEMPO: Order-Aware Temporal Memory and Progressive Multi-scale Fusion for Medical Time Series Classification.	10.1109/jbhi.2026.3762670	IEEE J Biomed Health Inform
+2026	FairMoE-Health: Fairness-Aware Mixture of Experts for Equitable Multimodal Clinical Prediction.	10.1109/jbhi.2026.3733584	IEEE J Biomed Health Inform
+2026	AI-powered Schizophrenia Screening with Consideration of Facial Feature and Privacy Protection.	10.1109/jbhi.2026.3753632	IEEE J Biomed Health Inform
+2026	Early Prediction of Sepsis Utilizing Self-Regulated Generative Adversarial Network and Deep Transfer Fuzzy SVM.	10.1109/jbhi.2026.3730063	IEEE J Biomed Health Inform
+2026	Unsupervised Contrastive Refinement With Graph-Aware Multimodal Interaction for Radiology Report Generation.	10.1109/jbhi.2026.3670375	IEEE J Biomed Health Inform
+2026	Marfan Syndrome Prediction Via Graph Neural Networks on 3D Facial Cues.	10.1109/jbhi.2026.3706238	IEEE J Biomed Health Inform
+2026	Structure and Semantics Aware Multi-View Contrastive Learning for Predicting Association Among lncRNAs, miRNAs and Diseases.	10.1109/jbhi.2026.3658280	IEEE J Biomed Health Inform
+2026	Explainable Transformer-Based Retinal Disease Classification.	10.1109/jbhi.2026.3740343	IEEE J Biomed Health Inform
+2026	Brain Region-Centered MultiModal Hypergraph Fusion for MCI Conversion Prediction.	10.1109/jbhi.2026.3715131	IEEE J Biomed Health Inform
+2025	Class-Agnostic Feature-Learning-Based Deep-Learning Model for Robust Melanoma Prediction.	10.1109/jbhi.2025.3535536	IEEE J Biomed Health Inform
+2026	Cardiac Arrhythmia Classification From Lead I ECG Recorded in a Free-Living Environment.	10.1109/jbhi.2025.3634307	IEEE J Biomed Health Inform
+2026	PDGCL-DTI: Parallel Dual-Channel Graph Contrastive Learning for Drug-Target Binding Prediction in Heterogeneous Networks.	10.1109/jbhi.2024.3520188	IEEE J Biomed Health Inform
+2026	A Generative Multi-modal Deep Learning Framework for Non-invasive Prediction of Ki-67 Expression in Papillary Thyroid Microcarcinoma Using Preoperative Ultrasound.	10.1109/jbhi.2026.3714034	IEEE J Biomed Health Inform
+2026	Multi-strategy RAG for Disease Comorbidity Prediction.	10.1109/jbhi.2026.3701921	IEEE J Biomed Health Inform
+2026	Frequency-Aware B-Line and Pleural Line Analysis in Lung Ultrasound Videos.	10.1109/jbhi.2025.3634433	IEEE J Biomed Health Inform
+2026	CTransFuse: A Hybrid Transformer-CNN Framework for Precise Meniscus Segmentation and Lesion Identification.	10.1109/jbhi.2026.3696307	IEEE J Biomed Health Inform
+2025	TPNET: A Time-Sensitive Small Sample Multimodal Network for Cardiotoxicity Risk Prediction.	10.1109/jbhi.2025.3552819	IEEE J Biomed Health Inform
+2025	PCLT-PPI: Predicting Multi-Type Interactions Between Proteins Based on Point Cloud Structure and Local Topology Preservation.	10.1109/jbhi.2025.3575429	IEEE J Biomed Health Inform
+2025	Paradigm-Shifting Attention-Based Hybrid View Learning for Enhanced Mammography Breast Cancer Classification With Multi-Scale and Multi-View Fusion.	10.1109/jbhi.2025.3569726	IEEE J Biomed Health Inform
+2025	A Drug-Drug Interaction Prediction Method Based on Atomic 3D Position Encoding and Elastic Message Passing Graph Neural Network.	10.1109/jbhi.2025.3561009	IEEE J Biomed Health Inform
+2025	Multi-Task Adaptive Resolution Network for Lymph Node Metastasis Diagnosis From Whole Slide Images of Colorectal Cancer.	10.1109/jbhi.2024.3485703	IEEE J Biomed Health Inform
+2025	"Pre-Train, Prompt" Framework to Boost Graph Neural Networks Performance in EEG Analysis.	10.1109/jbhi.2025.3541058	IEEE J Biomed Health Inform
+2025	A Hierarchical Graph Convolutional Network With Infomax-Guided Graph Embedding for Population-Based ASD Detection.	10.1109/jbhi.2025.3544302	IEEE J Biomed Health Inform
+2024	An Efficient Epilepsy Prediction Model on European Dataset With Model Evaluation Considering Seizure Types.	10.1109/jbhi.2024.3423766	IEEE J Biomed Health Inform
+2024	Weakly Supervised Classification for Nasopharyngeal Carcinoma With Transformer in Whole Slide Images.	10.1109/jbhi.2024.3422874	IEEE J Biomed Health Inform
+2024	SSCRB: Predicting circRNA-RBP Interaction Sites Using a Sequence and Structural Feature-Based Attention Model.	10.1109/jbhi.2024.3354121	IEEE J Biomed Health Inform
+2022	A Multimodal AI System for Out-of-Distribution Generalization of Seizure Identification.	10.1109/jbhi.2022.3157877	IEEE J Biomed Health Inform
+2021	Ophthalmic Disease Detection via Deep Learning With a Novel Mixture Loss Function.	10.1109/jbhi.2021.3083605	IEEE J Biomed Health Inform
+2022	VoxelHop: Successive Subspace Learning for ALS Disease Classification Using Structural MRI.	10.1109/jbhi.2021.3097735	IEEE J Biomed Health Inform
+2022	The SMART Framework: Selection of Machine Learning Algorithms With ReplicaTions-A Case Study on the Microvascular Complications of Diabetes.	10.1109/jbhi.2021.3094777	IEEE J Biomed Health Inform
+2020	Classification of Severe and Critical Covid-19 Using Deep Learning and Radiomics.	10.1109/jbhi.2020.3036722	IEEE J Biomed Health Inform
+2020	Attention-Guided 3D-CNN Framework for Glaucoma Detection and Structural-Functional Association Using Volumetric Images.	10.1109/jbhi.2020.3001019	IEEE J Biomed Health Inform

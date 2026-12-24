@@ -1,0 +1,72 @@
+key,doi,title,venue,year,pages,author
+mann,10.1214/aoms/1177730491,On a Test of Whether one of Two Random Variables is Stochastically Larger than the Other,The Annals of Mathematical Statistics,1947,50-60,Mann
+hanley,10.1148/radiology.143.1.7063747,The meaning and use of the area under a receiver operating characteristic (ROC) curve.,Radiology,1982,29-36,Hanley
+delong,10.2307/2531595,Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach,Biometrics,1988,837,DeLong
+fawcett,10.1016/j.patrec.2005.10.010,An introduction to ROC analysis,Pattern Recognition Letters,2006,861-874,Fawcett
+proc,10.1186/1471-2105-12-77,pROC: an open-source package for R and S+ to analyze and compare ROC curves,BMC Bioinformatics,2011,,Robin
+hand,10.1007/s10994-009-5119-5,Measuring classifier performance: a coherent alternative to the area under the ROC curve,Machine Learning,2009,103-123,Hand
+davis,10.1145/1143844.1143874,The relationship between Precision-Recall and ROC curves,Proceedings of the 23rd international conference on Machine learning  - ICML '06,2006,233-240,Davis
+saito,10.1371/journal.pone.0118432,The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets,PLOS ONE,2015,e0118432,Saito
+van,10.1186/s12916-019-1466-7,Calibration: the Achilles heel of predictive analytics,BMC Medicine,2019,,
+vickers,10.1177/0272989x06295361,Decision Curve Analysis: A Novel Method for Evaluating Prediction Models,Medical Decision Making,2006,565-574,Vickers
+krenn,10.1038/s41592-023-02151-z,Metrics reloaded: recommendations for image analysis validation,Nature Methods,2024,195-212,Maier-Hein
+pit,10.1038/s41592-023-02150-0,Understanding metric-related pitfalls in image analysis validation,Nature Methods,2024,182-194,Reinke
+kermany,10.1016/j.cell.2018.02.010,Identifying Medical Diagnoses and Treatable Diseases by Image-Based Deep Learning,Cell,2018,1122-1131.e9,Kermany
+maj,10.1148/radiol.2019191293,Chest Radiograph Interpretation with Deep Learning Models: Assessment with Radiologist-adjudicated Reference Standards and Population-adjusted Evaluation,Radiology,2020,421-431,Majkowska
+nab,10.1038/s41598-021-93967-2,Deep learning for distinguishing normal versus abnormal chest radiographs and generalization to two unseen diseases tuberculosis and COVID-19,Scientific Reports,2021,,Nabulsi
+shih,10.1148/ryai.2019180041,Augmenting the National Institutes of Health Chest Radiograph Dataset                     with Expert Annotations of Possible Pneumonia,Radiology: Artificial Intelligence,2019,e180041,Shih
+wang,10.1109/cvpr.2017.369,ChestX-Ray8: Hospital-Scale Chest X-Ray Database and Benchmarks on Weakly-Supervised Classification and Localization of Common Thorax Diseases,2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR),2017,3462-3471,Wang
+he,10.1109/cvpr.2016.90,Deep Residual Learning for Image Recognition,2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR),2016,770-778,He
+huang,10.1109/cvpr.2017.243,Densely Connected Convolutional Networks,2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR),2017,2261-2269,Huang
+irvin,10.1609/aaai.v33i01.3301590,CheXpert: A Large Chest Radiograph Dataset with Uncertainty Labels and Expert Comparison,Proceedings of the AAAI Conference on Artificial Intelligence,2019,590-597,Irvin
+mimic,10.1038/s41597-019-0322-0,"MIMIC-CXR, a de-identified publicly available database of chest radiographs with free-text reports",Scientific Data,2019,,Johnson
+pad,10.1016/j.media.2020.101797,PadChest: A large chest x-ray image dataset with multi-label annotated reports,Medical Image Analysis,2020,101797,Bustos
+vin,10.1038/s41597-022-01498-w,VinDr-CXR: An open dataset of chest X-rays with radiologist’s annotations,Scientific Data,2022,,Nguyen
+zech,10.1371/journal.pmed.1002683,Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: A cross-sectional study,PLOS Medicine,2018,e1002683,Zech
+under,10.1038/s41591-021-01595-0,Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations,Nature Medicine,2021,2176-2182,Seyyed-Kalantari
+gichoya,10.1016/s2589-7500(22)00063-2,AI recognition of patient race in medical imaging: a modelling study,The Lancet Digital Health,2022,e406-e414,Gichoya
+shortcut2,10.1038/s42256-020-00257-z,Shortcut learning in deep neural networks,Nature Machine Intelligence,2020,665-673,Geirhos
+litjens,10.1016/j.media.2017.07.005,A survey on deep learning in medical image analysis,Medical Image Analysis,2017,60-88,Litjens
+liu,10.1016/s2589-7500(19)30123-2,A comparison of deep learning performance against health-care professionals in detecting diseases from medical imaging: a systematic review and meta-analysis,The Lancet Digital Health,2019,e271-e297,Liu
+nagendran,10.1136/bmj.m689,"Artificial intelligence versus clinicians: systematic review of design, reporting standards, and claims of deep learning studies",BMJ,2020,m689,Nagendran
+kelly,10.1186/s12916-019-1426-2,Key challenges for delivering clinical impact with artificial intelligence,BMC Medicine,2019,,Kelly
+confident,10.1613/jair.1.12125,Confident Learning: Estimating Uncertainty in Dataset Labels,Journal of Artificial Intelligence Research,2021,1373-1411,Northcutt
+noise,10.1109/tnnls.2013.2292894,Classification in the Presence of Label Noise: A Survey,IEEE Transactions on Neural Networks and Learning Systems,2014,845-869,Frenay
+stard,10.1136/bmj.h5527,STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies,BMJ,2015,h5527,Bossuyt
+tripod,10.1136/bmj-2023-078378,TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods,BMJ,2024,e078378,Collins
+claim,10.1148/ryai.2020200029,Checklist for Artificial Intelligence in Medical Imaging (CLAIM): A Guide for Authors and Reviewers,Radiology: Artificial Intelligence,2020,e200029,Mongan
+claim24,10.1148/ryai.240300,Checklist for Artificial Intelligence in Medical Imaging (CLAIM):                     2024 Update,Radiology: Artificial Intelligence,2024,,Tejani
+decide,10.1038/s41591-022-01772-9,Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI,Nature Medicine,2022,924-933,Vasey
+consort,10.1038/s41591-020-1034-x,Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: the CONSORT-AI extension,Nature Medicine,2020,1364-1374,Liu
+bias,10.7326/m18-1376,PROBAST: A Tool to Assess the Risk of Bias and Applicability of Prediction Model Studies,Annals of Internal Medicine,2019,51-58,Wolff
+ben,10.1287/opre.1030.0065,The Price of Robustness,Operations Research,2004,35-53,Bertsimas
+k,10.1007/978-1-4684-2001-2_9,Reducibility among Combinatorial Problems,Complexity of Computer Computations,1972,85-103,Karp
+chvatal,10.1287/moor.4.3.233,A Greedy Heuristic for the Set-Covering Problem,Mathematics of Operations Research,1979,233-235,Chvatal
+efron,10.1214/aos/1176344552,Bootstrap Methods: Another Look at the Jackknife,The Annals of Statistics,1979,1-26,Efron
+scipy,10.1038/s41592-019-0686-2,SciPy 1.0: fundamental algorithms for scientific computing in Python,Nature Methods,2020,261-272,Virtanen
+numpy,10.1038/s41586-020-2649-2,Array programming with NumPy,Nature,2020,357-362,Harris
+highs,10.1007/s12532-017-0130-5,Parallelizing the dual revised simplex method,Mathematical Programming Computation,2017,119-142,Huangfu
+kossen21a,10.1038/s41598-023-48017-4,Discordant pair analysis for sample efficient model evaluation,Scientific Reports,2023,,Musgrove
+kossen21a,10.1007/978-3-031-73229-4_19,MetaAT: Active Testing for Label-Efficient Evaluation of Dense Recognition Tasks,Lecture Notes in Computer Science,2024,325-342,Su
+kossen21a,10.52202/068431-1783,Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation,Advances in Neural Information Processing Systems 35,2022,24557-24570,Kossen
+tan19a,10.1007/978-981-96-1747-0_1,EnhanceNet: Rethinking Model Scaling for Convolutional Neural Network,Lecture Notes in Networks and Systems,2025,1-15,Kolhe
+tan19a,10.1007/978-3-030-69951-2_9,EfficientNet-Based Convolutional Neural Networks for Tuberculosis Classification,Computational Biology,2021,227-244,Ravi
+tan19a,10.1016/j.cose.2022.102622,EfficientNet convolutional neural networks-based Android malware detection,Computers &amp; Security,2022,102622,Yadav
+recht19a,10.53347/rid-88649,ImageNet dataset,Radiopaedia.org,2021,,Toumpanakis
+recht19a,10.21203/rs.3.rs-428416/v1,Image Classification using ImageNet Classifiers in Environments with Limited Data,,2021,,Sharma
+recht19a,10.1109/cvpr.2019.00277,Do Better ImageNet Models Transfer Better?,2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),2019,2656-2666,Kornblith
+lipton18a,10.1109/ict.2019.8798827,Detecting Covariate Shift with Black Box Predictors,2019 26th International Conference on Telecommunications (ICT),2019,324-329,Alberge
+lipton18a,10.1097/01.nurse.0000309722.97797.85,Avandia gets black-box label change,Nursing,2008,30,
+lipton18a,10.1109/allerton.2019.8919691,Distributed Black-Box optimization via Error Correcting Codes,"2019 57th Annual Allerton Conference on Communication, Control, and Computing (Allerton)",2019,246-252,Bartan
+jiang18c,10.1007/978-3-030-31756-0_7,Deep Neural Networks for Corrupted Labels,Studies in Computational Intelligence,2019,211-235,Jindal
+jiang18c,10.1002/9781394287925.ch4,Neural Networks and Deep Learning in Data‐Driven Modeling,Data‐Driven Modeling,2025,99-120,Chakraborty
+jiang18c,10.1109/noms54207.2022.9789774,Robust Deep Learning against Corrupted Data in Cognitive Autonomous Networks,NOMS 2022-2022 IEEE/IFIP Network Operations and Management Symposium,2022,1-7,Kajo
+pervasive,10.14778/3796195.3796206,Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards,Proceedings of the VLDB Endowment,2026,931-944,Jin
+pervasive,10.1007/978-3-319-77525-8_100206,Machine Learning Benchmarks,Encyclopedia of Big Data Technologies,2019,1133-1133,
+pervasive,10.1038/s42254-022-00441-7,Scientific machine learning benchmarks,Nature Reviews Physics,2022,413-420,Thiyagalingam
+gorji,10.1609/aaai.v36i5.20507,Sufficient Reasons for Classifier Decisions in the Presence of Domain Constraints,Proceedings of the AAAI Conference on Artificial Intelligence,2022,5660-5667,Gorji
+gorji,10.1002/9781118032374.ch3,Sufficient Reasons,A Practical Guide to Critical Thinking,2009,75-106,
+gorji,10.1002/9781118839751.ch3,SUFFICIENT REASONS,A Practical Guide to Critical Thinking,2014,67-95,
+yang,10.1145/3580305.3599356,Fragility Index: A New Approach for Binary Classification,Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining,2023,2918-2929,Yang
+yang,10.1371/journal.pone.0216224,A new quantum approach to binary classification,PLOS ONE,2019,e0216224,Sergioli
+yang,10.1063/1.4710116,Fragility index of lithium phosphate binary glasses,AIP Conference Proceedings,2012,539-540,Dabas

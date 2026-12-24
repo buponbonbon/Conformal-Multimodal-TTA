@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E057–063 DONE · [Đánh giá và nguồn](results/E063/decision.md) · RSNA 1,61–1,70%, ưu tiên Statistics in Medicine, chưa nộp** · xác minh thư mục và biên RSNA.
 - **Kết luận sau E056 · HOLD JBHI** · [Đánh giá và tái lập](stress/README.md) · [Web](stress/RateAudit.html) · [Bản chính 6 trang](paper/main.pdf) · [Phụ lục 13 trang](paper/supplementary.pdf). Giữ hướng kiểm toán ngân sách theo tỷ lệ lỗi.
 - **E056 DONE** · tái kiểm chéo và tích hợp tỷ lệ vào web.
 - **E055 DONE** · cận loại trừ tỷ lệ và phương án theo trọng số.
@@ -49,6 +50,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E057–063 | ĐẠT có giới hạn | Kiểm chứng DOI, novelty, biên 155–195 bp và quyết định |
 | E056 | ĐẠT kỹ thuật | Kiểm chéo JS và Python, biên tỷ lệ |
 | E055 | ĐẠT | Cận đa giá và kiểm trực tiếp |
 | E054 | PARTIAL | ViT, Swin, LURE và kế hoạch theo tỷ lệ lỗi |
@@ -74,6 +76,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E057–063 · 2026-12-24 UTC · DONE
+
+Nền d6a71ec. E057–61 kiểm kết nối, DOI và tài liệu phương pháp/ba tạp chí. E062 python stress/refine.py, RSNA nhãn lịch sử. Siết ít nhất một đầu khoảng 155–195 bp bằng kế hoạch qua hai kiểm tra hoặc cận loại trừ, giữ các điểm chưa rõ. E063 đánh giá, chưa kết luận quyền ưu tiên.
+E057–61 python stress/search.py và đọc nguồn theo trích dẫn. Crossref 55 và DataCite 4 khớp tiêu đề sau thử lại, PDF 7+13 trang. DBLP gặp kiểm tra bot, Semantic Scholar 429. Chồng chéo cao với Kuboyama và Goyal. E062 kế hoạch 16433 ảnh tại 1,61%, loại từ 1,70%, không giải được 1,65%. E063 [kết luận](results/E063/decision.md). Chưa xác nhận ngoài mẫu.
 
 ### E056 · 2026-12-24 UTC · DONE
 

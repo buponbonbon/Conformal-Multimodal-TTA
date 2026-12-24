@@ -1,4 +1,4 @@
-"""Compare the manuscript's DOI-bearing records with live Crossref metadata."""
+"""Compare the manuscript's DOI-bearing records with live Crossref and DataCite metadata."""
 import csv
 import json
 import re
@@ -17,7 +17,14 @@ def normalize(title):
 
 def check(row):
     doi = row["DOI"]
-    with urlopen("https://api.crossref.org/works/" + quote(doi, safe=""), timeout=15) as response:
+    if doi.startswith(("10.5281/", "10.48550/")):
+        with urlopen("https://api.datacite.org/dois/" + doi, timeout=45) as response:
+            data = json.load(response)["data"]["attributes"]
+        if (data["doi"].casefold() == doi.casefold()
+                and any(normalize(t["title"]) == normalize(row["title"]) for t in data["titles"])):
+            return "MATCH"
+        return "REVIEW " + doi
+    with urlopen("https://api.crossref.org/works/" + quote(doi, safe="/"), timeout=45) as response:
         record = json.load(response)["message"]
     title = record["title"][0]
     titles = [title, title + " " + " ".join(record.get("subtitle", []))]
