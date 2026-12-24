@@ -1,0 +1,9 @@
+{
+  "chromium": "156.0.8078.79",
+  "width": 390,
+  "threshold_checks": 14,
+  "offline": true,
+  "errors": [],
+  "tamper_and_recomputed_checksum_rejected": true,
+  "sha256": "0882a143cfb4fe94b194aff90dd1fe01847e2b495ae05999cbb969eea5ff8a8b"
+}

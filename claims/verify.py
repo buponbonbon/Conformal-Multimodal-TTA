@@ -31,7 +31,7 @@ def verify():
             a=np.array(x)
             q=2*(a[:,None]>a)+(a[:,None]==a)
             return ((states@q)*(1-states)).sum(1)
-        margin=20000*(count(data['B'])-count(data['A']))-200*p*(8-p)
+        margin=10000*(count(data['B'])-count(data['A']))-200*p*(8-p)
         known=np.array([v is not None for v in l])
         used=((states!=np.array(l))&known).sum(1)
         ok=used<=r
@@ -56,7 +56,7 @@ def verify():
 
 if __name__=='__main__':
     count=verify()
-    out=Path('results/E035')
+    out=Path('results/E036')
     out.mkdir()
     radii=[0,1,2,5]
     with open('results/E034/pairs.csv') as f:ref=list(csv.DictReader(f))

@@ -1,0 +1,16 @@
+dataset,B,A,cert_r0,cert_r1,cert_r2,cert_r5
+Kermany,DenseNet121,EfficientNetB0,1,1,0,0
+Kermany,DenseNet121,ResNet50,1,1,0,0
+Kermany,ResNet50,EfficientNetB0,0,0,0,0
+RSNA,DenseNet121,EfficientNetB0,1,1,1,1
+RSNA,DenseNet121,ResNet50,1,1,1,1
+RSNA,ResNet50,EfficientNetB0,0,0,0,0
+RSNA_clean,DenseNet121,EfficientNetB0,1,1,1,1
+RSNA_clean,DenseNet121,ResNet50,1,1,1,1
+RSNA_clean,ResNet50,EfficientNetB0,1,0,0,0
+NIH_0,votes,single,1,1,1,1
+NIH_1,votes,single,1,1,1,1
+NIH_2,votes,single,1,1,1,1
+NIH_3,votes,single,1,1,1,1
+NIH_4,votes,single,1,1,1,1
+NIH_5,votes,single,1,1,1,1

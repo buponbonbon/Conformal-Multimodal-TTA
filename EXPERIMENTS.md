@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E034–E036 hoàn tất**. [Bản thảo](claims/MANUSCRIPT.md) · [Web kiểm toán](claims/ClaimAudit.html). Đạt kiểm tra toán và web, không đạt tiêu chí 1% ở cả hai mẫu. A3 vẫn thiếu xác nhận ngoài, phản biện và thời gian người thật.
 - **E035 lỗi** thang đo của kiểm tra đếm cặp nhân đôi. Xác minh lại trong ma trận cuối.
 - **E034** Kermany đạt điều kiện 1%, RSNA toàn bộ không đạt. Không dùng tập con thay mẫu chính.
 - **A3 sau E033 · HOLD JBHI**. [Báo cáo và bước còn thiếu](a3/STATUS.md). Không dùng số ảnh làm thời gian. Không mở rộng tham số NIH để tìm kết quả dương.
@@ -54,6 +55,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E036 · 2026-12-24 · DONE
+
+[Khóa E036](claims/PLAN.md). python claims/final.py /tmp/cxr34 /tmp/nih28. Ma trận gồm kiểm E035 sửa hệ số đếm cặp, đầy đủ tiêu chí web, chỉ một lần đọc bộ chính, không đổi ngưỡng.
+Đạt 900/900 trạng thái, 36 so sánh ngưỡng CNN, 24 điều kiện NIH. [CSV](results/E036/residual.csv). [390](results/E036/web390.json) và [1280](results/E036/web1280.json) đều đạt 14 phép kiểm ngưỡng và tái lập, từ chối báo cáo bị sửa. Dùng Chromium ngoại tuyến với route nội bộ. Không có người dùng thật.
 
 ### E035 · 2026-12-24 · FAILED
 
