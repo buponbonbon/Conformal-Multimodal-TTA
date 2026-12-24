@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E023 lỗi kiểm thử** chưa đọc được mẫu trong mục đóng.
 - **E022 bị chặn** Chromium chặn file://, kiểm lại nội dung HTML ngoại tuyến trong bộ nhớ.
 - **A1 E021** đạt kỹ thuật, không đạt đổi quyết định ban đầu tại 0,01. [Lộ trình ứng dụng](APPLICATION.md).
 - [**E020 đạt**](READER_COUNT.md). Cận đúng m người cho m khối rời, m≥4. Chưa xác nhận quyền ưu tiên, giữ quyết định E019.
@@ -41,6 +42,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E023 · 2026-12-24 · A2 · FAILED
+
+Cùng tiêu chí E022, python audit_web/test_ui.py, nạp HTML bằng set_content khi tắt mạng. Không kiểm quyền mở file://.
+JSONDecodeError tại inner_text của phần mẫu ẩn sau kiểm tra màn hình đầu tiên.
 
 ### E022 · 2026-12-24 · A2 · BLOCKED
 

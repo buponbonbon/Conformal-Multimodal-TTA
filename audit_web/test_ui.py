@@ -1,7 +1,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json
-out=Path("results/E022")
+out=Path("results/E023")
 out.mkdir()
 html=Path('audit_web/index.html').read_text().replace('<script src="core.js"></script>', '<script>'+Path('audit_web/core.js').read_text()+'</script>')
 path=Path('/tmp/auroc.html')
@@ -13,7 +13,7 @@ with sync_playwright() as pw:
         errors=[]
         page.on('pageerror',lambda e: errors.append(str(e)))
         page.on('request',lambda r: errors.append(r.url) if r.url.startswith('http') else None)
-        page.goto(path.as_uri())
+        page.set_content(html)
         page.set_default_timeout(3000)
         def valid():
             assert not page.inner_text('#warn') and page.inner_text('#span')
