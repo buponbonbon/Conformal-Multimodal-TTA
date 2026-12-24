@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E046–053 DONE, một phần** · [Giao thức](stress/PLAN.md) · giữ HOLD JBHI.
 - **Bản thảo AUROC sau E045** · [Bài chính](paper/main.pdf) · [Phụ lục](paper/supplementary.pdf) · [Nguồn và kiểm tra DOI](paper/README.md). Chỉ biên tập và biên dịch, không chạy thêm thực nghiệm. 47 DOI đã đối chiếu qua nguồn thư mục, chưa xác minh trực tiếp qua Crossref.
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
@@ -44,6 +45,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E046–053 | MỘT PHẦN | [Kiểm tra sau phản biện](stress/PLAN.md) |
 | G0 · Sàng lọc | ĐẠT | Có ít nhất một tín hiệu cải thiện và một tình huống thất bại có thể kiểm tra. E001–E003 chỉ dùng phát triển giả thuyết. |
 | G1 · Tái lập | ĐẠT | Mã, phiên bản, seed, phép ghép cặp train/test và quantile rõ ràng. E005 khớp toàn bộ CSV của E004. |
 | G2 · Kiểm tra cơ chế | ĐẠT | E007 chạy lại E006. Kiểm thử mask loại đúng nhánh, không dùng nhãn test, hoán vị hàng không đổi dự đoán sau hoàn vị ngược, kiểm tra rank và trường hợp thiếu hết. Với R5 mất nhánh 2, khi ép cả hai tập dùng nhánh 1, gate không graph phải khớp nhánh 1 trong 1e-6. Báo riêng coverage, kích thước và AUROC cho từng ô. Nếu fallback đơn giản đủ tốt, bỏ claim về lợi ích của graph/gate chưa được chứng minh. |
@@ -65,6 +67,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E046–E053 · 2026-12-24 UTC · DONE
+
+Một ma trận theo [giao thức](stress/PLAN.md), nền 7a0d2fe, Python SciPy HiGHS, Node và Chromium. Lệnh bash stress/run.sh. Mỗi phần ghi results/E0xx riêng.
+E046–48 RSNA mất bảo đảm tại 2 lỗi trên 12916 ảnh và 286 lỗi toàn bộ, Kermany 2 ở cả hai. NIH 31 bệnh nhân hoặc 81 ảnh. E047 khớp 24 bài nhỏ, 4 timeout 45s, Kermany r=1 khoảng 298–302. E049 300 lượt lấy mẫu trọng số vượt sai 0,10 trong 33,2% của 500 lần, chưa là kiểm định. E050–51 Wisconsin thua logistic, hơn cây, 100 kiểm tra đúng. E052 khớp 40 ô xuất JSON. E053 [rà soát](results/E053/review.md) bị giới hạn truy cập. PDF 6 và 11 trang. Không đủ bằng chứng nộp JBHI.
 
 ### E045 · 2026-12-24 · DONE
 

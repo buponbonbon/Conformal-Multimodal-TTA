@@ -1,0 +1,112 @@
+[
+  {
+    "method": "uniform",
+    "draws": 100,
+    "distinct": 94.11,
+    "invalid": 1,
+    "truth": 0.09440281690140843,
+    "rmse_valid": 0.04054336897863204,
+    "positive_at_01": 0.984,
+    "positive_at_10": 0.458
+  },
+  {
+    "method": "uniform",
+    "draws": 300,
+    "distinct": 250.858,
+    "invalid": 0,
+    "truth": 0.09440281690140843,
+    "rmse_valid": 0.01674756284318083,
+    "positive_at_01": 1.0,
+    "positive_at_10": 0.324
+  },
+  {
+    "method": "uniform",
+    "draws": 600,
+    "distinct": 423.362,
+    "invalid": 0,
+    "truth": 0.09440281690140843,
+    "rmse_valid": 0.01247367517817046,
+    "positive_at_01": 1.0,
+    "positive_at_10": 0.304
+  },
+  {
+    "method": "uniform",
+    "draws": 810,
+    "distinct": 512.172,
+    "invalid": 0,
+    "truth": 0.09440281690140843,
+    "rmse_valid": 0.010928601768565424,
+    "positive_at_01": 1.0,
+    "positive_at_10": 0.306
+  },
+  {
+    "method": "targeted",
+    "draws": 100,
+    "distinct": 92.222,
+    "invalid": 0,
+    "truth": 0.09440281690140843,
+    "rmse_valid": 0.036923833832388016,
+    "positive_at_01": 1.0,
+    "positive_at_10": 0.414
+  },
+  {
+    "method": "targeted",
+    "draws": 300,
+    "distinct": 238.298,
+    "invalid": 0,
+    "truth": 0.09440281690140843,
+    "rmse_valid": 0.016746577085669265,
+    "positive_at_01": 1.0,
+    "positive_at_10": 0.332
+  },
+  {
+    "method": "targeted",
+    "draws": 600,
+    "distinct": 393.806,
+    "invalid": 0,
+    "truth": 0.09440281690140843,
+    "rmse_valid": 0.01108768174141288,
+    "positive_at_01": 1.0,
+    "positive_at_10": 0.262
+  },
+  {
+    "method": "targeted",
+    "draws": 810,
+    "distinct": 472.712,
+    "invalid": 0,
+    "truth": 0.09440281690140843,
+    "rmse_valid": 0.009022980757748949,
+    "positive_at_01": 1.0,
+    "positive_at_10": 0.276
+  },
+  {
+    "method": "rank certificate",
+    "distinct": 100,
+    "positive_at_01": false,
+    "positive_at_10": false
+  },
+  {
+    "method": "rank certificate",
+    "distinct": 300,
+    "positive_at_01": false,
+    "positive_at_10": false
+  },
+  {
+    "method": "rank certificate",
+    "distinct": 600,
+    "positive_at_01": false,
+    "positive_at_10": false
+  },
+  {
+    "method": "rank certificate",
+    "distinct": 644,
+    "positive_at_01": true,
+    "positive_at_10": false
+  },
+  {
+    "method": "rank certificate",
+    "distinct": 810,
+    "positive_at_01": true,
+    "positive_at_10": false
+  }
+]

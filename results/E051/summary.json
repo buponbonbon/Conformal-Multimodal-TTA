@@ -1,0 +1,27 @@
+{
+  "toy_checks": 100,
+  "logistic": [
+    {
+      "endpoint": "sensitivity",
+      "delta": -0.047058823529411764,
+      "first_failure": 0
+    },
+    {
+      "endpoint": "specificity",
+      "delta": 0.006993006993006993,
+      "first_failure": 1
+    }
+  ],
+  "tree": [
+    {
+      "endpoint": "sensitivity",
+      "delta": 0.047058823529411764,
+      "first_failure": 4
+    },
+    {
+      "endpoint": "specificity",
+      "delta": 0.03496503496503497,
+      "first_failure": 5
+    }
+  ]
+}

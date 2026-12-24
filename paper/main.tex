@@ -231,6 +231,9 @@ In the NIH replay, 43 labels changed from negative to positive and 57 in the oth
 \subsection{Implementation checks}
 The exact decision rule agreed with exhaustive enumeration in 900 small states. Both cost definitions agreed in 4,320 comparisons with exhaustive search. Among 600 small joint settings, 199 were feasible. The interval contained the optimum in all feasible settings and closed in 121. These are correctness checks on related synthetic cases, not estimates of performance in hospitals. The standalone tools were tested in offline Chromium at two viewport widths. The shared tool displays projected costs separately from live certification and does not credit unverified labels toward either claim.
 
+\subsection{Stress tests after the primary analysis}
+With all historical answers confirmed, the joint RSNA claim first failed at 286 adverse changes, versus just two on the 12,916-image plan. At a residual cap of one percent of reviewed images rounded down, full review therefore passed while the proposed plan failed. On Kermany both plans failed at two changes. On NIH, allowing arbitrary changes within patients gave a first failure at 31 patients versus 81 individual images. These are conditional breakpoints, not estimates of reader error. Supplementary Sections S8--S9 report solver timeouts, fixed-threshold endpoints and a comparison with sampling.
+
 \section{Discussion}
 The main finding is a discrepancy in review requirements. Even if one can afford to certify either comparison separately, the evidence needed for one may leave a different set of cases exposed in the other. On RSNA this discrepancy could be proved without solving the joint optimization to equality. For a budget strictly between our lower and upper bounds, the correct response is that feasibility remains unresolved.
 

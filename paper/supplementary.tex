@@ -227,7 +227,7 @@ CNN tables & \url{https://github.com/xulinpan/cxr-densenet121}\\
 & \code{61e12a6c6e6ce6372f29c8cfb2b0d5b8ee4b48a8}\\
 NIH annotations & \url{https://github.com/iachas/nih-chest-xray-labels}\\
 & \code{e5597f2abc6c8dcb0fb6e4884720cd5965e2ddd4}\\
-Study code & \url{https://github.com/buponbonbon/Conformal-Multimodal-TTA}\\
+Study code & Masked for review.\\
 & Analysis snapshot \code{22a0c4d}. See \code{EXPERIMENTS.md} and \code{claims/inputs.sha256}.\\
 \bottomrule
 \end{tabularx}
@@ -265,6 +265,37 @@ The single-claim application computes a current certificate, a most adverse assi
 \head{S7.5. Reproducibility and governance}
 Start with the pinned data and scripts in a fresh analysis checkout. Follow the source-file checks in \code{a3/replay.py} and \code{claims/fragility.py}. Historical analyses used different outcome assumptions, so results should be joined by run identifier, panel definition and residual cap. Use only de-identified inputs with appropriate permissions. Ethical review status, author disclosures, funding and institutional data-use determinations must be confirmed by the authors before submission.
 
+\clearpage
+\section{Exploratory checks after the primary analysis}
+\head{S8.1. Sensitivity to residual errors (E046, E048)}
+With full review let $p$ be the number of positive answers. For $a$ added positives take the $a$ smallest coefficients among negatives. For $b$ removals take the $b$ largest among positives. This minimizes the rank sum at each $(a,b)$. We find the smallest $a+b$ failing either strict inequality, counting a missing class as failure. For partial review, also minimize over prefixes of the sorted free coefficients. Results condition on historical answers for the CNNs and adjudication for NIH.
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+First failing error count & $0$ & $.005$ & $.010$ & $.020$ & $.030$\\
+\midrule
+Kermany, both required & 3&3&2&1&0\\
+RSNA, both required &375&330&286&202&122\\
+NIH, five-pair mean &97&88&81&70&61\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the NIH patient analysis, a dynamic program stores the minimum rank sum by total positives and number of unlocked patients. Each patient contributes either the observed labels at zero cost or any prefix of their sorted coefficients at unit cost. The first failure was 31 patients out of 532. With a one-image error cap and descending absolute rank difference, completing each patient at first encounter used 656 images from 390 people versus 644 images from 417 people without grouping. This compares counts, not reading times.
+
+\head{S8.2. Joint solver (E047)}
+For $r=1$ require robustness separately to one addition and one removal. For each direction and contrast use its own price $t$ and the lower envelope in S6.4. Subtract the largest nonnegative loss on selected cases of the eligible class, $t-c_i$ for addition or $c_i-t$ for removal. This accounts for a single optional flip. For a fixed selection, free cases and the optional flip group have ordered marginal costs. Selecting the cheapest increments at a given total count gives a discrete convex sequence, so a supporting price attains the minimum after including the convex prevalence penalty. The shared binary selection uses endpoint bounds to deactivate unselected losses. All incumbents were rechecked by the prefix test.
+
+All 24 eight-case checks matched enumeration (10 feasible). At 45 seconds per instance the solver reported lower and feasible counts of 270--274 and 298--302 on Kermany for zero and one error, respectively. For NIH at one error the first two leave-one-pair-out panels gave 494--555 and the full plus first reduced panel gave 487--544. All four timed out. Solver bounds are numerical, without independent proof of optimality.
+
+\head{S8.3. Transfer and software (E050--052)}
+On the Wisconsin diagnostic breast cancer data, a stratified 40\% test split (228 cases, seed 5001, malignancy positive) gave histogram gradient boosting AUROC differences of $-0.00387$ versus standardized logistic regression and $+0.11415$ versus a depth-three tree. At score 0.5, sensitivity and specificity differences were $-0.0471,+0.0070$ and $+0.0471,+0.0350$, respectively. For each endpoint, sum signed prediction differences in its reference class. Sort the changes caused by toggling each class membership and stop at a nonpositive sum. First failure counts were 0 and 1 versus logistic regression, 4 and 5 versus the tree (100 synthetic endpoint checks). The offline export reproduced 40 Python counts across two viewport sizes. No human factors assessment was made.
+\clearpage
+\section{Estimation and certification}
+\head{S9.1. Sampling with replacement (E049)}
+On NIH let $h_i$ be the summed doubled rank difference divided by $10n$. Estimate the means of $z$ and $hz$ by their historical means plus the sample mean of each adjudication residual divided by $nq_i$, where $q_i$ is the draw probability. The plug-in ratio divides the estimated second moment (mean of $hz$) by $\hat p(1-\hat p)$ where $\hat p$ estimates prevalence. The ratio need not be unbiased. Uniform sampling used $1/n$. Targeted sampling mixed 20\% uniform with 80\% proportional to $|h_i|$. Each cell used 500 repetitions (seed 4901). One invalid prevalence in the uniform 100-draw cell was treated as no positive decision.
+
+The adjudicated difference was 0.09440. At 300 draws uniform and targeted estimates exceeded 0.01 in all repetitions, but also exceeded 0.10 in 32.4\% and 33.2\%, respectively. Mean distinct images were 250.9 and 238.3. The rank certificate with one residual error had established neither claim at 300 distinct images. These are point decisions on one table, not calibrated tests or a comparison at equal risk. Repeated simulations quantify randomness of sampling on this table only.
 \begingroup
 \small
 \bibliographystyle{IEEEtran}

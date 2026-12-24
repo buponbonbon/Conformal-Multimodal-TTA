@@ -1,0 +1,69 @@
+{
+  "Kermany": {
+    "plan": {
+      "size": 303,
+      "first_failure": 2,
+      "survives_bp": {
+        "1": true,
+        "10": true,
+        "50": true,
+        "100": false,
+        "200": false,
+        "500": false
+      }
+    },
+    "full": {
+      "size": 502,
+      "first_failure": 2,
+      "survives_bp": {
+        "1": true,
+        "10": true,
+        "50": false,
+        "100": false,
+        "200": false,
+        "500": false
+      }
+    }
+  },
+  "RSNA": {
+    "plan": {
+      "size": 12916,
+      "first_failure": 2,
+      "survives_bp": {
+        "1": true,
+        "10": false,
+        "50": false,
+        "100": false,
+        "200": false,
+        "500": false
+      }
+    },
+    "full": {
+      "size": 26684,
+      "first_failure": 286,
+      "survives_bp": {
+        "1": true,
+        "10": true,
+        "50": true,
+        "100": true,
+        "200": false,
+        "500": false
+      }
+    }
+  },
+  "NIH": {
+    "patients": 532,
+    "patient_first_failure": 31,
+    "image_first_failure": 81,
+    "rank_at_one_image_error": {
+      "image": {
+        "images": 644,
+        "patients": 417
+      },
+      "patient": {
+        "images": 656,
+        "patients": 390
+      }
+    }
+  }
+}

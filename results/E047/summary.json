@@ -1,0 +1,32 @@
+{
+  "tested": 24,
+  "feasible": 10,
+  "Kermany0": {
+    "status": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "lower": 270.0,
+    "gap": 0.014598540145965571,
+    "images": 274,
+    "verified": true
+  },
+  "Kermany1": {
+    "status": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "lower": 298.0,
+    "gap": 0.013245033112582781,
+    "images": 302,
+    "verified": true
+  },
+  "LOO": {
+    "status": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "lower": 494.0,
+    "gap": 0.10990990990990991,
+    "images": 555,
+    "verified": true
+  },
+  "mixed": {
+    "status": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "lower": 487.0,
+    "gap": 0.10477941176470588,
+    "images": 544,
+    "verified": true
+  }
+}
