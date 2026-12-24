@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E071 DONE** · xác nhận E070 và kiểm điểm 167 bp.
 - **E070 PARTIAL** · kiểm thử lại E069 giữ CSP.
 - **E064–068 DONE, E069 FAILED** · [Giao thức](gate/PLAN.md) · kiểm tra GO/PIVOT/STOP trước ESWA.
 - **E057–063 DONE · [Đánh giá và nguồn](results/E063/decision.md) · RSNA 1,61–1,70%, ưu tiên Statistics in Medicine, chưa nộp** · xác minh thư mục và biên RSNA.
@@ -52,6 +53,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E071 | ĐẠT tái lập | Khớp E070, kiểm chéo nếu tìm được phương án ở 167 bp |
 | E070 | PARTIAL | Giữ toàn bộ tiêu chí E069 |
 | E064–069 | E068 DONE, E069 FAILED | [Tiêu chí khóa trước](gate/PLAN.md) |
 | E057–063 | ĐẠT có giới hạn | Kiểm chứng DOI, novelty, biên 155–195 bp và quyết định |
@@ -80,6 +82,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E071 · 2026-12-24 UTC · DONE
+
+Nền 76574d7. bash gate/retry.sh. Sửa cột CSV, yêu cầu khớp tổng hợp E070. Thêm kiểm 167 bp RSNA bằng cập nhật giá, trọng số và cận chi tiết, không đổi nghiệm thu E069.
+Khớp từng byte tổng hợp E070, 180 dòng đầy đủ, 1,67% vẫn chưa rõ. Giữ NO-GO ứng dụng.
 
 ### E070 · 2026-12-24 UTC · PARTIAL
 

@@ -92,7 +92,7 @@ with sync_playwright() as pw,tempfile.TemporaryDirectory() as tmp:
     b.close()
 def counts(R):
     return dict(cells=len(R),excluded=sum(x['status']=='excluded' for x in R),**{k:sum(bool(x[k]) for x in R) for k in ['full','absolute','equal','adaptive']},extra=sum(bool(x['adaptive']) and not (x['absolute'] or x['equal'] or x['full']) for x in R))
-save(70,dict(versions=[sklearn.__version__,np.__version__],sources=sources,ui=[390,1280],**{str(b):{name:counts([x for x in rows if (x['n']==x['limit'])==b and name in ['all',x['dataset']]]) for name in sorted({'all'}|{x['dataset'] for x in rows})} for b in [False,True]}))
-with open('results/E070/tasks.csv','w') as f:
-    w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
+save(71,dict(versions=[sklearn.__version__,np.__version__],sources=sources,ui=[390,1280],**{str(b):{name:counts([x for x in rows if (x['n']==x['limit'])==b and name in ['all',x['dataset']]]) for name in sorted({'all'}|{x['dataset'] for x in rows})} for b in [False,True]}))
+with open('results/E071/tasks.csv','w') as f:
+    w=csv.DictWriter(f,fieldnames=list(rows[0])+['r'] if 'r' not in rows[0] else list(rows[0]),lineterminator='\n')
     w.writeheader();w.writerows(rows)

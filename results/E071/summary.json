@@ -1,0 +1,126 @@
+{
+  "versions": [
+    "1.8.0",
+    "2.3.5"
+  ],
+  "sources": {
+    "ionosphere": "46d52186b84e20be52918adb93e8fb9926b34795ff7504c24350ae0616a04bbd",
+    "sonar": "e90434cdbf00fcf93ffa911fe447ae25606979658e60f1d32e155c3b5240234d"
+  },
+  "ui": [
+    390,
+    1280
+  ],
+  "False": {
+    "all": {
+      "cells": 90,
+      "excluded": 75,
+      "full": 0,
+      "absolute": 2,
+      "equal": 8,
+      "adaptive": 9,
+      "extra": 1
+    },
+    "digits": {
+      "cells": 50,
+      "excluded": 45,
+      "full": 0,
+      "absolute": 0,
+      "equal": 1,
+      "adaptive": 1,
+      "extra": 0
+    },
+    "ionosphere": {
+      "cells": 5,
+      "excluded": 0,
+      "full": 0,
+      "absolute": 2,
+      "equal": 4,
+      "adaptive": 4,
+      "extra": 0
+    },
+    "iris": {
+      "cells": 15,
+      "excluded": 15,
+      "full": 0,
+      "absolute": 0,
+      "equal": 0,
+      "adaptive": 0,
+      "extra": 0
+    },
+    "sonar": {
+      "cells": 5,
+      "excluded": 0,
+      "full": 0,
+      "absolute": 0,
+      "equal": 3,
+      "adaptive": 4,
+      "extra": 1
+    },
+    "wine": {
+      "cells": 15,
+      "excluded": 15,
+      "full": 0,
+      "absolute": 0,
+      "equal": 0,
+      "adaptive": 0,
+      "extra": 0
+    }
+  },
+  "True": {
+    "all": {
+      "cells": 90,
+      "excluded": 75,
+      "full": 8,
+      "absolute": 8,
+      "equal": 8,
+      "adaptive": 9,
+      "extra": 1
+    },
+    "digits": {
+      "cells": 50,
+      "excluded": 45,
+      "full": 1,
+      "absolute": 1,
+      "equal": 1,
+      "adaptive": 1,
+      "extra": 0
+    },
+    "ionosphere": {
+      "cells": 5,
+      "excluded": 0,
+      "full": 4,
+      "absolute": 4,
+      "equal": 4,
+      "adaptive": 4,
+      "extra": 0
+    },
+    "iris": {
+      "cells": 15,
+      "excluded": 15,
+      "full": 0,
+      "absolute": 0,
+      "equal": 0,
+      "adaptive": 0,
+      "extra": 0
+    },
+    "sonar": {
+      "cells": 5,
+      "excluded": 0,
+      "full": 3,
+      "absolute": 3,
+      "equal": 3,
+      "adaptive": 4,
+      "extra": 1
+    },
+    "wine": {
+      "cells": 15,
+      "excluded": 15,
+      "full": 0,
+      "absolute": 0,
+      "equal": 0,
+      "adaptive": 0,
+      "extra": 0
+    }
+  }
+}

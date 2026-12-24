@@ -73,15 +73,16 @@ def find(bp):
             if v[0]<v[1]:left=w+1
             else:right=w-1
     return None
-out=dict(exclusions={},plans={})
-for bp in [169,168,167,166,165,164,163,162]:
-    z=exclude_rate(bp)
-    print('excluded',bp,bool(z),flush=True)
-    if not z:break
-    out['exclusions'][bp]=z
-for bp in range(162,min(out['exclusions'],default=170)):
-    z=find(bp)
-    print('found',bp,z,flush=True)
-    if not z:break
-    out['plans'][bp]=z
-Path('results/E068/large.json').write_text(json.dumps(out,indent=2,default=int)+'\n')
+if __name__=='__main__':
+    out=dict(exclusions={},plans={})
+    for bp in [169,168,167,166,165,164,163,162]:
+        z=exclude_rate(bp)
+        print('excluded',bp,bool(z),flush=True)
+        if not z:break
+        out['exclusions'][bp]=z
+    for bp in range(162,min(out['exclusions'],default=170)):
+        z=find(bp)
+        print('found',bp,z,flush=True)
+        if not z:break
+        out['plans'][bp]=z
+    Path('results/E068/large.json').write_text(json.dumps(out,indent=2,default=int)+'\n')
