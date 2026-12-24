@@ -1,0 +1,79 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Kiểm toán chung AUROC</title>
+<style>
+*{box-sizing:border-box}body{max-width:1020px;margin:auto;padding:24px;background:#f4f4ec;color:#183b3c;font:16px/1.5 system-ui}h1{font:36px Georgia;margin-bottom:10px}header{font:bold 13px monospace;letter-spacing:2px;border-bottom:1px solid #afc2ba;padding-bottom:16px}nav,main{display:flex;gap:12px;flex-wrap:wrap;align-items:center}section,article,details{background:white;border-radius:14px;border:1px solid #cedbd2;padding:20px;margin:14px 0;min-width:0}article{background:#123e40;color:white}section{flex:1 1 300px}main{align-items:stretch}strong{display:block;font:26px Georgia;color:#ffda98}input,button,.file,select{font:inherit;padding:8px;border-radius:8px;border:1px solid #aec7bf;color:inherit;background:white;max-width:100%;cursor:pointer}input{width:95px}button:disabled{opacity:.5}h2{font-size:18px;margin:0 0 12px}small{display:block;margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}#alert{color:#9f400c} @media(max-width:660px){body{padding:12px}section{margin:2px 0}h1{font-size:29px}}
+</style>
+<header>CLAIM AUDIT / HAI ĐỐI CHỨNG</header>
+<h1>Một lần đọc, hai phép so sánh</h1>
+<p>B cần vượt cả A và C trên cùng các ca, mỗi chênh AUROC phải lớn hơn 0,01. Tối đa một nhãn đã kiểm có thể sai. Mỗi ca một lượt đọc.</p>
+<nav><label class="file">Nạp JSON<input hidden type="file" id="file" accept=".json"></label><button id="demo">Mẫu giả lập</button><label>Tổng ngân sách <input id="budget" type="number" min="0" value="6"></label></nav>
+<p id="alert" role="alert"></p>
+<article><h2>Dự toán đầu phiên nếu mọi nhãn cũ đều được xác nhận</h2><strong id="bounds"></strong><p id="cost"></p><p id="note"></p><small>Khoảng kẹp chi phí tối ưu cho nhãn giả định. Kết quả đọc khác nhãn cũ có thể làm thay đổi cả hai cận.</small></article>
+<main><section><h2>Chứng nhận theo nhãn đã đọc</h2><p id="actual" aria-live="polite"></p><p id="pairs"></p><small>Kiểm mọi nhãn chưa đọc và cho phép một sai lệch trong phần đã đọc. Không bảo đảm hiệu quả trên quần thể.</small></section>
+<section><h2>Thẩm định chung</h2><p id="progress"></p>
+<label>Ca số <input id="id" type="number" min="1"></label><p id="desc"></p><nav><button id="zero">Nhãn 0</button><button id="one">Nhãn 1</button><button id="undo">Hoàn tác</button></nav>
+<small>Kế hoạch đầu phiên cố định. Ưu tiên ca chưa đọc trong kế hoạch rồi đến các ca còn lại. Chỉ nhập kết quả xác minh độc lập.</small></section></main>
+<button id="save">Xuất kế hoạch và nhật ký JSON</button>
+<details><summary>Định dạng và giả định</summary><p>Ba mảng điểm hữu hạn cùng thứ tự ca, điểm cao hơn nghi dương hơn. y là nhãn lịch sử. Từ 2 đến 30.000 ca, đủ hai lớp ban đầu. Ngân sách chỉ cảnh báo, không ngăn đọc thêm. Một lần nạp sẽ xóa phiên. Báo cáo chứa chỉ số và nhãn nhạy cảm. Chỉ dùng dữ liệu đã khử định danh cho nghiên cứu. Không dùng cho quyết định điều trị.</p><pre id="sample"></pre></details>
+<script>/*CODE*/</script>
+<script>
+const $=id=>document.getElementById(id)
+const sample={y:[0,1,0,1,0,1,0,1,0,1],B:[1,6,1,7,2,8,2,6,2,9],A:[6,1,7,2,8,2,6,1,9,1],C:[5,2,6,1,7,3,5,1,9,1]}
+let plan,ds,log,labels,state,source
+function pick(){
+ const i=$('id').valueAsNumber-1
+ const ok=!!plan&&Number.isInteger(i)&&labels[i]===null
+ $('one').disabled=$('zero').disabled=!ok
+ $('desc').textContent=ok?'Kết quả sẽ áp dụng cho cả hai cặp.':'Chọn ca chưa đọc.'
+}
+function show(){
+ const budget=$('budget').valueAsNumber
+ $('save').disabled=true
+ $('note').textContent=''
+ if(!plan)return
+ if(!Number.isInteger(budget)||budget<0){$('note').textContent='Ngân sách cần là số nguyên không âm.';return}
+ $('note').textContent=!plan.possible?'Không có kế hoạch với nhãn cũ.':budget<plan.lower?'Dưới cận dưới của dự toán.':budget>=plan.upper?'Đủ cho kế hoạch dự kiến.':'Nằm giữa hai cận, chưa xác định.'
+ $('save').disabled=false
+}
+function refresh(){
+ labels=Array(ds[0].length).fill(null)
+ for(const [i,v] of log)labels[i-1]=v
+ state=ds.map(d=>assess(d,labels,1).blocker===null)
+ $('actual').textContent=state.every(Boolean)?'Đạt cả hai theo giả định':'Chưa chứng nhận đồng thời'
+ $('pairs').textContent=state.map((x,i)=>'B − '+['A','C'][i]+(x?' đạt':' chưa đạt')).join(' · ')
+ const next=plan.ids?.find(i=>labels[i]===null)??labels.indexOf(null)
+ $('id').value=next<0?'':next+1
+ $('progress').textContent=source+' · Đã kiểm '+log.length+' / '+labels.length
+ $('undo').disabled=!log.length
+ show();pick()
+}
+function load(x,name){
+ plan=null;log=[];source=name
+ for(const id of ['alert','actual','pairs','cost','progress','bounds','note','desc'])$(id).textContent=''
+ $('undo').disabled=$('zero').disabled=$('one').disabled=$('save').disabled=true
+ try{
+   if(!x||!Array.isArray(x.y)||x.y.length>30000)throw Error('Kiểm tra định dạng và số ca.')
+   ds=[x.A,x.C].map(A=>contrast({A,B:x.B,y:x.y}))
+   plan=joint(ds,x.y,1)
+   $('bounds').textContent=plan.possible?plan.lower+' đến '+plan.upper+' ca':'Không khả thi theo nhãn cũ'
+   $('cost').textContent='Tối thiểu riêng từng cặp: '+plan.single.map(v=>v??'không thể').join(' và ')+(plan.possible?' · Hợp hai tập: '+plan.union+' · Sau rút gọn: '+plan.control:'')
+   refresh()
+ }catch(e){$('alert').textContent=e.message}
+}
+$('file').onchange=async e=>{let d;try{d=JSON.parse(await e.target.files[0].text())}catch{}load(d,'Tệp cục bộ');e.target.value=''}
+$('demo').onclick=()=>load(sample,'Giả lập')
+$('budget').oninput=show
+$('id').oninput=pick
+$('undo').onclick=()=>{log.pop();refresh()}
+for(const [key,v] of [['zero',0],['one',1]])$(key).onclick=()=>{log.push([$('id').valueAsNumber,v]);refresh()}
+$('save').onclick=()=>{
+ const a=document.createElement('a')
+ const {ids,...bounds}=plan
+ const report={source,r:1,threshold:0.01,capacity:$('budget').valueAsNumber,forecast:bounds,plannedCases:ids?.map(i=>i+1),review:log,certified_BA_BC:state}
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(report)],{type:'application/json'}))
+ a.download='shared-audit.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('sample').textContent=JSON.stringify(sample)
+$('demo').click()
+</script></html>

@@ -1,0 +1,325 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Kiểm toán chung AUROC</title>
+<style>
+*{box-sizing:border-box}body{max-width:1020px;margin:auto;padding:24px;background:#f4f4ec;color:#183b3c;font:16px/1.5 system-ui}h1{font:36px Georgia;margin-bottom:10px}header{font:bold 13px monospace;letter-spacing:2px;border-bottom:1px solid #afc2ba;padding-bottom:16px}nav,main{display:flex;gap:12px;flex-wrap:wrap;align-items:center}section,article,details{background:white;border-radius:14px;border:1px solid #cedbd2;padding:20px;margin:14px 0;min-width:0}article{background:#123e40;color:white}section{flex:1 1 300px}main{align-items:stretch}strong{display:block;font:26px Georgia;color:#ffda98}input,button,.file,select{font:inherit;padding:8px;border-radius:8px;border:1px solid #aec7bf;color:inherit;background:white;max-width:100%;cursor:pointer}input{width:95px}button:disabled{opacity:.5}h2{font-size:18px;margin:0 0 12px}small{display:block;margin:10px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}#alert{color:#9f400c} @media(max-width:660px){body{padding:12px}section{margin:2px 0}h1{font-size:29px}}
+</style>
+<header>CLAIM AUDIT / HAI ĐỐI CHỨNG</header>
+<h1>Một lần đọc, hai phép so sánh</h1>
+<p>B cần vượt cả A và C trên cùng các ca, mỗi chênh AUROC phải lớn hơn 0,01. Tối đa một nhãn đã kiểm có thể sai. Mỗi ca một lượt đọc.</p>
+<nav><label class="file">Nạp JSON<input hidden type="file" id="file" accept=".json"></label><button id="demo">Mẫu giả lập</button><label>Tổng ngân sách <input id="budget" type="number" min="0" value="6"></label></nav>
+<p id="alert" role="alert"></p>
+<article><h2>Dự toán đầu phiên nếu mọi nhãn cũ đều được xác nhận</h2><strong id="bounds"></strong><p id="cost"></p><p id="note"></p><small>Khoảng kẹp chi phí tối ưu cho nhãn giả định. Kết quả đọc khác nhãn cũ có thể làm thay đổi cả hai cận.</small></article>
+<main><section><h2>Chứng nhận theo nhãn đã đọc</h2><p id="actual" aria-live="polite"></p><p id="pairs"></p><small>Kiểm mọi nhãn chưa đọc và cho phép một sai lệch trong phần đã đọc. Không bảo đảm hiệu quả trên quần thể.</small></section>
+<section><h2>Thẩm định chung</h2><p id="progress"></p>
+<label>Ca số <input id="id" type="number" min="1"></label><p id="desc"></p><nav><button id="zero">Nhãn 0</button><button id="one">Nhãn 1</button><button id="undo">Hoàn tác</button></nav>
+<small>Kế hoạch đầu phiên cố định. Ưu tiên ca chưa đọc trong kế hoạch rồi đến các ca còn lại. Chỉ nhập kết quả xác minh độc lập.</small></section></main>
+<button id="save">Xuất kế hoạch và nhật ký JSON</button>
+<details><summary>Định dạng và giả định</summary><p>Ba mảng điểm hữu hạn cùng thứ tự ca, điểm cao hơn nghi dương hơn. y là nhãn lịch sử. Từ 2 đến 30.000 ca, đủ hai lớp ban đầu. Ngân sách chỉ cảnh báo, không ngăn đọc thêm. Một lần nạp sẽ xóa phiên. Báo cáo chứa chỉ số và nhãn nhạy cảm. Chỉ dùng dữ liệu đã khử định danh cho nghiên cứu. Không dùng cho quyết định điều trị.</p><pre id="sample"></pre></details>
+<script>"use strict";
+// Integer margins in units of 1 / (2 * basis * P * N).
+function twiceRanks(scores) {
+  const ids=scores.map((_,i)=>i).sort((i,j)=>scores[i]-scores[j]), ranks=[]
+  for(let i=0,j;i<ids.length;i=j){
+    j=i+1
+    while(j<ids.length && scores[ids[j]]===scores[ids[i]])j++
+    for(let s=i;s<j;s++)ranks[ids[s]]=i+j+1
+  }
+  return ranks
+}
+function contrast(data){
+  const {A,B,y}=data
+  if(!Array.isArray(y)||y.length<2||y.length>100000||!y.includes(0)||!y.includes(1)||!y.every(x=>x===0||x===1))
+    throw Error('Cần 2 đến 100.000 ca, có cả hai lớp 0 và 1.')
+  for(const s of [A,B])if(!Array.isArray(s)||s.length!==y.length||!s.every(Number.isFinite))
+    throw Error('A và B phải có một điểm hữu hạn cho mỗi nhãn.')
+  const a=twiceRanks(A)
+  return twiceRanks(B).map((v,i)=>v-a[i])
+}
+// d: twice the rank difference, or the sum for several paired readers.
+function assess(d,labels,r,bp=100,readers=1){
+  const n=d.length, free=[],neg=[],pos=[]
+  if(!Number.isInteger(r)||r<0||r>n||!Number.isInteger(bp)||bp<0||bp>10000||
+     labels.length!==n||!labels.every(v=>v===null||v===0||v===1))throw Error('Ngân sách hoặc nhãn không hợp lệ.')
+  if(50000*readers*n*n>Number.MAX_SAFE_INTEGER)throw Error('Vượt miền số nguyên chính xác.')
+  labels.forEach((v,i)=>(v===null?free:v===1?pos:neg).push(i))
+  free.sort((i,j)=>d[i]-d[j])
+  neg.sort((i,j)=>d[i]-d[j])
+  pos.sort((i,j)=>d[j]-d[i])
+  function prefix(arr){
+    const z=[0]
+    for(const i of arr)z.push(z.at(-1)+d[i])
+    return z
+  }
+  const F=prefix(free),U=prefix(neg),V=prefix(pos)
+  const scale=2*readers*bp
+  let best=null,first=null
+  for(let u=0;u<=Math.min(neg.length,r);u++){
+    for(let v=0;v<=Math.min(pos.length,r-u);v++){
+      const q=pos.length+u-v
+      let l=0,h=free.length
+      while(l<h){
+        const s=(l+h)>>1
+        if(10000*d[free[s]]-scale*(n-2*(q+s)-1)>=0)h=s
+        else l=s+1
+      }
+      const p=q+l
+      const margin=10000*(V.at(-1)+U[u]-V[v]+F[l])-scale*p*(n-p)
+      const w={u,v,s:l,p,margin}
+      if(!best||margin<best.margin)best=w
+      if(margin<=0&&(!first||u+v<first.u+first.v))first=w
+    }
+  }
+  function materialize(w){
+    const z=labels.slice()
+    free.forEach((i,j)=>z[i]=Number(j<w.s))
+    for(const i of neg.slice(0,w.u))z[i]=1
+    for(const i of pos.slice(0,w.v))z[i]=0
+    return {...w,z}
+  }
+  return {best:materialize(best),blocker:first?materialize(first):null,
+    guaranteedClasses:Math.min(pos.length,neg.length)>r,
+    minChecks:first?r-first.u-first.v+1:0,
+    remaining:free.length}
+}
+if(typeof module!=='undefined')module.exports={contrast,assess}
+
+"use strict";
+// plan=null permits any future answers. Otherwise plan is a binary response table.
+// This optimizer is a bound, not an instruction to reviewers.
+function frontier(d,labels,r,bp,plan=null,readers=1){
+  const n=d.length,scale=2*bp*readers
+  if(labels.length!==n||!labels.every(x=>x===null||x===0||x===1)||
+     !Number.isInteger(r)||r<0||r>n||!Number.isInteger(bp)||bp<0||bp>10000||
+     (plan!==null&&(plan.length!==n||!plan.every(x=>x===0||x===1)))||
+     50000*readers*n*n>Number.MAX_SAFE_INTEGER)throw Error("Invalid frontier input")
+  const free=[],old0=[],old1=[]
+  labels.forEach((v,i)=>(v===null?free:v===0?old0:old1).push(i))
+  free.sort((i,j)=>d[i]-d[j])
+  old0.sort((i,j)=>d[i]-d[j])
+  old1.sort((i,j)=>d[j]-d[i])
+  const m=free.length,low=[],high=[],lc=[0],hc=[0]
+  for(const i of free){
+    if(!plan||plan[i]===0)low.push(i)
+    if(!plan||plan[i]===1)high.push(i)
+    lc.push(low.length);hc.push(high.length)
+  }
+  high.reverse()
+  function prefix(ids){
+    const s=[0]
+    for(const i of ids)s.push(s.at(-1)+d[i])
+    return s
+  }
+  const L=prefix(low),H=prefix(high),F=prefix(free),base=prefix(old1).at(-1)
+  function merge(old,add,size,sign){
+    const sums=[0]
+    let i=0,j=0
+    while(sums.length<=r&&(i<old.length||j<size)){
+      const fromOld=j===size||(i<old.length&&sign*d[old[i]]<=sign*d[add[j]])
+      sums.push(sums.at(-1)+d[fromOld?old[i++]:add[j++]])
+    }
+    return sums
+  }
+  let nodes=0
+  function passes(x,y){
+    nodes++
+    if(old0.length+x<=r||old1.length+y<=r)return false
+    const U=merge(old0,low,x,1),V=merge(old1,high,y,-1)
+    for(let u=0;u<U.length;u++)for(let v=0;v<V.length&&u+v<=r;v++){
+      const q=old1.length+y+u-v
+      // Binary search over original sorted indices, including removed elements.
+      // The derivative extended across removed positions stays nondecreasing.
+      let l=0,h=m
+      while(l<h){
+        const k=(l+h)>>1
+        const s=k-Math.min(lc[k],x)-Math.max(0,hc[k]-high.length+y)
+        if(10000*d[free[k]]-scale*(n-2*(q+s)-1)>=0)h=k
+        else l=k+1
+      }
+      const left=Math.min(lc[l],x),right=Math.max(0,hc[l]-high.length+y)
+      const p=q+l-left-right
+      const sum=base+H[y-right]+U[u]-V[v]+F[l]-L[left]
+      if(10000*sum<=scale*p*(n-p))return false
+    }
+    return true
+  }
+  let best=null,y=high.length
+  for(let x=0;x<=low.length;x++){
+    y=Math.min(y,m-x)
+    if(!passes(x,y))continue
+    while(y>0&&passes(x,y-1))y--
+    if(!best||x+y<best.cost)best={cost:x+y,x,y}
+    if(y===0)break
+  }
+  if(!best)return {cost:null,nodes}
+  return {...best,nodes,zero:low.slice(0,best.x),one:high.slice(0,best.y)}
+}
+if(typeof module!=='undefined')module.exports=frontier
+
+"use strict";
+// One fixed prospective answer vector. Costs do not certify actual responses.
+function joint(ds,y,r,bp=100){
+  const n=y.length
+  if(ds.length!==2||ds.some(d=>d.length!==n)||n>30000||!Number.isInteger(r)||r<0||r>5||
+     !Number.isInteger(bp)||bp<0||bp>10000||!y.every(v=>v===0||v===1))throw Error('Invalid joint input')
+  const ids=y.map((_,i)=>i),empty=ids.map(()=>null)
+  const rows=ds.map(d=>frontier(d,empty,r,bp,y))
+  const single=rows.map(x=>x.cost)
+  if(single.includes(null))return {single,possible:false}
+  const union=[...new Set(rows.flatMap(x=>x.zero.concat(x.one)))]
+  const sorted=ds.map(d=>ids.slice().sort((i,j)=>d[i]-d[j]))
+  // Exact sign check for a mask; independent slow check via assess before return.
+  function passes(mask){
+    for(let j=0;j<2;j++){
+      const d=ds[j],order=sorted[j]
+      const f=[0],u=[0],v=[0]
+      let p=0,base=0
+      for(const i of order){
+        if(!mask[i])f.push(f.at(-1)+d[i])
+        else if(y[i]){p++;base+=d[i]}
+        else if(u.length<=r)u.push(u.at(-1)+d[i])
+      }
+      if(p<=r||n-p-f.length+1<=r)return false
+      for(let a=n-1;a>=0&&v.length<=r;a--){
+        const i=order[a]
+        if(mask[i]&&y[i])v.push(v.at(-1)+d[i])
+      }
+      for(let a=0;a<u.length;a++)for(let b=0;b<v.length&&a+b<=r;b++){
+        const q=p+a-b
+        let l=0,h=f.length-1
+        while(l<h){
+          const s=(l+h)>>1
+          if(10000*(f[s+1]-f[s])>=2*bp*(n-2*(q+s)-1))h=s
+          else l=s+1
+        }
+        const k=q+l
+        if(10000*(base+u[a]-v[b]+f[l])<=2*bp*k*(n-k))return false
+      }
+    }
+    return true
+  }
+  const cuts=ds.map(d=>{
+    const w=assess(d,empty,r,bp).best
+    const gain=slope=>ids.map(i=>Math.max(0,(y[i]-w.z[i])*(10000*d[i]+slope)))
+    const g=gain(2*bp*(2*w.p-n))
+    const skip=ids.slice().sort((a,b)=>g[b]-g[a]).slice(0,r)
+    const arms=[gain(2*bp*(w.p-n)),gain(2*bp*w.p)]
+    for(const arm of arms)for(const i of skip)arm[i]=0
+    return {need:1-w.margin,arms,g}
+  })
+  const grid=Array.from({length:11},(_,i)=>i)
+  let cutLower=Infinity
+  for(const a of cuts[0].arms)for(const b of cuts[1].arms){
+    let lb=0
+    for(const w of grid){
+      const scores=ids.map(i=>w*a[i]+(10-w)*b[i]).sort((x,y)=>y-x)
+      let deficit=w*cuts[0].need+(10-w)*cuts[1].need
+      let k=0
+      while(k<n&&deficit>0)deficit-=scores[k++]
+      lb=Math.max(lb,deficit>0?Infinity:k)
+    }
+    cutLower=Math.min(cutLower,lb)
+  }
+  const lower=Math.max(...single,cutLower)
+  const mask=new Uint8Array(n)
+  function prune(list){
+    const risk=i=>Math.max(...cuts.map(c=>c.g[i]/c.need))
+    const ordered=list.slice().sort((a,b)=>risk(a)-risk(b)||a-b)
+    mask.fill(0)
+    for(const i of ordered)mask[i]=1
+    const block=Math.max(1,Math.ceil(list.length/128))
+    for(let k=0;k<ordered.length;k+=block){
+      const chunk=ordered.slice(k,k+block)
+      for(const i of chunk)mask[i]=0
+      if(!passes(mask))for(const i of chunk)mask[i]=1
+    }
+    if(!passes(mask))throw Error('Unsafe plan')
+    return ordered.filter(i=>mask[i])
+  }
+  const control=prune(union)
+  let best=control
+  for(const w of grid){
+    const score=ids.map(i=>w*cuts[0].g[i]/cuts[0].need+(10-w)*cuts[1].g[i]/cuts[1].need)
+    const order=ids.slice().sort((a,b)=>score[b]-score[a]||a-b)
+    const test=k=>{
+      mask.fill(0)
+      for(let i=0;i<k;i++)mask[order[i]]=1
+      return passes(mask)
+    }
+    if(best.length<=lower||!test(best.length-1))continue
+    let l=lower,h=best.length-1
+    while(l<h){
+      const k=(l+h)>>1
+      if(test(k))h=k
+      else l=k+1
+    }
+    best=order.slice(0,l)
+  }
+  if(best!==control)best=prune(best)
+  const reviewed=empty.slice()
+  for(const i of best)reviewed[i]=y[i]
+  if(best.length<lower||ds.some(d=>assess(d,reviewed,r,bp).blocker))throw Error('Invalid interval')
+  return {possible:true,single,union:union.length,control:control.length,cutLower,lower,upper:best.length,ids:best}
+}
+if(typeof module!=='undefined')module.exports=joint
+</script>
+<script>
+const $=id=>document.getElementById(id)
+const sample={y:[0,1,0,1,0,1,0,1,0,1],B:[1,6,1,7,2,8,2,6,2,9],A:[6,1,7,2,8,2,6,1,9,1],C:[5,2,6,1,7,3,5,1,9,1]}
+let plan,ds,log,labels,state,source
+function pick(){
+ const i=$('id').valueAsNumber-1
+ const ok=!!plan&&Number.isInteger(i)&&labels[i]===null
+ $('one').disabled=$('zero').disabled=!ok
+ $('desc').textContent=ok?'Kết quả sẽ áp dụng cho cả hai cặp.':'Chọn ca chưa đọc.'
+}
+function show(){
+ const budget=$('budget').valueAsNumber
+ $('save').disabled=true
+ $('note').textContent=''
+ if(!plan)return
+ if(!Number.isInteger(budget)||budget<0){$('note').textContent='Ngân sách cần là số nguyên không âm.';return}
+ $('note').textContent=!plan.possible?'Không có kế hoạch với nhãn cũ.':budget<plan.lower?'Dưới cận dưới của dự toán.':budget>=plan.upper?'Đủ cho kế hoạch dự kiến.':'Nằm giữa hai cận, chưa xác định.'
+ $('save').disabled=false
+}
+function refresh(){
+ labels=Array(ds[0].length).fill(null)
+ for(const [i,v] of log)labels[i-1]=v
+ state=ds.map(d=>assess(d,labels,1).blocker===null)
+ $('actual').textContent=state.every(Boolean)?'Đạt cả hai theo giả định':'Chưa chứng nhận đồng thời'
+ $('pairs').textContent=state.map((x,i)=>'B − '+['A','C'][i]+(x?' đạt':' chưa đạt')).join(' · ')
+ const next=plan.ids?.find(i=>labels[i]===null)??labels.indexOf(null)
+ $('id').value=next<0?'':next+1
+ $('progress').textContent=source+' · Đã kiểm '+log.length+' / '+labels.length
+ $('undo').disabled=!log.length
+ show();pick()
+}
+function load(x,name){
+ plan=null;log=[];source=name
+ for(const id of ['alert','actual','pairs','cost','progress','bounds','note','desc'])$(id).textContent=''
+ $('undo').disabled=$('zero').disabled=$('one').disabled=$('save').disabled=true
+ try{
+   if(!x||!Array.isArray(x.y)||x.y.length>30000)throw Error('Kiểm tra định dạng và số ca.')
+   ds=[x.A,x.C].map(A=>contrast({A,B:x.B,y:x.y}))
+   plan=joint(ds,x.y,1)
+   $('bounds').textContent=plan.possible?plan.lower+' đến '+plan.upper+' ca':'Không khả thi theo nhãn cũ'
+   $('cost').textContent='Tối thiểu riêng từng cặp: '+plan.single.map(v=>v??'không thể').join(' và ')+(plan.possible?' · Hợp hai tập: '+plan.union+' · Sau rút gọn: '+plan.control:'')
+   refresh()
+ }catch(e){$('alert').textContent=e.message}
+}
+$('file').onchange=async e=>{let d;try{d=JSON.parse(await e.target.files[0].text())}catch{}load(d,'Tệp cục bộ');e.target.value=''}
+$('demo').onclick=()=>load(sample,'Giả lập')
+$('budget').oninput=show
+$('id').oninput=pick
+$('undo').onclick=()=>{log.pop();refresh()}
+for(const [key,v] of [['zero',0],['one',1]])$(key).onclick=()=>{log.push([$('id').valueAsNumber,v]);refresh()}
+$('save').onclick=()=>{
+ const a=document.createElement('a')
+ const {ids,...bounds}=plan
+ const report={source,r:1,threshold:0.01,capacity:$('budget').valueAsNumber,forecast:bounds,plannedCases:ids?.map(i=>i+1),review:log,certified_BA_BC:state}
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(report)],{type:'application/json'}))
+ a.download='shared-audit.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('sample').textContent=JSON.stringify(sample)
+$('demo').click()
+</script></html>

@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E044 đạt** [Shared Audit](joint/SharedAudit.html) tách dự toán và thực chứng hai cặp.
 - **E043** Cận chi phí chung Kermany 287–303, RSNA 12454–12916. Chỉ RSNA đạt điều kiện chính.
 - **E042 đạt** hai tuyên bố, cận kẹp chi phí khi biết trước câu trả lời.
 - **E041** NIH v2 tốt nhất trong 4 quy tắc, nhưng vượt mục tiêu cách trần 5%. [Phương pháp và giới hạn](claims/FRONTIER.md). Không suy ra thời gian người thật. HOLD JBHI.
@@ -62,6 +63,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E044 · 2026-12-24 · DONE
+
+[Khóa E044](joint/PLAN.md). python joint/test_ui.py /tmp/cxr34. Dữ liệu mô hình ở r=1, nhãn cũ dùng lập kế hoạch, chặn chứng nhận nếu chưa thẩm định.
+[390](results/E044/web390.json) và [1280](results/E044/web1280.json) khớp cả hai bảng E043, không tự chứng nhận từ dự toán. Đạt hoàn tác, tải báo cáo, kích thước và mẫu tổng hợp.
 
 ### E043 · 2026-12-24 · DONE
 
