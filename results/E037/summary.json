@@ -1,0 +1,7 @@
+{
+  "states": 2160,
+  "comparisons": 4320,
+  "infeasible": 1255,
+  "certified": 98,
+  "strict_improvement": 671
+}

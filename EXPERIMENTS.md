@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E037 đạt** chi phí tối thiểu theo ngân sách rà soát với r cố định, hai chế độ lạc quan và biết trước nhãn.
 - **E034–E036 hoàn tất**. [Bản thảo](claims/MANUSCRIPT.md) · [Web kiểm toán](claims/ClaimAudit.html). Đạt kiểm tra toán và web, không đạt tiêu chí 1% ở cả hai mẫu. A3 vẫn thiếu xác nhận ngoài, phản biện và thời gian người thật.
 - **E035 lỗi** thang đo của kiểm tra đếm cặp nhân đôi. Xác minh lại trong ma trận cuối.
 - **E034** Kermany đạt điều kiện 1%, RSNA toàn bộ không đạt. Không dùng tập con thay mẫu chính.
@@ -56,9 +57,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
-### E037 · 2026-12-24 · RUNNING
+### E037 · 2026-12-24 · DONE
 
 Base 571bf21. [Khóa E037–39](claims/FRONTIER_PLAN.md). python claims/check_frontier.py.
+[Kết quả](results/E037/summary.json). 4320/4320 chi phí khớp duyệt hết trên 2160 trạng thái. Lạc quan vẫn bất khả thi 1255, đã đạt 98, có cận hữu hạn mạnh hơn E036 ở 671 trạng thái.
 
 ### E036 · 2026-12-24 · DONE
 
