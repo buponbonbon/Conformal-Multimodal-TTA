@@ -1,0 +1,1 @@
+After processing 18 tasks, Playwright wait_for_function required eval, prohibited by the page CSP. No application results saved. Keep CSP and replace the test wait with a locator assertion.

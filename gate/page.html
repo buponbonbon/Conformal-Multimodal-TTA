@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Review Lab · AUROC</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f3ed;color:#123c3b;max-width:920px;margin:auto;padding:24px;font:16px/1.6 system-ui}h1{font:clamp(32px,6vw,52px)/1.1 Georgia}header{font:bold 12px monospace;letter-spacing:.15em;border-bottom:1px solid #bbc9bf;padding:15px 0}article{background:white;border-radius:14px;padding:22px;margin:18px 0}input,button{font:inherit;color:inherit;padding:9px 12px;max-width:100%;border:1px solid #a3bab6;border-radius:6px}button{background:#075951;color:white;cursor:pointer}button:disabled{opacity:.5}label{display:block;margin:10px 0}strong{font-size:21px}small{display:block;color:#486263}#result{border-left:5px solid #bd8346}code{overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+<header>REVIEW LAB / 01 &nbsp; · &nbsp; AUROC</header>
+<h1>Ngân sách này đủ cho cả hai so sánh?</h1>
+<p>Dự toán trên nhãn lịch sử. B cần vượt A và C hơn 0,01 AUROC. Mỗi ảnh chưa đọc có thể mang nhãn bất kỳ. Không dùng để ra quyết định điều trị.</p>
+<article>
+<label>Dữ liệu JSON <input id="file" type="file" accept=".json"></label>
+<small>4 mảng cùng thứ tự gồm y (0 hoặc 1), B, A, C (điểm tăng theo nguy cơ). Tối đa 30.000 dòng. Tệp lớn có thể cần chờ.</small>
+<p id="source"></p>
+<label>Ngân sách tối đa <input id="cap" type="number" min="0"></label>
+<label>Trần theo điểm cơ bản <input id="bp" type="number" value="100" min="0" max="10000"></label>
+<small>100 = 1%. Số lỗi cho phép làm tròn xuống theo số ca được chọn.</small><br>
+<nav><button id="go">Tìm phương án</button><button id="save" disabled>Xuất bằng chứng</button></nav></article>
+<article id="result" aria-live="polite">Chọn tệp hoặc thử mẫu giả lập.</article>
+<article><b>Kiểm tra lại trên dữ liệu đang mở</b><label>Nhập báo cáo để tính lại <input type="file" id="replay" accept=".json"></label><p id="check"></p>
+<small>Kiểm tra tính nhất quán bằng cách chạy lại. Không phải chữ ký xác thực. Báo cáo chứa số thứ tự ca, hãy lưu cục bộ. Phương án dự kiến chỉ đúng nếu nhãn được xác nhận như giả định.</small></article>
+<script>/*PLANNER*/</script><script>
+const $=id=>document.getElementById(id);
+let data,report;
+function reset(){report=null;$('save').disabled=true;$('result').textContent='Cần tính lại.';$('check').textContent=''}
+function load(x,name){reset();data=x;$('source').textContent=name+' · '+x.y.length+' ca';$('cap').value=x.y.length}
+load({y:[0,1,0,1,0,1,0,1],B:[0,4,0,5,1,4,0,4],A:[1,0,1,0,1,0,1,0],C:[0,1,1,0,1,0,1,0]},'Mẫu giả lập')
+for(const id of ['cap','bp'])$(id).oninput=reset;
+$('file').onchange=async e=>{reset();data=null;try{load(JSON.parse(await e.target.files[0].text()),'Tệp cục bộ')}catch{$('source').textContent='Tệp không hợp lệ'}};
+$('go').onclick=()=>{reset();try{
+ report=audit(data,$('bp').valueAsNumber,$('cap').valueAsNumber);
+ const r=report;
+ $('result').textContent=(r.status==='excluded'?'Không thể đạt ngay cả khi xác nhận toàn bộ và không sai nhãn.':r.status==='unresolved'?'Chưa tìm được phương án. Chưa loại trừ ngân sách này.':'Đủ theo kịch bản đã chọn · '+r.adaptive+' ca · tối đa '+r.r+' lỗi.')+' Hạng tuyệt đối: '+(r.absolute??'—')+'. Trọng số đều: '+(r.equal??'—')+'. Đọc hết: '+(r.limit<r.n?'vượt ngân sách':r.full?'đạt':'không đạt')+'.';
+ $('save').disabled=false
+}catch(e){$('result').textContent=e.message}};
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(report)],{type:'application/json'}));a.download='review-plan.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('replay').onchange=async e=>{try{const r=JSON.parse(await e.target.files[0].text());$('check').textContent=JSON.stringify(r)===JSON.stringify(audit(data,r.bp,r.limit))?'Khớp kết quả tính lại.':'Không khớp.'}catch{$('check').textContent='Tệp lỗi.'}};
+</script></html>

@@ -2,7 +2,7 @@
 
 ## Tiếp tục từ đây
 
-- **E064–069 RUNNING** · [Giao thức](gate/PLAN.md) · kiểm tra GO/PIVOT/STOP trước ESWA.
+- **E064–067 DONE, E068 RUNNING, E069 FAILED** · [Giao thức](gate/PLAN.md) · kiểm tra GO/PIVOT/STOP trước ESWA.
 - **E057–063 DONE · [Đánh giá và nguồn](results/E063/decision.md) · RSNA 1,61–1,70%, ưu tiên Statistics in Medicine, chưa nộp** · xác minh thư mục và biên RSNA.
 - **Kết luận sau E056 · HOLD JBHI** · [Đánh giá và tái lập](stress/README.md) · [Web](stress/RateAudit.html) · [Bản chính 6 trang](paper/main.pdf) · [Phụ lục 13 trang](paper/supplementary.pdf). Giữ hướng kiểm toán ngân sách theo tỷ lệ lỗi.
 - **E056 DONE** · tái kiểm chéo và tích hợp tỷ lệ vào web.
@@ -51,7 +51,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
-| E064–069 | RUNNING | [Tiêu chí khóa trước](gate/PLAN.md) |
+| E064–069 | E068 RUNNING, E069 FAILED | [Tiêu chí khóa trước](gate/PLAN.md) |
 | E057–063 | ĐẠT có giới hạn | Kiểm chứng DOI, novelty, biên 155–195 bp và quyết định |
 | E056 | ĐẠT kỹ thuật | Kiểm chéo JS và Python, biên tỷ lệ |
 | E055 | ĐẠT | Cận đa giá và kiểm trực tiếp |
@@ -82,6 +82,7 @@ Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED
 ### E064–069 · 2026-12-24 UTC · RUNNING
 
 Nền 339c21e, bash gate/run.sh, một ma trận theo [kế hoạch](gate/PLAN.md).
+E064–067 khớp 76800 cấu hình nhỏ và 824 kiểm tra phụ, biên 0 cần kiểm tính đạt được. E068 tiến trình lớn còn chạy. E069 FAILED sau 18 tác vụ, CSP chặn wait_for_function, chưa ghi kết quả ứng dụng.
 
 ### E057–063 · 2026-12-24 UTC · DONE
 

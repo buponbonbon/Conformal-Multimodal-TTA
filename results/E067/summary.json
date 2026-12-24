@@ -1,0 +1,19 @@
+{
+  "extra_checks": 824,
+  "edge": {
+    "edge": {
+      "price": 0,
+      "margin": 0,
+      "left": 9,
+      "right": 11,
+      "step": 2,
+      "pass": true
+    },
+    "checks": 76800
+  },
+  "other_margin": {
+    "delta": 0.5,
+    "true": 1,
+    "price": 0
+  }
+}

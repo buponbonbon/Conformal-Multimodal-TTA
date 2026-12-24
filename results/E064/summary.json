@@ -1,0 +1,10 @@
+{
+  "equal_sum_witness": [
+    22,
+    22,
+    -14,
+    -14
+  ],
+  "zero_changed_tables": 0,
+  "enumerated_tables": 100
+}
