@@ -1,7 +1,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json
-out=Path("results/E023")
+out=Path("results/E024")
 out.mkdir()
 html=Path('audit_web/index.html').read_text().replace('<script src="core.js"></script>', '<script>'+Path('audit_web/core.js').read_text()+'</script>')
 path=Path('/tmp/auroc.html')
@@ -22,7 +22,7 @@ with sync_playwright() as pw:
             page.set_input_files('#file',dict(name='sample.json',mimeType='application/json',buffer=json.dumps(d).encode()))
             page.wait_for_function("document.querySelector('#file').value===''")
         valid()
-        d=json.loads(page.inner_text('#format'))
+        d=json.loads(page.text_content('#format'))
         for bad in [dict(d,A=[d['A'][0]]),dict(d,B=[[0],[]])]:
             upload(bad)
             assert page.inner_text('#warn') and page.is_disabled('#save')
