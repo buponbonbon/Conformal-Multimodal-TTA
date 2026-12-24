@@ -12,14 +12,14 @@
 \newcommand{\rd}{\mathcal{R}}
 \newtheorem{prop}{Proposition}
 \newtheorem{theorem}{Theorem}
-\hypersetup{pdftitle={How Much Reference Review Is Enough? Certifying Simultaneous AUROC Advantages Under Imperfect Labels},pdfauthor={Anonymous research manuscript}}
-\markboth{Biomedical and Health Informatics \quad / \quad Research manuscript}{Reference Review for Simultaneous AUROC Claims}
+\hypersetup{pdftitle={Robust Paired AUROC Comparisons with Partially Reviewed Labels},pdfauthor={Anonymous manuscript}}
+\markboth{Methods in Model Evaluation \quad / \quad Research manuscript}{Robust Paired AUROC Comparisons}
 \begin{document}
-\title{How Much Reference Review Is Enough?\\Certifying Simultaneous AUROC Advantages\\Under Imperfect Labels}
+\title{Robust Paired AUROC Comparisons\\with Partially Reviewed Labels}
 \author{Anonymous manuscript for methodological review}
 \maketitle
 \begin{abstract}
-Medical imaging benchmarks often compare one candidate against several alternatives on the same labeled cases. A budget sufficient for either comparison separately may fail to support both together. We study the number of reference reviews needed to certify a prespecified empirical area under the receiver operating characteristic curve (AUROC) advantage when unreviewed labels are unrestricted and up to $r$ reviewed labels can still be wrong. For one contrast, an exchange argument and a monotone search give the exact minimum cost under favorable or specified future answers in $O(n\log n)$ time for fixed $r$. For two contrasts, we derive a shared lower bound and construct a feasible plan. On 26,684 public chest radiograph prediction rows, with one residual disagreement and a margin of 0.01, separate plans required 9,979 and 9,876 reviews assuming historical labels were confirmed. Any joint plan under those answers required at least 12,454 reviews, and a plan of 12,916 sufficed. On a second table of 502 images, the joint interval was 287--303. Only the larger table met all prespecified joint planning targets. In an exploratory analysis allowing the error cap to grow with the number reviewed, 17,546 reviews sufficed at 1.55\% on this table, yet full review failed. At 1.70\% no review size sufficed under historical answers. In a separate replay of 810 radiographs, replanning required 616 reviews versus 627 for the strongest tested control. These results delineate when a review budget can support a finite-sample comparison. They do not establish a clinical time saving or a population performance advantage.
+How many reference labels must be checked to establish that one model exceeds several others by a specified empirical AUROC margin? We allow unrestricted unreviewed labels and a bounded number of errors in reviewed answers. A sorted scan verifies a fixed plan in $O(n\log n)$ time per contrast, uniformly in the error cap. Convexity on even and odd positive counts separately yields a polynomial planning algorithm for any fixed number of comparators at rational margins. Planning is NP-complete when the comparator count is part of the input. The polynomial bound is primarily theoretical. For practical planning we combine constructive orders with budget exclusion bounds. On 26,684 chest radiographs, assuming historical labels were confirmed, a plan of 17,228 reviews certified two AUROC advantages exceeding 0.01 when the allowed error count was 1.66\% of the reviewed set rounded down. Full review failed under the larger cap it induced. At 1.67\% no size sufficed. In a separate nonmedical transfer test, the order portfolio improved on the strongest control in one of 90 task--rate cells at 75\% capacity, missing its evaluation target. These results describe finite-table guarantees under stated assumptions. They establish neither a clinical benefit nor superiority in a target population.
 \end{abstract}
 \begin{IEEEkeywords}
 Area under the ROC curve, diagnostic accuracy, imperfect reference standard, label uncertainty, medical image analysis, robust optimization.
@@ -32,7 +32,7 @@ This distinction matters in medical imaging, where comparisons of increasingly c
 
 We consider a deliberately narrow decision. Scores and cases are fixed. Each proposed claim must exceed the same prespecified AUROC margin for every reference vector allowed by an explicit review model. An unfavorable reference vector is evidence against a guarantee. Its existence alone says nothing about how often it occurs. Conversely, a guarantee conditional on the reviewed labels does not address the representativeness of the cohort.
 
-We make three contributions. First, we give an exact decision rule that accommodates both missing reviews and residual disagreement after review. Second, we distinguish a budget that could suffice under favorable answers from a budget that would suffice under a specified answer vector. We solve both problems exactly for one comparison. Third, we characterize a tractable common-order case and a hard many-comparator case, and give computable bounds for two simultaneous claims. Our offline tools separate the initial forecast from certification based on the answers actually received.
+We give a verification algorithm whose running time is uniform in the residual cap. Splitting reviewed positive counts by parity then yields a tractability boundary for planning with shared cases. We use bounds to study how feasibility changes when the number of allowed errors grows with the number reviewed. We distinguish exact verification, theoretical planning complexity and the practical performance of a review heuristic.
 
 \section{Related Work and Scope}
 \subsection{Discrimination and imperfect labels}
@@ -47,6 +47,9 @@ Active testing selects examples for efficient estimation of test performance \ci
 
 \subsection{Closely related certificates}
 Kuboyama \cite{kub} gives prelabel bounds, minimum sufficient label sets and stopping rules for selective prediction using AUGRC. At zero margin our paired comparison also reduces to a fixed-weight decision when both classes exist. For positive AUROC margins the unknown positive count couples the contributions. Goyal \cite{goyal} bounds the weight of accuracy comparisons reversible under one shared correction. We instead select reviews so that no required contrast can fail, allowing unrestricted unreviewed labels. Other targets include remaining Bayes AUC under a measurement model \cite{li} and worst-case reranking loss under preference judgments \cite{rerank}. Our contribution concerns the structure of the paired margin and selection with residual errors, not the general idea of a label budget.
+
+\subsection{Discrete optimization}
+Variable budgets in robust optimization have precedent \cite{poss}. Separable convex resource allocation with an $L_1$ constraint admits polynomial algorithms \cite{minami}. Exchange properties and parity are central in optimization on jump systems \cite{ando,murota,shioura}. The proportional cap is a sensitivity model, not a new uncertainty framework. Here the categories depend on the selected cases, each contrast has a different ordering, and the positive count itself changes the required rank sum. Grouped acquisition under time-uniform Brier-risk bounds \cite{archer} addresses a complementary statistical objective.
 
 \subsection{Interpretation in imaging studies}
 Noise-robust training \cite{wanglabel}, reference errors in retinal screening \cite{wangret} and cross-hospital bias assessment \cite{gender} motivate explicit reporting of what an audit establishes. Likelihood-based ROC correction \cite{sunroc}, validation with a chart review sample \cite{zou}, and paired screening study design under missing verification \cite{wu} address estimation or power under sampling assumptions. Our bounds apply to a fixed table.
@@ -92,18 +95,31 @@ The ratio applies only when both classes exist. Since $\sum_i d_{ji}=0$, $M_j$ i
 \end{figure}
 
 \section{Exact Certification and Review Planning}
-\subsection{Finding a violating assignment}
-\begin{prop}\label{p:exact}
-For a single contrast with $m=|\ud|$, exact certification and a worst-margin witness take $O(n\log n+(r+1)^2\log(m+2))$ time and $O(n)$ space.
+\subsection{Verification at any nonnegative margin}
+\begin{theorem}\label{th:parity}
+For a fixed review set and error cap, the minimum of \eqref{eq:margin} for one contrast and an attaining assignment can be computed in $O(n\log n)$ operations, with a linear scan after sorting. This bound is uniform in $r$.
+\end{theorem}
+\begin{IEEEproof}
+Let $P,N$ be the numbers of reviewed ones and zeros. Write $A,B_0,F$ for ascending prefix sums of their respective coefficients and of the unreviewed coefficients, starting at zero. Set $h$ equal to the number of reviewed entries assigned one in a completion. Let $j$ of these come from reviewed zeros. Then $P-h+2j$ answers disagree. Feasible $h$ run from $\max(0,P-r)$ to $\min(P+N,P+r)$. Define
+\begin{align}
+ D(h)&=\min_j\{A(h-j)+B_0(j)\},\label{eq:dh}\\
+ W(h)&=\min_f\{F(f)-2\delta(h+f)(n-h-f)\}.\label{eq:wh}
+\end{align}
+Here $0\le f\le |\ud|$ and
+\[
+ \max(0,h-P)\le j\le \min\{h,N,\lfloor(r+h-P)/2\rfloor\}.
+\]
+At each $h$ the two minimizations are independent. For $D$, merge both reviewed lists. The number of reviewed zeros in the first $h$ entries minimizes the unconstrained sum. Clip it at the upper limit because the sum is discrete convex in $j$. For $W$, the next free coefficient plus $2\delta(2h+2f+1-n)$ is the forward difference. It increases weakly in both arguments. The smallest optimal $f$ can therefore only decrease as $h$ increases. A pointer starting at $|\ud|$ makes at most $|\ud|$ downward moves. Retain the best counts over the scan and assign ones to those prefixes.
+\end{IEEEproof}
+
+\subsection{A local test for a global minimum}
+\begin{prop}\label{p:parity}
+The sequence $D(h)+W(h)$ is convex separately on the even and odd feasible values of $h$. A minimum on either nonempty subsequence is certified by comparing to the available neighbors two positions away.
 \end{prop}
 \begin{IEEEproof}
-Drop the subscript $j$. Suppose there are $a$ reviewed positives with coefficient sum $C$. Sort reviewed negatives in ascending coefficient order, reviewed positives in descending order, and unreviewed cases in ascending order. Let $L,H,F$ denote their prefix sums, starting at zero. If $u$ reviewed negatives and $v$ reviewed positives change, and $s$ unreviewed cases are assigned positive, then $p=a+u-v+s$. The minimum margin at these counts is
-\begin{equation}
- C+L(u)-H(v)+F(s)-2\delta p(n-p).
- \label{eq:prefix}
-\end{equation}
-Any other choice can be exchanged into the prefixes without increasing the coefficient sum. For fixed feasible $u,v$ with $u+v\leq r$, the forward difference in $s$ is the next sorted coefficient minus $2\delta(n-2p-1)$. It is nondecreasing. Binary search locates a minimizing prefix, including boundary cases. Enumerating the two reviewed counts proves the bound. For a fixed plan, testing every comparison with the full $r$ is exact because both quantifiers in \eqref{eq:cert} are universal.
+For $D$, take minimizing pairs $(x,j)=(h-j,j)$ at $h-2$ and $h+2$. Their midpoint sums to $h$. If integral, use it twice. Otherwise round the coordinates in opposite directions to form two integer pairs. The constraint $j-x\le r-P$ holds after both roundings: if tight at the midpoint it would be tight at both endpoints, forcing both coordinates to differ by two and making the midpoint integral. Otherwise the half-integer midpoint has integer difference with at least one unit of slack. Box bounds persist, and the two rounded costs sum to at most the original sum by convexity of the prefixes. For $W$, piecewise-linear interpolation of $F$ and of the quadratic penalty on their integer grids yields a jointly convex objective in $(h,f)$. Its minimum over real $f$ is convex in $h$ and attained at an integer breakpoint for integer $h$. This proves the assertion.
 \end{IEEEproof}
+
 
 \begin{prop}\label{p:block}
 If some violating assignment uses only $h\leq r$ discrepancies among completed reviews, at least $r-h+1$ new reviews are necessary before certification is possible.
@@ -126,7 +142,15 @@ With prescribed answers, exchange only among eligible zeros or among eligible on
 \begin{prop}\label{p:hard}
 If all coefficient rows admit a common weak order on $\ud$, the same search is exact for all $q$ comparisons together. When $q$ is part of the input, deciding whether the joint cost is at most a given budget is NP-complete for either cost definition at $\delta=0.01$ and each fixed $r$, allowing existing reviews.
 \end{prop}
-The exchange in Theorem~\ref{th:exact} then improves every row simultaneously. Sorting by the sum of coefficients and checking monotonicity detects such an order. In the general case, Supplementary Section S3 embeds Set Cover into score ranks using a common candidate and disjoint swaps. The reduction does not settle the complexity for exactly two comparators.
+The exchange in Theorem~\ref{th:exact} then improves every row simultaneously. Sorting by the sum of coefficients and checking monotonicity detects such an order. In the general case, Supplementary Section S3 embeds Set Cover into score ranks using a common candidate and disjoint swaps. The following result addresses a fixed number of comparators, including two.
+
+\begin{theorem}\label{th:fixed}
+For fixed $q$, both joint review costs are computable in $n^{O(q)}$ operations, with polynomial bit complexity for rational margins. The result permits an input error cap and a cap specified separately for each review size.
+\end{theorem}
+\begin{IEEEproof}
+Fix the size and cap. Guess the final category sizes. For each contrast guess one minimizing $h$ of each feasible parity and its two available neighbors. For each of these at most six positions, guess the minimizing $j,f$. By convexity each inner minimum needs only its adjacent feasible alternatives. Thus a constant number of prefix values per contrast suffice to verify these guesses, the outer local inequalities in Proposition~\ref{p:parity} and strict positivity. In each contrast order, guess a cutoff index for each required prefix. Process cases once, branching on their common status, and retain reachable vectors of prefix counts and sums. Counts are at most $n$ and sums have magnitude at most $2n^2$. The number of guesses and states is $n^{O(q)}$. Supplementary Section S12 specifies the checks. This is an existence bound with a large exponent.
+\end{IEEEproof}
+
 
 \subsection{A lower bound for two comparisons}
 We study a fixed future vector $a$ with no initial reviews. Let $z_j$ minimize $M_j$ without restrictions and write $p_j=\sum_i z_{ji}$. For each comparison set aside a fixed exceptional set $E_j$ of at most $r$ indices. For any proposed plan $S$, replace $z_{ji}$ by $a_i$ only on $S\setminus E_j$. This gives a feasible adverse vector even when the two rows use different exceptions.
@@ -235,49 +259,50 @@ In the NIH replay, 43 labels changed from negative to positive and 57 in the oth
 \subsection{Implementation checks}
 The exact decision rule agreed with exhaustive enumeration in 900 small states. Both cost definitions agreed in 4,320 comparisons with exhaustive search. Among 600 small joint settings, 199 were feasible. The interval contained the optimum in all feasible settings and closed in 121. These are correctness checks on related synthetic cases, not estimates of performance in hospitals. The standalone tools were tested in offline Chromium at two viewport widths. The shared tool displays projected costs separately from live certification and does not credit unverified labels toward either claim.
 
-\subsection{Stress tests after the primary analysis}
-Under historical answers, the RSNA claim first failed at 286 adverse changes after complete review, versus two on the 12,916-image plan. Suppose the allowed count is $\lfloor\rho k\rfloor$ after $k$ reviews. A plan must remain valid when any fixed subset of up to that many reviewed answers is ignored. For each contrast we free a set of high-impact cases, then bound the combined gains of the remaining reviews over supporting prices (Supplementary Section S10). Iterating the implied minimum size and error count can exclude every budget.
+\subsection{Review-dependent residual errors}
+Write $F_*(S)$ for the smallest number of disagreements on a selected set $S$ among all completions violating at least one contrast under fixed answers. With no initial reviews and capacity $K$, the boundary is
+\begin{equation}
+ \rho_*(K)=\max_{1\le |S|\le K}\frac{F_*(S)}{|S|}.
+\end{equation}
+A plan exists precisely for $0\le\rho<\rho_*(K)$ since the cap is $\lfloor\rho |S|\rfloor$. A zero boundary permits no rate. At fixed size feasibility decreases with rate. At fixed rate it need not increase with size.
 
-At 1.55\%, a plan of 17,546 passed with 271 allowed errors. Full review failed with 413 allowed errors. This reversal arises from the growing cap, not deterioration in the readings. The initial browser grid excluded all sizes at 1.95\% (Fig.~\ref{fig:rate}). A finer offline calculation found a valid 16,433-case plan at 1.61\% and excluded every size at 1.70\% (Supplementary Section S11). On Kermany even 1\% was excluded. These are stress scenarios, not measured rates. On NIH, first failure occurred at 31 patients with arbitrary within-patient changes or at 81 individual images. Sections S8--S11 report solver limits, sampling comparisons and additional predictions. ViT cleared both margins for 12 of 14 findings at zero errors, while Swin failed on a separate pneumonia table.
+For RSNA the first loss of the joint guarantee after complete review occurred at 286 changes. At 1.66\%, a selected 17,228-image plan tolerated all 285 allowed errors. Complete review would allow 442 errors and failed. At 1.67\%, every size was excluded. The calculation uses weighted upper bounds on attainable gains on price rectangles, repeated over intervals of possible sizes. Independent code reproduced both sides using the same historical answers (Supplementary Sections S12--S14). This resolves the integer basis-point grid. The real-valued boundary remains within $[286/17228,0.0167]$.
 
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[x=5.9cm,y=.32cm,font=\scriptsize]
-\fill[sea!10] (1,12) rectangle (1.55,18.6);
-\fill[black!5] (1.6,12) rectangle (1.9,18.6);
-\fill[rust!18] (1.95,12) rectangle (2,18.6);
-\foreach \y in {12,14,16,18}{
-\draw[black!18] (1,\y)--(2,\y);
-\node[left] at (1,\y){\y};
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize]
+\node[anchor=west,font=\footnotesize\bfseries] at (0,2.63){RSNA: review size and allowed errors};
+\foreach \y/\lab/\w/\num/\col in {1.85/Selected/3.16/285/sea,1.13/Complete/4.9/442/rust}{
+\node[anchor=west] at (0,\y){\lab};
+\fill[\col!85] (1.48,\y-.19) rectangle (1.48+\w,\y+.19);
+\node[anchor=west] at (1.52+\w,\y){\num};
 }
-\node[anchor=west] at (1,19.3){Reviewed images (thousands)};
-\foreach \x in {1,1.25,1.55,1.75,1.95}{
-\node[below] at (\x,12){\x};
-}
-\draw[ink,thick] plot[mark=*,mark size=.9pt] coordinates {(1,14.688)(1.05,14.832)(1.1,14.964)(1.15,15.098)(1.2,15.249)(1.25,15.413)(1.3,15.615)(1.35,15.884)(1.4,16.168)(1.45,16.519)(1.5,16.906)(1.55,17.546)};
-\draw[sea,dashed,thick] plot coordinates {(1,13.266)(1.05,13.332)(1.1,13.406)(1.15,13.473)(1.2,13.549)(1.25,13.628)(1.3,13.704)(1.35,13.772)(1.4,13.852)(1.45,13.942)(1.5,14.023)(1.55,14.107)};
-\node at (1.75,15){Unresolved};
-\node[rotate=90,text=rust] at (1.975,15.3){Excluded};
-\node at (1.5,10.4){Allowed error rate (\%)};
+\draw[ink,dashed] (4.65,.8)--(4.65,2.22);
+\node[anchor=west] at (0,.49){At 1.66\%, full review fails from 286 errors onward.};
 \end{tikzpicture}
-\caption{Initial RSNA browser grid under historical answers. Solid points are feasible plans, the dashed line gives lower bounds. Colors describe tested rates. The precise transition remains unknown.}
+\caption{A larger set permits more errors under a proportional cap. The dashed line marks the full-table failure count. For the selected set, success at 285 was verified separately. The reversal is a property of the error model.}
 \label{fig:rate}
 \end{figure}
+
+\subsection{Transfer test of the planning heuristic}
+We compared a portfolio of review orders with absolute rank differences and equal-weight gains on 18 nonmedical tasks from five datasets. At 75\% capacity, the portfolio found 9 feasible plans in 90 task--rate cells versus 8 with equal weights and 2 with absolute rank. Of the 90 cells, 75 already failed with complete review and zero errors. The one additional success used 48 Sonar cases at 2\%, permitting zero errors after rounding. The improvement of 1.11 percentage points on one dataset missed the prespecified targets of five points and two datasets. Results at full capacity also differed by one cell. See Supplementary Section S15.
+
+
 \section{Discussion}
-The main finding is a discrepancy in review requirements. Even if one can afford to certify either comparison separately, the evidence needed for one may leave a different set of cases exposed in the other. On RSNA this discrepancy could be proved without solving the joint optimization to equality. For a budget strictly between our lower and upper bounds, the correct response is that feasibility remains unresolved.
+The positive-margin term couples the contributions of individual cases. Even and odd counts allow separate local tests that avoid enumerating all possible numbers of errors. The fixed-comparator algorithm has a large state space and was not used to optimize the full imaging cohorts. Even if one can afford to certify either comparison separately, the evidence needed for one may leave a different set of cases exposed in the other. On RSNA this discrepancy could be proved without solving the joint optimization to equality. For a budget strictly between our lower and upper bounds, the correct response is that feasibility remains unresolved.
 
 The NIH replay exposes a second distinction. A plan selected using historical labels can look economical yet fail as soon as the reviewed answers differ. The sharp favorable bound identifies an impossible budget, but does not predict that a feasible sequence of answers will occur. Historical-label planning is most defensible as a scenario analysis paired with repeated verification as evidence arrives.
 
 Reporting frameworks for diagnostic accuracy, prediction and imaging AI emphasize clear endpoints, reference provenance and evaluation design \cite{stard,tripod,claim,claim24}. Here the source tables, comparison direction, residual cap and target margin are part of the claim itself. A fixed absolute error cap may be implausible as the number of reviews grows. If reviewers revise earlier decisions, errors cluster by patient, or review costs differ, the planning assumptions require revision. No guarantee transfers automatically to a new hospital or a newly trained model.
 
 \subsection{Limitations}
-We reused public scores and earlier development tables. We did not independently reproduce training, exclude pretraining overlap, or demonstrate external clinical utility. The full and restricted RSNA analyses overlap. Repeated NIH images prevent interpreting counts as unique patients. The comparisons were exploratory, and our deterministic intervals do not quantify sampling error or control the error rate of statistical hypothesis tests. Risk-of-bias and clinical evaluation frameworks require further evidence before workflow claims are warranted \cite{bias,kelly,decide,consort}. A controlled reader study would be required to evaluate time or changes in clinical decisions attributable to the software.
+The application gate failed. Counts of task--rate cells reuse labels and do not represent independent trials. The alternative implementation checks arithmetic on the same data. We reused public scores and earlier development tables. We did not independently reproduce training, exclude pretraining overlap, or demonstrate external clinical utility. The full and restricted RSNA analyses overlap. Repeated NIH images prevent interpreting counts as unique patients. The comparisons were exploratory, and our deterministic intervals do not quantify sampling error or control the error rate of statistical hypothesis tests. Risk-of-bias and clinical evaluation frameworks require further evidence before workflow claims are warranted \cite{bias,kelly,decide,consort}. A controlled reader study would be required to evaluate time or changes in clinical decisions attributable to the software.
 
 \section{Conclusion}
-For a single empirical AUROC contrast, the best attainable and fixed-answer review costs can be computed exactly. For simultaneous claims, separate costs can materially understate the shared requirement. The most useful output of the audit may be an exclusion of an inadequate budget, even when the feasible plan improves little on a strong heuristic.
+The paired AUROC margin permits verification by a sorted scan and exact polynomial planning for a fixed number of comparators. Under a review-dependent cap, a smaller verified set can suffice when complete review fails. The result depends on the assumed cap and cannot justify stopping clinical review early.
 
 \section*{Data and Code Availability}
-The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Section S7 lists pinned revisions and procedures. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript.
+The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S15 describe input revisions, proof checks and the transfer protocol. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript.
 
 IEEEtriggeratref{62}
 \bibliographystyle{IEEEtran}

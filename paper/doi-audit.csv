@@ -64,3 +64,9 @@ kub,How Many Labels Does Model Choice Need? Certificates and Budgets for Selecti
 goyal,Certified Model Ranking under Limited Label Errors,10.5281/zenodo.23812960,DataCite,https://api.datacite.org/dois/10.5281/zenodo.23812960,,,,DataCite title and DOI matched
 li,Certifying Remaining AUC with Selective Verification,10.48550/arXiv.2612.01729,DataCite,https://api.datacite.org/dois/10.48550/arXiv.2612.01729,,,,DataCite title and DOI matched
 rerank,Exact Risk Certificates for Pairwise-Judged Reranking,10.48550/arXiv.2610.24347,DataCite,https://api.datacite.org/dois/10.48550/arXiv.2610.24347,,,,DataCite title and DOI matched
+minami,Separable convex resource allocation problem with L1-distance constraint,10.15807/jorsj.62.109,Crossref,https://api.crossref.org/works/10.15807/jorsj.62.109,,,,Crossref title and DOI matched
+ando,A greedy algorithm for minimizing a separable convex function over a finite jump system,10.15807/jorsj.38.362,Crossref,https://api.crossref.org/works/10.15807/jorsj.38.362,,,,Crossref title and DOI matched
+murota,M-Convex Functions on Jump Systems: A General Framework for Minsquare Graph Factor Problem,10.1137/040618710,Crossref,https://api.crossref.org/works/10.1137/040618710,,,,Crossref title and DOI matched
+shioura,Polynomial-Time Algorithms for Linear and Convex Optimization on Jump Systems,10.1137/060656899,Crossref,https://api.crossref.org/works/10.1137/060656899,,,,Crossref title and DOI matched
+archer,Adaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation,10.48550/arXiv.2612.01868,DataCite,https://api.datacite.org/dois/10.48550/arXiv.2612.01868,,,,DataCite title and DOI matched
+poss,Robust combinatorial optimization with variable budgeted uncertainty,10.1007/s10288-012-0217-9,Crossref,https://api.crossref.org/works/10.1007/s10288-012-0217-9,,,,Crossref title and DOI matched

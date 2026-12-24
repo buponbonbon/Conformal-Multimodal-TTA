@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **Bản thảo sau E075 · PIVOT phương pháp, HOLD ESWA** · [Main 7 trang](paper/main.pdf) · [Phụ lục 17 trang](paper/supplementary.pdf) · [Phản biện nội bộ](paper/review-vi.pdf). Chứng minh chẵn/lẻ mở rộng biên hữu tỉ, chưa chạy DP đầy đủ. 73 tài liệu, 65 DOI.
 - **E075 DONE** · dựng chứng cứ độc lập cho phía bất khả thi.
 - **E074 DONE** · kiểm định độc lập theo số dương chẵn/lẻ, rà soát tài liệu.
 - **E064–073 · PIVOT phương pháp, NO-GO nộp ESWA hiện tại** · [Quyết định](gate/README.md) · [Ghi chú toán](gate/note.pdf) · [Web](gate/ReviewLab.html). E071 9/90 so 8/90, thêm một bộ so với yêu cầu hai và +5 điểm %. E073 chốt lưới 166/167 bp RSNA. Chưa đổi tạp chí, chưa khẳng định ưu tiên.

@@ -6,7 +6,7 @@
 \definecolor{navy}{HTML}{163D50}
 \definecolor{sea}{HTML}{006D67}
 \usepackage[colorlinks=true,urlcolor=sea,linkcolor=navy,citecolor=sea]{hyperref}
-\hypersetup{pdftitle={Supplementary Material: How Much Reference Review Is Enough?},pdfauthor={Anonymous research manuscript}}
+\hypersetup{pdftitle={Supplementary Material: Robust Paired AUROC Comparisons},pdfauthor={Anonymous research manuscript}}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\color{navy}\textsf{REFERENCE REVIEW FOR AUROC CLAIMS}}
 \fancyhead[R]{\small\color{sea}\textsf{SUPPLEMENTARY MATERIAL}}
@@ -25,8 +25,8 @@
 \newcommand{\code}[1]{\texttt{\small #1}}
 \begin{document}
 {\color{sea}\sffamily\bfseries SUPPLEMENT TO THE RESEARCH MANUSCRIPT}\par
-{\huge\bfseries\color{navy}How Much Reference Review Is Enough?}\par
-{\large Certifying Simultaneous AUROC Advantages Under Imperfect Labels}
+{\huge\bfseries\color{navy}Robust Paired AUROC Comparisons}\par
+{\large with Partially Reviewed Labels}
 
 \section{Estimand, class existence and adverse assignments}
 The main text concerns empirical area under the receiver operating characteristic curve (AUROC) for fixed paired predictions. A case is one row in the supplied table. We assume all rows have the same review cost. Repeated images in one patient may therefore carry multiple units of cost. The guarantee is conditional on the score vectors, cohort, review answers, error cap and margin.
@@ -110,7 +110,7 @@ In units of $M_j/2$, a long swap contributes $L$ times the difference of its upp
 Conversely, suppose $t_j=0$ for some element. Set free upper set positions to zero, retain newly reviewed answers, and reverse $r$ positive long-swap anchors. The rank term becomes $L^2$. At most $L+s$ positives have been assigned, and at least $16L-2s-k$ inert positions after the set block are still free. Fill enough of these as positive to reach $p=10L$. This makes the penalty exactly $L^2$, so strict success fails. This construction accommodates arbitrary new inert reviews even in the optimistic problem. Thus the selected positive set positions must cover the universe. The reduction is polynomial. A proposed list of reviews and answers is verifiable by the exact decision oracle. Both decision problems are NP-complete under the stated restrictions.
 
 \head{S3.3. Scope and finite checks}
-The reduction requires existing reviews and a variable number of comparators. It gives no hardness result for exactly two. For three sets and three elements, the construction was checked for $r=0,1,2$. Across all nonempty row patterns and selected set masks, 168 distinct rows were checked using direct pair counts. Combining rows gave $3\cdot7^3\cdot 8=8{,}232$ logical cases. These reuse row results and are not independent trials.
+The reduction requires existing reviews and a variable number of comparators. Section S12 covers fixed comparator counts. For three sets and three elements, the construction was checked for $r=0,1,2$. Across all nonempty row patterns and selected set masks, 168 distinct rows were checked using direct pair counts. Combining rows gave $3\cdot7^3\cdot 8=8{,}232$ logical cases. These reuse row results and are not independent trials.
 
 \clearpage
 \section{Bounds for the shared two-comparator plan}
@@ -337,6 +337,95 @@ We fixed ViT and Swin as candidates against DenseNet and EfficientNet, checked u
 ViT: \url{https://github.com/sogang-cxr-cad/CXR-CAD}\\Revision \code{3c59d010133d04e85aa7a4e57b9a3a59a2f3414d}.\\
 Swin: \url{https://github.com/Nadeeen232/Chest-XRay-ML-Project}\\Revision \code{a6fab12dd39780b3e0df74e8a000642d8824f9b5}.
 \normalsize
+\clearpage
+\section{Local certificates and fixed-comparator planning}
+\head{S12.1. A finite checklist at each contrast}
+The contrast order is increasing in the doubled midrank difference, with case index breaking coefficient ties. Each case ultimately belongs to one of three categories: reviewed one, reviewed zero, or free. Their ascending prefix sums are $A,B_0,F$. Let $P,N$ be the first two category sizes. For each integer $h$ from $\max(0,P-r)$ to $\min(P+N,P+r)$ the reviewed-positive count in a completion is $h$. The sum to be minimized is
+\[
+ A(h-j)+B_0(j)+F(f)-2\delta(h+f)(n-h-f).
+\]
+The number of errors is $P-h+2j$. Discrepancies therefore restrict the positive count taken from the second list. The free count $f$ is independent of $j$ at a given $h$.
+
+For each nonempty parity class, record a minimizing $h$ and the existing neighbors $h-2,h+2$. At each such position record minimizing $j,f$. Verify the bounds in the main text, then compare each inner cost with the values for its feasible immediate neighbors, changing only one coordinate. The inner costs are convex sequences. The resulting values of the outer cost at up to three positions certify the local minimum on this parity. The midpoint argument in the main text makes this a global minimum within that parity. One must verify both parities when both are present. A singleton has no neighbors to test.
+
+\head{S12.2. Encoding the checklist before a plan is known}
+Fix a target size and, if applicable, a cap computed from that size. Guess $P,N$ consistently with any initial reviews. For each contrast enumerate the integer positions in S12.1 and their required neighbors. This gives at most six outer positions, each using at most three prefix lengths in each of the three categories. For every needed prefix of a category, guess a cutoff from 0 to $n$ in the full contrast order. Count the members of the category through that cutoff and require equality to the requested length. The corresponding coefficient sum then equals the prefix sum, even when equal coefficients straddle the cutoff.
+
+For each guess initialize a set containing just the all-zero state. For each case and allowable status, add its category count and its contributions to every guessed cutoff containing it in the specified category. Keep only distinct resulting states. Existing reviews have one allowed status. Unreviewed cases may remain free or take their prescribed status. In the favorable problem either answer may be chosen, but the choice must be common to all contrasts. By induction the state set exactly represents partial assignments. At the end check sizes, counts, inner comparisons, parity minima and the strict inequalities. The retained summaries determine every required check. Conversely, the true minimizing positions of a feasible plan supply an accepting guess.
+
+There are $O(q)$ counters, sums and guessed indices. Each counter or index has $O(n)$ possibilities and each integer sum has $O(n^2)$ possibilities. Rational margins enter only at comparisons, so a large denominator does not expand the state space. Enumerating sizes adds one polynomial factor. This establishes an upper bound for unit-cost rank data, not a practical implementation of that full state search.
+
+\clearpage
+\section{A second certificate and its integer correction}
+\head{S13.1. Price bound at $\delta=1/(4m)$}
+Let $m$ be a positive integer, $c=2m d$ and $S$ the reviewed set with answers $y$. Write $M=\min_z[c^\top z-p(n-p)]$ over admissible assignments. This is $2m$ times the minimum margin in the main text. With the functions $B,g_i$ of S10 (using this $c$), define
+\[
+ G(t)=B(t)+\sum_{i\in S}g_i(t)-\operatorname{TopSum}_r\{g_i(t):i\in S\}.
+\]
+Pad the gains with zeros if needed. For a fixed $t$, forcing a reviewed answer instead of the cheaper bit costs exactly $g_i(t)$. Undoing the largest gains solves the linear minimum. Thus $G(t)$ is the sum of two lower envelopes, one minimizing $tj-j(n-j)$ and one minimizing $(c-t\mathbf1)^\top z$. Denote the attaining count sets in the two problems by $H(t)$ and $P(t)$.
+
+\head{S13.2. Exact correction}
+A maximizing integer $t_*$ exists in $[1-n,n-1]$. Outside this interval the first envelope chooses $n$ on the left and zero on the right, so moving inwards cannot reduce the sum. Breakpoints occur at integer slopes of the prevalence penalty, at $c_i$ or at ties of oppositely sloped gains $(c_i+c_j)/2$. All are integers. At a real maximum the convex hull of active slopes $j-p$ contains zero. Thus the hulls of $H$ and $P$ intersect. We obtain
+\[
+ M=G(t_*)+\mathbf1\{H(t_*)\cap P(t_*)=\varnothing\}.
+\]
+To see why, free price ties give consecutive counts. If the number of positive gains does not exceed $r$, undo all of them. The remaining optional zero-cost changes also give consecutive counts. Otherwise the flips above the cutoff are mandatory, and a fixed number of tied gains must be taken. Replacing one addition by one removal changes the count by two. Thus $P$ is an interval of integers or a progression with step two. A cap of zero simply fixes the reviewed bits. The set $H$ consists of the nearest integers to $(n-t_*)/2$. A common count attains the bound. If there is none, hull intersection forces $H=\{j\}$ with $j-1,j+1\in P$. Either neighbor costs one extra unit. Equality is impossible and the objective is integral, proving the formula.
+
+\head{S13.3. A necessary boundary check}
+On 20 cases use comparator scores $(0,0,2,2,4,4,6,7,\ldots,19)$ and replace the first six entries by $(1,0,3,2,5,4)$ for the candidate. Answers begin $(1,0,1,0,1,0)$ followed by seven ones and seven zeros. Review all cases at $r=1$ and $m=25$. At $t=0$ the count sets are $\{10\}$ and $\{9,11\}$, so the relaxed bound is zero but $M=1$. A strictly positive relaxed bound is sufficient, not necessary.
+
+On 100 eight-case tables with every mask, two contrasts and caps 0 through 8, 460,800 individual values agreed with enumeration. The correction was active 2,720 times. The verification in S12 and the main text works without this arithmetic restriction on the margin.
+
+\clearpage
+\section{Reconstruction of the RSNA threshold}
+\head{S14.1. Feasible side}
+Use the pinned data and alignment of S5 with case identifiers in ascending order. The two comparators are EfficientNet and ResNet, in that order. Let $c=50d$. Sort by decreasing $467g_{i1}(14660)+9533g_{i2}(14660)$ from S10 with stable ties. The first 17,228 selected cases allow 285 errors at 166 basis points. The minimum scaled margins from an independently written scan were 798,350 and 128,611. With complete review at 285 errors they were 125,883,135 and 562,927. At 286 errors they were 124,644,750 and $-892,030$. These values are integer objectives, not AUROC differences.
+
+\head{S14.2. Upper envelopes that account for residual errors}
+For each contrast and price interval use an affine upper bound $U$ for $B$ by fixing an active affine piece at the floor of the midpoint. Choose a group $D$ of at least $r$ cases with gain at least $\lambda\ge0$ throughout the interval. Check at both endpoints that
+\[
+ U(t)+\sum_{i\notin D}g_i(t)<0.
+\]
+Convexity extends this check to the interval. At any price supporting $G(t)\ge0$, at least $r$ selected cases must then belong to $D$, or all selected gains there can be removed. For a fixed $F\subseteq D$ of size $r$, remove selected gains in $F$ and fill the remaining removal budget from selected cases in $D$. This gives
+\[
+ 0\le G(t)\le U(t)-r\lambda+\sum_{i\in S}\widetilde g_i(t),\qquad
+ \widetilde g_i(t)=\begin{cases}\lambda&i\in F,\\g_i(t)&i\notin F.\end{cases}
+\]
+The bound with $\lambda=0$ holds for any $F$ without the precondition. Use S10's rectangle argument with these gains. A weighted maximum must be strictly negative at every corner to exclude a rectangle, as zero may certify by S13.
+
+\head{S14.3. Independent implementation}
+At 167 basis points E073 used 17 blocks plus earlier bounds. E075 also checked sizes 0--8,000 and 8,001--12,453 directly. For each block use the largest size and the floor cap at the smallest size. A smaller valid plan could be extended to that size at that fixed cap. E075 orders gains by decreasing minimum endpoint value. It takes the shortest prefix of length at least $r$ satisfying both tail tests, or uses the zero fallback. The first $r$ form $F$. Split the longer price interval at the integer midpoint, splitting the first on ties. The saved trees encode left and right children, or a leaf weight $w$ with complementary weight $10000-w$. All 309 leaves passed a second complete sort of combined gains at each corner. These 19 blocks cover 0 through 17,125. Larger sizes allow at least 286 errors. Hence $286/17228\le\rho_*\le0.0167$.
+
+The reconstruction used new code and the same input data. It is a computational cross-check, not an independent cohort. Earlier browser forecasts in S11 are superseded for this table only.
+\clearpage
+\section{Transfer gate and audit record}
+\head{S15.1. Decision protocol}
+The transfer protocol was frozen before these runs, after the primary imaging work. We used scikit-learn 1.8.0, NumPy 2.3.5, one stratified 40\% test split per binary task and seed 6901. The candidate was histogram gradient boosting. The controls were standardized logistic regression (maximum 1,000 iterations) and a depth-three tree. We did not switch candidates. Tasks were digits, wine and iris from scikit-learn, each class against the rest, and UCI Ionosphere and Sonar with positive codes g and M. Rates were 0, 0.5, 1, 2 and 5 percent, each at 75\% and full capacity, with integer floors. These are nonmedical transfer checks.
+
+The first control orders by maximum absolute rank difference. The second sums the two gains at their respective unreviewed minimizing prices. The portfolio retains both and tries weighted gain sums at $t=n-2\sum_i y_i$ with first weights 0, 10, 25, 30, 35, 45, 50, 55, 65, 70, 75, 90 and 100 percent. Each order is searched at fixed cap by binary search and the cap updated from the implied size. Skipped smaller sizes already fail at the weaker cap. Every successful output was rechecked by a separate prefix implementation. Failure to construct a plan is inconclusive unless the full table already fails without errors.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+75\% capacity & Cells & Absolute rank & Equal gains & Portfolio\\
+\midrule
+Digits & 50&0&1&1\\
+Wine &15&0&0&0\\
+Iris &15&0&0&0\\
+Ionosphere &5&2&4&4\\
+Sonar &5&0&3&4\\
+\midrule
+Total &90&2&8&9\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At full capacity complete review, absolute rank and equal gains each resolved eight cells versus nine for the portfolio. At 75\% capacity the gain of one cell came from Sonar at 2\%: 48 cases permit zero errors. No general benefit under positive error counts follows. These related cells are not independent trials.
+
+\head{S15.2. Checks and artifacts}
+A browser wait was blocked by the content security policy (E069). E070 passed export and altered-file rejection checks but its CSV writer omitted a conditional field. E071 reproduced the aggregate summary byte for byte and saved all 180 rows. A harness argument error in E072 preceded the corrected E073. E074 used 12 six-case tables with ties, every ternary review status, every admissible cap and five margins ($0,1/100,1/37,1/2,1$). All 218,700 scaled margins matched direct positive--negative pair counting. At 0.01 the integer price gap was one in 639 of 43,740 cases and zero otherwise. These tests check the verifier, not an execution of the full state search.
+
+The source bundle contains \code{review/audit.py}, \code{review/certificate.py}, and the aggregate trees and checks. The large data files remain with their original providers. No clinical work-time or treatment outcome was measured.
 \clearpage
 \begingroup
 \small
