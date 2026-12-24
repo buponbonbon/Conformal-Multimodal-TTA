@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E030 đạt** cận 550/810 ảnh với cùng điều kiện NIH, tối đa giảm 13,39% từ 635. Không thay thế tiêu chí thời gian người dùng.
 - **E029** chứng nhận không cần trần lỗi trên NIH, giảm 14/635 ảnh so với đối chứng mạnh nhất. Không đạt 20%.
 - **E028** 810 ảnh NIH, 100 khác biệt chuẩn. Đúng kỹ thuật, không đổi quyết định. Chỉ một quần thể.
 - **Sau E027 · HOLD JBHI**. [Kết luận và chứng minh](APPLICATION.md) · [Web một tệp](audit_web/AUROC.html). A1 đúng kỹ thuật, A2 đạt nội dung offline, A2b/c không hơn đối chứng mạnh về độ rộng trên dữ liệu thật. A3 cần nhãn tái thẩm định, người dùng và đối chiếu toàn văn. Dừng dò trên 3 bộ cũ.
@@ -49,9 +50,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
-### E030 · 2026-12-24 · A3 · RUNNING
+### E030 · 2026-12-24 · A3 · DONE
 
 [Khóa E030](a3/PROTOCOL.md). python a3/oracle.py /tmp/nih28.
+[Kết quả](results/E030/bound.json) · [Chứng minh](a3/DERIVATION.md). 9 bài khả thi và 21 vô nghiệm khớp duyệt hết. HiGHS báo tối ưu 550, cận dưới 550, gap 0. Kiểm lại tập khóa bằng sắp hạng. Mục tiêu ≤508 không thể đạt với điều kiện này theo bộ giải.
 
 ### E029 · 2026-12-24 · A3 · DONE
 

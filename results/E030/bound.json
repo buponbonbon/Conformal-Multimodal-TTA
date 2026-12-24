@@ -1,0 +1,8 @@
+{
+  "small_feasible": 9,
+  "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "lower": 550.0,
+  "cost": 550.0,
+  "gap": 0.0,
+  "checked": 550
+}
