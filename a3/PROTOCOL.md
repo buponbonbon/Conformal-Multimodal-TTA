@@ -27,3 +27,7 @@ When using these labels, include the following citation:
   > Distinguishing Normal versus Abnormal Chest Radiographs and Generalization
   > to Two Unseen Diseases Tuberculosis and COVID-19, Nature Scientific Reports,
   > 2021.
+
+## E029 · Thăm dò sau khi thấy tổng hợp E028
+
+Không đưa 100 thay đổi vào thuật toán. Kiểm định cùng 6 nhóm với Δ>0,01 cho mọi cách gán nhãn chưa xem, yêu cầu có ít nhất một nhãn mỗi lớp đã xác minh. Chọn ca chỉ dựa vào điểm, nhãn gốc và nhãn đã mở. Mục tiêu số ảnh tái đọc, không quy đổi sang giờ công. Ưu tiên tác động có lợi được bảo đảm theo tiếp tuyến của hàm lồi biên xấu nhất tại số dương tối ưu từng nhóm, giả định nhãn cũ đúng với xác suất 0,9 khi xếp thứ tự. Chọn theo nhóm có biên xấu nhất, phá hòa theo trung bình các nhóm rồi thứ tự ca. Không dùng xác suất này để chứng nhận. Đối chứng cùng luật dừng gồm chênh hạng tuyệt đối toàn nhóm, chênh hạng tuyệt đối lớn nhất qua các nhóm, và tác động có hướng theo nhãn cũ ở nhóm xấu nhất với ngưỡng tuyến tính 0. Đối chứng phụ ngẫu nhiên 30 seed 2901–2930. Tín hiệu thăm dò nếu giảm ≥20% số ảnh so với tốt nhất trong ba đối chứng tất định và không sai dấu so với Y1. Kiểm công thức dừng với vét cạn mọi phần gán trên 50 bộ nhỏ n=8, hai nhóm trọng số hạng, seed 2900, ngưỡng 0,01. Không xem đây là xác nhận ngoài hay A3 người dùng. Dừng sau một ma trận.

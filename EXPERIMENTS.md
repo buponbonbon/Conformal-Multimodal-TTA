@@ -48,6 +48,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E029 · 2026-12-24 · A3 · RUNNING
+
+[Khóa E029](a3/PROTOCOL.md). python a3/free.py /tmp/nih28.
+
 ### E028 · 2026-12-24 · A3 · DONE
 
 Base 81d215b. [Khóa E028](a3/PROTOCOL.md). python a3/replay.py /tmp/nih28. Không lưu ID hay dữ liệu từng ảnh.
