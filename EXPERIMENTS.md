@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **A1 E021** đạt kỹ thuật, không đạt đổi quyết định ban đầu tại 0,01. [Lộ trình ứng dụng](APPLICATION.md).
 - [**E020 đạt**](READER_COUNT.md). Cận đúng m người cho m khối rời, m≥4. Chưa xác nhận quyền ưu tiên, giữ quyết định E019.
 - **Quyết định sau E019** [Giữ mệnh đề lý thuyết, chưa chọn làm bài chính JBHI](NOVELTY.md). Không tiếp tục dò k,r trên hai bộ cũ.
 - **E019 đạt kiểm tra hữu hạn**. DP cố định số panel và phản ví dụ cho E014, xem [quyết định](NOVELTY.md).
@@ -40,9 +41,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
-### E021 · 2026-12-24 · A1 · RUNNING
+### E021 · 2026-12-24 · A1 · DONE
 
 Base 7ee46a5. [Giao thức](APPLICATION.md). PYTHONPATH=/tmp/rd10 python audit_web/check.py /tmp. Kết quả tổng hợp duy nhất, không seed.
+[CSV](results/E021/ranges.csv). OPENBLAS_NUM_THREADS=1. 9/9 trạng thái đúng, sai số tối đa 1,81e−16, JS ≤44,09 ms. Hẹp hơn 40,07%, 38,30%, 61,99% theo thứ tự Franken, VanDyke, Soh (55/60 ca đủ điểm, 53 AU và 15 SG). 0/3 đổi quyết định chính ban đầu. VanDyke ở ngưỡng phụ 0 đổi quyết định so với nhóm đầy đủ. Sau giả định sửa ca đầu, VanDyke đạt 0,01 khi dùng nhãn chung nhưng không đạt khi xét riêng. Không phải lỗi đã xác nhận.
 
 ### E020 · 2026-12-23 · Số người đọc · DONE
 
