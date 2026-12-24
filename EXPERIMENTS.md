@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E045** [Bổ sung lý thuyết và thực nghiệm](joint/PAPER.md) · [Kiểm tra trùng lặp](claims/OVERLAP42.md). Ranh giới với nhiều đối chứng ở δ=0,01, chưa kết luận cho đúng hai đối chứng. Chưa xác nhận ưu tiên.
 - **E044 đạt** [Shared Audit](joint/SharedAudit.html) tách dự toán và thực chứng hai cặp.
 - **E043** Cận chi phí chung Kermany 287–303, RSNA 12454–12916. Chỉ RSNA đạt điều kiện chính.
 - **E042 đạt** hai tuyên bố, cận kẹp chi phí khi biết trước câu trả lời.
@@ -63,6 +64,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E045 · 2026-12-24 · DONE
+
+node joint/reduction.js. Kiểm phép dựng Set Cover δ=0,01. 3 tập, 3 phần tử, mọi ma trận phủ hợp lệ, r=0,1,2, mọi lựa chọn u nhận 1 hay chưa kiểm. Xác minh biên bằng assess và nhân chứng trực tiếp tính so cặp. Phải khớp mọi trường hợp. Không thay phản biện chứng minh.
+[Kết quả](results/E045/checks.json). 168 phép kiểm hàng trực tiếp và 8232 tổ hợp logic, toàn bộ khớp. Phạm vi là hàng u chọn dương hoặc chưa kiểm. Lập luận tổng quát xử lý cả ca đệm.
 
 ### E044 · 2026-12-24 · DONE
 

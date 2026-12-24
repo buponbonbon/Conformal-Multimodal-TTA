@@ -1,0 +1,20 @@
+[
+  {
+    "r": 0,
+    "unique_row_checks": 56,
+    "combinations": 2744,
+    "successes": 1183
+  },
+  {
+    "r": 1,
+    "unique_row_checks": 56,
+    "combinations": 2744,
+    "successes": 1183
+  },
+  {
+    "r": 2,
+    "unique_row_checks": 56,
+    "combinations": 2744,
+    "successes": 1183
+  }
+]
