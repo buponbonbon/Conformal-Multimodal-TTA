@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **E031** cận số nguyên 546 loại mốc 508 độc lập với MILP.
 - **E030 đạt** cận 550/810 ảnh với cùng điều kiện NIH, tối đa giảm 13,39% từ 635. Không thay thế tiêu chí thời gian người dùng.
 - **E029** chứng nhận không cần trần lỗi trên NIH, giảm 14/635 ảnh so với đối chứng mạnh nhất. Không đạt 20%.
 - **E028** 810 ảnh NIH, 100 khác biệt chuẩn. Đúng kỹ thuật, không đổi quyết định. Chỉ một quần thể.
@@ -49,6 +50,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E031 · 2026-12-24 · A3 · DONE
+
+python a3/lower.py /tmp/nih28. Kiểm cận độc lập không gọi MILP. Duyệt điểm gãy đối ngẫu từng nhóm bằng số nguyên, chọn các lợi ích lớn nhất khi biết đáp án, lấy max 6 chi phí. Đạt loại mốc 20% nếu >508, phát hiện mâu thuẫn nếu >550. Chỉ dùng để kiểm E030.
+[Kết quả](results/E031/lower.json). Max 546 >508, đạt. Không mâu thuẫn E030. Cùng dữ liệu và lập luận đối ngẫu.
 
 ### E030 · 2026-12-24 · A3 · DONE
 
