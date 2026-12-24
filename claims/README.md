@@ -1,3 +1,9 @@
+## Phiên bản 2 · Lập ngân sách trước khi kiểm
+
+[Tải ClaimAudit-v2.html](ClaimAudit-v2.html) bằng Download raw file. [Định lý và thực nghiệm E037–E041](FRONTIER.md). Mở đúng dữ liệu, đặt r và ngưỡng, nhập tổng số ca có thể đọc mới. Mức tối thiểu lạc quan là số lượt ít nhất để có cơ hội thành công. Dự toán theo nhãn cũ có thể sai. Web không hiển thị câu trả lời lạc quan cho người đọc. Chi phí tối ưu theo nhãn cũ được tính lại sau từng lần xác minh. Không dùng phần dự toán để chỉ định nhãn. Khi số ca chưa kiểm nhân (r+1)² vượt hai triệu, web ẩn dự toán và vẫn tính chứng nhận. Giới hạn cho một cặp mô hình. Tệp báo cáo có thể chứa dữ liệu nhạy cảm.
+
+Tái lập theo quy tắc ID mới trong EXPERIMENTS.md với check_frontier.py, measure.py /tmp/cxr34 /tmp/nih28, test_budget.py /tmp/cxr34 và online.py /tmp/nih28 trong claims. Chạy từ gốc dự án. test_budget.py ghép engine.js và frontier.js vào budget.html. V2 đọc lại báo cáo v1. Tệp v1 bên dưới được giữ cho E036.
+
 # Claim Audit
 
 [Tải HTML độc lập](ClaimAudit.html) qua Download raw file, mở bằng trình duyệt hiện đại hỗ trợ Web Crypto. Không cần cài máy chủ. Dữ liệu và báo cáo chứa nhãn nên chỉ dùng tệp khử định danh trên thiết bị được phép. Giữ một bản gốc. [Bản thảo và chứng minh](MANUSCRIPT.md) · [Kế hoạch](PLAN.md).

@@ -2,7 +2,7 @@
 
 ## A finite-sample certificate and a replayable audit for paired AUROC comparisons
 
-Working methods paper, E034–E036. Secondary analysis of public prediction tables. Clinical deployment and priority claims remain open.
+Working methods paper, E034–E041. Secondary analysis of public prediction tables. Clinical deployment and priority claims remain open.
 
 ### Abstract
 
@@ -35,6 +35,10 @@ over feasible nonnegative u,v,s with u+v≤r. Here u and v count reviewed labels
 *Proof.* Fix a violating assignment using h disagreements. Each further answer adds at most one disagreement with that assignment, leaving it feasible for the first r−h queries. If fewer than r−h+1 cases remain, new reviews alone cannot certify under this model. For this single assignment the bound is attainable when enough unreviewed cases exist and all answers oppose the assignment. It is only a necessary bound for the entire family. It does not apply if adjudicators tighten r, revise older reviews, or establish trusted labels outside the cap. The implementation searches for the first failure by disagreement count separately from the worst margin.
 
 **Connection to earlier work.** With U empty the first failing radius gives the distance to failure, including undefined AUROC. With r=0 the rule reduces to the budget-free missing-label audit in [E029](../a3/DERIVATION.md). E034 separately computes distance among two-class assignments and reports the distance to an undefined AUROC. This distinguishes a clinical margin, a tie and a reversal. Classical ranks, exchange arguments, and certificate or hitting-set reasoning are established tools. The proposed contribution is their joint use for imperfect review with replayable evidence. No claim of first discovery is made.
+
+### 2.1. Sharp cost of a possible certificate
+
+[Theorem 3 and proof](FRONTIER.md) replace the single-witness bound with an exact test for whether *any* future review outcomes could suffice for one fixed contrast. An exchange argument and a monotone scan solve both this optimistic problem and the known-answer problem in O(n log n) time for fixed residual cap. In 4,320 comparisons both costs agreed with exhaustive search. On NIH a historical-label forecast of 521 images failed under adjudicated responses. Sequential replanning used 616 images versus 627 for the strongest tested control, missing the target of at most 5% overhead over the hindsight optimum of 544. The prespecified 25% budget exclusion criterion also failed on both primary CNN samples. See the linked supplement for all costs and assumptions.
 
 ### 3. Design
 
