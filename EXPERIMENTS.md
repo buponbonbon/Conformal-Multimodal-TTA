@@ -4,6 +4,7 @@
 
 - **STOP Idea 4 tại G3 sau E009**. [Quyết định và tài liệu](E009.md). G0–G2 đạt. G4–G6 chưa chạy. Không tiếp tục tinh chỉnh theo seed cũ.
 - **Câu hỏi** Khi bệnh viện đích thiếu một nguồn dữ liệu, làm sao giữ độ phủ và tập dự đoán nhỏ khi chỉ có nhãn hiệu chuẩn nguồn? Thích nghi không cần cập nhật gradient. Mô hình nguồn vẫn cần huấn luyện.
+- **Sau E027 · HOLD JBHI**. [Kết luận và chứng minh](APPLICATION.md) · [Web một tệp](audit_web/AUROC.html). A1 đúng kỹ thuật, A2 đạt nội dung offline, A2b/c không hơn đối chứng mạnh về độ rộng trên dữ liệu thật. A3 cần nhãn tái thẩm định, người dùng và đối chiếu toàn văn. Dừng dò trên 3 bộ cũ.
 - **E026** bản web có đề xuất một bước đạt kiểm thử nội dung ngoại tuyến.
 - **E025** đúng tối ưu một bước, hòa đối chứng cả 3 bộ.
 - **A2 E024 đạt kiểm tra trong bộ nhớ**, chưa xác minh mở trực tiếp trên máy người dùng.
@@ -45,6 +46,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E027 · 2026-12-24 · A2c · DONE
+
+PYTHONPATH=/tmp/rd10 python audit_web/batch.py /tmp. [Khóa A2c](APPLICATION.md).
+[CSV](results/E027/pairs.csv). Vét cạn 30/30 khớp. 3/30 mẫu giả lập tốt hơn cả hai đối chứng, 1/30 đạt 5 điểm phần trăm. Trên ba bộ thật duyệt 15 nút mỗi bộ, cùng độ rộng với greedy 3/3. Không đạt lợi ích thực hành.
 
 ### E026 · 2026-12-24 · A2b UI · DONE
 

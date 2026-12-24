@@ -1,0 +1,172 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline'">
+<title>Kiểm tra độ bền AUROC</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:24px;background:#f4f5ef;color:#173936;font:16px/1.52 system-ui}header,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{font:bold 12px monospace;letter-spacing:2px;border-bottom:1px solid #bfcfc8;padding-bottom:18px}h1{font:normal clamp(30px,5vw,47px) Georgia;margin:25px 0 0}h2{font-size:18px;margin:0 0 10px}p{margin:9px 0 15px}button,input,select,.file{font:inherit;padding:9px 13px;border-radius:8px;border:1px solid #adc3bb;background:white;color:inherit;max-width:100%;cursor:pointer}input{width:88px}button:hover,.file:hover{background:#dfede7}button:disabled{opacity:.45}.primary{background:#14594f;color:white}.primary:hover{background:#226f66}nav{justify-content:flex-start;margin:20px 0}main{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}article,aside,details{min-width:0;background:white;border:1px solid #d3ddd6;border-radius:16px;padding:22px}article{background:#113f3b;color:#f6faf4}#span{font:clamp(22px,4vw,38px) Georgia;margin:15px 0}#status{color:#ffe2a3;font-weight:bold}.track{position:relative;height:14px;background:#335953;margin:8px 0 24px;border-radius:6px}.track i,.track b{position:absolute;height:100%;border-radius:6px;background:#7cdbc0}.track b{width:2px;height:22px;top:-4px;background:#ffd08b}.track i{min-width:2px}#warn{color:#a02219;font-weight:600}small,details{font-size:14px}details{margin-top:16px}summary{cursor:pointer;font-weight:bold}.actions{justify-content:flex-start;margin-top:14px}#case{width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere}#proof{overflow-wrap:anywhere} @media(max-width:750px){main{grid-template-columns:1fr}body{padding:14px}article,aside{padding:16px}}
+</style>
+<header><span>AUROC / 01</span><span>● XỬ LÝ CỤC BỘ</span></header>
+<h1>Ưu thế có còn khi sửa nhãn?</h1>
+<p>Đánh giá cùng bộ ca trên toàn nhóm và khi bỏ lần lượt từng người đọc.</p>
+<nav><label class="file">Mở JSON<input hidden type="file" id="file" accept=".json"></label><button id="demo">Mẫu giả lập</button><label>Trần lỗi k <input id="k" type="number" min="0" step="1" value="2"></label><label>Ngưỡng Δ <input id="threshold" type="number" step=".005" value="0.01"></label></nav>
+<p id="warn" role="alert"></p><p id="meta"></p>
+<main><article><h2 id="heading"></h2><div id="status" aria-live="polite"></div><div id="span"></div><div id="chart"></div>
+<small>Vạch vàng là ngưỡng cần vượt. Đây là khoảng cực trị trên mẫu, không phải khoảng tin cậy.</small></article>
+<aside><h2>Xác minh ca</h2><p id="budget"></p><button id="suggest">Đề xuất ca tiếp theo</button><p id="reason" aria-live="polite"></p><select aria-label="Chọn ca" id="case"></select>
+<div class="actions"><button id="keep" class="primary">Nhãn đúng</button><button id="fix">Sửa nhãn</button><button id="undo">Hoàn tác</button></div>
+<p id="history"></p><button id="save">Xuất báo cáo JSON</button></aside></main>
+<details open><summary>Kịch bản đạt hai đầu mút</summary><div id="proof"></div><small>Đây là các thay đổi giả định bổ sung. Chỉ sửa nhãn sau thẩm định độc lập. Nếu số lỗi thực vượt k, dừng sử dụng kết luận.</small></details>
+<details><summary>Định dạng và giới hạn</summary><p>Mỗi hàng điểm là một người đọc, mỗi cột là một ca cùng thứ tự với nhãn y. Điểm càng cao càng nghi dương. Ghép cặp theo hàng khi paired=true. Nếu false, bỏ từng người ở một nhóm và giữ nhóm kia. Hướng so sánh cố định theo toàn nhóm ban đầu, nếu hòa chọn B − A. Mã ca và người đọc bắt đầu từ 1. Nạp tệp mới sẽ xóa phiên. Tệp xuất chỉ chứa kết quả, chỉ số ca và nhật ký. Chỉ dùng dữ liệu đã khử định danh.</p><pre id="format"></pre></details>
+<p><small>Công cụ nghiên cứu • Không dùng để chẩn đoán hoặc suy rộng ra quần thể.</small></p>
+<script>"use strict";
+// Rows are readers. All columns share one case order.
+function audit(data,k,locked={}){
+  const {y,A,B,paired}=data
+  const fail=s=>{throw Error(s)}
+  if(!Array.isArray(y)||!y.length||!y.every(x=>x===0||x===1))fail("Nhãn phải là 0 hoặc 1.")
+  const n=y.length, sum=a=>a.reduce((x,z)=>x+z,0)
+  if(!Number.isInteger(k)||k<0||k>=Math.min(sum(y),n-sum(y)))fail("k phải nhỏ hơn cỡ mỗi lớp.")
+  for(const a of [A,B])if(!Array.isArray(a)||a.length<2||!a.every(row=>Array.isArray(row)&&row.length===n&&row.every(Number.isFinite)))fail("Cần ≥2 người mỗi nhóm và đủ điểm số hữu hạn.")
+  if(typeof paired!=="boolean"||(paired&&A.length!==B.length))fail("Kiểm tra thiết kế ghép cặp.")
+  const labels=y.slice()
+  let left=k
+  for(const [i,x] of Object.entries(locked)){
+    if(!Object.hasOwn(y,i)||!Number.isInteger(+i)||typeof x!=="boolean")fail("Ca không hợp lệ.")
+    if(x){labels[i]^=1;left--}
+  }
+  if(left<0)fail("Vượt ngân sách lỗi. Dừng chứng nhận.")
+  function rank(row){
+    const order=row.map((_,i)=>i).sort((i,j)=>row[i]-row[j]),r=[]
+    for(let i=0,j;i<n;i=j){
+      j=i+1
+      while(j<n&&row[order[j]]===row[order[i]])j++
+      for(let t=i;t<j;t++)r[order[t]]=(i+1+j)/2
+    }
+    return r
+  }
+  const a=A.map(rank),b=B.map(rank)
+  function mean(rows,skip){return y.map((_,i)=>sum(rows.map((row,j)=>j===skip?0:row[i]))/(rows.length-(skip>=0)))}
+  const panels=[[-1,-1],...a.map((_,i)=>[i,paired?i:-1])]
+  if(!paired)b.forEach((_,i)=>panels.push([-1,i]))
+  const dot=(r,z)=>sum(r.map((x,i)=>x*z[i]))
+  const P=sum(labels),N=n-P
+  function range(r,single){
+    const pool=[[],[]],base=dot(r,labels)
+    labels.forEach((v,i)=>{if(!Object.hasOwn(locked,i))pool[v].push(i)})
+    return [1,-1].map(dir=>{
+      const [up,down]=pool.map((arr,v)=>arr.slice().sort((i,j)=>dir*(1-2*v)*(r[i]-r[j])))
+      function prefix(arr){const z=[0];for(const i of arr.slice(0,left))z.push(z.at(-1)+r[i]);return z}
+      const u=prefix(up),d=prefix(down)
+      let best={value:dir*Infinity}
+      for(let i=0;i<u.length;i++)for(let j=0;j<d.length&&i+j<=left;j++){
+        const p=P+i-j,value=(base+u[i]-d[j]-(single?p*(p+1)/2:0))/(p*(n-p))
+        if(dir*value<dir*best.value)best={value,i,j}
+      }
+      return {value:best.value,flip:up.slice(0,best.i).concat(down.slice(0,best.j))}
+    })
+  }
+  let sign,full,lo,hi,sepLo=Infinity,sepHi=-Infinity,initial
+  panels.forEach(([i,j],panel)=>{
+    let x=mean(a,i),z=mean(b,j)
+    if(!panel){
+      initial=dot(z.map((v,t)=>v-x[t]),y)/(sum(y)*(n-sum(y)))
+      sign=initial<0?-1:1
+    }
+    if(sign<0)[x,z]=[z,x]
+    const [l,h]=range(z.map((v,t)=>v-x[t]),false)
+    const [xl,xh]=range(x,true),[zl,zh]=range(z,true)
+    sepLo=Math.min(sepLo,zl.value-xh.value)
+    sepHi=Math.max(sepHi,zh.value-xl.value)
+    if(!panel)full=[l.value,h.value]
+    if(!lo||l.value<lo.value)lo={...l,panel,omit:[i,j]}
+    if(!hi||h.value>hi.value)hi={...h,panel,omit:[i,j]}
+  })
+  return {initial,sign,full,lo,hi,sepLo,sepHi,left}
+}
+if(typeof module!=="undefined")module.exports=audit
+
+function nextCase(data,k,locked={}){
+  const r=audit(data,k,locked)
+  const candidates=[...r.lo.flip,...r.hi.flip].filter(i=>r.lo.flip.includes(i)!==r.hi.flip.includes(i)).sort((a,b)=>a-b)
+  const width=r.hi.value-r.lo.value
+  let best=width,index=null
+  for(const i of candidates){
+    const worst=Math.max(...[false,true].map(value=>{
+      const branch=audit(data,k,{...locked,[i]:value})
+      return branch.hi.value-branch.lo.value
+    }))
+    if(worst<best-1e-12){best=worst;index=i}
+  }
+  return {index,width,best,count:candidates.length}
+}
+if(typeof module!=="undefined")module.exports.nextCase=nextCase
+</script>
+<script>
+const $=id=>document.getElementById(id),demoData={paired:true,y:[0,1,0,1,0,1,0,1,0,1,0,1],A:[[1,3,2,4,2,1,3,4,2,3,4,2],[2,3,1,4,3,2,1,3,4,3,2,1]],B:[[1,4,1,4,2,3,2,3,3,4,2,3],[2,4,1,3,1,3,3,4,2,4,1,2]]}
+let data,log=[],report,source
+const fmt=x=>x.toFixed(5)
+function render(){
+  $('suggest').disabled=true
+  $('reason').textContent=''
+  report=null
+  $('save').disabled=true
+  $('warn').textContent=''
+  $('undo').disabled=!log.length
+  $('keep').disabled=$('fix').disabled=true
+  $('meta').textContent=''
+  $('proof').textContent=''
+  document.querySelector('main article').hidden=true
+  $('history').textContent=log.map(([i,x])=>'#'+(i+1)+(x?' sửa':' đúng')).join(' · ')
+  $('budget').textContent=''
+  $('case').replaceChildren()
+  try{
+    if(!data)throw Error('Tệp không hợp lệ. Hãy mở lại hoặc chọn mẫu.')
+    const k=$('k').valueAsNumber,t=$('threshold').valueAsNumber
+    if(!Number.isFinite(t)||t<0||t>1)throw Error('Ngưỡng phải thuộc [0,1].')
+    const locked=Object.fromEntries(log),r=audit(data,k,locked)
+    const {lo,hi,sepLo,sepHi,full}=r
+    $('meta').textContent=source+' · '+data.y.length+' ca · A/B '+data.A.length+'/'+data.B.length+' người đọc · '+(data.paired?'Ghép cặp':'Hai nhóm riêng')
+    $('heading').textContent='Chênh AUROC '+(r.sign===1?'B − A':'A − B')+' · ban đầu '+fmt(Math.abs(r.initial))
+    const status=lo.value>t+1e-10?'Vượt ngưỡng trong mọi kịch bản':hi.value<t-1e-10?'Dưới ngưỡng trong mọi kịch bản':'Chưa chứng nhận vượt ngưỡng'
+    $('status').textContent=status
+    $('span').textContent=fmt(lo.value)+' → '+fmt(hi.value)
+    const low=Math.min(t,sepLo)-.01,high=Math.max(t,sepHi)+.01,pos=x=>100*(x-low)/(high-low)
+    $('chart').replaceChildren()
+    for(const [name,l,h] of [['Nhãn chung',lo.value,hi.value],['Chỉ toàn nhóm',...full],['Hai khoảng riêng',sepLo,sepHi]]){
+      const track=document.createElement('div')
+      track.className='track'
+      track.innerHTML='<i style="left:'+pos(l)+'%;width:'+(pos(h)-pos(l))+'%"></i><b style="left:'+pos(t)+'%"></b>'
+      $('chart').append(name+'  '+fmt(l)+' … '+fmt(h),track)
+    }
+    const witnesses=[lo,hi].map((v,j)=>{
+      const [a,b]=v.omit
+      const group=!v.panel?'toàn nhóm':'bỏ '+[a>=0?'A'+(a+1):'',b>=0?'B'+(b+1):''].filter(Boolean).join(' và ')
+      const ids=v.flip.map(i=>i+1)
+      const p=document.createElement('p')
+      p.textContent=(j?'Cao nhất':'Thấp nhất')+' · '+group+' · '+(ids.length?'đảo ca '+ids.join(', '):'giữ nhãn còn lại')
+      $('proof').append(p)
+      return {group,ids,value:v.value}
+    })
+    $('budget').textContent=log.length+' ca đã kiểm · còn tối đa '+r.left+' lỗi'
+    for(const [i,v] of data.y.entries())if(!Object.hasOwn(locked,i))$('case').add(new Option('Ca '+(i+1)+' · nhãn '+v,i))
+    $('keep').disabled=$('fix').disabled=log.length===data.y.length
+    $('suggest').disabled=false
+    $('save').disabled=false
+    report={source,k,threshold:t,status,contrast:$('heading').textContent,witnesses,full,sepLo,sepHi,review:log.map(([i,corrected])=>({id:i+1,corrected}))}
+    document.querySelector('main article').hidden=false
+  }catch(e){$('warn').textContent=e.message}
+}
+function load(d,name){data=d;source=name;log=[];render()}
+$('suggest').onclick=()=>{
+  const r=nextCase(data,report.k,Object.fromEntries(log))
+  if(r.index!==null)$('case').value=r.index
+  $('reason').textContent=r.index===null?'Không có ca đơn lẻ bảo đảm thu hẹp khoảng.':'Ca '+(r.index+1)+' · độ rộng còn tối đa '+fmt(r.best)+' thay vì '+fmt(r.width)+'. Xét cả hai kết quả xác minh. Đây không phải xác suất nhãn sai.'
+}
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;let d;try{d=JSON.parse(await f.text())}catch{}load(d,'Tệp cục bộ');e.target.value=''}
+$('demo').onclick=()=>{$('k').value=2;$('threshold').value=.01;load(demoData,'Giả lập')}
+$('format').textContent=JSON.stringify(demoData)
+for(const id of ['k','threshold'])$(id).oninput=render
+for(const id of ['keep','fix'])$(id).onclick=()=>{log.push([+$('case').value,id==='fix']);render()}
+$('undo').onclick=()=>{log.pop();render()}
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));a.download='auroc.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$('demo').click()
+</script></html>
