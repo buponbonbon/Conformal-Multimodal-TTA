@@ -53,6 +53,10 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
+### E034 · 2026-12-24 · RUNNING
+
+[Ba lượt đã khóa](claims/PLAN.md). python claims/fragility.py /tmp/cxr34. Base 51b0a9b.
+
 ### E033 · 2026-12-24 · A3 · DONE
 
 python a3/study/analyze.py --self-test. Chỉ kiểm phần mềm với dữ liệu giả, yêu cầu phân biệt giảm 25%, giảm 10%, có chứng nhận sai và thiếu cặp. Không tính vào nghiệm thu người thật.
