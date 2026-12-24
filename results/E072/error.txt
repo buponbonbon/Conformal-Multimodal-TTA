@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/UMP-PEFT-Oncology/gate/exact.py", line 119, in <module>
+    if veto(rows,y0,r,k)[0]:
+       ^^^^^^^^^^^^^^^^^
+TypeError: veto() takes 2 positional arguments but 4 were given

@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E072 FAILED** · kiểm công thức giá trị chính xác và cận tăng cường.
 - **E071 DONE** · xác nhận E070 và kiểm điểm 167 bp.
 - **E070 PARTIAL** · kiểm thử lại E069 giữ CSP.
 - **E064–068 DONE, E069 FAILED** · [Giao thức](gate/PLAN.md) · kiểm tra GO/PIVOT/STOP trước ESWA.
@@ -53,6 +54,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E072 | FAILED | Không sai giá trị khi vét cạn, loại trừ chỉ bằng cận hợp lệ |
 | E071 | ĐẠT tái lập | Khớp E070, kiểm chéo nếu tìm được phương án ở 167 bp |
 | E070 | PARTIAL | Giữ toàn bộ tiêu chí E069 |
 | E064–069 | E068 DONE, E069 FAILED | [Tiêu chí khóa trước](gate/PLAN.md) |
@@ -82,6 +84,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E072 · 2026-12-24 UTC · FAILED
+
+PYTHONPATH=stress python gate/exact.py. Dùng quy tắc hiệu chỉnh số nguyên trên 100 bảng 8 dòng, toàn bộ tập chọn và r từ 0 đến 8. Kiểm 1,67% bằng cận buộc chọn ca lợi ích cao, đối chiếu loại trừ trên bài nhỏ. Không thay tiêu chí ứng dụng.
+Lỗi gọi veto với 4 tham số thay vì 2, chưa có kết quả.
 
 ### E071 · 2026-12-24 UTC · DONE
 

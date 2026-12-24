@@ -38,7 +38,7 @@ function audit(input,bp,limit,probe=null){
       if(value(t)<value(t+1))lo=t+1;else hi=t;
     }
     const margin=value(lo);
-    if(margin!==0)return {price:lo,margin,pass:margin>0};
+    if(margin!==0&&!probe?.exact)return {price:lo,margin,pass:margin>0};
     // A zero relaxation can be strict on the integer lattice.
     const diff=[],t=lo;
     let base=0,free=0,up=0,down=0;
@@ -67,7 +67,7 @@ function audit(input,bp,limit,probe=null){
       if(!free)step=2;
     }
     const touch=[Math.floor((n-t)/2),Math.ceil((n-t)/2)].some(k=>k>=left&&k<=right&&(k-left)%step===0);
-    return {price:t,margin,left,right,step,pass:!touch};
+    return {price:t,margin,left,right,step,minimum:margin+Number(!touch),pass:margin+Number(!touch)>0};
   }
   if(probe)return ds.map(c=>row(c,probe.mask,probe.r));
   const test=(mask,r)=>ds.every(c=>row(c,mask,r).pass);
