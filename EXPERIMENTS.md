@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **E055 DONE** · cận loại trừ tỷ lệ và phương án theo trọng số.
 - **E054 DONE** · mở rộng kiểm tra E048–50.
 - **E046–053 DONE, một phần** · [Giao thức](stress/PLAN.md) · giữ HOLD JBHI.
 - **Bản thảo AUROC sau E045** · [Bài chính](paper/main.pdf) · [Phụ lục](paper/supplementary.pdf) · [Nguồn và kiểm tra DOI](paper/README.md). Chỉ biên tập và biên dịch, không chạy thêm thực nghiệm. 47 DOI đã đối chiếu qua nguồn thư mục, chưa xác minh trực tiếp qua Crossref.
@@ -46,6 +47,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E055 | ĐẠT | Cận đa giá và kiểm trực tiếp |
 | E054 | PARTIAL | ViT, Swin, LURE và kế hoạch theo tỷ lệ lỗi |
 | E046–053 | MỘT PHẦN | [Kiểm tra sau phản biện](stress/PLAN.md) |
 | G0 · Sàng lọc | ĐẠT | Có ít nhất một tín hiệu cải thiện và một tình huống thất bại có thể kiểm tra. E001–E003 chỉ dùng phát triển giả thuyết. |
@@ -69,6 +71,11 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E055 · 2026-12-24 UTC · DONE
+
+python stress/price.py trên nền bfbe4be. Kiểm cận theo giá với 100 bảng nhỏ vét cạn, sau đó RSNA. Loại 2% chỉ nếu mọi ngân sách bị chặn. Thử tìm phương án 0,1/0,5/1% bằng lưới 11 trọng số, xác minh trực tiếp từng kết quả. Không khẳng định tối ưu.
+[E055](results/E055/summary.json) · 620 loại trừ trong 800 kiểm tra, không sai so với vét cạn. RSNA chặn toàn bộ đoạn 12454–14299 với r=249, từ 14300 thì r≥286. Loại 2% trong giả định nhãn cố định. Kế hoạch kiểm lại 12889, 13531 và 14688 ca tại 0,1/0,5/1%.
 
 ### E054 · 2026-12-24 UTC · DONE
 

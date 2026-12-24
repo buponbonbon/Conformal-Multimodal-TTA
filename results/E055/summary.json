@@ -1,0 +1,22 @@
+{
+  "excluded": 620,
+  "checked": 800,
+  "feasible": 43,
+  "excluded_12454_to_14299": true,
+  "nodes": 1,
+  "10": {
+    "images": 12889,
+    "weight": 5,
+    "r": 12
+  },
+  "50": {
+    "images": 13531,
+    "weight": 5,
+    "r": 67
+  },
+  "100": {
+    "images": 14688,
+    "weight": 5,
+    "r": 146
+  }
+}
