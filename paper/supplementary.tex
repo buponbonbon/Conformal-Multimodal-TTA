@@ -289,13 +289,52 @@ For $r=1$ require robustness separately to one addition and one removal. For eac
 All 24 eight-case checks matched enumeration (10 feasible). At 45 seconds per instance the solver reported lower and feasible counts of 270--274 and 298--302 on Kermany for zero and one error, respectively. For NIH at one error the first two leave-one-pair-out panels gave 494--555 and the full plus first reduced panel gave 487--544. All four timed out. Solver bounds are numerical, without independent proof of optimality.
 
 \head{S8.3. Transfer and software (E050--052)}
-On the Wisconsin diagnostic breast cancer data, a stratified 40\% test split (228 cases, seed 5001, malignancy positive) gave histogram gradient boosting AUROC differences of $-0.00387$ versus standardized logistic regression and $+0.11415$ versus a depth-three tree. At score 0.5, sensitivity and specificity differences were $-0.0471,+0.0070$ and $+0.0471,+0.0350$, respectively. For each endpoint, sum signed prediction differences in its reference class. Sort the changes caused by toggling each class membership and stop at a nonpositive sum. First failure counts were 0 and 1 versus logistic regression, 4 and 5 versus the tree (100 synthetic endpoint checks). The offline export reproduced 40 Python counts across two viewport sizes. No human factors assessment was made.
+On the \href{https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic}{Wisconsin diagnostic breast cancer data}, a stratified 40\% test split (228 cases, seed 5001, malignancy positive) gave histogram gradient boosting AUROC differences of $-0.00387$ versus standardized logistic regression and $+0.11415$ versus a depth-three tree. At score 0.5, sensitivity and specificity differences were $-0.0471,+0.0070$ and $+0.0471,+0.0350$, respectively. For each endpoint, sum signed prediction differences in its reference class. Sort the changes caused by toggling each class membership and stop at a nonpositive sum. First failure counts were 0 and 1 versus logistic regression, 4 and 5 versus the tree (100 synthetic endpoint checks). The offline export reproduced 40 Python counts across two viewport sizes. No human factors assessment was made.
 \clearpage
 \section{Estimation and certification}
 \head{S9.1. Sampling with replacement (E049)}
-On NIH let $h_i$ be the summed doubled rank difference divided by $10n$. Estimate the means of $z$ and $hz$ by their historical means plus the sample mean of each adjudication residual divided by $nq_i$, where $q_i$ is the draw probability. The plug-in ratio divides the estimated second moment (mean of $hz$) by $\hat p(1-\hat p)$ where $\hat p$ estimates prevalence. The ratio need not be unbiased. Uniform sampling used $1/n$. Targeted sampling mixed 20\% uniform with 80\% proportional to $|h_i|$. Each cell used 500 repetitions (seed 4901). One invalid prevalence in the uniform 100-draw cell was treated as no positive decision.
+On NIH let $h_i$ be the summed doubled rank difference divided by $10n$. Estimate the means of $z$ and $hz$ by their historical means plus the sample mean of each adjudication residual divided by $nq_i$, where $q_i$ is the draw probability. The plug-in ratio divides the estimated mean of $hz$ by $\hat p(1-\hat p)$ where $\hat p$ estimates prevalence. The ratio need not be unbiased. Uniform sampling used $1/n$. Targeted sampling mixed 20\% uniform with 80\% proportional to $|h_i|$. Each cell used 500 repetitions (seed 4901). One invalid prevalence in the uniform 100-draw cell was treated as no positive decision.
 
 The adjudicated difference was 0.09440. At 300 draws uniform and targeted estimates exceeded 0.01 in all repetitions, but also exceeded 0.10 in 32.4\% and 33.2\%, respectively. Mean distinct images were 250.9 and 238.3. The rank certificate with one residual error had established neither claim at 300 distinct images. These are point decisions on one table, not calibrated tests or a comparison at equal risk. Repeated simulations quantify randomness of sampling on this table only.
+\head{S9.2. Sampling without replacement}
+On the same NIH table we applied the LURE weights of Kossen et al.\ \cite{kossen21a} separately to the two residual means in S9 (500 repetitions, seed 5401). We sampled without replacement, either uniformly or proportionally to fixed weights $0.2+0.8|h_i|/\overline{|h|}$ renormalized over remaining images. At 300 distinct images, uniform and targeted root mean squared errors were 0.01352 and 0.01184. All estimates exceeded 0.01. Of 500 estimates, 156 and 184 exceeded 0.10, respectively. At census both recovered the exact difference. These frequencies concern uncalibrated point decisions on one finite table. LURE corrects the component means, not the nonlinear ratio.
+
+\clearpage
+\section{Proportional residual caps and additional score tables}
+\head{S10.1. Conditional exclusion across review sizes (E054--056)}
+For a fixed answer vector $y$ and $k$ selected images, set $r(k)=\lfloor\rho k\rfloor$. The set of feasible review sizes need not be upward closed. We use monotonicity in the allowed number of errors for a \emph{fixed} selection instead. All statements below concern the historical-answer scenario. They do not rule out obtaining different answers.
+
+For one contrast at margin 0.01 let $c_i=50d_i$, where $d_i$ is the doubled rank difference. Define
+\[
+ B(t)=\min_{0\le p\le n,\ p\in\mathbb Z}\{tp-p(n-p)\}+\sum_i\min(0,c_i-t),
+ \qquad g_i(t)=[(2y_i-1)(c_i-t)]_+ .
+\]
+Choose any fixed set $F$ of at most $r$ indices, separately for each contrast. A valid plan $S$ must still succeed when $S\cap F$ is entirely unrestricted. Hence for some integer $t\in[1-n,n-1]$,
+\[
+ B(t)+\sum_{i\in S\setminus F}g_i(t)\ge 1.
+\]
+Indeed the right price maximizes this expression by the discrete convex identity in S6.4. Equivalently, sorted free costs give a convex sequence in positive count. Its minimizing count admits a price common to the subgradients of the rank cost and the supergradients of the concave prevalence term, with endpoint prices sufficient for class boundaries. All costs have integer scale.
+
+On each interval upper-bound the concave $B$ by its active affine line at the midpoint. For any nonnegative integer weights summing to ten, the weighted sum of the two relaxed expressions is convex in the two prices. Its maximum on a rectangle occurs at a corner. At each corner the largest value attainable with $k$ reviews is the weighted intercept plus the $k$ largest combined gains, with gains on the respective $F$ zeroed. If all four values are below ten, that rectangle cannot support a plan. Splitting into integer subintervals preserves the exclusion. We choose $F$ by largest gains at the initial free optimum's price. This is a valid attack, not necessarily a worst one.
+
+For RSNA, the zero-error bound of 12,442 forces at least one permitted error at 2\%, hence the one-error lower bound of 12,454 applies. Through 14,299 reviews we can allow at least 249 errors. The rectangle bound excluded even 14,299 reviews at 249 errors. At 14,300 or more, 286 errors suffice to defeat the claim even after full review at that fixed cap. These intervals exhaust the budgets. In 800 small budget checks, all 620 exclusions agreed with enumeration. The argument gives a sufficient test for impossibility. Failure to exclude does not establish feasibility.
+
+For construction, order cases by a weighted sum of the two initial gains. For a fixed cap search the shortest passing prefix, then raise the cap to the floor implied by that size and verify again. At 0.1\%, 0.5\% and 1\% the equal-weight plans used 12,889, 13,531 and 14,688 images, respectively. Each was verified against unrestricted remaining labels. The plans are upper bounds, without an optimality claim.
+\clearpage
+\section{Cross-checks and source provenance}
+\head{S11.1. Offline review planner}
+The independent browser implementation uses a single price rectangle and a tangent at zero. If a plan requires at least $L$ reviews, it must tolerate at least $\lfloor\rho L\rfloor$ errors. Recompute the lower bound at this cap, retaining the larger lower bound, for at most eight updates. A bound exceeding the table size, or a forced cap reaching the first failure at full review, excludes every size. The search for a sufficient plan is limited to 20 updates and caps up to 350, with a separate full-review check. A timeout or inconclusive bound must not be interpreted as infeasibility.
+
+On the RSNA grid (1.00 to 2.00\% in 0.05 percentage point increments), the last constructed plan at 1.55\% used 17,546 cases. The next seven rates were unresolved and both 1.95\% and 2.00\% were excluded. A plan valid at a rate remains valid at a lower rate at the same size. The results therefore bracket a transition without identifying it exactly. On Kermany, the zero-error price bound of 246 forces at least two errors at 1\%, which already defeats full review. The browser was checked on 100 synthetic tables of eight cases with exhaustive enumeration. Python independently checked the exported feasible sets. The original one-error review log remains separate from these forecasts.
+
+\head{S11.2. Additional public prediction tables}
+We fixed ViT and Swin as candidates against DenseNet and EfficientNet, checked unique keys and identical reference labels, and retained all 14 findings on the ViT table. At zero errors and full review, 12 of 14 exceeded both margins of 0.01. Cardiomegaly and pneumonia failed. Only 11 passed with one residual error. For pneumothorax the first failure occurred at 22 changes. The 16,128 images included 129 exact identifier matches to the NIH replay. In the 624-image pneumonia table, Swin differences were $+0.0096$ and $-0.0085$. Absence of exact filename matches cannot establish independence. These are repository predictions with unverified training histories, not independent prospective validation.
+
+\small
+ViT: \url{https://github.com/sogang-cxr-cad/CXR-CAD}\\Revision \code{3c59d010133d04e85aa7a4e57b9a3a59a2f3414d}.\\
+Swin: \url{https://github.com/Nadeeen232/Chest-XRay-ML-Project}\\Revision \code{a6fab12dd39780b3e0df74e8a000642d8824f9b5}.
+\normalsize
+\clearpage
 \begingroup
 \small
 \bibliographystyle{IEEEtran}

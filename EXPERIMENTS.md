@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **Kết luận sau E056 · HOLD JBHI** · [Đánh giá và tái lập](stress/README.md) · [Web](stress/RateAudit.html) · [Bản chính 6 trang](paper/main.pdf) · [Phụ lục 13 trang](paper/supplementary.pdf). Giữ hướng kiểm toán ngân sách theo tỷ lệ lỗi.
 - **E056 DONE** · tái kiểm chéo và tích hợp tỷ lệ vào web.
 - **E055 DONE** · cận loại trừ tỷ lệ và phương án theo trọng số.
 - **E054 DONE** · mở rộng kiểm tra E048–50.

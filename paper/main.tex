@@ -19,7 +19,7 @@
 \author{Anonymous manuscript for methodological review}
 \maketitle
 \begin{abstract}
-Medical imaging benchmarks often compare one candidate against several alternatives on the same labeled cases. A budget sufficient for either comparison separately may fail to support both together. We study the number of reference reviews needed to certify a prespecified empirical area under the receiver operating characteristic curve (AUROC) advantage when unreviewed labels are unrestricted and up to $r$ reviewed labels can still be wrong. For one contrast, an exchange argument and a monotone search give the exact minimum cost under favorable or specified future answers in $O(n\log n)$ time for fixed $r$. For two contrasts, we derive a shared lower bound and construct a feasible plan. On 26,684 public chest radiograph prediction rows, with one residual disagreement and a margin of 0.01, separate plans required 9,979 and 9,876 reviews assuming historical labels were confirmed. Any joint plan under those answers required at least 12,454 reviews, and a plan of 12,916 sufficed. On a second table of 502 images, the joint interval was 287--303. Only the larger table met all prespecified joint planning targets. In a separate replay of 810 radiographs, replanning required 616 reviews versus 627 for the strongest tested control. These results delineate when a review budget can support a finite-sample comparison. They do not establish a clinical time saving or a population performance advantage.
+Medical imaging benchmarks often compare one candidate against several alternatives on the same labeled cases. A budget sufficient for either comparison separately may fail to support both together. We study the number of reference reviews needed to certify a prespecified empirical area under the receiver operating characteristic curve (AUROC) advantage when unreviewed labels are unrestricted and up to $r$ reviewed labels can still be wrong. For one contrast, an exchange argument and a monotone search give the exact minimum cost under favorable or specified future answers in $O(n\log n)$ time for fixed $r$. For two contrasts, we derive a shared lower bound and construct a feasible plan. On 26,684 public chest radiograph prediction rows, with one residual disagreement and a margin of 0.01, separate plans required 9,979 and 9,876 reviews assuming historical labels were confirmed. Any joint plan under those answers required at least 12,454 reviews, and a plan of 12,916 sufficed. On a second table of 502 images, the joint interval was 287--303. Only the larger table met all prespecified joint planning targets. In an exploratory analysis allowing the error cap to grow with the number reviewed, 17,546 reviews sufficed at 1.55\% on this table, yet full review failed. At 1.95\% no review size sufficed under historical answers. In a separate replay of 810 radiographs, replanning required 616 reviews versus 627 for the strongest tested control. These results delineate when a review budget can support a finite-sample comparison. They do not establish a clinical time saving or a population performance advantage.
 \end{abstract}
 \begin{IEEEkeywords}
 Area under the ROC curve, diagnostic accuracy, imperfect reference standard, label uncertainty, medical image analysis, robust optimization.
@@ -232,8 +232,33 @@ In the NIH replay, 43 labels changed from negative to positive and 57 in the oth
 The exact decision rule agreed with exhaustive enumeration in 900 small states. Both cost definitions agreed in 4,320 comparisons with exhaustive search. Among 600 small joint settings, 199 were feasible. The interval contained the optimum in all feasible settings and closed in 121. These are correctness checks on related synthetic cases, not estimates of performance in hospitals. The standalone tools were tested in offline Chromium at two viewport widths. The shared tool displays projected costs separately from live certification and does not credit unverified labels toward either claim.
 
 \subsection{Stress tests after the primary analysis}
-With all historical answers confirmed, the joint RSNA claim first failed at 286 adverse changes, versus just two on the 12,916-image plan. At a residual cap of one percent of reviewed images rounded down, full review therefore passed while the proposed plan failed. On Kermany both plans failed at two changes. On NIH, allowing arbitrary changes within patients gave a first failure at 31 patients versus 81 individual images. These are conditional breakpoints, not estimates of reader error. Supplementary Sections S8--S9 report solver timeouts, fixed-threshold endpoints and a comparison with sampling.
+Under historical answers, the RSNA claim first failed at 286 adverse changes after complete review, versus two on the 12,916-image plan. Suppose the allowed count is $\lfloor\rho k\rfloor$ after $k$ reviews. A plan must remain valid when any fixed subset of up to that many reviewed answers is ignored. For each contrast we free a set of high-impact cases, then bound the combined gains of the remaining reviews over supporting prices (Supplementary Section S10). Iterating the implied minimum size and error count can exclude every budget.
 
+At 1.55\%, a plan of 17,546 passed with 271 allowed errors. Full review failed with 413 allowed errors. This reversal arises from the growing cap, not deterioration in the readings. At 1.95\% every budget was excluded (Fig.~\ref{fig:rate}). On Kermany even 1\% was excluded. These are stress scenarios, not measured rates. On NIH, first failure occurred at 31 patients with arbitrary within-patient changes or at 81 individual images. Sections S8--S11 report solver limits, sampling comparisons and additional predictions. ViT cleared both margins for 12 of 14 findings at zero errors, while Swin failed on a separate pneumonia table.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=5.9cm,y=.32cm,font=\scriptsize]
+\fill[sea!10] (1,12) rectangle (1.55,18.6);
+\fill[black!5] (1.6,12) rectangle (1.9,18.6);
+\fill[rust!18] (1.95,12) rectangle (2,18.6);
+\foreach \y in {12,14,16,18}{
+\draw[black!18] (1,\y)--(2,\y);
+\node[left] at (1,\y){\y};
+}
+\node[anchor=west] at (1,19.3){Reviewed images (thousands)};
+\foreach \x in {1,1.25,1.55,1.75,1.95}{
+\node[below] at (\x,12){\x};
+}
+\draw[ink,thick] plot[mark=*,mark size=.9pt] coordinates {(1,14.688)(1.05,14.832)(1.1,14.964)(1.15,15.098)(1.2,15.249)(1.25,15.413)(1.3,15.615)(1.35,15.884)(1.4,16.168)(1.45,16.519)(1.5,16.906)(1.55,17.546)};
+\draw[sea,dashed,thick] plot coordinates {(1,13.266)(1.05,13.332)(1.1,13.406)(1.15,13.473)(1.2,13.549)(1.25,13.628)(1.3,13.704)(1.35,13.772)(1.4,13.852)(1.45,13.942)(1.5,14.023)(1.55,14.107)};
+\node at (1.75,15){Unresolved};
+\node[rotate=90,text=rust] at (1.975,15.3){Excluded};
+\node at (1.5,10.4){Allowed error rate (\%)};
+\end{tikzpicture}
+\caption{RSNA under historical answers. Solid points are feasible plans, the dashed line gives lower bounds. Colors describe tested rates. The precise transition remains unknown.}
+\label{fig:rate}
+\end{figure}
 \section{Discussion}
 The main finding is a discrepancy in review requirements. Even if one can afford to certify either comparison separately, the evidence needed for one may leave a different set of cases exposed in the other. On RSNA this discrepancy could be proved without solving the joint optimization to equality. For a budget strictly between our lower and upper bounds, the correct response is that feasibility remains unresolved.
 
@@ -250,7 +275,6 @@ For a single empirical AUROC contrast, the best attainable and fixed-answer revi
 \section*{Data and Code Availability}
 The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Section S7 lists pinned revisions and procedures. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript.
 
-\IEEEtriggeratref{50}
 \bibliographystyle{IEEEtran}
 \bibliography{references}
 \end{document}
