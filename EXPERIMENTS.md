@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E114 DONE · Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung.
 - E113 DONE · Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS.
 - E112 DONE · Ngưỡng 0,3–0,7 cần thêm nhãn ở 54/81 ô có thể mở rộng, cả sáu nguồn, 85/98 vượt cận từng ngưỡng. 0,4–0,6 thêm ở 49/103.
 - E111 PARTIAL · 480/480 đúng, 168 khả thi. Net benefit quy về phủ khoảng. Ba trang ESWA lỗi 403, OpenAlex 503. Europe PMC tìm được 10.1002/bimj.201800240.
@@ -102,6 +103,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
 | E112 | DONE | Ngưỡng 0,3–0,7 cần thêm nhãn ở 54/81 ô có thể mở rộng, cả sáu nguồn, 85/98 vượt cận từng ngưỡng. 0,4–0,6 thêm ở 49/103. |
 | E111 | PARTIAL | 480/480 đúng, 168 khả thi. Net benefit quy về phủ khoảng. Ba trang ESWA lỗi 403, OpenAlex 503. Europe PMC tìm được 10.1002/bimj.201800240. |
@@ -174,6 +176,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E114 · 2026-12-25 UTC · DONE
+Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung.
+python decisioncurve/priority.py E114. Kiểm tra Crossref về cấu trúc khoảng và truy vấn Europe PMC về verification bias, imperfect reference và net benefit. Mã cùng commit, results/E114.
 
 ### E113 · 2026-12-25 UTC · DONE
 Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS.
