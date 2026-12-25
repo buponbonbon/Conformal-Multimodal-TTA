@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E078 DONE · RSNA k=17035 r=283, cực trị 190617 và 47607, cận dưới 1,667155856%. Không so cùng cap.
 - E077 DONE · [Web](replay/index.html) 309 lá trong 32,82 s Chromium, từ chối 6/6 ca sai. Cận trên 1,669998824%, cải thiện rất nhỏ. HOLD ESWA.
 - E076 FAILED · Chromium chặn file URL trước khi kiểm tra, không có đầu ra. Chuyển sang HTTP localhost.
 - **Bản thảo sau E075 · PIVOT phương pháp, HOLD ESWA** · [Main 7 trang](paper/main.pdf) · [Phụ lục 17 trang](paper/supplementary.pdf) · [Phản biện nội bộ](paper/review-vi.pdf). Chứng minh chẵn/lẻ mở rộng biên hữu tỉ, chưa chạy DP đầy đủ. 73 tài liệu, 65 DOI.
@@ -59,6 +60,7 @@
 
 ## Các giai đoạn và tiêu chí nghiệm thu
 
+| E078 | ĐẠT | Cận dưới > 1,665%, hai cực trị dương |
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 | E077 | ĐẠT | Giữ cổng E076 qua localhost |
 |---|---|---|
@@ -97,6 +99,9 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E078 · 2026-12-25 UTC · DONE
+python replay/plan.py E078. RSNA E074, tất định NumPy, quét giá và trọng số, trừ r lợi ích lớn nhất toàn tập trước khi chọn prefix, so cận 286/17228, kiểm E074. Thăm dò cùng dữ liệu, không CI. results/E078.
 
 ### E077 · 2026-12-25 UTC · DONE
 python replay/test.py E077, giữ E076, localhost cổng 8342 thư mục replay, results/E077.
