@@ -448,6 +448,57 @@ E078 searched price grids 11,700 to 14,500 and 13,200 to 14,800 in steps of 200,
 \head{S16.3. Browser replay}
 The standalone worker checks input digests, recomputes ranks, enumerates removals and additions with binary search over the free positive count, and evaluates every corner of the supplied trees. Integer arithmetic stays below $2^{53}$ for this fixed profile: weighted gains sum to at most $10000n(101n)$ and the absolute weighted intercept is bounded by $10000(205n^2)$, together below the limit. The checker is specific to this profile. A rejected proof leaves the question unresolved. Test corruptions cover a missing block, wrong cap, malformed split, invalid weight, failed corner and substituted input. These tests do not validate the source labels or establish usability.
 \clearpage
+\section{A simultaneous bound for every size and error cap}
+\head{S17.1. Computing the envelope}
+At margin 0.01 use S13 notation. For a contrast and price $t$, sort the nonnegative gains of all cases in decreasing order. Let $P_t(k)$ denote their first $k$ terms summed, with $P_t(0)=0$. For $0\le r\le k$, the maximum of $G(t)$ over size-$k$ sets equals
+\[
+ B(t)+P_t(k)-P_t(r).
+\]
+Indeed, after the largest $r$ selected gains are removed, each remaining order statistic is at most its full-table counterpart at the same index before removal. The first $k$ gains attain equality. Define
+\[
+ R(k)=\max_{1-n\le t\le n-1,\ t\in\mathbb Z}
+ \min\left(\{r\in[0,k]\cap\mathbb Z:P_t(r)>B(t)+P_t(k)\}\cup\{k+1\}\right).
+\]
+A cap at least $R(k)$ rules out every such set by S13. The strict inequality retains potential integer corrections when the relaxed bound is zero. Smaller caps need not admit a certificate. For multiple contrasts, one failing contrast suffices. Iterate over sizes with any supplied integer cap schedule. Different contrasts can use different prices, but ultimately require the same selected set.
+
+\emph{Complexity.} Sort the coefficients once within each historical class, descending for positives and ascending for negatives. Within either list the gain order is unchanged by the price. Merge the two lists at each integer price. The first prefix crossing the threshold above moves only forward as $k$ increases, since $P_t(k)$ is nondecreasing. A pointer can sit at $k+1$ until the next iteration. The full array takes $O(n^2)$ time per contrast and $O(n)$ working space. This concerns exclusions only. Joint rectangle subdivision has a separate cost. Independently checkable optimization proofs have precedent (Cheung, Gleixner and Steffy, \href{https://arxiv.org/abs/1611.08832}{Verifying Integer Programming Results}). The price sweep exploits the specific paired margin.
+
+\head{S17.2. Checks}
+In Chromium, 60 seven-row tables with tied scores, two contrasts and 128 masks per table gave 15,360 comparisons against direct pair counts over all completions. No sound exclusion was contradicted. The browser tries joint price rectangles on unresolved sizes grouped by equal cap, returning unknown on search failure. For additional exclusions, Python separately sorted all gains at each price, searched prefixes, checked every supplied rectangle corner and checked size coverage. Positive plans were checked by enumerating additions and removals and minimizing over free counts. These checks share the mathematical assumptions.
+
+\head{S17.3. Interpretation}
+At 75\% capacity E085 closed six previously unresolved cells from S15, four by separate contrasts and two by joint bounds (Digits 8 and Ionosphere). The 9 feasible cells are therefore an upper bound as well as attained. Breast cancer (scikit-learn), Banknote, Spambase, Seeds and Glass added 60 cells at the same capacity. Of these, 20 were feasible versus 19 by equal gains, with five additional exclusions from separate bounds. Even an exact search cannot attain five additional percentage points in either panel. Decisions condition on the historical labels. No live human reviews were observed.
+\clearpage
+\section{Matched review effort and external replay}
+\head{S18.1. Locked extension}
+Before E086 we recorded the protocol in commit 60e3b11. Ecoli, Yeast, Balance Scale, Image Segmentation (training file), Statlog Vehicle and Waveform v1 provided 31 one-versus-rest tasks, requiring at least 20 cases of each binary class before splitting. We used S15's models, stratified split, rates and capacities. At 75\% capacity, equal gains produced 27 feasible decisions versus 31 for the portfolio. Additional successes occurred on Balance Scale, Vehicle and Waveform. The difference of 2.58 percentage points missed five points. All 19 previously unresolved cells were excluded, leaving 124 exclusions in total. At full capacity the same counts of feasible decisions and exclusions held. Thus at 75\% capacity the observed portfolio attained the feasibility ceiling on all three panels. This is not a general optimality guarantee.
+
+The separate cost endpoint compares the number of reviews summed over cells where a control succeeds. The stronger control takes the shortest prefix among absolute rank difference, equal gains at separately chosen prices and equal gains at the historical prevalence price. The portfolio contains those options. Weak dominance is automatic, and only the size of the improvement is informative. The protocol required at least ten matches across two sources, no control losses, at least 5\% fewer reviews and strict savings on two sources.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Source & Matches & Control & Portfolio\\
+\midrule
+Ecoli &3&246&231\\
+Yeast &5&1,702&1,493\\
+Balance Scale &4&420&418\\
+Segmentation &4&160&144\\
+Vehicle &2&432&370\\
+Waveform &9&11,496&9,213\\
+\midrule
+Total &27&14,456&11,869\\
+\bottomrule
+\end{tabular}
+\end{center}
+The reduction was 17.90\%, or 10.27\% excluding Waveform. For 11 cells allowing at least one error in both plans the totals were 9,192 and 7,479. At a fixed rate the absolute cap can drop when the plan shrinks.
+
+\head{S18.2. Same absolute error tolerance}
+E088 fixed caps at 0, 1, 2 and 5, repeated seeds 6901--6903 and added both single-contrast orders at the historical price to the control. All plans used the same 75\% capacity. Each arm found plans in the same 77 of 372 cells. No infeasibility claim follows for the remainder. Of 279 positive-cap cells, 46 had matched plans. Their totals were 37,359 versus 31,254 (16.34\% fewer). By seed the pairs were 12,474 versus 10,304, 12,421 versus 10,493 and 12,464 versus 10,457. Without Waveform, 19 positive-cap matches remained (4,068 versus 3,772). Both arms were checked separately. Tasks, rates and splits reuse observations. These sums are descriptive and do not measure distinct patients or elapsed review time. The savings concern the order portfolio, not the proof checker.
+
+\head{S18.3. Exported decisions}
+E089 exercised Chromium file input and download on 20 synthetic tables of 60--79 cases. A Python checker recomputed the two arrays, verified all 100 positive and 100 negative decisions, and rejected 80 mutations (missing row, changed rate, changed bound or reversed decision). These deliberate tests do not estimate a general detection probability. The checker assumes trusted data and checks mathematical claims, not provenance.
+\clearpage
 \begingroup
 \small
 \bibliographystyle{IEEEtran}

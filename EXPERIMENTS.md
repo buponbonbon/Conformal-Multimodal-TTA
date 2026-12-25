@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- **Sau E089 · HOLD ESWA** · [Bản chính](paper/main.pdf) 7 trang, [S17–18](paper/supplementary.pdf) 20 trang, [web đa bộ](transfer/Frontier.html), [phạm vi novelty](transfer/overlap.md). 16 bộ, ba panel đều FAIL +5 điểm. PASS riêng chi phí có điều kiện. E088 bỏ Waveform cap dương 3772/4068. Ưu tiên chưa được xác nhận.
+
 - E089 DONE · Chromium xuất 20/20 biên nhận, Python kiểm 100 quyết định dương và 100 âm, từ chối 80/80 bản sửa. Dữ liệu tổng hợp.
 - E088 DONE · 46 ô ghép cap dương 31254/37359, giảm 16,34% PASS. Cả hai tìm cùng 77/372 phương án. Bỏ Waveform toàn cap 7590/8246. Không tuyên bố hơn SOTA.
 - E087 PARTIAL · 10/13 URL trực tiếp truy cập được. Cheung đã kiểm chứng chứng chỉ độc lập. Chen–Poss còn thiếu toàn văn. Xem transfer/overlap.md.
