@@ -1,0 +1,33 @@
+<!doctype html><meta charset=utf-8><title>AUROC proof replay</title>
+<style>body{max-width:760px;margin:7vh auto;padding:1em;background:#102433;color:#e4f3ef;font:17px/1.55 system-ui}button,pre{padding:1em;border:0;border-radius:8px;background:#a8eedb;color:#123}pre{white-space:pre-wrap}input{padding:1em}b{color:#a8eedb}</style>
+<b>RSNA / LOCAL AUDIT · S14</b><h1>Verify both sides of the AUROC boundary</h1>
+DenseNet121 vs EfficientNet B0 and ResNet50 · strict margin 0.01 · historical labels. Choose the original labels and three prediction CSVs. All computation stays in this tab.
+<p>Four CSVs <input id=data type=file multiple></p>
+<p>Optional replacement proof JSON <input id=proof type=file></p>
+<button id=run>Verify plan and all exclusion intervals</button>
+<pre id=result>Awaiting inputs. No clinical inference.</pre>
+<script id=worker type=text/plain>
+/*CODE*/
+onmessage=async({data:[files,proof]})=>{
+ try{
+ const d=await parse(name=>files.find(f=>f.name===name).arrayBuffer(),hashes)
+ const report=replay(d,proof?JSON.parse(await proof.text()):original,(blocks,leaves)=>postMessage({blocks,leaves}))
+ postMessage({report})
+ }catch(e){postMessage({error:e.message})}
+}
+</script><script>
+run.onclick=()=>{
+ run.disabled=true;result.textContent='Checking inputs…'
+ const url=URL.createObjectURL(new Blob([worker.textContent],{type:'text/javascript'}))
+ const w=new Worker(url)
+ function stop(msg){result.textContent=msg;run.disabled=false;w.terminate();URL.revokeObjectURL(url)}
+ w.onerror=e=>stop('Unverified · '+e.message)
+ w.onmessage=({data:d})=>{
+ if(d.error)return stop('Unverified · '+d.error)
+ if(!d.report){result.textContent=d.blocks+' intervals · '+d.leaves+' leaves';return}
+ const r=d.report
+ stop('Verified · '+r.leaves+' leaves\nRate supremum between '+100*r.lower+'% and '+100*r.upper+'%\nScaled minima at 17,228 reviews (285 errors): '+r.selected+'\nFull review (286 errors): '+r.full+'\n\nErrors | Excluded through budget\n'+r.frontier.map(b=>b.r+' | '+b.limit).join('\n'))
+ }
+ w.postMessage([[...data.files],proof.files[0]])
+}
+</script>

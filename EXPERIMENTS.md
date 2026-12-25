@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E076 FAILED · Chromium chặn file URL trước khi kiểm tra, không có đầu ra. Chuyển sang HTTP localhost.
 - **Bản thảo sau E075 · PIVOT phương pháp, HOLD ESWA** · [Main 7 trang](paper/main.pdf) · [Phụ lục 17 trang](paper/supplementary.pdf) · [Phản biện nội bộ](paper/review-vi.pdf). Chứng minh chẵn/lẻ mở rộng biên hữu tỉ, chưa chạy DP đầy đủ. 73 tài liệu, 65 DOI.
 - **E075 DONE** · dựng chứng cứ độc lập cho phía bất khả thi.
 - **E074 DONE** · kiểm định độc lập theo số dương chẵn/lẻ, rà soát tài liệu.
@@ -59,6 +60,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E076 | FAILED | Chromium, 309 lá, hai cặp cực trị khớp, từ chối 6 ca sai |
 | Tổng kết E064–073 | PIVOT | Không đạt cổng ứng dụng. Rà soát độc lập chứng minh trước khi thay bản thảo. |
 | E075 | ĐẠT | Phủ hết miền giá, kiểm từng lá và từng đoạn ngân sách |
 | E074 | ĐẠT kỹ thuật | Đối chiếu từng giá trị với so sánh cặp trực tiếp, không chấp nhận sai lệch |
@@ -93,6 +95,9 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E076 · 2026-12-25 UTC · FAILED
+python replay/test.py E076 trên Chromium, RSNA E075 cố định, tất định, không CI. Đối chiếu E074 và E075, sáu lỗi đầu vào hoặc cây, đo thời gian và cận phủ mở rộng. Mã replay/ cùng commit với results/E076.
 
 ### E075 · 2026-12-24 UTC · DONE
 

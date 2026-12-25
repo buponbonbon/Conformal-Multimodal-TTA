@@ -1,0 +1,167 @@
+<!doctype html><meta charset=utf-8><title>AUROC proof replay</title>
+<style>body{max-width:760px;margin:7vh auto;padding:1em;background:#102433;color:#e4f3ef;font:17px/1.55 system-ui}button,pre{padding:1em;border:0;border-radius:8px;background:#a8eedb;color:#123}pre{white-space:pre-wrap}input{padding:1em}b{color:#a8eedb}</style>
+<b>RSNA / LOCAL AUDIT · S14</b><h1>Verify both sides of the AUROC boundary</h1>
+DenseNet121 vs EfficientNet B0 and ResNet50 · strict margin 0.01 · historical labels. Choose the original labels and three prediction CSVs. All computation stays in this tab.
+<p>Four CSVs <input id=data type=file multiple></p>
+<p>Optional replacement proof JSON <input id=proof type=file></p>
+<button id=run>Verify plan and all exclusion intervals</button>
+<pre id=result>Awaiting inputs. No clinical inference.</pre>
+<script id=worker type=text/plain>
+// Fixed RSNA S14 profile. The proof is untrusted. No calls to the search code.
+const need=(ok,msg)=>{if(!ok)throw Error(msg)}
+const n=26684, ids=()=>Array.from({length:n},(_,i)=>i)
+async function parse(files,hashes){
+ const tables=[]
+ for(const [name,digest] of Object.entries(hashes)){
+  const bytes=await files(name)
+  const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('')
+  need(actual===digest,'Input mismatch '+name)
+  const rows=new TextDecoder().decode(bytes).trim().split(/\r?\n/).slice(1).map(s=>s.split(','))
+  const table=new Map(rows.map(([id,v])=>[id,Number(v)]))
+  need(table.size===n&&rows.length===n,'IDs')
+  tables.push(table)
+ }
+ const keys=[...tables[0].keys()].sort()
+ const [y,...scores]=tables.map(t=>keys.map(k=>t.get(k)))
+ need(y.every(x=>x===0||x===1),'labels')
+ const ranks=scores.map(s=>{
+  need(s.every(Number.isFinite),'scores')
+  const a=ids().sort((i,j)=>s[i]-s[j]),r=[]
+  for(let i=0,j;i<n;i=j){
+   j=i+1
+   while(j<n&&s[a[j]]===s[a[i]])j++
+   for(let k=i;k<j;k++)r[a[k]]=i+j+1
+  }
+  return r
+ })
+ return [y,ranks.slice(1).map(b=>b.map((x,i)=>50*(ranks[0][i]-x)))]
+}
+// Enumerate removals and additions separately. Minimize free count by binary search.
+function worst(c,y,S,r){
+ const p=[[],[],[]]
+ c.forEach((x,i)=>p[S.has(i)?y[i]:2].push(x))
+ const [B,A,F]=p.map(v=>{
+  let sum=0
+  return [0,...v.sort((a,b)=>a-b).map(x=>sum+=x)]
+ })
+ let ans=Infinity
+ for(let i=Math.max(0,A.length-1-r);i<A.length;i++)
+ for(let j=0;j<=r-(A.length-1-i)&&j<B.length;j++){
+  let l=0,h=F.length-1
+  const value=k=>A[i]+B[j]+F[k]-(i+j+k)*(n-i-j-k)
+  while(l<h){
+   let m=(l+h)>>1
+   if(value(m+1)<value(m))l=m+1
+   else h=m
+  }
+  ans=Math.min(ans,value(l))
+ }
+ return ans
+}
+function endpoints(c,y,[l,h],r){
+ const t=Math.floor((l+h)/2),a=Math.floor((n-t)/2)
+ const pair=[l,h].map(s=>{
+  let base=a*(s-n+a)
+  const g=Float64Array.from(c,(x,i)=>{
+   if(x<=t)base+=x-s
+   return Math.max(0,(2*y[i]-1)*(x-s))
+  })
+  return {base,g}
+ })
+ if(!r)return pair
+ const [x,z]=pair, floor=x.g.map((v,i)=>Math.min(v,z.g[i]))
+ const order=Int32Array.from(ids()).sort((i,j)=>floor[j]-floor[i]||i-j)
+ let u=x.base,v=z.base,k=n
+ while(k>r){
+  const i=order[k-1]
+  if(u+x.g[i]>=0||v+z.g[i]>=0)break
+  u+=x.g[i];v+=z.g[i];k--
+ }
+ const lambda=u<0&&v<0?floor[order[k-1]]:0
+ for(const side of pair){
+  side.base-=r*lambda
+  for(let i=0;i<r;i++)side.g[order[i]]=lambda
+ }
+ return pair
+}
+function replay([y,D],proof,progress=()=>{}){
+ need(Array.isArray(proof)&&proof.length>0&&proof.length<=n,'format')
+ let next=0,leaves=0
+ for(const b of proof){
+  need(b.low===next&&Number.isInteger(b.high)&&b.high>=next&&b.high<n,'coverage')
+  need(b.r===Math.floor(next*167/10000),'cap')
+  next=b.high+1
+ }
+ need(Math.floor(next*167/10000)>=286,'tail')
+ const gain=(c,i)=>Math.max(0,(2*y[i]-1)*(c[i]-14660))
+ const score=ids().map(i=>467*gain(D[0],i)+9533*gain(D[1],i))
+ const order=ids().sort((i,j)=>score[j]-score[i]||i-j)
+ const plan=k=>new Set(order.slice(0,k))
+ const values=(k,r)=>D.map(c=>worst(c,y,plan(k),r))
+ const selected=values(17228,285),full=values(n,286)
+ need(Math.min(...selected)>0&&Math.min(...full)<=0,'boundary')
+ const frontier=[]
+ for(const {low,high,r,tree} of proof){
+  let limit=n
+  function walk(rect,w){
+   if(Array.isArray(w)){
+    const [a,b]=rect,i=Number(a[1]-a[0]<b[1]-b[0]),[l,h]=rect[i],m=Math.floor((l+h)/2)
+    need(w.length===2&&l<h,'split')
+    walk(i?[a,[l,m]]:[[l,m],b],w[0])
+    walk(i?[a,[m+1,h]]:[[m+1,h],b],w[1])
+    return
+   }
+   need(Number.isInteger(w)&&w>=0&&w<=10000,'weight')
+   leaves++
+   const [A,B]=D.map((c,i)=>endpoints(c,y,rect[i],r))
+   for(const x of A)for(const z of B){
+    const g=x.g.map((v,i)=>w*v+(10000-w)*z.g[i]).sort()
+    let sum=w*x.base+(10000-w)*z.base
+    need(sum<0,'base')
+    for(let k=1;k<=limit;k++){
+     sum+=g[n-k]
+     if(sum>=0){limit=k-1;break}
+    }
+    need(limit>=high,'corner')
+   }
+  }
+  walk([[1-n,n-1],[1-n,n-1]],tree)
+  frontier.push({low,high,r,limit})
+  progress(frontier.length,leaves)
+ }
+ // Extend each exclusion through its last strictly negative budget.
+ // At the next uncovered size the next cap must already be forced.
+ let end=-1,ratio=0
+ for(const {r,limit} of [...frontier,{r:286,limit:n}]){
+  if(limit<=end)continue
+  if(r)ratio=Math.max(ratio,r/(end+1))
+  end=limit
+ }
+ return {selected,full,leaves,frontier,upper:ratio,lower:286/17228}
+}
+
+const hashes={"rsna_labels.csv": "05b576d106ee0718f7595ddb1c7e4e395c4702d0bcbfe78f6feca655d91669b4", "rsna_predictions_densenet121.csv": "08ef0df69e8737dc83509742ecd1670eb9af92b9311dcc94c89f9b39aebd8327", "rsna_predictions_efficientnet_b0.csv": "55206ab4af0af7237556b28441e86e3da28dd9e7015965b9e887ac6800f50d2d", "rsna_predictions_resnet50.csv": "7cfe1856e2b71efd211eeea6db42593e6aec07108087231a8eddb640f9646e3e"},original=[{"low":0,"high":8000,"r":0,"tree":5000},{"low":8001,"high":12453,"r":133,"tree":5000},{"low":12454,"high":14311,"r":207,"tree":[5000,5000]},{"low":14312,"high":15029,"r":239,"tree":[[5000,5000],[5000,5000]]},{"low":15030,"high":15748,"r":251,"tree":[[5000,5000],[5000,5000]]},{"low":15749,"high":15988,"r":263,"tree":[[5000,5000],[5000,5000]]},{"low":15989,"high":16227,"r":267,"tree":[[2499,2499],[2499,2499]]},{"low":16228,"high":16467,"r":271,"tree":[[2499,3124],[2499,2967]]},{"low":16468,"high":16526,"r":275,"tree":[[2499,2499],[2499,2499]]},{"low":16527,"high":16586,"r":276,"tree":[[2499,2499],[2499,2499]]},{"low":16587,"high":16646,"r":277,"tree":[[2499,[5000,5000]],[2499,[[[[2499,2499],[2499,2499]],[[2499,2499],[2499,2499]]],[[2499,[2499,2499]],[[2499,2499],[2499,2499]]]]]]},{"low":16647,"high":16706,"r":278,"tree":[[2499,[5000,2499]],[2499,[[[[2499,2499],[2499,2499]],[[2499,2499],[2186,2499]]],[[2499,[2499,2499]],[[2499,2499],[2499,2499]]]]]]},{"low":16707,"high":16766,"r":279,"tree":[[2499,[5000,2499]],[2499,[[[[2499,2499],[2499,[2186,[2499,2499]]]],[[2499,2499],[[2186,[2499,2499]],2499]]],[[2499,[[[2499,2499],2499],2499]],[[[[2499,2499],2499],2499],[2499,2499]]]]]]},{"low":16767,"high":16826,"r":280,"tree":[[1249,[5000,2499]],[1249,[[[[2499,2499],[2499,[[2499,2499],[2499,2499]]]],[[2499,2499],[[[2499,2499],[2499,2499]],2499]]],[[2499,[[[2499,2499],[2499,2499]],2499]],[[[[2499,2499],[2499,2499]],2499],[2499,2499]]]]]]},{"low":16827,"high":16886,"r":281,"tree":[[1249,[5000,2499]],[1249,[[[[2499,[2499,1874]],[2499,[[2499,1874],[2499,1874]]]],[[[2499,1874],2499],[[[1874,2499],[1874,2499]],2499]]],[[2499,[[[2499,1874],[2499,2499]],2499]],[[[[1874,2499],[2499,2499]],2499],[2499,2499]]]]]]},{"low":16887,"high":16946,"r":282,"tree":[[1249,[5000,2499]],[1249,[[[[2499,[2499,[2499,2499]]],[2499,[[2499,1249],[2499,1561]]]],[[[2499,[2499,2499]],2499],[[[1249,2499],[1561,1249]],2499]]],[[2499,[[[2499,1561],[2499,1249]],1874]],[[[[1561,1249],[1249,2499]],2499],[1874,2499]]]]]]},{"low":16947,"high":17005,"r":283,"tree":[[1249,[5000,2499]],[1249,[[[[2499,[2499,[2499,1249]]],[2499,[[2499,1249],[2499,[1249,1249]]]]],[[[2499,[1249,2499]],2499],[[[1249,1249],[1405,1249]],2499]]],[[2499,[[[2499,[1249,1249]],[2499,1249]],[2499,2499]]],[[[[1405,1249],[1249,1249]],2499],[[2499,2499],2499]]]]]]},{"low":17006,"high":17065,"r":284,"tree":[[1249,[5000,2499]],[1249,[[[[2499,[2499,[2499,1249]]],[2499,[[1249,1249],[1249,1249]]]],[[[2499,[1249,2499]],2499],[[[1249,1249],[1249,1249]],2499]]],[[2499,[[[1249,1249],[2499,1249]],[2499,1249]]],[[[[1249,1249],[1249,1249]],2499],[[1249,2499],2499]]]]]]},{"low":17066,"high":17125,"r":285,"tree":[[1249,[5000,2499]],[1249,[[[[2499,[2499,[2499,1249]]],[2499,[[1249,1249],[1249,1249]]]],[[[2499,[1249,2499]],2499],[[[1249,1249],[1249,1249]],2499]]],[[2499,[[[1249,1249],[1249,1249]],[2499,1249]]],[[[[1249,1249],[1249,1249]],2499],[[1249,2499],2499]]]]]]}]
+
+onmessage=async({data:[files,proof]})=>{
+ try{
+ const d=await parse(name=>files.find(f=>f.name===name).arrayBuffer(),hashes)
+ const report=replay(d,proof?JSON.parse(await proof.text()):original,(blocks,leaves)=>postMessage({blocks,leaves}))
+ postMessage({report})
+ }catch(e){postMessage({error:e.message})}
+}
+</script><script>
+run.onclick=()=>{
+ run.disabled=true;result.textContent='Checking inputs…'
+ const url=URL.createObjectURL(new Blob([worker.textContent],{type:'text/javascript'}))
+ const w=new Worker(url)
+ function stop(msg){result.textContent=msg;run.disabled=false;w.terminate();URL.revokeObjectURL(url)}
+ w.onerror=e=>stop('Unverified · '+e.message)
+ w.onmessage=({data:d})=>{
+ if(d.error)return stop('Unverified · '+d.error)
+ if(!d.report){result.textContent=d.blocks+' intervals · '+d.leaves+' leaves';return}
+ const r=d.report
+ stop('Verified · '+r.leaves+' leaves\nRate supremum between '+100*r.lower+'% and '+100*r.upper+'%\nScaled minima at 17,228 reviews (285 errors): '+r.selected+'\nFull review (286 errors): '+r.full+'\n\nErrors | Excluded through budget\n'+r.frontier.map(b=>b.r+' | '+b.limit).join('\n'))
+ }
+ w.postMessage([[...data.files],proof.files[0]])
+}
+</script>
