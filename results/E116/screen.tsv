@@ -1,0 +1,44 @@
+row	topic	query	doi	year	journal	title
+1	label audit or estimation	label noise	10.1016/j.neucom.2026.133587	2026	Neurocomputing	Evaluating automatic label noise detection in 3D segmentation with realistic label noise
+8	label audit or estimation	label noise	10.1016/j.neucom.2026.134891	2026	Neurocomputing	Data-centric benchmark for label noise estimation and ranking in remote sensing Binary building segmentation
+61	ROC comparison	classifier performance evaluation	10.1016/j.neucom.2024.127520	2024	Neurocomputing	Comparing multi-class classifier performance by multi-class ROC analysis: A nonparametric approach
+33	robustness or evaluation	noisy labels	10.1016/j.neucom.2026.133330	2026	Neurocomputing	Improving clustering quality evaluation in noisy Gaussian mixtures
+44	robustness or evaluation	mislabel detection	10.1016/j.neucom.2024.129088	2025	Neurocomputing	Comparative analysis of unsupervised anomaly detection techniques for heat detection in dairy cattle
+84	robustness or evaluation	robustness certification	10.1016/j.neucom.2026.136090	2026	Neurocomputing	Frontier: Online adaptive safety certification under set-valued uncertainty
+85	robustness or evaluation	robustness certification	10.1016/j.neucom.2026.132651	2026	Neurocomputing	Meta-evaluation of robustness metrics: An in-depth analysis
+86	robustness or evaluation	robustness certification	10.1016/j.neucom.2026.134370	2026	Neurocomputing	Unlearning under siege: Robustness risks of certified machine unlearning
+93	robustness or evaluation	robustness certification	10.1016/j.neucom.2026.133674	2026	Neurocomputing	Evaluating similitude and robustness of deep image denoising models via adversarial attack
+121	robustness or evaluation	AUC optimization	10.1016/j.neucom.2023.127172	2024	Neurocomputing	FAUC-S: Deep AUC maximization by focusing on hard samples
+2	noise handling and related training	label noise	10.1016/j.neucom.2025.130305	2025	Neurocomputing	Efficient Adaptive Label Refinement for label noise learning
+3	noise handling and related training	label noise	10.1016/j.neucom.2026.133647	2026	Neurocomputing	FedSNC: Federated noise label learning with client similarity network and label correction
+4	noise handling and related training	label noise	10.1016/j.neucom.2025.132450	2026	Neurocomputing	Dual-label noise filtering for weakly supervised person search
+5	noise handling and related training	label noise	10.1016/j.neucom.2024.128057	2024	Neurocomputing	Distributed robust support vector ordinal regression under label noise
+6	noise handling and related training	label noise	10.1016/j.neucom.2026.134910	2026	Neurocomputing	Class-aware ensemble reweighting for robust learning under label noise
+7	noise handling and related training	label noise	10.1016/j.neucom.2024.128090	2024	Neurocomputing	Neighborhood repartition-based oversampling algorithm for multiclass imbalanced data with label noise
+9	noise handling and related training	label noise	10.1016/j.neucom.2026.134587	2026	Neurocomputing	Learning from semantic ambiguity: A dual-noise robust framework for EEG partial label emotion recognition
+20	noise handling and related training	label noise	10.1016/j.neucom.2023.126829	2024	Neurocomputing	Noise is the fatal poison: A Noise-aware Network for noisy dataset classification
+21	noise handling and related training	noisy labels	10.1016/j.neucom.2026.133059	2026	Neurocomputing	Robust learning with time series noisy labels via self-supervised learning and soft labels refurbishment
+22	noise handling and related training	noisy labels	10.1016/j.neucom.2024.128759	2025	Neurocomputing	Subclass consistency regularization for learning with noisy labels based on contrastive learning
+23	noise handling and related training	noisy labels	10.1016/j.neucom.2026.133193	2026	Neurocomputing	Historical reliability-based dual contrastive hashing for robust cross-modal retrieval with noisy labels
+24	noise handling and related training	noisy labels	10.1016/j.neucom.2024.128212	2024	Neurocomputing	APPN: An Attention-based Pseudo-label Propagation Network for few-shot learning with noisy labels
+25	noise handling and related training	noisy labels	10.1016/j.neucom.2025.129892	2025	Neurocomputing	Learning with noisy labels for classifying biological echoes in polarimetric weather radar observations using artificial neural networks
+26	noise handling and related training	noisy labels	10.1016/j.neucom.2025.129540	2025	Neurocomputing	Predicted label distribution guided optimal transport for classification of remote sensing smoke-like scenes with noisy labels
+27	noise handling and related training	noisy labels	10.1016/j.neucom.2026.134868	2026	Neurocomputing	Robust laryngeal lesion assessment with noisy and imbalanced image labels: A cross-corrected channel-spatial selective kernel method
+28	noise handling and related training	noisy labels	10.1016/j.neucom.2025.129998	2025	Neurocomputing	Label self-correction intelligent diagnosis method and embedded system for axle box bearings of high-speed trains with noisy labels
+29	noise handling and related training	noisy labels	10.1016/j.neucom.2025.130498	2025	Neurocomputing	Category-wise Fine-Tuning: Resisting incorrect pseudo-labels in multi-label image classification with partial labels
+30	noise handling and related training	noisy labels	10.1016/j.neucom.2026.132733	2026	Neurocomputing	Privileged information assisted learning from noisy correspondence
+31	noise handling and related training	noisy labels	10.1016/j.neucom.2025.132296	2026	Neurocomputing	Exploiting noisy anchor for generalized category discovery
+32	noise handling and related training	noisy labels	10.1016/j.neucom.2026.133896	2026	Neurocomputing	FedNLU: Robust federated learning with noisy label unlearning
+34	noise handling and related training	noisy labels	10.1016/j.neucom.2025.130985	2025	Neurocomputing	Un-CNL: An uncertainty-based continual noisy learning framework
+35	noise handling and related training	noisy labels	10.1016/j.neucom.2024.127387	2024	Neurocomputing	Refining and reweighting pseudo labels for weakly supervised object detection
+36	noise handling and related training	noisy labels	10.1016/j.neucom.2024.128617	2024	Neurocomputing	Weakly supervised text classification framework for noisy-labeled imbalanced samples
+141	uncertainty	uncertainty estimation	10.1016/j.neucom.2024.127645	2024	Neurocomputing	Normalizing flow based uncertainty estimation for deep regression analysis
+143	uncertainty	uncertainty estimation	10.1016/j.neucom.2025.131927	2026	Neurocomputing	Improving monte carlo dropout uncertainty estimation with stable output layers
+144	uncertainty	uncertainty estimation	10.1016/j.neucom.2025.130954	2025	Neurocomputing	Leveraging subclass learning for improving uncertainty estimation in deep learning
+148	uncertainty	uncertainty estimation	10.1016/j.neucom.2024.127441	2024	Neurocomputing	Meta-learning to calibrate Gaussian processes with deep kernels for regression uncertainty estimation
+149	uncertainty	uncertainty estimation	10.1016/j.neucom.2026.133739	2026	Neurocomputing	Spatio-temporal adaptive graph neural network for remaining useful life prediction with uncertainty estimation
+150	uncertainty	uncertainty estimation	10.1016/j.neucom.2026.134859	2026	Neurocomputing	Confidence-weighted semantic entropy: A robust framework for hallucination detection and uncertainty estimation in large language models
+151	uncertainty	uncertainty estimation	10.1016/j.neucom.2024.128816	2025	Neurocomputing	Quantifying neural network uncertainty under volatility clustering
+156	uncertainty	uncertainty estimation	10.1016/j.neucom.2024.127741	2024	Neurocomputing	Quantifying uncertainty of uplift: Trees and T-learners
+159	uncertainty	uncertainty estimation	10.1016/j.neucom.2024.127486	2024	Neurocomputing	Degradation regression with uncertainty for blind super-resolution
+160	uncertainty	uncertainty estimation	10.1016/j.neucom.2026.133134	2026	Neurocomputing	Uncertainty propagation networks for neural ordinary differential equations

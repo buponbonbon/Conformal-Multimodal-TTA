@@ -1,0 +1,193 @@
+label noise	10.1016/j.neucom.2026.133587	2026	Neurocomputing	Evaluating automatic label noise detection in 3D segmentation with realistic label noise
+label noise	10.1016/j.neucom.2025.130305	2025	Neurocomputing	Efficient Adaptive Label Refinement for label noise learning
+label noise	10.1016/j.neucom.2026.133647	2026	Neurocomputing	FedSNC: Federated noise label learning with client similarity network and label correction
+label noise	10.1016/j.neucom.2025.132450	2026	Neurocomputing	Dual-label noise filtering for weakly supervised person search
+label noise	10.1016/j.neucom.2024.128057	2024	Neurocomputing	Distributed robust support vector ordinal regression under label noise
+label noise	10.1016/j.neucom.2026.134910	2026	Neurocomputing	Class-aware ensemble reweighting for robust learning under label noise
+label noise	10.1016/j.neucom.2024.128090	2024	Neurocomputing	Neighborhood repartition-based oversampling algorithm for multiclass imbalanced data with label noise
+label noise	10.1016/j.neucom.2026.134891	2026	Neurocomputing	Data-centric benchmark for label noise estimation and ranking in remote sensing Binary building segmentation
+label noise	10.1016/j.neucom.2026.134587	2026	Neurocomputing	Learning from semantic ambiguity: A dual-noise robust framework for EEG partial label emotion recognition
+label noise	10.1016/j.neucom.2026.134763	2026	Neurocomputing	Multi-label feature selection via pseudo-label ensemble and label information enhancement
+label noise	10.1016/j.neucom.2026.134252	2026	Neurocomputing	Partial multi-label feature selection via feature-label bidirectional association with adaptive label graph diffusion
+label noise	10.1016/j.neucom.2026.133518	2026	Neurocomputing	Partial multi-label learning via transformer to discover discriminative label embeddings
+label noise	10.1016/j.neucom.2024.127671	2024	Neurocomputing	Label-text bi-attention capsule networks model for multi-label text classification
+label noise	10.1016/j.neucom.2024.128719	2025	Neurocomputing	Breaking the gap between label correlation and instance similarity via new multi-label contrastive learning
+label noise	10.1016/j.neucom.2025.131640	2025	Neurocomputing	Coordinate descent for top-k multi-label feature selection with pseudo-label learning and manifold learning
+label noise	10.1016/j.neucom.2025.131436	2025	Neurocomputing	Soft-label generator based on classifier weights
+label noise	10.1016/j.neucom.2026.133029	2026	Neurocomputing	Label distribution learning via implicit distribution representation
+label noise	10.1016/j.neucom.2024.127822	2024	Neurocomputing	Partial label learning with heterogeneous domain adaptation
+label noise	10.1016/j.neucom.2025.131481	2025	Neurocomputing	Label distribution learning with structured manifold subspace
+label noise	10.1016/j.neucom.2023.126829	2024	Neurocomputing	Noise is the fatal poison: A Noise-aware Network for noisy dataset classification
+noisy labels	10.1016/j.neucom.2026.133059	2026	Neurocomputing	Robust learning with time series noisy labels via self-supervised learning and soft labels refurbishment
+noisy labels	10.1016/j.neucom.2024.128759	2025	Neurocomputing	Subclass consistency regularization for learning with noisy labels based on contrastive learning
+noisy labels	10.1016/j.neucom.2026.133193	2026	Neurocomputing	Historical reliability-based dual contrastive hashing for robust cross-modal retrieval with noisy labels
+noisy labels	10.1016/j.neucom.2024.128212	2024	Neurocomputing	APPN: An Attention-based Pseudo-label Propagation Network for few-shot learning with noisy labels
+noisy labels	10.1016/j.neucom.2025.129892	2025	Neurocomputing	Learning with noisy labels for classifying biological echoes in polarimetric weather radar observations using artificial neural networks
+noisy labels	10.1016/j.neucom.2025.129540	2025	Neurocomputing	Predicted label distribution guided optimal transport for classification of remote sensing smoke-like scenes with noisy labels
+noisy labels	10.1016/j.neucom.2026.134868	2026	Neurocomputing	Robust laryngeal lesion assessment with noisy and imbalanced image labels: A cross-corrected channel-spatial selective kernel method
+noisy labels	10.1016/j.neucom.2025.129998	2025	Neurocomputing	Label self-correction intelligent diagnosis method and embedded system for axle box bearings of high-speed trains with noisy labels
+noisy labels	10.1016/j.neucom.2025.130498	2025	Neurocomputing	Category-wise Fine-Tuning: Resisting incorrect pseudo-labels in multi-label image classification with partial labels
+noisy labels	10.1016/j.neucom.2026.132733	2026	Neurocomputing	Privileged information assisted learning from noisy correspondence
+noisy labels	10.1016/j.neucom.2025.132296	2026	Neurocomputing	Exploiting noisy anchor for generalized category discovery
+noisy labels	10.1016/j.neucom.2026.133896	2026	Neurocomputing	FedNLU: Robust federated learning with noisy label unlearning
+noisy labels	10.1016/j.neucom.2026.133330	2026	Neurocomputing	Improving clustering quality evaluation in noisy Gaussian mixtures
+noisy labels	10.1016/j.neucom.2025.130985	2025	Neurocomputing	Un-CNL: An uncertainty-based continual noisy learning framework
+noisy labels	10.1016/j.neucom.2024.127387	2024	Neurocomputing	Refining and reweighting pseudo labels for weakly supervised object detection
+noisy labels	10.1016/j.neucom.2024.128617	2024	Neurocomputing	Weakly supervised text classification framework for noisy-labeled imbalanced samples
+noisy labels	10.1016/j.neucom.2025.131378	2025	Neurocomputing	G-NodeMixup: Enhancing graph neural networks reachability under extremely limited labels
+noisy labels	10.1016/j.neucom.2026.134879	2026	Neurocomputing	Beyond aggregated labels: Personalized reader emotion prediction via LLM-based persona reasoning
+noisy labels	10.1016/j.neucom.2026.133614	2026	Neurocomputing	A synergy scoring filter for unsupervised anomaly detection with noisy data
+noisy labels	10.1016/j.neucom.2026.132713	2026	Neurocomputing	Joint structure refining and node clustering for graphs with noisy edges
+mislabel detection	10.1016/j.neucom.2026.134385	2026	Neurocomputing	PE-DETR: A physics-enhanced detection transformer for mesoscale eddy detection
+mislabel detection	10.1016/j.neucom.2026.133583	2026	Neurocomputing	Style-adaptive detection transformer for single-source domain generalized object detection
+mislabel detection	10.1016/j.neucom.2026.133322	2026	Neurocomputing	Small object detection using multi-scale detail enhancement and decoupled detection head
+mislabel detection	10.1016/j.neucom.2024.129088	2025	Neurocomputing	Comparative analysis of unsupervised anomaly detection techniques for heat detection in dairy cattle
+mislabel detection	10.1016/j.neucom.2026.134457	2026	Neurocomputing	Diffusion-to-detection (D2D): A training-free framework for zero-shot anomaly detection
+mislabel detection	10.1016/j.neucom.2026.132741	2026	Neurocomputing	Robust rumor detection against noise
+mislabel detection	10.1016/j.neucom.2024.127428	2024	Neurocomputing	A survey of automatic sarcasm detection: Fundamental theories, formulation, datasets, detection methods, and opportunities
+mislabel detection	10.1016/j.neucom.2025.131049	2025	Neurocomputing	Focus DETR: Focus detection transformer for ship wall-climbing robot real-time object detection
+mislabel detection	10.1016/j.neucom.2025.130513	2025	Neurocomputing	From detection to segmentation: Combining foundation model with bounding boxes for efficient fire detection
+mislabel detection	10.1016/j.neucom.2024.128208	2024	Neurocomputing	Targeted context attack for object detection
+mislabel detection	10.1016/j.neucom.2024.127532	2024	Neurocomputing	Learnable product quantization for anomaly detection
+mislabel detection	10.1016/j.neucom.2025.132429	2026	Neurocomputing	GBNOD: Granular-ball neighborhood outlier detection
+mislabel detection	10.1016/j.neucom.2026.132931	2026	Neurocomputing	Enhancing shape bias for object detection
+mislabel detection	10.1016/j.neucom.2026.133067	2026	Neurocomputing	AVSCNet: A dual-branch network for synchronization detection and content consistency learning in audio-video forgery detection
+mislabel detection	10.1016/j.neucom.2025.129442	2025	Neurocomputing	A Doubly Decoupled Network for edge detection
+mislabel detection	10.1016/j.neucom.2025.129364	2025	Neurocomputing	Adversarial detection by approximation of ensemble boundary
+mislabel detection	10.1016/j.neucom.2025.129904	2025	Neurocomputing	YOLO-ELWNet: A lightweight object detection network
+mislabel detection	10.1016/j.neucom.2023.126989	2024	Neurocomputing	Overlapping community detection using expansion with contraction
+mislabel detection	10.1016/j.neucom.2025.131190	2025	Neurocomputing	Concept drift detection based on radial distance
+mislabel detection	10.1016/j.neucom.2024.129251	2025	Neurocomputing	EOOD: End-to-end oriented object detection
+classifier performance evaluation	10.1016/j.neucom.2024.127520	2024	Neurocomputing	Comparing multi-class classifier performance by multi-class ROC analysis: A nonparametric approach
+classifier performance evaluation	10.1016/j.neucom.2026.132673	2026	Neurocomputing	Privacy-preserving nearest prototype classifier
+classifier performance evaluation	10.1016/j.neucom.2024.127356	2024	Neurocomputing	Quantum variational distance-based centroid classifier
+classifier performance evaluation	10.1016/j.neucom.2025.131436	2025	Neurocomputing	Soft-label generator based on classifier weights
+classifier performance evaluation	10.1016/j.neucom.2025.130080	2025	Neurocomputing	PUAL: A classifier on trifurcate positive-unlabelled data
+classifier performance evaluation	10.1016/j.neucom.2025.131343	2025	Neurocomputing	Adaptive teaching with shared classifier for knowledge distillation
+classifier performance evaluation	10.1016/j.neucom.2026.132975	2026	Neurocomputing	Weightless multi-class classifier ruled by “Mental images”
+classifier performance evaluation	10.1016/j.neucom.2024.127508	2024	Neurocomputing	Local dual-graph discriminant classifier for binary classification
+classifier performance evaluation	10.1016/j.neucom.2026.132748	2026	Neurocomputing	HyConEx: Hypernetwork classifier with counterfactual explanations for tabular data
+classifier performance evaluation	10.1016/j.neucom.2025.131606	2025	Neurocomputing	Evaluation of memristor performance in neural networks using an AHaH framework
+classifier performance evaluation	10.1016/j.neucom.2026.134751	2026	Neurocomputing	CD-IMM: A Bayesian non-parametric classifier for continual learning
+classifier performance evaluation	10.1016/j.neucom.2025.130295	2025	Neurocomputing	Class Incremental Learning with probability dampening and cascaded gated classifier
+classifier performance evaluation	10.1016/j.neucom.2025.131797	2026	Neurocomputing	Evidence ratio classifier: A one-pass model for fast incremental learning
+classifier performance evaluation	10.1016/j.neucom.2026.132972	2026	Neurocomputing	FedACA: Adaptive classifier aggregation and clustering for personalized heterogeneous federated learning
+classifier performance evaluation	10.1016/j.neucom.2026.134328	2026	Neurocomputing	Coarse-fine classifier via evidential reasoning rule considering indistinguishable sample data
+classifier performance evaluation	10.1016/j.neucom.2025.131955	2026	Neurocomputing	Entropy-guided sparse multiple kernel coordinate descent classifier algorithm for interpretable prediction
+classifier performance evaluation	10.1016/j.neucom.2025.130784	2025	Neurocomputing	Regularizing classifier for few-shot object detection via feature augmentation and random labeling
+classifier performance evaluation	10.1016/j.neucom.2025.130726	2025	Neurocomputing	Few-shot learning framework based on classifier and domain adaptive alignment for hyperspectral classification
+classifier performance evaluation	10.1016/j.neucom.2025.132319	2026	Neurocomputing	A survey on multimodal risk classifier for chest diseases based on model optimization techniques
+classifier performance evaluation	10.1016/j.neucom.2025.131370	2025	Neurocomputing	Adaptive SpikeDeep-classifier: Self-organizing and self-supervised machine learning algorithm for online spike sorting
+robustness certification	10.1016/j.neucom.2024.127927	2024	Neurocomputing	Improving robustness with image filtering
+robustness certification	10.1016/j.neucom.2026.134664	2026	Neurocomputing	Average controllability robustness of undirected simplicial complexes
+robustness certification	10.1016/j.neucom.2026.134564	2026	Neurocomputing	Enhancing robustness of neural ODEs via attractor dynamics
+robustness certification	10.1016/j.neucom.2026.136090	2026	Neurocomputing	Frontier: Online adaptive safety certification under set-valued uncertainty
+robustness certification	10.1016/j.neucom.2026.132651	2026	Neurocomputing	Meta-evaluation of robustness metrics: An in-depth analysis
+robustness certification	10.1016/j.neucom.2026.134370	2026	Neurocomputing	Unlearning under siege: Robustness risks of certified machine unlearning
+robustness certification	10.1016/j.neucom.2023.127191	2024	Neurocomputing	Enhancing the robustness of QMIX against state-adversarial attacks
+robustness certification	10.1016/j.neucom.2025.132276	2026	Neurocomputing	A bio-inspired module for improving semantic segmentation model’s robustness
+robustness certification	10.1016/j.neucom.2024.127352	2024	Neurocomputing	Multiplicative update rules for accelerating deep learning training and increasing robustness
+robustness certification	10.1016/j.neucom.2025.130190	2025	Neurocomputing	CR-FND: Robustness-enhanced multimodal fake news detection against content variance
+robustness certification	10.1016/j.neucom.2023.127000	2024	Neurocomputing	Improving robustness for vision transformer with a simple dynamic scanning augmentation
+robustness certification	10.1016/j.neucom.2026.133631	2026	Neurocomputing	Language-stabilized multitask neural decoding to improve control robustness in assistive BCIs
+robustness certification	10.1016/j.neucom.2026.133674	2026	Neurocomputing	Evaluating similitude and robustness of deep image denoising models via adversarial attack
+robustness certification	10.1016/j.neucom.2024.127643	2024	Neurocomputing	Formal verification of robustness and resilience of learning-enabled state estimation systems
+robustness certification	10.1016/j.neucom.2025.131277	2025	Neurocomputing	Efficient large margin adversarial training based on decision boundaries for adversarial robustness
+robustness certification	10.1016/j.neucom.2024.127951	2024	Neurocomputing	Robustness of models addressing Information Disorder: A comprehensive review and benchmarking study
+robustness certification	10.1016/j.neucom.2026.133133	2026	Neurocomputing	Enhancing agent’s robustness in reinforcement learning via foundation models and domain randomization
+robustness certification	10.1016/j.neucom.2025.131842	2026	Neurocomputing	Focusing on what humans see: Robustness enhancement through adversarial supervised contrastive learning
+robustness certification	10.1016/j.neucom.2026.136063	2026	Neurocomputing	Deep reinforcement learning for embodied robotic systems: A morphology–task–robustness perspective
+robustness certification	10.1016/j.neucom.2024.127588	2024	Neurocomputing	Towards the adversarial robustness of facial expression recognition: Facial attention-aware adversarial training
+classifier comparison	10.1016/j.neucom.2026.132673	2026	Neurocomputing	Privacy-preserving nearest prototype classifier
+classifier comparison	10.1016/j.neucom.2024.127356	2024	Neurocomputing	Quantum variational distance-based centroid classifier
+classifier comparison	10.1016/j.neucom.2025.131436	2025	Neurocomputing	Soft-label generator based on classifier weights
+classifier comparison	10.1016/j.neucom.2025.130080	2025	Neurocomputing	PUAL: A classifier on trifurcate positive-unlabelled data
+classifier comparison	10.1016/j.neucom.2025.131343	2025	Neurocomputing	Adaptive teaching with shared classifier for knowledge distillation
+classifier comparison	10.1016/j.neucom.2026.132975	2026	Neurocomputing	Weightless multi-class classifier ruled by “Mental images”
+classifier comparison	10.1016/j.neucom.2024.127508	2024	Neurocomputing	Local dual-graph discriminant classifier for binary classification
+classifier comparison	10.1016/j.neucom.2026.132748	2026	Neurocomputing	HyConEx: Hypernetwork classifier with counterfactual explanations for tabular data
+classifier comparison	10.1016/j.neucom.2026.134751	2026	Neurocomputing	CD-IMM: A Bayesian non-parametric classifier for continual learning
+classifier comparison	10.1016/j.neucom.2025.130295	2025	Neurocomputing	Class Incremental Learning with probability dampening and cascaded gated classifier
+classifier comparison	10.1016/j.neucom.2025.131797	2026	Neurocomputing	Evidence ratio classifier: A one-pass model for fast incremental learning
+classifier comparison	10.1016/j.neucom.2026.132972	2026	Neurocomputing	FedACA: Adaptive classifier aggregation and clustering for personalized heterogeneous federated learning
+classifier comparison	10.1016/j.neucom.2026.134328	2026	Neurocomputing	Coarse-fine classifier via evidential reasoning rule considering indistinguishable sample data
+classifier comparison	10.1016/j.neucom.2025.131955	2026	Neurocomputing	Entropy-guided sparse multiple kernel coordinate descent classifier algorithm for interpretable prediction
+classifier comparison	10.1016/j.neucom.2024.127520	2024	Neurocomputing	Comparing multi-class classifier performance by multi-class ROC analysis: A nonparametric approach
+classifier comparison	10.1016/j.neucom.2025.130784	2025	Neurocomputing	Regularizing classifier for few-shot object detection via feature augmentation and random labeling
+classifier comparison	10.1016/j.neucom.2025.130726	2025	Neurocomputing	Few-shot learning framework based on classifier and domain adaptive alignment for hyperspectral classification
+classifier comparison	10.1016/j.neucom.2025.132319	2026	Neurocomputing	A survey on multimodal risk classifier for chest diseases based on model optimization techniques
+classifier comparison	10.1016/j.neucom.2025.131370	2025	Neurocomputing	Adaptive SpikeDeep-classifier: Self-organizing and self-supervised machine learning algorithm for online spike sorting
+classifier comparison	10.1016/j.neucom.2025.129438	2025	Neurocomputing	MaxMin-L2-SVC-NCH: A novel approach for support vector classifier training and parameter selection
+AUC optimization	10.1016/j.neucom.2023.127172	2024	Neurocomputing	FAUC-S: Deep AUC maximization by focusing on hard samples
+AUC optimization	10.1016/j.neucom.2024.127789	2024	Neurocomputing	Regularized online exponentially concave optimization
+AUC optimization	10.1016/j.neucom.2025.131645	2025	Neurocomputing	KING: An efficient optimization approach
+AUC optimization	10.1016/j.neucom.2025.131774	2026	Neurocomputing	Centipede optimization algorithm: Best-of-L local search with contractive consensus for constrained engineering optimization
+AUC optimization	10.1016/j.neucom.2025.129455	2025	Neurocomputing	Accelerating hyperparameter optimization with a secretary
+AUC optimization	10.1016/j.neucom.2026.134968	2026	Neurocomputing	Safe policy optimization with stretchable penalties
+AUC optimization	10.1016/j.neucom.2025.130219	2025	Neurocomputing	Estimating expert prior knowledge from optimization trajectories
+AUC optimization	10.1016/j.neucom.2025.132503	2026	Neurocomputing	Bidirectional gradient optimization for enhancing adversarial transferability
+AUC optimization	10.1016/j.neucom.2024.128483	2024	Neurocomputing	Parallel hyperparameter optimization of spiking neural networks
+AUC optimization	10.1016/j.neucom.2025.131406	2025	Neurocomputing	Online bandit optimization with stochastic inequality constraints
+AUC optimization	10.1016/j.neucom.2024.127280	2024	Neurocomputing	Sparse optimization guided pruning for neural networks
+AUC optimization	10.1016/j.neucom.2026.133375	2026	Neurocomputing	Pheromone learning-enhanced neural ant colony optimization
+AUC optimization	10.1016/j.neucom.2024.128421	2024	Neurocomputing	Compositional Kronecker Context Optimization for vision–language models
+AUC optimization	10.1016/j.neucom.2025.130023	2025	Neurocomputing	A reformulation neurodynamic algorithm for distributed nonconvex optimization
+AUC optimization	10.1016/j.neucom.2024.129138	2025	Neurocomputing	Multimodal large model pretraining, adaptation and efficiency optimization
+AUC optimization	10.1016/j.neucom.2024.127417	2024	Neurocomputing	AdaMO: Adaptive Meta-Optimization for cold-start recommendation
+AUC optimization	10.1016/j.neucom.2025.129460	2025	Neurocomputing	Multi Actors-Critic based particle swarm optimization algorithm
+AUC optimization	10.1016/j.neucom.2024.128267	2024	Neurocomputing	Distributed sparsity constrained optimization over the Stiefel manifold
+AUC optimization	10.1016/j.neucom.2025.131707	2026	Neurocomputing	Enhancing neural combinatorial optimization by progressive training paradigm
+AUC optimization	10.1016/j.neucom.2025.130802	2025	Neurocomputing	FedLDR: Federated optimization with label distribution-aware representations
+uncertainty estimation	10.1016/j.neucom.2024.127645	2024	Neurocomputing	Normalizing flow based uncertainty estimation for deep regression analysis
+uncertainty estimation	10.1016/j.neucom.2025.130306	2025	Neurocomputing	Uncertainty-guided Diffusion Model for 3D Human Pose Estimation
+uncertainty estimation	10.1016/j.neucom.2025.131927	2026	Neurocomputing	Improving monte carlo dropout uncertainty estimation with stable output layers
+uncertainty estimation	10.1016/j.neucom.2025.130954	2025	Neurocomputing	Leveraging subclass learning for improving uncertainty estimation in deep learning
+uncertainty estimation	10.1016/j.neucom.2024.128165	2024	Neurocomputing	TSUDepth: Exploring temporal symmetry-based uncertainty for unsupervised monocular depth estimation
+uncertainty estimation	10.1016/j.neucom.2026.134336	2026	Neurocomputing	Uncertainty-guided vertex-parameter bidirectional refinement for hand pose and shape estimation
+uncertainty estimation	10.1016/j.neucom.2026.136102	2026	Neurocomputing	Lightweight heterogeneous graph temporal imputation and uncertainty estimation for multi-source meteorological data
+uncertainty estimation	10.1016/j.neucom.2024.127441	2024	Neurocomputing	Meta-learning to calibrate Gaussian processes with deep kernels for regression uncertainty estimation
+uncertainty estimation	10.1016/j.neucom.2026.133739	2026	Neurocomputing	Spatio-temporal adaptive graph neural network for remaining useful life prediction with uncertainty estimation
+uncertainty estimation	10.1016/j.neucom.2026.134859	2026	Neurocomputing	Confidence-weighted semantic entropy: A robust framework for hallucination detection and uncertainty estimation in large language models
+uncertainty estimation	10.1016/j.neucom.2024.128816	2025	Neurocomputing	Quantifying neural network uncertainty under volatility clustering
+uncertainty estimation	10.1016/j.neucom.2025.130568	2025	Neurocomputing	Uncertainty-Aware Contrastive Learning for deep clustering
+uncertainty estimation	10.1016/j.neucom.2024.127584	2024	Neurocomputing	Linear convergence of decentralized estimation for statistical estimation using gradient method
+uncertainty estimation	10.1016/j.neucom.2025.132136	2026	Neurocomputing	UncertainGS: Uncertainty-aware indoor reconstruction via Gaussian splatting
+uncertainty estimation	10.1016/j.neucom.2026.134357	2026	Neurocomputing	UA-RAG: Uncertainty-aware dynamic retrieval-augmented generation
+uncertainty estimation	10.1016/j.neucom.2024.127741	2024	Neurocomputing	Quantifying uncertainty of uplift: Trees and T-learners
+uncertainty estimation	10.1016/j.neucom.2024.127344	2024	Neurocomputing	Robust misinformation prevention with uncertainty on suspicious nodes
+uncertainty estimation	10.1016/j.neucom.2025.132144	2026	Neurocomputing	Embedding uncertainty modeling for cold-start item recommendation
+uncertainty estimation	10.1016/j.neucom.2024.127486	2024	Neurocomputing	Degradation regression with uncertainty for blind super-resolution
+uncertainty estimation	10.1016/j.neucom.2026.133134	2026	Neurocomputing	Uncertainty propagation networks for neural ordinary differential equations
+*minimum label verification AUROC F score	10.32388/tq93kb	2024	Definitions	Minimum socioeconomic status score population statistic
+*minimum label verification AUROC F score	10.32388/t72syl	2026	Definitions	Minimum socioeconomic position score population statistic
+*minimum label verification AUROC F score	10.32388/v0s7y2.4	2026	Definitions	Minimum socioeconomic status score population statistic
+*minimum label verification AUROC F score	10.32388/4q4t0p.2	2025	Definitions	Minimum socioeconomic status score population statistic
+*minimum label verification AUROC F score	10.1109/icicc66840.2025.11199478	2025	2025 5th International Conference on Intelligent Communications and Computing (ICICC)	Protect Label Copyright: Black-Box Label Ownership Verification via Backdoor Watermarking
+*minimum label verification AUROC F score	10.1016/j.appet.2024.107759	2025	Appetite	Effectiveness of the Eco-score food label: An information experiment combined with Nutri-score label in Belgium
+*minimum label verification AUROC F score	10.3390/ijms27209273	2026	International Journal of Molecular Sciences	What a Near-Perfect AUROC Does Not Show: Random-Panel and Label-Permutation Controls for a Sepsis Blood-Transcriptome Signature
+*minimum label verification AUROC F score	10.1007/978-3-031-74776-2_13	2025	Lecture Notes in Computer Science	Robustness Verification of Multi-label Neural Network Classifiers
+*minimum label verification AUROC F score	10.1109/gcce62371.2024.10760707	2024	2024 IEEE 13th Global Conference on Consumer Electronics (GCCE)	Emotion-Dependent Speaker Verification Based on Score Integration
+*minimum label verification AUROC F score	10.1109/icassp49660.2025.10890182	2025	ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)	Trainable Adaptive Score Normalization for Automatic Speaker Verification
+*minimum label verification AUROC F score	10.1038/s42256-024-00817-7	2024	Nature Machine Intelligence	The curious case of the test set AUROC
+*minimum label verification AUROC F score	10.1002/qj.4824	2024	Quarterly Journal of the Royal Meteorological Society	The fractions skill score for ensemble forecast verification
+*minimum label verification AUROC F score	10.2172/2563958	2024	Nuclear Security Applications Research &amp; Development (NSARD) Program Review Meeting - Lemont, Illinois, United States of America - April - 2024	HEU Minimum Mass Verification via Fast Neutron Time Correlations
+*minimum label verification AUROC F score	10.1109/ciml69155.2026.11692784	2026	2026 International Conference on Computational Intelligence and Machine Learning (CIML)	Relational Graph Reasoning for Examination Score Integration and Verification
+*minimum label verification AUROC F score	10.1109/tifs.2024.3443650	2024	IEEE Transactions on Information Forensics and Security	Wide Flat Minimum Watermarking for Robust Ownership Verification of GANs
+*certifying classifier comparison test label errors	10.1109/ictai66417.2025.00098	2025	2025 IEEE 37th International Conference on Tools with Artificial Intelligence (ICTAI)	Least-Ambiguous Multi-Label Classifier
+*certifying classifier comparison test label errors	10.1109/ijcnn64981.2025.11228719	2025	2025 International Joint Conference on Neural Networks (IJCNN)	Certifying Adapters: Enabling and Enhancing the Certification of Classifier Adversarial Robustness
+*certifying classifier comparison test label errors	10.1016/j.ins.2025.122101	2025	Information Sciences	Partial multi-label learning with label and classifier correlations
+*certifying classifier comparison test label errors	10.1109/dasc62030.2024.10748779	2024	2024 AIAA DATC/IEEE 43rd Digital Avionics Systems Conference (DASC)	DEM: A Method for Certifying Deep Neural Network Classifier Outputs in Aerospace
+*certifying classifier comparison test label errors	10.1109/fuzz62266.2025.11152226	2025	2025 IEEE International Conference on Fuzzy Systems (FUZZ)	Dynamic Recursive Fuzzy ART Multi-label Classifier
+*certifying classifier comparison test label errors	10.1016/j.neucom.2025.131436	2025	Neurocomputing	Soft-label generator based on classifier weights
+*certifying classifier comparison test label errors	10.1016/j.eswa.2025.128048	2025	Expert Systems with Applications	Classifier chain networks for multi-label classification
+*certifying classifier comparison test label errors	10.1609/aaai.v38i11.29182	2024	Proceedings of the AAAI Conference on Artificial Intelligence	Long-Tailed Partial Label Learning by Head Classifier and Tail Classifier Cooperation
+*certifying classifier comparison test label errors	10.1007/978-3-032-05134-9_6	2025	Lecture Notes in Computer Science	Discrete Minimax Probabilistic Classifier Chains for Multi-label Classification Under Label Imbalance
+*certifying classifier comparison test label errors	10.1016/j.nlp.2024.100115	2024	Natural Language Processing Journal	Hawk: An industrial-strength multi-label document classifier
+*certifying classifier comparison test label errors	10.1145/3657054.3657250	2024	Proceedings of the 25th Annual International Conference on Digital Government Research	A Multi-Label Classifier for Online Petition Systems
+*certifying classifier comparison test label errors	10.32614/cran.package.ccnr	2026	CRAN: Contributed Packages	CCNR: Classifier Chain Network for Multi-Label Classification
+*certifying classifier comparison test label errors	10.4197/comp.13-2.5	2024	Journal of King Abdulaziz University: Computing and Information Technology Sciences	A Multi-Label Code Comment Classifier using BERT
+*certifying classifier comparison test label errors	10.1109/access.2025.3635918	2025	IEEE Access	MLCvis: A Design Study of a Visual Analysis Tool for Multi-Label Classifier Evaluation and Comparison
+*certifying classifier comparison test label errors	10.1016/j.eswa.2026.131438	2026	Expert Systems with Applications	Label-wise reliability-aware classifier for robust chest X-ray multi-label classification
+*certifying classifier comparison test label errors	10.1016/j.net.2024.10.001	2025	Nuclear Engineering and Technology	Abnormal detection in nuclear security videos based on label-specific autoencoders and reconstruction errors comparison
+*certifying classifier comparison test label errors	10.4337/9781035338054.00096	2026	Elgar Encyclopedia of Corporate Entrepreneurship and Intrapreneurship	Certifying intrapreneurs
+*certifying classifier comparison test label errors	10.1007/978-3-031-76235-2_8	2024	Lecture Notes in Computer Science	Robust Discrete Bayesian Classifier Under Covariate and Label Noise

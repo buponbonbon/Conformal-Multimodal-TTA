@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E116 DONE · 43 DOI Neurocomputing, 4 tiền lệ E116 dòng 1,8,61,85. Chỉ tiêu đề, cần kiểm tra thêm.
 - **Sau E115 · [Main 9 trang](paper/main.pdf) · [Supplement 28 trang](paper/supplementary.pdf) · [Đánh giá ESWA](paper/ASSESSMENT.md)**. One Label Audit for AUROC, Fβ and Net Benefit. 81/155 mở rộng được trên 0,3–0,7. Web hai chỉ số và Python cho phần mở rộng có điều kiện. 81 tài liệu, 71 DOI. Chưa gửi bài.
 - E115 DONE · 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
 - E114 DONE · Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung.
@@ -105,6 +106,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E116 | DONE | 43 DOI Neurocomputing, 4 tiền lệ E116 dòng 1,8,61,85. Chỉ tiêu đề, cần kiểm tra thêm. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -179,6 +181,12 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E116 · 2026-12-25T17:54:02Z · DONE
+
+43 DOI Neurocomputing, 4 tiền lệ E116 dòng 1,8,61,85. Chỉ tiêu đề, cần kiểm tra thêm.
+
+Crossref Neurocomputing theo neuro/criteria.md, python neuro/search.py · results/E116
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
