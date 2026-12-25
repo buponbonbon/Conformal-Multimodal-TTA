@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E083 FAILED · Trùng tên mô-đun claims/verify.py, dừng tại digits 8. Đổi tên trước khi chạy lại.
 - E082 PARTIAL · 35 lượt, 12 truy vấn OpenAlex lỗi 429. Bertsimas–Sim 10.1287/opre.1030.0065 đã có ngân sách bất định. Không nhận tính mới cho ngân sách.
 - E081 DONE · 15360 đối chiếu nhỏ không loại sai. 75% E071 thêm 4 loại trừ, tối đa 11/90 so 8. Mở rộng 20/60 so 19, 5 loại trừ thêm. Cả hai không thể đạt +5 điểm với mô hình cố định.
 - E080 PARTIAL · 97 lượt trả về, 9 truy vấn OpenAlex HTTP 429, Crossref đủ 11. Cần tra bổ sung.
@@ -66,6 +67,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E083 | FAILED | Trùng tên mô-đun claims/verify.py, dừng tại digits 8. Đổi tên trước khi chạy lại. |
 | E082 | PARTIAL | 35 lượt, 12 truy vấn OpenAlex lỗi 429. Bertsimas–Sim 10.1287/opre.1030.0065 đã có ngân sách bất định. Không nhận tính mới cho ngân sách. |
 | E081 | DONE | 15360 đối chiếu nhỏ không loại sai. 75% E071 thêm 4 loại trừ, tối đa 11/90 so 8. Mở rộng 20/60 so 19, 5 loại trừ thêm. Cả hai không thể đạt +5 điểm với mô hình cố định. |
 | E080 | PARTIAL | 97 lượt trả về, 9 truy vấn OpenAlex HTTP 429, Crossref đủ 11. Cần tra bổ sung. |
@@ -107,6 +109,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E083 · 2026-12-25 UTC · FAILED
+Trùng tên mô-đun claims/verify.py, dừng tại digits 8. Đổi tên trước khi chạy lại.
+Chạy lại E081 với python transfer/test.py E083. Giữ nguyên cổng. Thêm xét hai đối thủ chung cho ca mở, xác nhận mọi loại trừ bổ sung bằng Python, báo riêng ca còn mở. Mã cùng commit, results/E083.
 
 ### E082 · 2026-12-25 UTC · PARTIAL
 35 lượt, 12 truy vấn OpenAlex lỗi 429. Bertsimas–Sim 10.1287/opre.1030.0065 đã có ngân sách bất định. Không nhận tính mới cho ngân sách.
