@@ -1,0 +1,127 @@
+{
+  "adaptive evaluation classifiers ROC AUC": "HTTP Error 429: Too Many Requests",
+  "active model selection test labels best classifier identification": [
+    [
+      "10.7717/peerj.8207/table-1",
+      [
+        "Table 1: Selection frequency and test accuracy, precision and recall of best model out of the three classifiers and best model of each classifier, obtained with and without FSS application over the individual features of each activity."
+      ]
+    ],
+    [
+      "10.7717/peerj.8207/table-3",
+      [
+        "Table 3: Selection frequency and test accuracy, precision, and recall of best model out of the three classifiers and best model of each classifier, obtained without FSS, with BB, and with RFE application over the combined activities search scheme."
+      ]
+    ],
+    [
+      "10.7717/peerj-cs.559/table-9",
+      [
+        "Table 9: Croatian examples from the test set belonging to different regions in the data map with gold labels and classifier labels."
+      ]
+    ],
+    [
+      "10.7717/peerj-cs.559/table-7",
+      [
+        "Table 7: English examples from the test set belonging to different regions in the confidence-variability plot with gold labels and classifier labels."
+      ]
+    ],
+    [
+      "10.7717/peerj-cs.559/table-8",
+      [
+        "Table 8: Slovenian examples from the test set belonging to different regions in the confidence-variability plot with gold labels and classifier labels."
+      ]
+    ],
+    [
+      "10.7717/peerj.8207/fig-3",
+      [
+        "Figure 3: Steps for evaluation and selection of the best configuration for each classifier."
+      ]
+    ],
+    [
+      "10.5220/0001077802760281",
+      [
+        "CLASSIFIER SELECTION FOR FACE RECOGNITION ALGORITHM BASED ON ACTIVE SHAPE MODEL"
+      ]
+    ],
+    [
+      "10.21203/rs.3.rs-10101757/v1",
+      [
+        "Singular model selection for trustworthy label-free classifier evaluation"
+      ]
+    ],
+    [
+      "10.1037/e576912011-004",
+      [
+        "Presidential debates: Not the best selection test"
+      ]
+    ],
+    [
+      "10.12681/eadd/47201",
+      [
+        "Identification of active galactic nuclei through different selection techniques"
+      ]
+    ]
+  ],
+  "stochastic score classification adaptive decision tree": [
+    [
+      "10.1109/ccdc.2009.5192865",
+      [
+        "An improved Decision Tree classification algorithm based on ID3 and the application in score analysis"
+      ]
+    ],
+    [
+      "10.1007/springerreference_63658",
+      [
+        "Decision Tree Classification"
+      ]
+    ],
+    [
+      "10.7717/peerj.14557/fig-3",
+      [
+        "Figure 3: Decision tree classification model."
+      ]
+    ],
+    [
+      "10.1007/s11760-021-02009-x",
+      [
+        "Classification of ECG beats using optimized decision tree and adaptive boosted optimized decision tree"
+      ]
+    ],
+    [
+      "10.1109/icccis60361.2023.10425039",
+      [
+        "A Decision Tree Classifier Based Ensemble Approach to Credit Score Classification"
+      ]
+    ],
+    [
+      "10.7717/peerj.17711/fig-1",
+      [
+        "Figure 1: Classification of intensity of PPD using decision tree with classification and regression tree (CRT) methods."
+      ]
+    ],
+    [
+      "10.7717/peerj-cs.1100/fig-4",
+      [
+        "Figure 4: Decision tree used for sentiment classification."
+      ]
+    ],
+    [
+      "10.7717/peerj-cs.3503/supp-3",
+      [
+        "Supplemental Information 3: Decision Tree classification and waypoints"
+      ]
+    ],
+    [
+      "10.7763/ijcee.2010.v2.208",
+      [
+        "Decision Tree Induction: An Approach for Data Classification Using AVL-Tree"
+      ]
+    ],
+    [
+      "10.46632/daai/5/2/5",
+      [
+        "Decision Tree Regression for Cybersecurity Threat Score Prediction: A Network Behavioral Analysis Using Machine Learning"
+      ]
+    ]
+  ]
+}

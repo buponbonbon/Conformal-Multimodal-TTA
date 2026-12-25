@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E135 DONE · PASS Chromium 61440 completion benchmark và 17920 bảng nhỏ, ROC Crossref vẫn 429.
 - E134 DONE · INTERRUPTED sau B 80 ô. D chậm do tính lại rank, tối ưu trước khi kiểm tra lại.
 - E133 DONE · PASS Chromium 17920 đầu ra, 280 bảng trong đó 58 chưa quyết định. Khớp ba loại chi phí.
 - E132 DONE · FAIL D 161 so fixed 158. 85 ứng viên theo cặp còn 74 chung trên 160 ô. Hai cảnh báo LBFGS.
@@ -146,6 +147,7 @@
 | E132 | DONE | FAIL D 161 so fixed 158. 85 ứng viên theo cặp còn 74 chung trên 160 ô. Hai cảnh báo LBFGS. |
 | E133 | DONE | PASS Chromium 17920 đầu ra, 280 bảng trong đó 58 chưa quyết định. Khớp ba loại chi phí. |
 | E134 | DONE | INTERRUPTED sau B 80 ô. D chậm do tính lại rank, tối ưu trước khi kiểm tra lại. |
+| E135 | DONE | PASS Chromium 61440 completion benchmark và 17920 bảng nhỏ, ROC Crossref vẫn 429. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -334,6 +336,12 @@ python neuro/webcheck.py kiểm web A B D với oracle độc lập, yêu cầu 
 INTERRUPTED sau B 80 ô. D chậm do tính lại rank, tối ưu trước khi kiểm tra lại.
 
 python neuro/recheck.py 134 đối chiếu E131 và E132 trên toàn bộ completion bằng Chromium, retry Crossref · results/E134
+
+### E135 · 2026-12-25T18:30:30Z · DONE
+
+PASS Chromium 61440 completion benchmark và 17920 bảng nhỏ, ROC Crossref vẫn 429.
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python neuro/recheck.py 135 và browser check sau tối ưu · results/E135
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

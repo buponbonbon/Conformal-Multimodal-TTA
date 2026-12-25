@@ -1,0 +1,1 @@
+280 tables, 58 nonconstant. 17920 outcomes and all three cost values matched. Demo and invalid input passed.

@@ -57,4 +57,4 @@ with sync_playwright() as p:
             assert (P['expected'],P['worst'],P['fixed'])==independent(a['T'])
  b.close()
 print(active)
-Path('results/E133/check.txt').write_text(f'280 tables, {active} nonconstant. 17920 outcomes and all three cost values matched. Demo and invalid input passed.\\n')
+Path('results/E135/browser.txt').write_text(f'280 tables, {active} nonconstant. 17920 outcomes and all three cost values matched. Demo and invalid input passed.\n')

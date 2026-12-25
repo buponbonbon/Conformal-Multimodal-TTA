@@ -4,7 +4,7 @@
 body{margin:5vh auto;padding:0 20px;max-width:780px;background:#f4f6f1;color:#153f50;font:17px/1.55 system-ui}
 small{font-weight:700;letter-spacing:.08em;color:#087e78}h1{line-height:1.15}
 section{background:white;border-radius:16px;padding:20px;margin:15px 0}textarea{box-sizing:border-box;width:100%;border:1px solid #91a7a9;padding:12px;font:15px/1.5 monospace}
-button,select,input{font:inherit;padding:7px 14px;border:0;border-radius:8px}button{background:#0868100;color:white;cursor:pointer}
+button,select,input{font:inherit;padding:7px 14px;border:0;border-radius:8px}button{background:#086864;color:white;cursor:pointer}
 pre{white-space:pre-wrap;overflow-wrap:anywhere}#result{border-left:6px solid #087e78}
 </style>
 <small>ONE LABEL AUDIT / KIỂM TRA CỤC BỘ</small>
@@ -127,14 +127,38 @@ function late(rows,r,multi){
  const z=rows.map(t=>t.at(-1)),ids=z.flatMap((x,i)=>x<0?[i]:[]);
  if(ids.length>8)throw Error('Chế độ này hỗ trợ tối đa 8 nhãn chưa mở.');
  const T=[],w={},pair=cols.map(()=>new Set());let bits=8;
+ // Precompute ranks and a sorted contrast once per model pair.
+ const ranks=multi?cols.map(x=>x.map(a=>x.reduce((s,v)=>s+(v<a?2:+(v===a)),0))):[];
+ const tests=ranks.map((R,i)=>ranks.map((S,j)=>{
+  if(i===j)return null;
+  const d=R.map((v,k)=>v-S[k]),order=d.map((_,k)=>k).sort((a,b)=>d[a]-d[b]);
+  return (p,gap)=>{
+   const n=z.length;
+   if(p<=r||n-p<=r||50*gap<=p*(n-p))return false;
+   if(!r)return true;
+   const down=[0],up=[0];
+   for(let k of order)if(!z[k]&&up.length<=r)up.push(up.at(-1)+d[k]);
+   for(let t=n-1;t>=0&&down.length<=r;t--){
+    const k=order[t];if(z[k])down.push(down.at(-1)+d[k]);
+   }
+   for(let a=0;a<=r;a++)for(let b=0;b<=r-a;b++){
+    const q=p-a+b;
+    if(50*(gap-down[a]+up[b])<=q*(n-q))return false
+   }
+   return true
+  }
+ }));
  for(let j=0;j<1<<ids.length;j++){
   ids.forEach((i,k)=>z[i]=j>>k&1);
   if(multi){
    let winner=0;
+   const p=z.reduce((u,v)=>u+v,0),sums=ranks.map(R=>R.reduce((u,v,i)=>u+v*z[i],0));
    for(let a=0;a<cols.length;a++){
-    for(let b=0;b<cols.length;b++)if(a!==b&&robust(cols[a],cols[b],z,r,true))pair[a].add(b);
     let yes=true;
-    for(let b=0;b<cols.length;b++)if(a!==b&&!robust(cols[a],cols[b],z,r,true)){yes=false;break}
+    for(let b=0;b<cols.length;b++)if(a!==b){
+     if(tests[a][b](p,sums[a]-sums[b]))pair[a].add(b);
+     else yes=false;
+    }
     if(yes)winner=a+1
    }
    T.push(winner);w[winner]??=z.join('');
