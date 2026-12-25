@@ -1,0 +1,312 @@
+{
+  "stochastic boolean function evaluation threshold equal costs adaptivity": [
+    {
+      "title": "Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem",
+      "doi": "https://doi.org/10.1007/978-3-031-18367-6_10",
+      "publication_year": 2022
+    },
+    {
+      "title": "Approximation Algorithms for Stochastic Boolean Function Evaluation and Stochastic Submodular Set Cover",
+      "doi": "https://doi.org/10.1137/1.9781611973402.107",
+      "publication_year": 2013
+    },
+    {
+      "title": "Approximation Algorithms for Stochastic Submodular Set Cover with Applications to Boolean Function Evaluation and Min-Knapsack",
+      "doi": "https://doi.org/10.1145/2876506",
+      "publication_year": 2016
+    },
+    {
+      "title": "Information-thermodynamic characterization of stochastic Boolean networks",
+      "doi": "https://doi.org/10.48550/arxiv.1803.04217",
+      "publication_year": 2018
+    },
+    {
+      "title": "The Power of Adaptivity for Stochastic Submodular Cover",
+      "doi": "https://doi.org/10.1287/opre.2022.2388",
+      "publication_year": 2022
+    },
+    {
+      "title": "Algorithms and Adaptivity Gaps for Stochastic $k$-TSP",
+      "doi": "https://doi.org/10.4230/lipics.itcs.2020.45",
+      "publication_year": 2019
+    },
+    {
+      "title": "Stochastic Function Certification with Correlations",
+      "doi": "https://doi.org/10.48550/arxiv.2604.02611",
+      "publication_year": 2026
+    },
+    {
+      "title": "Stochastic Submodular Cover with Limited Adaptivity",
+      "doi": "https://doi.org/10.48550/arxiv.1810.13351",
+      "publication_year": 2018
+    },
+    {
+      "title": "Deep Learning Activation Functions: Fixed-Shape, Parametric, Adaptive, Stochastic, Miscellaneous, Non-Standard, Ensemble",
+      "doi": "https://doi.org/10.48550/arxiv.2407.11090",
+      "publication_year": 2024
+    },
+    {
+      "title": "Non-Adaptive Evaluation of $k$-of-$n$ Functions: Tight Gap and a Unit-Cost PTAS",
+      "doi": "https://doi.org/10.4230/lipics.approx/random.2025.26",
+      "publication_year": 2025
+    },
+    {
+      "title": "Learning Compact Boolean Networks",
+      "doi": "https://doi.org/10.48550/arxiv.2602.05830",
+      "publication_year": 2026
+    },
+    {
+      "title": "PyMC: Bayesian Stochastic Modelling in Python",
+      "doi": "https://doi.org/10.18637/jss.v035.i04",
+      "publication_year": 2010
+    }
+  ],
+  "threshold functions Banzhaf desirability complete simple games": [
+    {
+      "title": "Complexity of comparison of influence of players in simple games",
+      "doi": "https://doi.org/10.48550/arxiv.0809.0519",
+      "publication_year": 2008
+    },
+    {
+      "title": "Control by Adding Players to Change or Maintain the Shapley\u2013Shubik or the Penrose\u2013Banzhaf Power Index in Weighted Voting Games Is Complete for NPPP",
+      "doi": "https://doi.org/10.3233/faia240906",
+      "publication_year": 2024
+    },
+    {
+      "title": "On the characterization of weighted simple games",
+      "doi": "https://doi.org/10.1007/s11238-017-9606-z",
+      "publication_year": 2017
+    },
+    {
+      "title": "On the complexity of problems on simple games",
+      "doi": "https://doi.org/10.1051/ro/2011115",
+      "publication_year": 2011
+    },
+    {
+      "title": "A relation-algebraic approach to simple games",
+      "doi": "https://doi.org/10.1016/j.ejor.2010.09.006",
+      "publication_year": 2010
+    },
+    {
+      "title": "Simple coalitional games with beliefs",
+      "doi": null,
+      "publication_year": 2009
+    },
+    {
+      "title": "The Complexity of Testing Properties of Simple Games",
+      "doi": "https://doi.org/10.48550/arxiv.0803.0404",
+      "publication_year": 2008
+    },
+    {
+      "title": "A QOBDD-based Approach to Simple Games",
+      "doi": null,
+      "publication_year": 2012
+    },
+    {
+      "title": "Enumeration of weighted games with minimum and an analysis of voting power for bipartite complete games with minimum",
+      "doi": "https://doi.org/10.1007/s10479-013-1348-x",
+      "publication_year": 2013
+    },
+    {
+      "title": "Structural and computational aspects of simple and influence games",
+      "doi": "https://doi.org/10.5821/dissertation-2117-95485",
+      "publication_year": 2014
+    },
+    {
+      "title": "Algorithmic and complexity aspects of simple coalitional games",
+      "doi": "https://doi.org/10.82444/warw.33489619",
+      "publication_year": 2026
+    },
+    {
+      "title": "ON CONTINUOUS SIMPLE GAMES",
+      "doi": null,
+      "publication_year": 2021
+    }
+  ],
+  "adaptive nonadaptive stochastic score classification unit costs": [
+    {
+      "title": "Nonadaptive Stochastic Score Classification and Explainable Half-Space Evaluation",
+      "doi": "https://doi.org/10.1287/opre.2023.0431",
+      "publication_year": 2024
+    },
+    {
+      "title": "Two 6-approximation Algorithms for the Stochastic Score Classification Problem",
+      "doi": "https://doi.org/10.48550/arxiv.2212.02370",
+      "publication_year": 2022
+    },
+    {
+      "title": "Adaptive sensing beyond nonadaptive information limits: End-to-end codesign of geometry, policy, and inference",
+      "doi": "https://doi.org/10.1103/89c7-61d3",
+      "publication_year": 2026
+    },
+    {
+      "title": "Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem",
+      "doi": "https://doi.org/10.1007/978-3-031-18367-6_10",
+      "publication_year": 2022
+    },
+    {
+      "title": "Texture descriptors based on adaptive neighborhoods for classification of pigmented skin lesions",
+      "doi": "https://doi.org/10.1117/1.jei.24.6.061104",
+      "publication_year": 2015
+    },
+    {
+      "title": "Adaptive Approximation Algorithms for Ranking, Routing and Classification",
+      "doi": null,
+      "publication_year": 2020
+    },
+    {
+      "title": "Stochastic Function Certification with Correlations",
+      "doi": "https://doi.org/10.48550/arxiv.2604.02611",
+      "publication_year": 2026
+    },
+    {
+      "title": "An Adaptive Framework for Classification of Concept Drift with Limited Supervision",
+      "doi": null,
+      "publication_year": 2012
+    },
+    {
+      "title": "Spatially Adaptive Computation Time for Residual Networks",
+      "doi": "https://doi.org/10.1109/cvpr.2017.194",
+      "publication_year": 2017
+    },
+    {
+      "title": "Identifying Approximate Minimizers Under Stochastic Uncertainity",
+      "doi": "https://doi.org/10.4230/lipics.icalp.2025.8",
+      "publication_year": 2025
+    },
+    {
+      "title": "Approximation Algorithms for Stochastic Submodular Set Cover with Applications to Boolean Function Evaluation and Min-Knapsack",
+      "doi": "https://doi.org/10.1145/2876506",
+      "publication_year": 2016
+    },
+    {
+      "title": "Stochastic Minimum Spanning Tree Identification with Binary Weights",
+      "doi": "https://doi.org/10.48550/arxiv.2610.40844",
+      "publication_year": 2026
+    }
+  ],
+  "budgeted function evaluation decision trees boolean certification": [
+    {
+      "title": "Decision trees: from efficient prediction to responsible AI",
+      "doi": "https://doi.org/10.3389/frai.2023.1124553",
+      "publication_year": 2023
+    },
+    {
+      "title": "Simplicity Bias in Transformers and their Ability to Learn Sparse Boolean Functions",
+      "doi": "https://doi.org/10.18653/v1/2023.acl-long.317",
+      "publication_year": 2023
+    },
+    {
+      "title": "Stochastic Function Certification with Correlations",
+      "doi": "https://doi.org/10.48550/arxiv.2604.02611",
+      "publication_year": 2026
+    },
+    {
+      "title": "Exact Budget Thresholds for Positive Projections of Signed Scenario Certificates",
+      "doi": "https://doi.org/10.3390/math14234479",
+      "publication_year": 2026
+    },
+    {
+      "title": "Interpretation-Robust Certification Of Multilateral Decisions",
+      "doi": "https://doi.org/10.17613/q0e6w-82275",
+      "publication_year": 2026
+    },
+    {
+      "title": "Fixed-function quantum direct sum fails for total Boolean functions",
+      "doi": "https://doi.org/10.5281/zenodo.25472429",
+      "publication_year": 2026
+    },
+    {
+      "title": "Exact Quantum Algorithms for Composed Boolean Functions",
+      "doi": "https://doi.org/10.48550/arxiv.2611.16412",
+      "publication_year": 2026
+    },
+    {
+      "title": "A Proof of the Symmetric q-Stability Conjecture for Boolean Functions on [1/2,9]",
+      "doi": "https://doi.org/10.48550/arxiv.2612.11578",
+      "publication_year": 2026
+    },
+    {
+      "title": "Exact realization of nonflat Boolean parity costs on Sun trees: Intrinsic recognition and exact construction at treewidth two",
+      "doi": "https://doi.org/10.5281/zenodo.23579507",
+      "publication_year": 2026
+    },
+    {
+      "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+      "doi": "https://doi.org/10.48550/arxiv.2609.18622",
+      "publication_year": 2026
+    },
+    {
+      "title": "Health Monitoring for Aircraft Systems using Decision Trees and Genetic Evolution",
+      "doi": "https://doi.org/10.15488/9213",
+      "publication_year": 2019
+    },
+    {
+      "title": "Certifiable Boolean Reasoning Is Universal",
+      "doi": "https://doi.org/10.48550/arxiv.2602.05120",
+      "publication_year": 2026
+    }
+  ],
+  "stochastic knapsack testing k of n optimal testing strategies": [
+    {
+      "title": "Optimal Mechanism in a Dynamic Stochastic Knapsack Environment",
+      "doi": "https://doi.org/10.1609/aaai.v38i9.28840",
+      "publication_year": 2024
+    },
+    {
+      "title": "Unifying the Stochastic and the Adversarial Bandits with Knapsack",
+      "doi": "https://doi.org/10.24963/ijcai.2019/459",
+      "publication_year": 2019
+    },
+    {
+      "title": "Near-Optimal Sparsifiers for Stochastic Knapsack and Assignment Problems",
+      "doi": "https://doi.org/10.4230/lipics.itcs.2026.51",
+      "publication_year": 2025
+    },
+    {
+      "title": "STOCHASTIC KNAPSACK PROBLEM: APPLICATION TO TRANSPORTATION PROBLEMS",
+      "doi": "https://doi.org/10.1590/0101-7438.2017.037.03.0597",
+      "publication_year": 2017
+    },
+    {
+      "title": "Boolean function analysis meets stochastic optimization: An approximation scheme for stochastic knapsack",
+      "doi": "https://doi.org/10.1137/1.9781611975031.84",
+      "publication_year": 2018
+    },
+    {
+      "title": "Mixed-integer linear programming approximations for the stochastic knapsack",
+      "doi": "https://doi.org/10.1016/j.cor.2026.107571",
+      "publication_year": 2026
+    },
+    {
+      "title": "Column generation strategies and decomposition approaches for the two-stage stochastic multiple knapsack problem",
+      "doi": "https://doi.org/10.1016/j.cor.2017.02.009",
+      "publication_year": 2017
+    },
+    {
+      "title": "A PTAS for the multiple knapsack problem",
+      "doi": null,
+      "publication_year": 2000
+    },
+    {
+      "title": "Optimal Arms Identification with Knapsacks",
+      "doi": null,
+      "publication_year": 2023
+    },
+    {
+      "title": "On Stochastic Contextual Bandits with Knapsacks in Small Budget Regime",
+      "doi": null,
+      "publication_year": 2025
+    },
+    {
+      "title": "Stochastic Knapsack: Semi-Adaptivity Gaps and Improved Approximation",
+      "doi": "https://doi.org/10.48550/arxiv.2602.24042",
+      "publication_year": 2026
+    },
+    {
+      "title": "Neural Knapsack: A Neural Network Based Solver for the Knapsack Problem",
+      "doi": "https://doi.org/10.1109/access.2020.3044005",
+      "publication_year": 2020
+    }
+  ]
+}

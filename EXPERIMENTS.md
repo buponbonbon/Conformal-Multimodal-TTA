@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E145 DONE · OpenAlex 5 truy vấn, có tiền lệ simple games và stochastic certification.
 - E144 DONE · Phản ví dụ n=5, cây 4 trên 8 so 2 trên 8. Đạt trần vét cạn 256 hàm.
 - **Sau E143 · [C và E](neuro/ce.md) · [Bài chính](paper/main.pdf) · [Phụ lục](paper/supplementary.pdf)**. C và E không đạt. Bản Applied Intelligence đã tích hợp chứng minh mọi cap và giá theo tầng.
 - E143 DONE · DataCite và OpenAlex khớp One Extra Fact. 25 nguồn liên quan bổ sung trong bản thảo.
@@ -168,6 +169,7 @@
 | E142 | DONE | PASS Chromium khớp 2345 cặp điểm từng ngân sách, dòng gợi ý trong ngân sách. |
 | E143 | DONE | DataCite và OpenAlex khớp One Extra Fact. 25 nguồn liên quan bổ sung trong bản thảo. |
 | E144 | DONE | Phản ví dụ n=5, cây 4 trên 8 so 2 trên 8. Đạt trần vét cạn 256 hàm. |
+| E145 | DONE | OpenAlex 5 truy vấn, có tiền lệ simple games và stochastic certification. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -416,6 +418,12 @@ python neuro/shortref.py kiểm tra nguồn chứng cứ ngắn nhất · result
 Phản ví dụ n=5, cây 4 trên 8 so 2 trên 8. Đạt trần vét cạn 256 hàm.
 
 python neuro/gap_case.py tìm phản ví dụ ba bit cho ngân sách 2, cross-check trực tiếp · results/E144
+
+### E145 · 2026-12-25T18:46:48Z · DONE
+
+OpenAlex 5 truy vấn, có tiền lệ simple games và stochastic certification.
+
+python neuro/gap_refs.py kiểm tra threshold, shifted và deadline · results/E145
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
