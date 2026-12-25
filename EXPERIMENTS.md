@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E081 DONE · 15360 đối chiếu nhỏ không loại sai. 75% E071 thêm 4 loại trừ, tối đa 11/90 so 8. Mở rộng 20/60 so 19, 5 loại trừ thêm. Cả hai không thể đạt +5 điểm với mô hình cố định.
 - E080 PARTIAL · 97 lượt trả về, 9 truy vấn OpenAlex HTTP 429, Crossref đủ 11. Cần tra bổ sung.
 - E079 DONE · [S16](paper/supplementary.pdf) 18 trang, [web](replay/index.html) · 27,47 s, 309 lá, 6/6 lỗi bị từ chối, hai cực trị khớp E078, 283 lỗi cần 17006–17035 lượt. Biên supremum [284/17035,284/17006]. Cùng dữ liệu. HOLD ESWA, chưa đạt cổng chuyển giao E071.
 - E078 DONE · RSNA k=17035 r=283, cực trị 190617 và 47607, cận dưới 1,667155856%. Không so cùng cap.
@@ -64,6 +65,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E081 | DONE | 15360 đối chiếu nhỏ không loại sai. 75% E071 thêm 4 loại trừ, tối đa 11/90 so 8. Mở rộng 20/60 so 19, 5 loại trừ thêm. Cả hai không thể đạt +5 điểm với mô hình cố định. |
 | E080 | PARTIAL | 97 lượt trả về, 9 truy vấn OpenAlex HTTP 429, Crossref đủ 11. Cần tra bổ sung. |
 | E079 | ĐẠT | E077 với chứng cứ E078 |
 | E078 | ĐẠT | Cận dưới > 1,665%, hai cực trị dương |
@@ -103,6 +105,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E081 · 2026-12-25 UTC · DONE
+15360 đối chiếu nhỏ không loại sai. 75% E071 thêm 4 loại trừ, tối đa 11/90 so 8. Mở rộng 20/60 so 19, 5 loại trừ thêm. Cả hai không thể đạt +5 điểm với mô hình cố định.
+python transfer/test.py E081 với PYTHONPATH=stress OMP và OpenBLAS 1 luồng. Chromium, 60 bảng n7 seed 8101, không loại sai, kiểm plan bằng Python. E071 giữ cổng 5 điểm và 2 bộ. Thăm dò breast, banknote, spambase, seeds, glass cùng split 6901 và cổng, báo riêng số ca phân định thêm không thay tiêu chí. Mã cùng commit, results/E081.
 
 ### E080 · 2026-12-25 UTC · PARTIAL
 97 lượt trả về, 9 truy vấn OpenAlex HTTP 429, Crossref đủ 11. Cần tra bổ sung.
