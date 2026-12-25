@@ -11,7 +11,7 @@ Require an AUROC lead above 0.01 and an Fβ lead above 0.01 for every β from 0.
 <small>Arrays B (candidate scores), A (control scores) and y (binary historical labels), 2–3,000 rows. Leave blank to use the synthetic example.</small>
 <label for="cap">Allowed errors in reviewed answers</label><select id="cap"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
 <p><button id="run">Find review set</button> <button id="example">Get example</button></p>
-<small>One fixed cap at every review size. Files stay in this tab. Search stops after 2,500 distinct plans.</small></section>
+<small>One fixed cap at every review size. Files stay in this tab. Search stops after 30,000 search nodes.</small></section>
 <section><h2>2 &nbsp; Joint decision</h2><output id="headline">Ready</output><pre id="result">Select a table or run the example.</pre>
 <button disabled id="save">Export decision</button></section></main>
 <footer>Optimal means minimum size under the supplied answers. Bounded means a feasible set was found and smaller sets may exist. Impossible means even reviewing every row fails at this cap. Row numbers start at 1. The JSON export contains the row indices and scaled test values, not a standalone proof of optimality. A different review answer requires a new calculation. Research use only.</footer>
@@ -35,7 +35,7 @@ el('run').onclick=async()=>{
   if(url)URL.revokeObjectURL(url)
   set(false)
   el('headline').textContent=d.error?'Unverified':d.status
-  el('result').textContent=d.error||[(f?f.name:'Synthetic example'),'Cases: '+d.n+'   Error cap: '+d.r,'Plans checked: '+d.calls,d.size?'Minimum size: '+d.lower+' to '+d.size+'\n\nReview rows: '+d.cases.join(', '):'No feasible set at this cap.'].join('\n')
+  el('result').textContent=d.error||[(f?f.name:'Synthetic example'),'Cases: '+d.n+'   Error cap: '+d.r,'Search nodes: '+d.calls,d.size?'Minimum size: '+d.lower+' to '+d.size+'\n\nReview rows: '+d.cases.join(', '):'No feasible set at this cap.'].join('\n')
   if(!d.error){el('save').disabled=false;el('save').onclick=()=>dl('joint-decision',d)}
  }
  try{

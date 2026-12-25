@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E108 DONE · Chromium mới 270/270, kiểm kế hoạch độc lập, demo 8/16 và xuất tệp.
 - E107 DONE · 66 nghiệm nhỏ khớp. Hợp tốt nhất 45865 so 44815, giảm 2,29%, 74/155 ô tốt hơn. Không đạt 5%.
 - E106 DONE · 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm.
 - E105 DONE · 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104.
@@ -94,6 +95,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E108 | DONE | Chromium mới 270/270, kiểm kế hoạch độc lập, demo 8/16 và xuất tệp. |
 | E107 | DONE | 66 nghiệm nhỏ khớp. Hợp tốt nhất 45865 so 44815, giảm 2,29%, 74/155 ô tốt hơn. Không đạt 5%. |
 | E106 | DONE | 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm. |
 | E105 | DONE | 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104. |
@@ -160,6 +162,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E108 · 2026-12-25 UTC · DONE
+Chromium mới 270/270, kiểm kế hoạch độc lập, demo 8/16 và xuất tệp.
+python metric/build.py và python metric/webtest.py E108, giữ E103 trên bộ giải mới. Cho phép khác nghiệm đồng hạng, kiểm từng tập nhãn bằng oracle Python. Mã cùng commit, results/E108.
 
 ### E107 · 2026-12-25 UTC · DONE
 66 nghiệm nhỏ khớp. Hợp tốt nhất 45865 so 44815, giảm 2,29%, 74/155 ô tốt hơn. Không đạt 5%.

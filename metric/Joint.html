@@ -11,7 +11,7 @@ Require an AUROC lead above 0.01 and an Fβ lead above 0.01 for every β from 0.
 <small>Arrays B (candidate scores), A (control scores) and y (binary historical labels), 2–3,000 rows. Leave blank to use the synthetic example.</small>
 <label for="cap">Allowed errors in reviewed answers</label><select id="cap"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
 <p><button id="run">Find review set</button> <button id="example">Get example</button></p>
-<small>One fixed cap at every review size. Files stay in this tab. Search stops after 2,500 distinct plans.</small></section>
+<small>One fixed cap at every review size. Files stay in this tab. Search stops after 30,000 search nodes.</small></section>
 <section><h2>2 &nbsp; Joint decision</h2><output id="headline">Ready</output><pre id="result">Select a table or run the example.</pre>
 <button disabled id="save">Export decision</button></section></main>
 <footer>Optimal means minimum size under the supplied answers. Bounded means a feasible set was found and smaller sets may exist. Impossible means even reviewing every row fails at this cap. Row numbers start at 1. The JSON export contains the row indices and scaled test values, not a standalone proof of optimality. A different review answer requires a new calculation. Research use only.</footer>
@@ -141,7 +141,7 @@ function audit(input,bp,limit,probe=null){
 if(typeof module!=='undefined')module.exports=audit;
 // Independent prefix implementation. Integer inputs to the two margin checks
 // are bounded by n <= 3000. AUROC uses the corrected price identity from S13.
-function common(x,r,limit=2500){
+function common(x,r,limit=30000){
  const {B,A,y}=x,n=y.length
  if(n<2||n>3000||![B,A,y].every(a=>Array.isArray(a)&&a.length===n&&a.every(Number.isFinite))||
  !y.every(a=>a===0||a===1)||!Number.isInteger(r)||r<0||r>5)throw Error('Expected equal arrays B, A and binary y. Use 2–3000 rows and 0–5 errors.')
@@ -182,50 +182,117 @@ function common(x,r,limit=2500){
   }
   return {auc,lo,hi}
  }
- const top=G.map(g=>g.length),cache=new Map()
+ const top=G.map(g=>g.length),all=check(top)
+ if(!all)return {status:'impossible',n,r,calls:1}
+ const sorted=y.map((_,i)=>i).sort((i,j)=>rb[i]-ra[i]-rb[j]+ra[j])
+ const d=rb.map((v,i)=>50*(v-ra[i]))
+ const label=G.map(g=>y[g[0]]),kind=G.map(g=>cat[g[0]])
+ const fOrder=[0,1].map(s=>G.map((_,j)=>j).filter(j=>label[j]===s)
+  .sort((i,j)=>(1-2*s)*(order.indexOf(kind[i])-order.indexOf(kind[j]))))
+ const group=new Int32Array(n),index=new Int32Array(n)
+ G.forEach((g,j)=>g.forEach((i,k)=>{group[i]=j;index[i]=k}))
  const stop=Symbol()
- function ok(t){
-  const k=t.join(',')
-  if(!cache.has(k)){
-   if(cache.size>=limit)throw stop
-   cache.set(k,check(t))
+ let nodes=0,witness=top,goal=[0,0]
+ function aucOK(t){
+  const pos=[],neg=[],free=[]
+  let base=0
+  for(const i of sorted){
+   if(index[i]>=t[group[i]])free.push(d[i])
+   else if(y[i]){pos.push(d[i]);base+=d[i]}
+   else neg.push(d[i])
   }
-  return cache.get(k)
- }
- if(!ok(top))return {status:'impossible',n,r,calls:1}
- let best=top,lb=0,status='optimal'
- function change(v,i,z){const w=v.slice();w[i]=z;return w}
- function minAt(u,l,i){
-  let a=l[i],b=u[i]
-  while(a<b){
-   const m=(a+b)>>1
-   if(ok(change(u,i,m)))b=m;else a=m+1
+  for(let i=0;i<=Math.min(pos.length,r);i++){
+   if(i)base-=pos[pos.length-i]
+   let b=base
+   for(let j=0;j<=Math.min(neg.length,r-i);j++){
+    if(j)b+=neg[j-1]
+    let p=pos.length-i+j,z=b-p*(n-p)
+    for(const v of free){
+     const inc=v+2*p+1-n
+     if(inc>=0)break
+     z+=inc;p++
+    }
+    if(z<=0)return false
+   }
   }
-  return a
+  return true
  }
- function visit(l,u,root){
-  if(sum(l)>=sum(best)||!ok(u))return
-  if(sum(u)<sum(best))best=u
-  l=l.map((_,j)=>minAt(u,l,j))
-  if(root)lb=sum(l)
-  if(sum(l)>=sum(best))return
-  if(ok(l)){best=l;return}
-  if(root)for(const order of [G.map((_,j)=>j),G.map((_,j)=>j).reverse()]){
-   let v=u
-   for(const j of order){v=change(v,j,minAt(v,l,j));if(sum(v)<sum(best))best=v}
+ function fOK(t){
+  const g=Array.from({length:3},()=>[0,0,0,0])
+  t.forEach((q,j)=>{g[label[j]][kind[j]]=q;g[2][kind[j]]+=top[j]-q})
+  for(let i=0;i<=Math.min(goal[1],r);i++)for(let j=0;j<=Math.min(goal[0],r-i);j++){
+   let p=goal[1]-i+j,x=0,z=0
+   for(const s of [0,1]){
+    let q=s?goal[1]-i:j
+    for(const v of order){
+     const w=Math.min(g[s][v],q);q-=w
+     x+=w*(v>>1);z+=w*(v%2)
+    }
+   }
+   function ok(){
+    return 500*(x*(p+4*a)-z*(p+4*b))>(p+4*a)*(p+4*b)&&
+     500*(x*(4*p+a)-z*(4*p+b))>(4*p+a)*(4*p+b)
+   }
+   if(!ok())return false
+   for(const v of order)for(let w=0;w<g[2][v];w++){
+    p++;x+=v>>1;z+=v%2
+    if(!ok())return false
+   }
   }
-  if(sum(l)>=sum(best))return
-  u=u.map((v,j)=>Math.min(v,l[j]+sum(best)-1-sum(l)))
-  if(!ok(u))return
-  const gap=u.map((v,j)=>v-l[j]),j=gap.indexOf(Math.max(...gap))
-  if(!gap[j])return
-  const m=(u[j]+l[j])>>1
-  visit(l,change(u,j,m),false)
-  visit(change(l,j,m+1),u,false)
+  return true
  }
- try{visit(top.map(()=>0),top,true);lb=sum(best)}
- catch(e){if(e!==stop)throw e;status='bounded'}
- return {n,r,status,lower:lb,size:sum(best),cases:ids(best).map(i=>i+1),scaled:check(best),calls:cache.size}
+ function visit(l,h){
+  if(++nodes>limit)throw stop
+  const f=l.slice(),u=l.slice()
+  for(const s of [0,1]){
+   let q=goal[s]
+   for(const j of fOrder[s])q-=l[j]
+   if(q<0)return false
+   for(const j of fOrder[s]){
+    const w=Math.min(q,h[j]-l[j]);f[j]+=w;q-=w
+   }
+   if(q)return false
+  }
+  if(!fOK(f))return false
+  for(const s of [0,1]){
+   let q=goal[s]
+   for(const j of fOrder[s])q-=l[j]
+   while(q-->0){
+    let best=-1,w=-Infinity
+    for(const j of fOrder[s])if(u[j]<h[j]){
+     const v=priority(G[j][u[j]])
+     if(v>w){best=j;w=v}
+    }
+    u[best]++
+   }
+  }
+  if(!aucOK(u))return false
+  if(fOK(u)){witness=u;return true}
+  if(aucOK(f)){witness=f;return true}
+  const gaps=f.map((v,i)=>Math.abs(v-u[i])),j=gaps.indexOf(Math.max(...gaps))
+  if(!gaps[j])throw Error('Inconsistent bound')
+  const m=(f[j]+u[j])>>1,L=l.slice(),H=h.slice()
+  L[j]=m+1;H[j]=m
+  return visit(l,H)||visit(L,h)
+ }
+ const total=sum(y)
+ function feasible(k){
+  for(let p=Math.max(0,k+total-n);p<=Math.min(total,k);p++){
+   goal=[k-p,p]
+   if(visit(top.map(()=>0),top))return true
+  }
+  return false
+ }
+ let lower=0,size=n
+ try{
+  while(lower<size){
+   const mid=(lower+size)>>1
+   if(feasible(mid))size=mid;else lower=mid+1
+  }
+ }catch(e){if(e!==stop)throw e}
+ const scaled=check(witness)
+ if(!scaled||sum(witness)!==size)throw Error('Independent check failed')
+ return {n,r,status:lower===size?'optimal':'bounded',lower,size,cases:ids(witness).map(i=>i+1),scaled,calls:Math.min(nodes,limit)}
 }
 onmessage=e=>{try{postMessage(common(...e.data))}catch(err){postMessage({error:err.message})}}
 </script>
@@ -248,7 +315,7 @@ el('run').onclick=async()=>{
   if(url)URL.revokeObjectURL(url)
   set(false)
   el('headline').textContent=d.error?'Unverified':d.status
-  el('result').textContent=d.error||[(f?f.name:'Synthetic example'),'Cases: '+d.n+'   Error cap: '+d.r,'Plans checked: '+d.calls,d.size?'Minimum size: '+d.lower+' to '+d.size+'\n\nReview rows: '+d.cases.join(', '):'No feasible set at this cap.'].join('\n')
+  el('result').textContent=d.error||[(f?f.name:'Synthetic example'),'Cases: '+d.n+'   Error cap: '+d.r,'Search nodes: '+d.calls,d.size?'Minimum size: '+d.lower+' to '+d.size+'\n\nReview rows: '+d.cases.join(', '):'No feasible set at this cap.'].join('\n')
   if(!d.error){el('save').disabled=false;el('save').onclick=()=>dl('joint-decision',d)}
  }
  try{

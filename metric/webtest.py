@@ -29,7 +29,11 @@ with sync_playwright() as pw:
   for r,o in enumerate(R):
    assert o.get('size')==expected[3*j+r][2],(j,r,o)
    if o.get('size'):
-    assert [i-1 for i in o['cases']]==plan(B,A,y,r)['cases']
+    from interval import groups,fb,auc
+    states=[y[i] if i+1 in o['cases'] else -1 for i in range(n)]
+    assert auc['margin'](groups(B,A,y)[0],states,r,1,100)>0
+    T=set(fb['candidates'](fb['compress']([int(v>=.5) for v in B],[int(v>=.5) for v in A],states),r))
+    assert all(fb['slack'](T,u,v)>0 for u,v in [(1,4),(4,1)])
   if j==0:
    p.set_input_files('#file',dict(name='test.json',mimeType='application/json',buffer=json.dumps(x).encode()))
    p.click('#run')
