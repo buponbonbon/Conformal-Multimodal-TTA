@@ -1,0 +1,79 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiểm toán tuần tự</title>
+<style>
+body{margin:5vh auto;padding:0 20px;max-width:780px;background:#f4f6f1;color:#153f50;font:17px/1.55 system-ui}
+small{font-weight:700;letter-spacing:.08em;color:#087e78}h1{line-height:1.15}
+section{background:white;border-radius:16px;padding:20px;margin:15px 0}textarea{box-sizing:border-box;width:100%;border:1px solid #91a7a9;padding:12px;font:15px/1.5 monospace}
+button,select{font:inherit;padding:7px 14px;border:0;border-radius:8px}button{background:#086864;color:white;cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}#result{border-left:6px solid #087e78}
+</style>
+<small>ONE LABEL AUDIT / KIỂM TRA CỤC BỘ</small>
+<h1>Còn có thể chứng nhận B vượt A?</h1>
+<p>Yêu cầu đồng thời AUROC và Fβ cao hơn 0,01 với mọi β từ 0,5 đến 2. Ngưỡng phân loại 0,5. Chỉ dùng cho nghiên cứu trên bảng cố định.</p>
+<section>Mỗi dòng gồm điểm B, điểm A, nhãn đã mở (0, 1 hoặc ?). Từ 2 đến 64 dòng. Dùng dấu chấm thập phân.
+<textarea id="table" rows="8">1 .75 ?
+.75 1 1
+.5 1 ?
+0 0 ?
+.5 .25 ?
+1 .75 ?
+1 0 0</textarea>
+Số lỗi cho phép trên bảng cuối <select id="cap"><option>0</option><option>1</option></select>
+<button id="run">Kiểm tra</button></section>
+<section id="result" aria-live="polite"><small id="status"></small><p id="reason"></p><details><summary>Xem các cách điền minh họa</summary><pre id="proof"></pre></details></section>
+<p>STOP chỉ có nghĩa là không thể đạt bảo đảm đã đặt. Dãy minh họa là nhãn giả định theo thứ tự dòng. Không dùng làm nhãn thực hoặc quyết định lâm sàng. Không gửi dữ liệu ra ngoài.</p>
+<script>
+function solve(rows,r){
+ const n=rows.length, B=rows.map(t=>t[0]),A=rows.map(t=>t[1]),s=rows.map(t=>t[2]);
+ const rank=(x,i)=>x.reduce((a,v)=>a+(v<x[i]?2:+(v===x[i])),0);
+ const d=B.map((_,i)=>rank(B,i)-rank(A,i)),b=B.map(x=>+(x>=.5)),a=A.map(x=>+(x>=.5));
+ const sum=x=>x.reduce((a,b)=>a+b,0),mb=sum(b),ma=sum(a);
+ if(!ma||!mb)throw Error('Mỗi mô hình phải có ít nhất một dự đoán dương.');
+ const g=[[],[],[],[]],w={},z=s.slice();let bits=8;
+ s.forEach((x,i)=>{if(x<0)g[2*b[i]+a[i]].push(i)});
+ g.forEach(t=>t.sort((i,j)=>d[j]-d[i]));
+ function test(){
+  let p=sum(z),t=0,x=0,y=0,M=3;
+  for(let i=0;i<n;i++){t+=z[i]*d[i];x+=z[i]*b[i];y+=z[i]*a[i]}
+  for(let i=-1;i<(r?n:0);i++){
+   const h=i<0?0:1-2*z[i],q=p+h;
+   if(q===0||q===n||50*(t+(i<0?0:h*d[i]))<=q*(n-q))M&=2;
+   for(let u of [1,4]){
+    const U=u*q+(5-u)*mb,W=u*q+(5-u)*ma;
+    if(500*((x+(i<0?0:h*b[i]))*W-(y+(i<0?0:h*a[i]))*U)<=U*W)M&=1;
+   }
+  }
+  if(M&1)w.AUROC??=z.join('');
+  if(M&2)w.Fbeta??=z.join('');
+  if(M===3)w.joint??=z.join('');else w.failure??=z.join('');
+  bits|=M;if(M===3)bits|=4;else bits&=7;
+ }
+ function visit(j){
+  if(bits===7)return;
+  if(j===4){test();return}
+  const t=g[j];for(let i of t)z[i]=0;visit(j+1);
+  for(let i of t){z[i]=1;visit(j+1)}
+ }
+ visit(0);if(bits&8){g.forEach(t=>t.reverse());visit(0)}
+ return {bits,w};
+}
+const el=id=>document.getElementById(id);
+function update(){
+ el('proof').textContent='';
+ try{
+  const rows=el('table').value.trim().split(/\n/).map(line=>{
+   let t=line.trim().split(/\s+/);
+   if(t.length!==3||!['?','0','1'].includes(t[2])||!t.slice(0,2).every(x=>Number.isFinite(+x)&&+x>=0&&+x<=1))throw Error('Kiểm tra điểm [0,1] và nhãn.');
+   return [+t[0],+t[1],t[2]==='?'?-1:+t[2]];
+  });
+  if(rows.length<2||rows.length>64)throw Error('Cần 2 đến 64 dòng.');
+  const {bits,w}=solve(rows,+el('cap').value);
+  el('status').textContent=(bits&8?'CERTIFY':bits&4?'CONTINUE':'STOP')+' · Đã mở '+rows.filter(t=>t[2]>=0).length+'/'+rows.length;
+  el('reason').textContent=bits&8?'Mọi cách điền đều đạt bảo đảm.':bits&4?'Có cả cách đạt và cách không đạt. Hãy mở thêm nhãn.':bits===3?'Từng chỉ số còn có thể đạt riêng, nhưng không có cách điền chung.':'Không thể bảo đảm '+(!(bits&1)?'AUROC ':'')+(!(bits&2)?'Fβ':'')+'.';
+  el('proof').textContent=JSON.stringify(w,null,2);
+ }catch(e){el('status').textContent='Dữ liệu không hợp lệ';el('reason').textContent=e.message}
+}
+el('run').onclick=update;el('cap').onchange=update;
+el('table').oninput=()=>{el('status').textContent='Chưa kiểm tra';el('reason').textContent=el('proof').textContent=''};
+update();
+</script></html>

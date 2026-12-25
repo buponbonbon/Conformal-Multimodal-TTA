@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E127 DONE · FAIL Chromium không tải URL file, chưa chạy phép kiểm.
 - E126 DONE · NO-GO Neurocomputing 711 so 726 giảm 2,07%, chỉ Heart. STOP 24 CERTIFY 12. Đủ xem xét Q2 phương pháp.
 - E125 DONE · FAIL Seeds HTTP 404, 0 ô. Thử lại cùng dữ liệu UCI ZIP.
 - E124 DONE · 60 ô pilot, STOP 45 CERTIFY 15. 934 so 936, một ô cải thiện. Không sai ở 3 thứ tự.
@@ -128,6 +129,7 @@
 | E124 | DONE | 60 ô pilot, STOP 45 CERTIFY 15. 934 so 936, một ô cải thiện. Không sai ở 3 thứ tự. |
 | E125 | DONE | FAIL Seeds HTTP 404, 0 ô. Thử lại cùng dữ liệu UCI ZIP. |
 | E126 | DONE | NO-GO Neurocomputing 711 so 726 giảm 2,07%, chỉ Heart. STOP 24 CERTIFY 12. Đủ xem xét Q2 phương pháp. |
+| E127 | DONE | FAIL Chromium không tải URL file, chưa chạy phép kiểm. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -268,6 +270,12 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python neuro/replay.py 125 xác nhận 
 NO-GO Neurocomputing 711 so 726 giảm 2,07%, chỉ Heart. STOP 24 CERTIFY 12. Đủ xem xét Q2 phương pháp.
 
 Như E125 dùng UCI ZIP, python neuro/replay.py 126 · results/E126
+
+### E127 · 2026-12-25T18:07:28Z · DONE
+
+FAIL Chromium không tải URL file, chưa chạy phép kiểm.
+
+python neuro/browser.py Chromium kiểm tra độc lập 40 bảng nhỏ mọi trạng thái hai cap, yêu cầu 0 sai và kiểm tra nhập lỗi · results/E127
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
