@@ -1,0 +1,6 @@
+# Joint interval protocol
+A stays stopped. B and A are fixed probability vectors, hard threshold >=0.5. Compare strict AUROC and every F beta on [0.5,2] at the same 0.01 margin with at most r reviewed errors, arbitrary unreviewed labels and historical review answers. Both hard prediction totals must be positive. One-class completions block the AUROC claim. Costs are counts. No direction reselection.
+
+* E099: 90 tied partially random eight-case tables seed 9901, caps 0,1,2. Require agreement with direct pairs, exact quadratic vertex checks, all subsets and all completions. No extrapolation to clinical use.
+* E100: reuse all six E086 sources with identical task definitions, split 6901 and both rivals separately. Exact finite search on one random 24-case panel per task (seed 10001, same panel across rivals), caps 0,1,2. No outcome-based filtering. Report coverage, impossibilities, bounded cases, and common plan vs union of separately optimized prefixes. The union may depend on ties. Use a ceiling of 4000 evaluations per search. No supported superiority claim from one positive example.
+* Full tables: report feasible and excluded cases, distinguish upper bounds from attained optima. Check returned witnesses with a separate implementation. No claim of absolute publication novelty. Keep the earlier effort and transfer gates unchanged.

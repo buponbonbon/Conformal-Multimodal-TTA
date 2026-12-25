@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E098 PARTIAL · Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099.
 - **Sau E097 · Chọn E để kiểm tra ưu tiên, dừng A, HOLD ESWA** · [Ghi chú 3 trang](metric/note.pdf) và [quyết định](metric/README.md). F beta 203/696 so 89 cận chung số dương, bằng phương pháp chính xác. Bản thảo AUROC giữ nguyên.
 - E097 DONE · Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ.
 - E096 DONE · 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại.
@@ -84,6 +85,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E098 | PARTIAL | Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099. |
 | E097 | DONE | Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ. |
 | E096 | DONE | 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại. |
 | E095 | DONE | 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA. |
@@ -140,6 +142,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E098 · 2026-12-25 UTC · PARTIAL
+Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099.
+python metric/screen.py và python metric/grid.py. Sàng lọc 12 truy vấn song song với tìm phản ví dụ chính xác cho lưới beta 0,5/1/2, delta 0,01. Dừng sau phản ví dụ hoặc 90 giây. Mã cùng commit, results/E098.
 
 ### E097 · 2026-12-25 UTC · DONE
 Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ.
