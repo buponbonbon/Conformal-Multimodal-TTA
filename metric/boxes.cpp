@@ -3,10 +3,11 @@
 using namespace std;
 using V=vector<int>;
 using Box=array<int,8>;
-int n,r,k,ma,mb,goal[2],calls,cap;
+int mode,n,r,k,ma,mb,goal[2],calls,cap;
 V D,Y,C,asc,catOrder,witness;
 array<V,8> groups;
 bool fcheck(const Box &t){
+ if(mode==1)return true;
  int g[3][4]={};
  for(int i=0;i<8;i++){
   g[i%2][i/2]=t[i];g[2][i/2]+=int(groups[i].size())-t[i];
@@ -40,6 +41,7 @@ V materialize(const Box&t){
  return mask;
 }
 bool acheck(const Box &t){
+ if(mode==2)return true;
  V mask=materialize(t),plus,minus,freecost;
  long long base=0;
  for(int i:asc){
@@ -80,6 +82,7 @@ bool dfs(Box l,Box h){
   if(left||m<0)return false;
  }
  if(!fcheck(f))return false;
+ if(mode==2)return save(f);
  for(int s:{0,1}){
   int left=goal[s];
   for(int i=s;i<8;i+=2)left-=l[i];
@@ -116,7 +119,8 @@ bool feasible(int size){
  }
  return false;
 }
-int main(){
+int main(int argc,char**argv){
+ if(argc>1)mode=atoi(argv[1]);
  int lo,hi;
  cin>>n>>r>>lo>>hi>>cap;
  for(int i=0;i<n;i++){

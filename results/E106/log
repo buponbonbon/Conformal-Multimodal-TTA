@@ -1,0 +1,14 @@
+skip 6903 yeast POX logit
+skip 6903 yeast POX tree
+skip 6901 yeast VAC logit
+skip 6901 yeast VAC tree
+skip 6902 yeast VAC logit
+skip 6902 yeast VAC tree
+skip 6903 yeast VAC logit
+skip 6903 yeast VAC tree
+skip 6901 balance B logit
+skip 6901 balance B tree
+skip 6902 balance B logit
+skip 6903 balance B logit
+skip 6903 balance B tree
+completed 519

@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E106 DONE · 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm.
 - E105 DONE · 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104.
 - E104 DONE · 50/60 tối ưu, 10 còn khoảng tổng 264, 114 loại. 11 truy vấn OpenAlex đều 429.
 - E101 DONE · 174 ô, 114 bất khả thi, 23 tối ưu và 37 còn khoảng. Tổng 19918 so hợp 20505. Không coi hợp là nghiệm tối ưu.
@@ -92,6 +93,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E106 | DONE | 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm. |
 | E105 | DONE | 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104. |
 | E104 | DONE | 50/60 tối ưu, 10 còn khoảng tổng 264, 114 loại. 11 truy vấn OpenAlex đều 429. |
 | E101 | DONE | 174 ô, 114 bất khả thi, 23 tối ưu và 37 còn khoảng. Tổng 19918 so hợp 20505. Không coi hợp là nghiệm tối ưu. |
@@ -156,6 +158,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E106 · 2026-12-25 UTC · DONE
+519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm.
+g++ -O3 -std=c++17 metric/boxes.cpp -o /tmp/jointboxes và python metric/replicate.py E106 cùng môi trường E101. Tái giải 0..n+1 không cận, caps 0/1/2, seed 6901–03. Bắt buộc khớp 6901. Đối chứng hợp hai nghiệm riêng tối ưu theo tie của bộ giải. Không gọi là hợp tốt nhất. Kiểm độc lập tất cả. Báo giảm 5% hay không. Mã cùng commit, results/E106.
 
 ### E105 · 2026-12-25 UTC · DONE
 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104.
