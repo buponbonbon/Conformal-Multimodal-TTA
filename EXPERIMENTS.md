@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E093 DONE · 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403.
 - E092 DONE · Khớp 620 panel. Đều +0,8065 điểm, mô hình +1,304 điểm cả 6 nguồn dương, nhãn lịch sử 144 lên 147. PASS sàng lọc, còn nguy cơ do cap 0. Tra được Adaptivity Gaps for SBFE, không nhận tính mới cho khoảng cách chung.
 - E091 DONE · k4 thêm 153/7680, k5 thêm 176/7680 so với thứ tự cố định tối ưu. 120/120 khớp DP mọi độ sâu. Hai ID không liên quan và URL lỗi không dùng. Không diễn giải là giảm chi phí.
 - E090 DONE · r=0 giảm 440/11736, r=1 hòa 5146. Dừng lợi thế chi phí cố định. 17/24 truy vấn lỗi HTTP. Kuboyama đã có dừng thích nghi, DP quyết định Boolean đã có tiền lệ.
@@ -78,6 +79,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E093 | DONE | 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403. |
 | E092 | DONE | Khớp 620 panel. Đều +0,8065 điểm, mô hình +1,304 điểm cả 6 nguồn dương, nhãn lịch sử 144 lên 147. PASS sàng lọc, còn nguy cơ do cap 0. Tra được Adaptivity Gaps for SBFE, không nhận tính mới cho khoảng cách chung. |
 | E091 | DONE | k4 thêm 153/7680, k5 thêm 176/7680 so với thứ tự cố định tối ưu. 120/120 khớp DP mọi độ sâu. Hai ID không liên quan và URL lỗi không dùng. Không diễn giải là giảm chi phí. |
 | E090 | DONE | r=0 giảm 440/11736, r=1 hòa 5146. Dừng lợi thế chi phí cố định. 17/24 truy vấn lỗi HTTP. Kuboyama đã có dừng thích nghi, DP quyết định Boolean đã có tiền lệ. |
@@ -129,6 +131,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E093 · 2026-12-25 UTC · DONE
+1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403.
+python sequential/check_prior.py và python sequential/positive.py môi trường E092, seed 9301 n82, 75+7, 2,5% 1→2, giữ ngưỡng E092. Kiểm độc lập mọi thay đổi 0–2 bit tại một hậu tố mỗi bảng. Bất kỳ ưu thế nào là về xác suất, không phải chi phí. Mã cùng commit, results/E093.
 
 ### E092 · 2026-12-25 UTC · DONE
 Khớp 620 panel. Đều +0,8065 điểm, mô hình +1,304 điểm cả 6 nguồn dương, nhãn lịch sử 144 lên 147. PASS sàng lọc, còn nguy cơ do cap 0. Tra được Adaptivity Gaps for SBFE, không nhận tính mới cho khoảng cách chung.

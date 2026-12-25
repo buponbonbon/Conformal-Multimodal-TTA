@@ -1,0 +1,7 @@
+https://proceedings.mlr.press/v139/kossen21a.html	Active Testing: Sample-Efficient Model Evaluation
+https://api.crossref.org/works/10.1007/978-3-031-18367-6_10	HTTP Error 429: Too Many Requests
+https://api.openalex.org/works/https://doi.org/10.1007/978-3-031-18367-6_10	Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem
+https://link.springer.com/chapter/10.1007/978-3-031-18367-6_10	HTTP Error 503: Service Unavailable
+https://api.openalex.org/works/https://doi.org/10.1016/j.orl.2026.107586	Decision-dependent information discovery for robust cardinality-constrained combinatorial optimization problems
+https://api.openalex.org/works?filter=title.search:adaptivity%20gaps%20stochastic%20boolean&per_page=3	HTTP Error 429: Too Many Requests
+https://api.openalex.org/works?filter=title.search:budgeted%20boolean%20function%20evaluation&per_page=5	HTTP Error 429: Too Many Requests
