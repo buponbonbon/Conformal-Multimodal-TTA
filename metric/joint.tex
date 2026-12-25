@@ -1,0 +1,56 @@
+\clearpage
+\tagline{Extension \quad E098--E110}
+{\LARGE\bfseries One plan for AUROC and a continuum of $F_\beta$ scores\par}
+\textbf{Decision.} Fix the two score vectors, threshold the predictions at 0.5, and assume a review returns the historical answer. Choose one set $S$ of minimum size. For every reference vector differing from the historical answers in at most $r$ positions of $S$, require a paired AUROC lead strictly above 0.01 and a paired $F_\beta$ lead strictly above 0.01 for every $\beta\in[0.5,2]$. One-class completions invalidate the AUROC claim. The cap is fixed across sizes. Costs are uniform. A proof is conditional on this model.
+
+\textbf{Endpoint lemma.} For any interval with finite positive endpoints and nonnegative additive margin $\delta$, the robust $F_\beta$ requirement is equivalent to the two endpoint requirements. For a fixed reference vector write $\lambda=\beta^2/(1+\beta^2)$. Then
+\[
+ F_\beta=\frac{T}{(1-\lambda)m+\lambda p}.
+\]
+Between the endpoint values of $\lambda$, each model therefore interpolates its endpoint scores by the same weighted harmonic mean $H(x,y)=xy/[(1-w)y+wx]$, $0<w<1$. Zero true positives give the constant zero function. For nonnegative inputs extend $H$ continuously at the origin. The representation
+\[
+ H(x,y)=\min_{z\in[0,1]}\left\{\frac{xz^2}{1-w}+
+ \frac{y(1-z)^2}{w}\right\}
+\]
+follows by completing the square. Thus $H$ is monotone and superadditive, as the minimum of these nonnegative linear forms. If both endpoint differences exceed $\delta$, let $d$ be the smaller difference. Coordinatewise monotonicity and $H(d,d)=d$ imply an interior lead of at least $d$. Apply this pointwise to every allowed reference. The converse follows by inclusion. The grid search in E098 timed out. The proof is independent of that search.
+
+\textbf{Eight chains.} Group rows by hard prediction pair and historical bit. Within each group order by decreasing $(2y_i-1)D_i$, where $D_i$ is candidate minus comparator doubled midrank. There exists an optimal set consisting of prefixes of the eight groups. To see this, replace a selected row by a higher-priority unselected row in its group. For a reference allowed after the swap, keep both bits if the old choice still allows it. Otherwise the new selected bit matches the historical answer and the old one disagrees. Swap their truth bits. This restores admissibility under the old plan. Counts and both true-positive totals stay fixed, and the old rank numerator cannot exceed the new one. Iterating proves the claim, including ties. For two nonempty classes the AUROC sign check is $50\sum_i D_i z_i>p(n-p)$.
+\clearpage
+\tagline{Exact solver \quad and \quad strongest union control}
+{\LARGE\bfseries Detecting when separate plans waste reviews\par}
+\textbf{Search.} For fixed $r$, adding reviews can only restrict admissible references. Binary-search the least feasible size $k$. Enumerate the number of historical positives among the $k$ selected rows. This fixes how many rows to select for each historical bit. A node specifies lower and upper prefix lengths in every chain. Reject an inconsistent node.
+
+\textbf{Two optimistic assignments.} Starting from the mandatory prefixes, fill the remaining slots separately by historical bit. For AUROC take the highest remaining signed rank differences. For $F_\beta$ take the highest costs on historical positives and the lowest on historical negatives, using the four-category order on page 1. This order works at every prevalence and both endpoints. Within a category use the chain order. Each assignment is at least as favorable for its own metric as every plan in the box. The exchange argument on page 4 applies separately: the historical bit is preserved, and either the rank contribution or the fixed-prevalence cost improves. A failed optimistic assignment rules out the entire node. If either assignment passes the other test as well, return it. Otherwise split a coordinate on which the two prefix lengths differ at their integer midpoint. Both children are smaller, and they partition the node. This establishes completeness when the search finishes. There are at most $(n+1)^8$ prefix vectors for a single pair. This coarse bound does not extend unchanged to arbitrary comparator counts.
+
+\textbf{Strong union control.} Let $k_A,k_F$ denote the individual minima. A set $S$ contains a union of two individually minimum plans if and only if it contains an AUROC plan of size $k_A$ and an $F$ plan of size $k_F$. Use these two containment predicates in the same search. For each predicate enumerate the inner historical-positive count and fill the inner slots by the relevant order restricted to $S$. Counts impossible even on the whole table can be skipped. Replacing a member of $S$ by a better row of the same historical bit preserves the corresponding predicate: an inner witness either avoids the replaced row or can use its replacement. Hence the optimistic tests remain valid. Minimizing $|S|$ now yields the smallest union over all tie choices, not just a particular solution returned by a solver.
+
+\textbf{Checks.} E099 agreed with direct enumeration of all review masks and reference vectors in 270 eight-row settings. E107 verified the union control against all pairs of individually optimal masks in 66 feasible small settings. E106 restarted without the earlier lower bounds. Every positive witness was rechecked by a rank-count scan and an independent prevalence sweep. A node limit yields an interval rather than a proof of optimality. The browser uses a separate JavaScript implementation and checks its final witness again before export.
+\clearpage
+\tagline{Evidence \quad E100--E110}
+{\LARGE\bfseries A small but measurable cost of optimizing separately\par}
+The same six sources, 31 tasks and two comparator choices were evaluated at seeds 6901, 6902 and 6903. Models were trained on 60\% stratified splits. The candidate was histogram gradient boosting, with standardized logistic regression and a depth-three tree as separate rivals. The 40\% test folds had 84--2,000 rows. Thirteen of 186 task--seed--rival combinations had at least one zero prediction total and were outside the stated domain. Each remaining combination used fixed caps 0, 1 and 2.
+
+\textbf{Complete decisions.} Of 519 settings, 364 failed even at complete review. All 155 feasible settings were solved to minimum size. First optimizing separately and taking a particular union needed 46,308 reviews summed across those settings. Selecting the best union over all ties reduced this to 45,865. The common optimum was 44,815.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Source & Feasible & Best union & Joint & Strict savings\\
+\midrule
+Balance Scale&18&1,250&1,245&2\\
+Ecoli&14&814&808&6\\
+Segmentation&23&827&820&5\\
+Vehicle&31&4,556&4,447&20\\
+Waveform&34&29,133&28,334&16\\
+Yeast&35&9,285&9,161&25\\
+\midrule
+Total&155&45,865&44,815&74\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Interpretation.} The improvement was 2.29\%, below the 5\% target. For the 85 feasible positive-cap settings it was 25,358 versus 25,893. Waveform accounted for 799 of 1,050 saved reviews. The largest single difference was 153 (Waveform class 0 versus logistic regression, seed 6902, cap zero). Counts reuse cases across tasks, caps and splits. They do not estimate staff time or independent clinical effects. The matched-cost result in the earlier AUROC study concerns different controls and a different decision.
+
+\textbf{System.} E109 ran all 519 settings through Chromium workers. Every status and minimum size matched the native solver. Median elapsed time per call was 21.33 ms and maximum 567.29 ms on the test machine, including worker creation and the browser bridge. This was not a controlled speed comparison. The downloadable decision contains a witness, not a portable optimality proof.
+
+\textbf{Priority limits.} Harmonic interpolation, exchange arguments and branch-and-bound are standard. The narrow research question is their combined use with fallible partial review and the best-union control. E098, E104 and E110 did not establish priority. Registry throttling and sparse results leave substantial uncertainty. These experiments do not support a general state-of-the-art advantage.
