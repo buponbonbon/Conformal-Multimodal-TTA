@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E129 DONE · PARTIAL 117 DOI, một truy vấn 429. Chồng ở SBFE, active model selection.
 - **Applied Intelligence · bản thảo sau E128** · [Bài chính](paper/main.pdf) và [phụ lục](paper/supplementary.pdf). Chuyển sang quyết định dừng chung. Không chạy thực nghiệm mới. Chưa xác minh hướng dẫn riêng của tạp chí.
 - **Sau E128 · [Dừng kiểm toán](neuro/stop.md) · NO-GO Neurocomputing. Giữ kết quả phương pháp để xem xét Q2.**
 - E128 DONE · PASS Chromium 58320 trạng thái, ví dụ STOP và từ chối đầu vào sai.
@@ -134,6 +135,7 @@
 | E126 | DONE | NO-GO Neurocomputing 711 so 726 giảm 2,07%, chỉ Heart. STOP 24 CERTIFY 12. Đủ xem xét Q2 phương pháp. |
 | E127 | DONE | FAIL Chromium không tải URL file, chưa chạy phép kiểm. |
 | E128 | DONE | PASS Chromium 58320 trạng thái, ví dụ STOP và từ chối đầu vào sai. |
+| E129 | DONE | PARTIAL 117 DOI, một truy vấn 429. Chồng ở SBFE, active model selection. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -286,6 +288,12 @@ python neuro/browser.py Chromium kiểm tra độc lập 40 bảng nhỏ mọi t
 PASS Chromium 58320 trạng thái, ví dụ STOP và từ chối đầu vào sai.
 
 python neuro/browser.py cùng phép thử nạp HTML trực tiếp · results/E128
+
+### E129 · 2026-12-25T18:25:47Z · DONE
+
+PARTIAL 117 DOI, một truy vấn 429. Chồng ở SBFE, active model selection.
+
+python neuro/overlapB.py 129 tìm adaptive testing, elimination và stopping · results/E129
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
