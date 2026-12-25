@@ -1,0 +1,261 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joint review planner</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ef;color:#15332f;font:16px/1.55 system-ui;margin:5vh auto;width:min(94%,950px)}header,footer{border-top:1px solid #89a097;padding-top:14px;color:#345951}h1{font:clamp(34px,6vw,56px)/1.06 Georgia;margin:24px 0 14px}h2{font-size:19px;margin-top:0}main{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:25px 0}section{background:white;border:1px solid #d4dcd5;border-radius:12px;padding:22px;min-width:0}section+section{background:#103f3a;color:white}label{display:block;font-weight:600;margin:12px 0 6px}button,select,input{font:inherit;border-radius:6px;padding:10px;max-width:100%;border:1px solid #cad6cf}button{cursor:pointer;background:#f1d987;font-weight:650;border:0}button:disabled{opacity:.5}#run{background:#15594e;color:white}small{display:block;margin:10px 0}output{font:24px Georgia;color:#f1d987}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:320px;overflow:auto}footer{font-size:14px}@media(max-width:700px){main{grid-template-columns:1fr}}
+</style>
+<header>MODEL AUDIT &nbsp; / &nbsp; LOCAL COMPUTATION</header>
+<h1>One review set for both metrics</h1>
+Require an AUROC lead above 0.01 and an Fβ lead above 0.01 for every β from 0.5 to 2. Scores at or above 0.5 predict positive.
+<main><section><h2>1 &nbsp; Historical table</h2>
+<label for="file">JSON file</label><input id="file" type="file">
+<small>Arrays B (candidate scores), A (control scores) and y (binary historical labels), 2–3,000 rows. Leave blank to use the synthetic example.</small>
+<label for="cap">Allowed errors in reviewed answers</label><select id="cap"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+<p><button id="run">Find review set</button> <button id="example">Get example</button></p>
+<small>One fixed cap at every review size. Files stay in this tab. Search stops after 2,500 distinct plans.</small></section>
+<section><h2>2 &nbsp; Joint decision</h2><output id="headline">Ready</output><pre id="result">Select a table or run the example.</pre>
+<button disabled id="save">Export decision</button></section></main>
+<footer>Optimal means minimum size under the supplied answers. Bounded means a feasible set was found and smaller sets may exist. Impossible means even reviewing every row fails at this cap. Row numbers start at 1. The JSON export contains the row indices and scaled test values, not a standalone proof of optimality. A different review answer requires a new calculation. Research use only.</footer>
+<script type="text/plain" id="source">"use strict";
+function ranks(v){
+  const ids=v.map((_,i)=>i).sort((a,b)=>v[a]-v[b]),out=[];
+  for(let i=0,j;i<v.length;i=j){
+    j=i+1;while(j<v.length&&v[ids[i]]===v[ids[j]])j++;
+    for(let k=i;k<j;k++)out[ids[k]]=i+j+1;
+  }
+  return out;
+}
+function audit(input,bp,limit,probe=null){
+  const {y,B,A,C}=input,n=y.length;
+  if(![B,A,C,y].every(a=>Array.isArray(a)&&a.length===n&&a.every(Number.isFinite))||
+    n<2||n>30000||!y.every(v=>v===0||v===1)||!y.includes(0)||!y.includes(1)||
+    !Number.isInteger(bp)||bp<0||bp>10000||!Number.isInteger(limit)||limit<0||limit>n)throw Error("Kiểm tra dữ liệu, trần và ngân sách.");
+  const b=ranks(B),ds=[A,C].map(s=>ranks(s).map((x,i)=>50*(b[i]-x)));
+  const ids=y.map((_,i)=>i),all=ids.map(()=>1);
+  const rate=k=>Math.floor(k*bp/10000);
+  const gain=(c,t,i)=>Math.max(0,(2*y[i]-1)*(c[i]-t));
+  function row(c,mask,r){
+    function value(t){
+      const p=Math.floor((n-t)/2);
+      let total=t*p-p*(n-p);
+      const g=[];
+      for(let i=0;i<n;i++){
+        total+=Math.min(0,c[i]-t);
+        if(mask[i]){
+          const a=gain(c,t,i);
+          total+=a;
+          if(r&&a)g.push(a);
+        }
+      }
+      if(r){g.sort((a,b)=>b-a);for(let i=0;i<Math.min(r,g.length);i++)total-=g[i];}
+      return total;
+    }
+    let lo=1-n,hi=n-1;
+    while(lo<hi){
+      const t=Math.floor((lo+hi)/2);
+      if(value(t)<value(t+1))lo=t+1;else hi=t;
+    }
+    const margin=value(lo);
+    if(margin!==0&&!probe?.exact)return {price:lo,margin,pass:margin>0};
+    // A zero relaxation can be strict on the integer lattice.
+    const diff=[],t=lo;
+    let base=0,free=0,up=0,down=0;
+    for(let i=0;i<n;i++){
+      if(!mask[i]){base+=+(c[i]<t);free+=+(c[i]===t);continue}
+      base+=y[i];
+      if(gain(c,t,i)>0)diff.push([gain(c,t,i),1-2*y[i]]);
+      if(c[i]===t){if(y[i])down++;else up++}
+    }
+    diff.sort((a,b)=>b[0]-a[0]);
+    let left,right,step=1;
+    if(diff.length<=r){
+      for(const [,dir] of diff)base+=dir;
+      left=base-Math.min(down,r-diff.length);
+      right=base+free+Math.min(up,r-diff.length);
+    }else if(!r){left=base;right=base+free}
+    else{
+      const cut=diff[r-1][0];
+      let m=r,pos=0,neg=0;
+      for(const [v,dir] of diff){
+        if(v>cut){base+=dir;m--}
+        if(v===cut){if(dir>0)pos++;else neg++}
+      }
+      left=base+m-2*Math.min(m,neg);
+      right=base-m+2*Math.min(m,pos)+free;
+      if(!free)step=2;
+    }
+    const touch=[Math.floor((n-t)/2),Math.ceil((n-t)/2)].some(k=>k>=left&&k<=right&&(k-left)%step===0);
+    return {price:t,margin,left,right,step,minimum:margin+Number(!touch),pass:margin+Number(!touch)>0};
+  }
+  if(probe)return ds.map(c=>row(c,probe.mask,probe.r));
+  const test=(mask,r)=>ds.every(c=>row(c,mask,r).pass);
+  const result={n,bp,limit,full:limit===n&&test(all,rate(n)),absolute:null,equal:null,adaptive:null,status:'unresolved'};
+  if(!test(all,0)){result.status='excluded';return result;}
+  // Iteration jumps past sizes too small even at their lower error cap.
+  function shortest(order,max){
+    let low=0;
+    const mask=new Uint8Array(n);
+    for(;;){
+      const r=rate(low);
+      for(let i=0;i<max;i++)mask[order[i]]=1;
+      if(!test(mask,r))return null;
+      let a=low,h=max;
+      while(a<h){
+        const m=(a+h)>>1;
+        for(let i=0;i<max;i++)mask[order[i]]=+(i<m);
+        if(test(mask,r))h=m;else a=m+1;
+      }
+      if(rate(a)===r)return a;
+      low=a;
+    }
+  }
+  const sorted=s=>ids.slice().sort((i,j)=>s[j]-s[i]||i-j);
+  let best=null;
+  function consider(order,tag){
+    const k=shortest(order,tag==='adaptive'&&best?best.length-1:limit);
+    if(tag!=='adaptive')result[tag]=k;
+    if(k!==null&&(!best||k<best.length))best=order.slice(0,k);
+  }
+  consider(sorted(ids.map(i=>Math.max(...ds.map(c=>Math.abs(c[i]))))),'absolute');
+  const zero=ids.map(()=>0);
+  const centers=ds.map(c=>row(c,zero,0).price);
+  function weighted(T,w){
+    return sorted(ids.map(i=>w*gain(ds[0],T[0],i)+(100-w)*gain(ds[1],T[1],i)));
+  }
+  consider(weighted(centers,50),'equal');
+  const t=n-2*y.reduce((a,b)=>a+b);
+  for(const w of [50,25,75,10,90,0,100,35,65,45,55,30,70]){
+    consider(weighted([t,t],w),'adaptive');
+  }
+  if(best){
+    const mask=new Uint8Array(n);
+    for(const i of best)mask[i]=1;
+    result.adaptive=best.length;
+    result.cases=best.map(i=>i+1);
+    result.r=rate(best.length);
+    result.witness=ds.map(c=>row(c,mask,result.r));
+    if(result.witness.some(x=>!x.pass))throw Error('Kiểm tra nội bộ thất bại');
+    result.status='feasible';
+  }
+  return result;
+}
+if(typeof module!=='undefined')module.exports=audit;
+// Independent prefix implementation. Integer inputs to the two margin checks
+// are bounded by n <= 3000. AUROC uses the corrected price identity from S13.
+function common(x,r,limit=2500){
+ const {B,A,y}=x,n=y.length
+ if(n<2||n>3000||![B,A,y].every(a=>Array.isArray(a)&&a.length===n&&a.every(Number.isFinite))||
+ !y.every(a=>a===0||a===1)||!Number.isInteger(r)||r<0||r>5)throw Error('Expected equal arrays B, A and binary y. Use 2–3000 rows and 0–5 errors.')
+ const rb=ranks(B),ra=ranks(A),cat=B.map((v,i)=>2*Number(v>=.5)+Number(A[i]>=.5))
+ const b=cat.filter(v=>v>=2).length,a=cat.filter(v=>v%2).length
+ if(!b||!a)throw Error('Both classifiers must predict at least one positive at 0.5.')
+ const bins=Array.from({length:8},()=>[])
+ const priority=i=>(2*y[i]-1)*(rb[i]-ra[i])
+ cat.forEach((v,i)=>bins[2*v+y[i]].push(i))
+ const G=bins.filter(t=>t.length).map(t=>t.sort((i,j)=>priority(j)-priority(i)||i-j))
+ const ids=t=>G.flatMap((g,i)=>g.slice(0,t[i])).sort((i,j)=>i-j)
+ const sum=t=>t.reduce((v,w)=>v+w,0)
+ const order=a<b?[1,3,0,2]:[1,0,3,2]
+ function check(t){
+  const mask=new Uint8Array(n)
+  for(const i of ids(t))mask[i]=1
+  const auc=audit({B,A,C:A,y},0,n,{mask,r,exact:true})[0].minimum
+  if(auc<=0)return null
+  const count=Array.from({length:3},()=>[0,0,0,0])
+  cat.forEach((v,i)=>count[mask[i]?y[i]:2][v]++)
+  const P=sum(count[1]),N=sum(count[0]),F=sum(count[2])
+  // Prefix true-positive counts in each group, sorted by the fixed cost order.
+  const T=count.map(g=>{
+   let i=0,j=0,arr=[[0,0]]
+   for(const v of order)for(let k=0;k<g[v];k++)arr.push([i+=Number(v>=2),j+=v%2])
+   return arr
+  })
+  let lo=Infinity,hi=Infinity
+  for(let d=0;d<=Math.min(P,r);d++)for(let e=0;e<=Math.min(N,r-d);e++){
+   const X=T[1][P-d],Y=T[0][e]
+   for(let f=0;f<=F;f++){
+    const p=P-d+e+f,i=X[0]+Y[0]+T[2][f][0],j=X[1]+Y[1]+T[2][f][1]
+    const slack=(U,V)=>500*(i*V-j*U)-U*V
+    lo=Math.min(lo,slack(p+4*b,p+4*a))
+    hi=Math.min(hi,slack(4*p+b,4*p+a))
+    if(lo<=0||hi<=0)return null
+   }
+  }
+  return {auc,lo,hi}
+ }
+ const top=G.map(g=>g.length),cache=new Map()
+ const stop=Symbol()
+ function ok(t){
+  const k=t.join(',')
+  if(!cache.has(k)){
+   if(cache.size>=limit)throw stop
+   cache.set(k,check(t))
+  }
+  return cache.get(k)
+ }
+ if(!ok(top))return {status:'impossible',n,r,calls:1}
+ let best=top,lb=0,status='optimal'
+ function change(v,i,z){const w=v.slice();w[i]=z;return w}
+ function minAt(u,l,i){
+  let a=l[i],b=u[i]
+  while(a<b){
+   const m=(a+b)>>1
+   if(ok(change(u,i,m)))b=m;else a=m+1
+  }
+  return a
+ }
+ function visit(l,u,root){
+  if(sum(l)>=sum(best)||!ok(u))return
+  if(sum(u)<sum(best))best=u
+  l=l.map((_,j)=>minAt(u,l,j))
+  if(root)lb=sum(l)
+  if(sum(l)>=sum(best))return
+  if(ok(l)){best=l;return}
+  if(root)for(const order of [G.map((_,j)=>j),G.map((_,j)=>j).reverse()]){
+   let v=u
+   for(const j of order){v=change(v,j,minAt(v,l,j));if(sum(v)<sum(best))best=v}
+  }
+  if(sum(l)>=sum(best))return
+  u=u.map((v,j)=>Math.min(v,l[j]+sum(best)-1-sum(l)))
+  if(!ok(u))return
+  const gap=u.map((v,j)=>v-l[j]),j=gap.indexOf(Math.max(...gap))
+  if(!gap[j])return
+  const m=(u[j]+l[j])>>1
+  visit(l,change(u,j,m),false)
+  visit(change(l,j,m+1),u,false)
+ }
+ try{visit(top.map(()=>0),top,true);lb=sum(best)}
+ catch(e){if(e!==stop)throw e;status='bounded'}
+ return {n,r,status,lower:lb,size:sum(best),cases:ids(best).map(i=>i+1),scaled:check(best),calls:cache.size}
+}
+onmessage=e=>{try{postMessage(common(...e.data))}catch(err){postMessage({error:err.message})}}
+</script>
+<script>
+const sample={B:[.95,.91,.85,.83,.76,.72,.68,.61,.41,.39,.3,.26,.2,.14,.11,.07],A:[.18,.45,.21,.71,.28,.64,.23,.39,.61,.78,.57,.55,.88,.8,.48,.2],y:[1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0]}
+const el=id=>document.getElementById(id)
+function dl(name,data){let a=document.createElement('a');a.download=name+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(data)]));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}
+el('example').onclick=()=>dl('example',sample)
+const clear=()=>{el('save').disabled=true;el('headline').textContent='Ready';el('result').textContent='Run again for the new inputs.'}
+el('file').onchange=el('cap').onchange=clear
+el('run').onclick=async()=>{
+ clear()
+ const f=el('file').files[0],buttons=['run','file','cap']
+ const set=v=>buttons.forEach(id=>el(id).disabled=v)
+ set(true)
+ el('headline').textContent='Searching…';el('result').textContent=''
+ let url,w
+ function finish(d){
+  if(w)w.terminate()
+  if(url)URL.revokeObjectURL(url)
+  set(false)
+  el('headline').textContent=d.error?'Unverified':d.status
+  el('result').textContent=d.error||[(f?f.name:'Synthetic example'),'Cases: '+d.n+'   Error cap: '+d.r,'Plans checked: '+d.calls,d.size?'Minimum size: '+d.lower+' to '+d.size+'\n\nReview rows: '+d.cases.join(', '):'No feasible set at this cap.'].join('\n')
+  if(!d.error){el('save').disabled=false;el('save').onclick=()=>dl('joint-decision',d)}
+ }
+ try{
+  const x=f?JSON.parse(await f.text()):sample
+  url=URL.createObjectURL(new Blob([el('source').textContent],{type:'text/javascript'}))
+  w=new Worker(url);w.onmessage=e=>finish(e.data);w.onerror=e=>finish({error:e.message})
+  w.postMessage([x,+el('cap').value])
+ }catch(e){finish({error:e.message})}
+}
+</script></html>

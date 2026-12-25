@@ -1,0 +1,1 @@
+{"n": 16, "r": 1, "status": "optimal", "lower": 8, "size": 8, "cases": [1, 2, 3, 5, 7, 8, 13, 14], "scaled": {"auc": 852, "lo": 18819, "hi": 20064}, "calls": 43}

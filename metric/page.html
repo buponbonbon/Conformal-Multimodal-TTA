@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joint review planner</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ef;color:#15332f;font:16px/1.55 system-ui;margin:5vh auto;width:min(94%,950px)}header,footer{border-top:1px solid #89a097;padding-top:14px;color:#345951}h1{font:clamp(34px,6vw,56px)/1.06 Georgia;margin:24px 0 14px}h2{font-size:19px;margin-top:0}main{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:25px 0}section{background:white;border:1px solid #d4dcd5;border-radius:12px;padding:22px;min-width:0}section+section{background:#103f3a;color:white}label{display:block;font-weight:600;margin:12px 0 6px}button,select,input{font:inherit;border-radius:6px;padding:10px;max-width:100%;border:1px solid #cad6cf}button{cursor:pointer;background:#f1d987;font-weight:650;border:0}button:disabled{opacity:.5}#run{background:#15594e;color:white}small{display:block;margin:10px 0}output{font:24px Georgia;color:#f1d987}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:320px;overflow:auto}footer{font-size:14px}@media(max-width:700px){main{grid-template-columns:1fr}}
+</style>
+<header>MODEL AUDIT &nbsp; / &nbsp; LOCAL COMPUTATION</header>
+<h1>One review set for both metrics</h1>
+Require an AUROC lead above 0.01 and an Fβ lead above 0.01 for every β from 0.5 to 2. Scores at or above 0.5 predict positive.
+<main><section><h2>1 &nbsp; Historical table</h2>
+<label for="file">JSON file</label><input id="file" type="file">
+<small>Arrays B (candidate scores), A (control scores) and y (binary historical labels), 2–3,000 rows. Leave blank to use the synthetic example.</small>
+<label for="cap">Allowed errors in reviewed answers</label><select id="cap"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+<p><button id="run">Find review set</button> <button id="example">Get example</button></p>
+<small>One fixed cap at every review size. Files stay in this tab. Search stops after 2,500 distinct plans.</small></section>
+<section><h2>2 &nbsp; Joint decision</h2><output id="headline">Ready</output><pre id="result">Select a table or run the example.</pre>
+<button disabled id="save">Export decision</button></section></main>
+<footer>Optimal means minimum size under the supplied answers. Bounded means a feasible set was found and smaller sets may exist. Impossible means even reviewing every row fails at this cap. Row numbers start at 1. The JSON export contains the row indices and scaled test values, not a standalone proof of optimality. A different review answer requires a new calculation. Research use only.</footer>
+<script type="text/plain" id="source">/*code*/</script>
+<script>
+const sample={B:[.95,.91,.85,.83,.76,.72,.68,.61,.41,.39,.3,.26,.2,.14,.11,.07],A:[.18,.45,.21,.71,.28,.64,.23,.39,.61,.78,.57,.55,.88,.8,.48,.2],y:[1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0]}
+const el=id=>document.getElementById(id)
+function dl(name,data){let a=document.createElement('a');a.download=name+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(data)]));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}
+el('example').onclick=()=>dl('example',sample)
+const clear=()=>{el('save').disabled=true;el('headline').textContent='Ready';el('result').textContent='Run again for the new inputs.'}
+el('file').onchange=el('cap').onchange=clear
+el('run').onclick=async()=>{
+ clear()
+ const f=el('file').files[0],buttons=['run','file','cap']
+ const set=v=>buttons.forEach(id=>el(id).disabled=v)
+ set(true)
+ el('headline').textContent='Searching…';el('result').textContent=''
+ let url,w
+ function finish(d){
+  if(w)w.terminate()
+  if(url)URL.revokeObjectURL(url)
+  set(false)
+  el('headline').textContent=d.error?'Unverified':d.status
+  el('result').textContent=d.error||[(f?f.name:'Synthetic example'),'Cases: '+d.n+'   Error cap: '+d.r,'Plans checked: '+d.calls,d.size?'Minimum size: '+d.lower+' to '+d.size+'\n\nReview rows: '+d.cases.join(', '):'No feasible set at this cap.'].join('\n')
+  if(!d.error){el('save').disabled=false;el('save').onclick=()=>dl('joint-decision',d)}
+ }
+ try{
+  const x=f?JSON.parse(await f.text()):sample
+  url=URL.createObjectURL(new Blob([el('source').textContent],{type:'text/javascript'}))
+  w=new Worker(url);w.onmessage=e=>finish(e.data);w.onerror=e=>finish({error:e.message})
+  w.postMessage([x,+el('cap').value])
+ }catch(e){finish({error:e.message})}
+}
+</script></html>
