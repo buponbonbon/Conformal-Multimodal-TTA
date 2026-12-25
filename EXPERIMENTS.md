@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E086 DONE · 6 nguồn, 31/155 so 27 ở 75%, +2,58 điểm trên 3 nguồn FAIL. 27 ô ghép 11869 so 14456, 11 ô cho phép lỗi cả hai, PASS chi phí có điều kiện, không suy ra thời gian thực.
 - E085 DONE · E085 phân định 300/300 ô phụ thuộc. 75% có 29 khả thi và 121 loại trừ, kiểm Python 22 loại trừ bổ sung ở hai mức. Trần tăng 1,11 và 1,67 điểm, FAIL cổng cũ.
 - E084 FAILED · Tên check_frontier cũng có trong claims. Chuyển sang nạp bằng đường dẫn tuyệt đối.
 - E083 FAILED · Trùng tên mô-đun claims/verify.py, dừng tại digits 8. Đổi tên trước khi chạy lại.
@@ -69,7 +70,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
-| E086 | RUNNING | python transfer/fresh.py E086 cùng môi trường E085. Tiêu chí khóa trước trong transfer/protocol.md. Phân tích chi phí riêng. |
+| E086 | DONE | 6 nguồn, 31/155 so 27 ở 75%, +2,58 điểm trên 3 nguồn FAIL. 27 ô ghép 11869 so 14456, 11 ô cho phép lỗi cả hai, PASS chi phí có điều kiện, không suy ra thời gian thực. |
 | E085 | DONE | E085 phân định 300/300 ô phụ thuộc. 75% có 29 khả thi và 121 loại trừ, kiểm Python 22 loại trừ bổ sung ở hai mức. Trần tăng 1,11 và 1,67 điểm, FAIL cổng cũ. |
 | E084 | FAILED | Tên check_frontier cũng có trong claims. Chuyển sang nạp bằng đường dẫn tuyệt đối. |
 | E083 | FAILED | Trùng tên mô-đun claims/verify.py, dừng tại digits 8. Đổi tên trước khi chạy lại. |
@@ -115,7 +116,8 @@
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
-### E086 · 2026-12-25 UTC · RUNNING
+### E086 · 2026-12-25 UTC · DONE
+6 nguồn, 31/155 so 27 ở 75%, +2,58 điểm trên 3 nguồn FAIL. 27 ô ghép 11869 so 14456, 11 ô cho phép lỗi cả hai, PASS chi phí có điều kiện, không suy ra thời gian thực.
 python transfer/fresh.py E086 cùng môi trường E085. Tiêu chí khóa trước trong transfer/protocol.md. Phân tích chi phí riêng. Mã cùng commit, results/E086.
 
 ### E085 · 2026-12-25 UTC · DONE

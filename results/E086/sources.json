@@ -1,0 +1,16 @@
+{
+  "ecoli/ecoli.data": "008bd8fbb1d8b34040c3c8c4e987cac2a7ebf116e008b140cc6441be5261ba1d",
+  "yeast/yeast.data": "7cf61776fc04f527f93bf57a327b863893a1225d82df02d457e8950173218258",
+  "balance-scale/balance-scale.data": "5611187ef7345d807aa8ae22615945ade52a190537c0b1434bd44c3e877c5bb4",
+  "image/segmentation.data": "ed5b5aee8081bbe875357149f73f50d7085e22cc0897f5b52eb7b52fea969a5b",
+  "statlog/vehicle/xaa.dat": "091ec73ae54031aea8432d00caaef101a445eae13196039db9079b0eac13331d",
+  "statlog/vehicle/xab.dat": "3fbc55ac03592425521df18d59ba2ed7ddca626b22f84f5fc3253ebda6b82145",
+  "statlog/vehicle/xac.dat": "43536f3aadb2a285fa2ba6e13dacc7013c2298fbd728f011e88669bb44856b8d",
+  "statlog/vehicle/xad.dat": "371b0de9ba3564d8220d8ad17c5f2f886bafebd2c486de1b0273ceb0c24d3035",
+  "statlog/vehicle/xae.dat": "503f9c87feb46dfaab6e3c4275e121640a39c0b30b29f120e679ce8e3fbc7be2",
+  "statlog/vehicle/xaf.dat": "460e14ec4746a1464d7a03671e09310695c348d6831452cb53172734a6a70531",
+  "statlog/vehicle/xag.dat": "c279f285c353beaa661168e68feeac726cd446f076f717662635267d89006601",
+  "statlog/vehicle/xah.dat": "467735394d1a058e15da81d51fd8e1147d425e7f53392ac6b8e730a34a02049e",
+  "statlog/vehicle/xai.dat": "feba2f3aad6db050bc7acbd224cd4e0d32846865ab5cfc53cc59baea2e1ff484",
+  "waveform/waveform.data.Z": "0b289b4b8e54648aae5f386e80e532353b5dcef69e524a5d4e4a50edd872a022"
+}

@@ -1,0 +1,42 @@
+toy 15360
+ecoli cp 0.027
+ecoli im 0.018
+ecoli imU 0.015
+ecoli om 0.011
+ecoli pp 0.055
+yeast CYT 0.488
+yeast EXC 0.055
+yeast ME1 0.059
+yeast ME2 0.074
+yeast ME3 0.063
+yeast MIT 0.422
+yeast NUC 0.07
+yeast POX 0.086
+yeast VAC 0.072
+balance B 0.243
+balance L 0.021
+balance R 0.017
+segment BRICKFACE 0.009
+segment CEMENT 0.027
+segment FOLIAGE 0.009
+segment GRASS 0.009
+segment PATH 0.007
+segment SKY 0.006
+segment WINDOW 0.007
+vehicle bus 0.153
+vehicle opel 0.151
+vehicle saab 0.033
+vehicle van 0.029
+wave 0 5.19
+wave 1 5.16
+wave 2 4.261
+fresh False 155 {'plan': 31, 'absolute': 6, 'equal': 27, 'full': 0} unresolved 19 unknown 0
+fresh True 155 {'plan': 31, 'absolute': 23, 'equal': 27, 'full': 23} unresolved 19 unknown 0
+{'ecoli/ecoli.data': '008bd8fbb1d8b34040c3c8c4e987cac2a7ebf116e008b140cc6441be5261ba1d', 'yeast/yeast.data': '7cf61776fc04f527f93bf57a327b863893a1225d82df02d457e8950173218258', 'balance-scale/balance-scale.data': '5611187ef7345d807aa8ae22615945ade52a190537c0b1434bd44c3e877c5bb4', 'image/segmentation.data': 'ed5b5aee8081bbe875357149f73f50d7085e22cc0897f5b52eb7b52fea969a5b', 'statlog/vehicle/xaa.dat': '091ec73ae54031aea8432d00caaef101a445eae13196039db9079b0eac13331d', 'statlog/vehicle/xab.dat': '3fbc55ac03592425521df18d59ba2ed7ddca626b22f84f5fc3253ebda6b82145', 'statlog/vehicle/xac.dat': '43536f3aadb2a285fa2ba6e13dacc7013c2298fbd728f011e88669bb44856b8d', 'statlog/vehicle/xad.dat': '371b0de9ba3564d8220d8ad17c5f2f886bafebd2c486de1b0273ceb0c24d3035', 'statlog/vehicle/xae.dat': '503f9c87feb46dfaab6e3c4275e121640a39c0b30b29f120e679ce8e3fbc7be2', 'statlog/vehicle/xaf.dat': '460e14ec4746a1464d7a03671e09310695c348d6831452cb53172734a6a70531', 'statlog/vehicle/xag.dat': 'c279f285c353beaa661168e68feeac726cd446f076f717662635267d89006601', 'statlog/vehicle/xah.dat': '467735394d1a058e15da81d51fd8e1147d425e7f53392ac6b8e730a34a02049e', 'statlog/vehicle/xai.dat': 'feba2f3aad6db050bc7acbd224cd4e0d32846865ab5cfc53cc59baea2e1ff484', 'waveform/waveform.data.Z': '0b289b4b8e54648aae5f386e80e532353b5dcef69e524a5d4e4a50edd872a022'}
+ALL 155 plans,abs,equal,strong 31 6 27 27 costs 11869 14456 errors 11 unknown 0
+balance 15 plans,abs,equal,strong 5 3 4 4 costs 418 420 errors 2 unknown 0
+ecoli 25 plans,abs,equal,strong 3 0 3 3 costs 231 246 errors 0 unknown 0
+segment 35 plans,abs,equal,strong 4 3 4 4 costs 144 160 errors 0 unknown 0
+vehicle 20 plans,abs,equal,strong 4 0 2 2 costs 370 432 errors 0 unknown 0
+wave 15 plans,abs,equal,strong 10 0 9 9 costs 9213 11496 errors 6 unknown 0
+yeast 45 plans,abs,equal,strong 5 0 5 5 costs 1493 1702 errors 3 unknown 0
