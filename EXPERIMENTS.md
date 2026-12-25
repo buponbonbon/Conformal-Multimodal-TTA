@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E109 DONE · 519/519 Chromium khớp, Python kiểm mọi tập, trung vị 21,33 ms, tối đa 567,29 ms trên máy này.
 - E108 DONE · Chromium mới 270/270, kiểm kế hoạch độc lập, demo 8/16 và xuất tệp.
 - E107 DONE · 66 nghiệm nhỏ khớp. Hợp tốt nhất 45865 so 44815, giảm 2,29%, 74/155 ô tốt hơn. Không đạt 5%.
 - E106 DONE · 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm.
@@ -95,6 +96,8 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E109 | DONE | 519/519 Chromium khớp, Python kiểm mọi tập, trung vị 21,33 ms, tối đa 567,29 ms trên máy này. |
+| E110 | RUNNING | python metric/literature.py E110. Sàng lọc thêm 8 truy vấn Europe PMC về hai chỉ số dưới nhãn thiếu, chạy song song E109. Không suy ra ưu tiên khi thiếu kết quả. |
 | E108 | DONE | Chromium mới 270/270, kiểm kế hoạch độc lập, demo 8/16 và xuất tệp. |
 | E107 | DONE | 66 nghiệm nhỏ khớp. Hợp tốt nhất 45865 so 44815, giảm 2,29%, 74/155 ô tốt hơn. Không đạt 5%. |
 | E106 | DONE | 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm. |
@@ -162,6 +165,13 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E110 · 2026-12-25 UTC · RUNNING
+python metric/literature.py E110. Sàng lọc thêm 8 truy vấn Europe PMC về hai chỉ số dưới nhãn thiếu, chạy song song E109. Không suy ra ưu tiên khi thiếu kết quả. Mã cùng commit, results/E110.
+
+### E109 · 2026-12-25 UTC · DONE
+519/519 Chromium khớp, Python kiểm mọi tập, trung vị 21,33 ms, tối đa 567,29 ms trên máy này.
+PYTHONPATH=stress OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python metric/replay_all.py E109. Chạy worker thật cả 519 ô E106, yêu cầu khớp mọi đáp án và kích thước, kiểm phương án Python. Mã cùng commit, results/E109.
 
 ### E108 · 2026-12-25 UTC · DONE
 Chromium mới 270/270, kiểm kế hoạch độc lập, demo 8/16 và xuất tệp.
