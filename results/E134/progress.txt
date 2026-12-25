@@ -1,0 +1,8 @@
+breast_cancer 10
+wine 20
+digits 30
+australian 40
+german 50
+seeds 60
+heart 70
+banknote 80
