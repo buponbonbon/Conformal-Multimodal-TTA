@@ -1,0 +1,1 @@
+ordered 1882, zero gap 33464, max gaps [0, 0, 4, 4, 0] out of 16
