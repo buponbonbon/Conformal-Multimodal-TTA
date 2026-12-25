@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E090 DONE · r=0 giảm 440/11736, r=1 hòa 5146. Dừng lợi thế chi phí cố định. 17/24 truy vấn lỗi HTTP. Kuboyama đã có dừng thích nghi, DP quyết định Boolean đã có tiền lệ.
 - **Sau E089 · HOLD ESWA** · [Bản chính](paper/main.pdf) 7 trang, [S17–18](paper/supplementary.pdf) 20 trang, [web đa bộ](transfer/Frontier.html), [phạm vi novelty](transfer/overlap.md). 16 bộ, ba panel đều FAIL +5 điểm. PASS riêng chi phí có điều kiện. E088 bỏ Waveform cap dương 3772/4068. Ưu tiên chưa được xác nhận.
 
 - E089 DONE · Chromium xuất 20/20 biên nhận, Python kiểm 100 quyết định dương và 100 âm, từ chối 80/80 bản sửa. Dữ liệu tổng hợp.
@@ -75,6 +76,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E090 | DONE | r=0 giảm 440/11736, r=1 hòa 5146. Dừng lợi thế chi phí cố định. 17/24 truy vấn lỗi HTTP. Kuboyama đã có dừng thích nghi, DP quyết định Boolean đã có tiền lệ. |
 | E089 | DONE | Chromium xuất 20/20 biên nhận, Python kiểm 100 quyết định dương và 100 âm, từ chối 80/80 bản sửa. Dữ liệu tổng hợp. |
 | E088 | DONE | 46 ô ghép cap dương 31254/37359, giảm 16,34% PASS. Cả hai tìm cùng 77/372 phương án. Bỏ Waveform toàn cap 7590/8246. Không tuyên bố hơn SOTA. |
 | E087 | PARTIAL | 10/13 URL trực tiếp truy cập được. Cheung đã kiểm chứng chứng chỉ độc lập. Chen–Poss còn thiếu toàn văn. Xem transfer/overlap.md. |
@@ -123,6 +125,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E090 · 2026-12-25 UTC · DONE
+r=0 giảm 440/11736, r=1 hòa 5146. Dừng lợi thế chi phí cố định. 17/24 truy vấn lỗi HTTP. Kuboyama đã có dừng thích nghi, DP quyết định Boolean đã có tiền lệ.
+python sequential/search.py và python sequential/pilot.py song song. Tìm chồng lấn adaptive AUROC và stochastic Boolean evaluation, 12 truy vấn 2 nguồn. Pilot 24 bảng n7 seed 9001, hai đối thủ, r=0,1, đáp án đều độc lập, so chi phí kỳ vọng với thứ tự cố định tối ưu, kiểm toàn bộ nhánh. Chưa phải xác nhận. Mã cùng commit, results/E090.
 
 ### E089 · 2026-12-25 UTC · DONE
 Chromium xuất 20/20 biên nhận, Python kiểm 100 quyết định dương và 100 âm, từ chối 80/80 bản sửa. Dữ liệu tổng hợp.
