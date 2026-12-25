@@ -18,7 +18,7 @@ emergencystretch=2em
 \]
 Within each status group write $(h,l,m,d)$ for counts with predictions $(B,A)=(0,0),(0,1),(1,0),(1,1)$. Fix $k$ reference positives there. The four costs for a positive are $0,-U,V,V-U$. The best separate bounds are $T_B\ge (k-l-h)_+$ and $T_A\le\min(k,l+d)$, where $x_+=\max(0,x)$.
 
-\textbf{Shared-label correction.} The exact minimum contribution to $VT_B-UT_A$ in that group is
+\textbf{Shared-label correction.} The minimum of $VT_B-UT_A$ for this group is
 \[
  V(k-l-h)_+-U\min(k,l+d)+\min(U,V)
  \left[\min(k-l,d)-(k-l-h)_+\right]_+.
