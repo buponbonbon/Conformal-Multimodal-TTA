@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E101 DONE · 174 ô, 114 bất khả thi, 23 tối ưu và 37 còn khoảng. Tổng 19918 so hợp 20505. Không coi hợp là nghiệm tối ưu.
 - E103 DONE · Chromium 270/270, demo 8/16 với 1 lỗi, tải nhập, 390 và 1280 không tràn ngang.
 - E102 FAILED · Tệp demo 8/16 khớp. Playwright gọi nhầm hàm trả về với null trước đối chiếu. Sửa mã thử.
 - E100 DONE · 17 tối ưu, 130 bất khả thi, 13 cặp ngoài miền. Tổng 192 so 204, r dương 45 so 46.
@@ -89,9 +90,9 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E101 | DONE | 174 ô, 114 bất khả thi, 23 tối ưu và 37 còn khoảng. Tổng 19918 so hợp 20505. Không coi hợp là nghiệm tối ưu. |
 | E103 | DONE | Chromium 270/270, demo 8/16 với 1 lỗi, tải nhập, 390 và 1280 không tràn ngang. |
 | E102 | FAILED | Tệp demo 8/16 khớp. Playwright gọi nhầm hàm trả về với null trước đối chiếu. Sửa mã thử. |
-| E101 | RUNNING | Như E100, python metric/jointstudy.py E101 full 900. 900 lần kiểm mỗi bài, không coi nghiệm bị giới hạn là tối ưu. Giữ toàn bộ dữ liệu kiểm định. |
 | E100 | DONE | 17 tối ưu, 130 bất khả thi, 13 cặp ngoài miền. Tổng 192 so 204, r dương 45 so 46. |
 | E099 | DONE | 270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm. |
 | E098 | PARTIAL | Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099. |
@@ -156,7 +157,8 @@ Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED
 17 tối ưu, 130 bất khả thi, 13 cặp ngoài miền. Tổng 192 so 204, r dương 45 so 46.
 PYTHONPATH=stress OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python metric/jointstudy.py E100 small 4000 theo PLAN. Kiểm lại nghiệm bằng stress/core.py và quét số lượng. Mã cùng commit, results/E100.
 
-### E101 · 2026-12-25 UTC · RUNNING
+### E101 · 2026-12-25 UTC · DONE
+174 ô, 114 bất khả thi, 23 tối ưu và 37 còn khoảng. Tổng 19918 so hợp 20505. Không coi hợp là nghiệm tối ưu.
 Như E100, python metric/jointstudy.py E101 full 900. 900 lần kiểm mỗi bài, không coi nghiệm bị giới hạn là tối ưu. Giữ toàn bộ dữ liệu kiểm định. Mã cùng commit, results/E101.
 
 ### E102 · 2026-12-25 UTC · FAILED
