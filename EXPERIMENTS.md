@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E105 DONE · 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104.
 - E104 DONE · 50/60 tối ưu, 10 còn khoảng tổng 264, 114 loại. 11 truy vấn OpenAlex đều 429.
 - E101 DONE · 174 ô, 114 bất khả thi, 23 tối ưu và 37 còn khoảng. Tổng 19918 so hợp 20505. Không coi hợp là nghiệm tối ưu.
 - E103 DONE · Chromium 270/270, demo 8/16 với 1 lỗi, tải nhập, 390 và 1280 không tràn ngang.
@@ -91,6 +92,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E105 | DONE | 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104. |
 | E104 | DONE | 50/60 tối ưu, 10 còn khoảng tổng 264, 114 loại. 11 truy vấn OpenAlex đều 429. |
 | E101 | DONE | 174 ô, 114 bất khả thi, 23 tối ưu và 37 còn khoảng. Tổng 19918 so hợp 20505. Không coi hợp là nghiệm tối ưu. |
 | E103 | DONE | Chromium 270/270, demo 8/16 với 1 lỗi, tải nhập, 390 và 1280 không tràn ngang. |
@@ -154,6 +156,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E105 · 2026-12-25 UTC · DONE
+270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104.
+g++ -O3 -std=c++17 metric/boxes.cpp -o /tmp/jointboxes và python metric/close.py E105 môi trường E101. Phân nhánh theo hai nghiệm lạc quan, khớp E099 270 ô, xác minh trực tiếp mọi phương án cải thiện, giới hạn 400000 nút mỗi ô. Mã cùng commit, results/E105.
 
 ### E104 · 2026-12-25 UTC · DONE
 50/60 tối ưu, 10 còn khoảng tổng 264, 114 loại. 11 truy vấn OpenAlex đều 429.

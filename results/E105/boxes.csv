@@ -1,0 +1,11 @@
+dataset,task,rival,r,lower,size,nodes
+ecoli,im,tree,1,51,51,46
+yeast,NUC,tree,0,212,212,1411
+yeast,NUC,tree,1,220,220,1219
+yeast,NUC,tree,2,228,228,1088
+wave,1,logit,0,1312,1312,4747
+wave,2,logit,0,761,761,1304
+wave,1,logit,1,1391,1391,4697
+wave,1,logit,2,1465,1465,4243
+wave,2,logit,1,772,772,1130
+wave,2,logit,2,784,784,1291
