@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E137 DONE · 19 DOI có metadata, 1 lỗi 404. OpenAlex phát hiện AdaStop và Instance complexity.
 - **Sau E136 · [Thẩm định A B D](neuro/adaptive.md) · [Web](neuro/StopAudit.html)**. Giữ Applied Intelligence. B và D không đạt hiệu quả thích nghi. A có chứng minh mở rộng, chưa tích hợp bản thảo.
 - E136 DONE · 48 lượt OpenAlex. Đã có adaptivity gap và stochastic score classification. Chưa xác nhận ưu tiên.
 - E135 DONE · PASS Chromium 61440 completion benchmark và 17920 bảng nhỏ, ROC Crossref vẫn 429.
@@ -151,6 +152,7 @@
 | E134 | DONE | INTERRUPTED sau B 80 ô. D chậm do tính lại rank, tối ưu trước khi kiểm tra lại. |
 | E135 | DONE | PASS Chromium 61440 completion benchmark và 17920 bảng nhỏ, ROC Crossref vẫn 429. |
 | E136 | DONE | 48 lượt OpenAlex. Đã có adaptivity gap và stochastic score classification. Chưa xác nhận ưu tiên. |
+| E137 | DONE | 19 DOI có metadata, 1 lỗi 404. OpenAlex phát hiện AdaStop và Instance complexity. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -351,6 +353,12 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python neuro/recheck.py 135 và browser
 48 lượt OpenAlex. Đã có adaptivity gap và stochastic score classification. Chưa xác nhận ưu tiên.
 
 python neuro/priorROC.py OpenAlex bù truy vấn ROC và kiểm tra thích nghi · results/E136
+
+### E137 · 2026-12-25T18:34:22Z · DONE
+
+19 DOI có metadata, 1 lỗi 404. OpenAlex phát hiện AdaStop và Instance complexity.
+
+python neuro/ce_refs.py Crossref và OpenAlex, các đối chứng trực tiếp · results/E137
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
