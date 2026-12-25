@@ -20,6 +20,10 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere}#result{border-left:6px solid #0
 1 .75 ?
 1 0 0</textarea>
 Số lỗi cho phép trên bảng cuối <input id="cap" type="number" min="0" max="100" value="0">
+<details><summary>Ngân sách phát hiện STOP · hai chỉ số</summary>
+<p>Nhập giá nguyên dương theo thứ tự các dấu ? (để trống dùng 1). Sau mỗi lần mở, cập nhật giá và ngân sách còn lại.</p>
+<label>Giá <input id="cost" placeholder="1 2 4"></label>
+<label>Ngân sách <input type="number" id="budget" min="0" max="100000" value="3"></label></details>
 <button id="run">Kiểm tra</button></section>
 <section id="result" aria-live="polite"><small id="status"></small><p id="reason"></p><p id="plan"></p><details><summary>Xem các cách điền minh họa</summary><pre id="proof"></pre></details></section>
 <p>STOP chỉ có nghĩa là không thể đạt bảo đảm đã đặt. Dãy minh họa là nhãn giả định theo thứ tự dòng. Không dùng làm nhãn thực hoặc quyết định lâm sàng. Không gửi dữ liệu ra ngoài.</p>
@@ -173,6 +177,31 @@ function late(rows,r,multi){
  return {bits,w,P,line:ids[P.next]+1,T,pair:pair.flatMap((s,i)=>s.size===cols.length-1?[i+1]:[])};
 }
 
+function deadline(T,cost,budget){
+ const n=cost.length,m=1<<n,fee=[0],memo=new Map();
+ for(let j=1;j<m;j++)fee.push(cost.reduce((a,c,i)=>a+c*(j>>i&1),0));
+ function dp(mask,value){
+  const key=mask*m+value;if(memo.has(key))return memo.get(key);
+  let all=0,good=0;
+  for(let j=0;j<m;j++)if((j&mask)===value){all++;good+=T[j]}
+  if(good===0)return [all,-1];
+  if(good===all)return [0,-1];
+  let v=0,next=-1;
+  for(let i=0;i<n;i++)if(!(mask>>i&1)&&fee[mask]+cost[i]<=budget){
+   const k=1<<i,score=dp(mask|k,value)[0]+dp(mask|k,value|k)[0];
+   if(score>v){v=score;next=i}
+  }
+  memo.set(key,[v,next]);return [v,next]
+ }
+ let best=0;
+ for(let mask=0;mask<m;mask++)if(fee[mask]<=budget){
+  const touched=new Set();
+  for(let j=0;j<m;j++)if(T[j])touched.add(j&mask);
+  best=Math.max(best,m-touched.size*(1<<(n-mask.toString(2).replaceAll('0','').length)))
+ }
+ const [v,next]=dp(0,0);
+ return {v,next,best}
+}
 function update(){
  const multi=el('mode').value==='many',r=el('cap').valueAsNumber;
  el('plan').textContent='';
@@ -189,6 +218,16 @@ function update(){
   const ans=multi||count<=8||r>1?late(rows,r,multi):solve(rows,r);
   const {bits,w,P,line,T,pair}=ans;
   if(P&&P.next>=0)el('plan').textContent='Đề xuất mở dòng '+line+' để giảm số lượt kỳ vọng. Nếu mọi cách điền đồng xác suất, cây thích nghi cần '+P.expected.toFixed(3)+' lượt, thứ tự cố định tối ưu cần '+P.fixed.toFixed(3)+'. Chính sách tối ưu riêng cho tình huống xấu nhất cần '+P.worst+' lượt. Không tính nhãn đã mở.';
+  if(!multi&&P&&P.next>=0){
+   const cost=el('cost').value.trim()?el('cost').value.trim().split(/\s+/).map(Number):Array(count).fill(1);
+   const budget=el('budget').valueAsNumber;
+   if(cost.length!==count||cost.some(x=>!Number.isInteger(x)||x<1||x>100000)||!Number.isInteger(budget)||budget<0||budget>100000)el('plan').textContent+=' Kiểm tra lại giá và ngân sách.';
+   else{
+    const q=deadline(T,cost,budget);
+    const h=rows.flatMap((t,i)=>t.at(-1)<0?[i+1]:[]);
+    el('plan').textContent+=' Với mục tiêu phát hiện STOP trong ngân sách '+budget+', cây thích nghi đạt '+q.v+'/'+T.length+' cách điền, tập cố định tối ưu đạt '+q.best+'/'+T.length+'. '+(q.next<0?'Chưa có nhánh nào có thể kết luận STOP trong ngân sách.':'Ưu tiên dòng '+h[q.next]+' cho mục tiêu này.');
+   }
+  }
   if(multi){
    const choices=[...new Set(T)], names=choices.filter(Boolean).sort((a,b)=>a-b);
    el('status').textContent=choices.length>1?'CONTINUE':T[0]?'CERTIFY · cột '+T[0]:'STOP';
@@ -201,6 +240,6 @@ function update(){
  }catch(e){el('status').textContent='Dữ liệu không hợp lệ';el('reason').textContent=e.message}
 }
 el('run').onclick=update;el('mode').onchange=update;
-el('table').oninput=el('cap').oninput=()=>{el('plan').textContent='';el('status').textContent='Chưa kiểm tra';el('reason').textContent=el('proof').textContent=''};
+el('cost').oninput=el('budget').oninput=el('table').oninput=el('cap').oninput=()=>{el('plan').textContent='';el('status').textContent='Chưa kiểm tra';el('reason').textContent=el('proof').textContent=''};
 update();
 </script></html>

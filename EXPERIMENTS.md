@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E142 DONE · PASS Chromium khớp 2345 cặp điểm từng ngân sách, dòng gợi ý trong ngân sách.
 - E141 DONE · 16440 giá tối thiểu đúng. Tất cả ngân sách C hòa. E tốt hơn 36 trong 1045 ô ngân sách. Stress 92 trong 850.
 - E140 DONE · 17 abstract. AdaStop dừng theo tỷ suất phát hiện lỗi. 6 metadata bổ sung, Zenodo 404.
 - E139 DONE · C 21 so 20, E 19 so 20 trong 50 ô mở, kỳ vọng hòa cả hai. 5 ô ngoài miền. Không đạt.
@@ -161,6 +162,7 @@
 | E139 | DONE | C 21 so 20, E 19 so 20 trong 50 ô mở, kỳ vọng hòa cả hai. 5 ô ngoài miền. Không đạt. |
 | E140 | DONE | 17 abstract. AdaStop dừng theo tỷ suất phát hiện lỗi. 6 metadata bổ sung, Zenodo 404. |
 | E141 | DONE | 16440 giá tối thiểu đúng. Tất cả ngân sách C hòa. E tốt hơn 36 trong 1045 ô ngân sách. Stress 92 trong 850. |
+| E142 | DONE | PASS Chromium khớp 2345 cặp điểm từng ngân sách, dòng gợi ý trong ngân sách. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -391,6 +393,12 @@ python neuro/ce_deep.py đối chiếu DOI thêm và đọc abstract · results/
 16440 giá tối thiểu đúng. Tất cả ngân sách C hòa. E tốt hơn 36 trong 1045 ô ngân sách. Stress 92 trong 850.
 
 python neuro/frontier_ce.py 141 theo cùng cờ E139, phụ không đổi gate · results/E141
+
+### E142 · 2026-12-25T18:37:38Z · DONE
+
+PASS Chromium khớp 2345 cặp điểm từng ngân sách, dòng gợi ý trong ngân sách.
+
+python neuro/ce_browser.py kiểm frontier 2345 ô trên Chromium và lựa chọn truy vấn · results/E142
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
