@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E115 DONE · 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
 - E114 DONE · Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung.
 - E113 DONE · Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS.
 - E112 DONE · Ngưỡng 0,3–0,7 cần thêm nhãn ở 54/81 ô có thể mở rộng, cả sáu nguồn, 85/98 vượt cận từng ngưỡng. 0,4–0,6 thêm ở 49/103.
@@ -103,6 +104,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
 | E112 | DONE | Ngưỡng 0,3–0,7 cần thêm nhãn ở 54/81 ô có thể mở rộng, cả sáu nguồn, 85/98 vượt cận từng ngưỡng. 0,4–0,6 thêm ở 49/103. |
@@ -176,6 +178,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E115 · 2026-12-25 UTC · DONE
+60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
+python decisioncurve/venue.py. Tra tiêu đề ESWA theo ISSN 0957-4174 ở Crossref. Đối chiếu phạm vi và chồng lấn, không suy tỷ lệ nhận từ số bài. Mã cùng commit, results/E115.
 
 ### E114 · 2026-12-25 UTC · DONE
 Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung.

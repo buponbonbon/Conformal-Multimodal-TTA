@@ -1,0 +1,70 @@
+[
+  {
+    "code": "2017.09.045",
+    "title": "A Robust profit measure for binary classification model evaluation",
+    "doi": "10.1016/j.eswa.2017.09.045",
+    "journal": "Expert Systems with Applications",
+    "year": 2018,
+    "volume": "92",
+    "pages": "154-160",
+    "names": [
+      [
+        "Franco",
+        "Garrido"
+      ],
+      [
+        "Wouter",
+        "Verbeke"
+      ],
+      [
+        "Cristi\u00e1n",
+        "Bravo"
+      ]
+    ],
+    "abstract": false
+  },
+  {
+    "code": "2016.09.003",
+    "title": "Label noise correction and application in crowdsourcing",
+    "doi": "10.1016/j.eswa.2016.09.003",
+    "journal": "Expert Systems with Applications",
+    "year": 2016,
+    "volume": "66",
+    "pages": "149-162",
+    "names": [
+      [
+        "Bryce",
+        "Nicholson"
+      ],
+      [
+        "Victor S.",
+        "Sheng"
+      ],
+      [
+        "Jing",
+        "Zhang"
+      ]
+    ],
+    "abstract": false
+  },
+  {
+    "code": "2023.119564",
+    "title": "Maximizing AUC to learn weighted naive Bayes for imbalanced data classification",
+    "doi": "10.1016/j.eswa.2023.119564",
+    "journal": "Expert Systems with Applications",
+    "year": 2023,
+    "volume": "217",
+    "pages": "119564",
+    "names": [
+      [
+        "Taeheung",
+        "Kim"
+      ],
+      [
+        "Jong-Seok",
+        "Lee"
+      ]
+    ],
+    "abstract": false
+  }
+]
