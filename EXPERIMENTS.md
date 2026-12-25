@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E100 DONE · 17 tối ưu, 130 bất khả thi, 13 cặp ngoài miền. Tổng 192 so 204, r dương 45 so 46.
 - E099 DONE · 270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm.
 - E098 PARTIAL · Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099.
 - **Sau E097 · Chọn E để kiểm tra ưu tiên, dừng A, HOLD ESWA** · [Ghi chú 3 trang](metric/note.pdf) và [quyết định](metric/README.md). F beta 203/696 so 89 cận chung số dương, bằng phương pháp chính xác. Bản thảo AUROC giữ nguyên.
@@ -86,6 +87,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E100 | DONE | 17 tối ưu, 130 bất khả thi, 13 cặp ngoài miền. Tổng 192 so 204, r dương 45 so 46. |
 | E099 | DONE | 270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm. |
 | E098 | PARTIAL | Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099. |
 | E097 | DONE | Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ. |
@@ -144,6 +146,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E100 · 2026-12-25 UTC · DONE
+17 tối ưu, 130 bất khả thi, 13 cặp ngoài miền. Tổng 192 so 204, r dương 45 so 46.
+PYTHONPATH=stress OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python metric/jointstudy.py E100 small 4000 theo PLAN. Kiểm lại nghiệm bằng stress/core.py và quét số lượng. Mã cùng commit, results/E100.
 
 ### E099 · 2026-12-25 UTC · DONE
 270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm.
