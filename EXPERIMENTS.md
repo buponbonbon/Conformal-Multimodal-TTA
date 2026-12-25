@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E122 DONE · FAIL oracle r=1. Lấy sai cực tiểu trong nhóm âm chưa mở.
 - E121 DONE · 133 DOI. Đã có SBFE và active testing, chỉ khảo sát completion chung. Xem neuro stop.md.
 - **Sau E120 · [Thẩm định Neurocomputing](neuro/assessment.md) · Tạm dừng chuyển bản thảo.**
 - E120 DONE · NO-GO chuyển bài. 21 tối ưu 39 bất khả thi, 3 trong 30 MLP đôi. 1682 so 1688, hai nguồn mới 401 so 401, German không có cặp MLP đạt.
@@ -118,6 +119,7 @@
 | E119 | DONE | PASS 17 tối ưu 19 bất khả thi, 36 khớp khả thi, chỉ 1 MLP với MLP. 1281 so 1397 phụ thuộc phá hòa. 0 trên 340 ngẫu nhiên và 0 trên 17 bất đồng. |
 | E120 | DONE | NO-GO chuyển bài. 21 tối ưu 39 bất khả thi, 3 trong 30 MLP đôi. 1682 so 1688, hai nguồn mới 401 so 401, German không có cặp MLP đạt. |
 | E121 | DONE | 133 DOI. Đã có SBFE và active testing, chỉ khảo sát completion chung. Xem neuro stop.md. |
+| E122 | DONE | FAIL oracle r=1. Lấy sai cực tiểu trong nhóm âm chưa mở. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -228,6 +230,12 @@ Cùng cờ và binary E119, python neuro/pilot.py 120, kiểm soát phá hòa v�
 133 DOI. Đã có SBFE và active testing, chỉ khảo sát completion chung. Xem neuro stop.md.
 
 python neuro/prior.py 121 tìm chồng chéo dừng sớm · results/E121
+
+### E122 · 2026-12-25T18:04:48Z · DONE
+
+FAIL oracle r=1. Lấy sai cực tiểu trong nhóm âm chưa mở.
+
+python neuro/oracle.py sau khi biên dịch stop.cpp, 60 bảng seed 12201 · results/E122
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
