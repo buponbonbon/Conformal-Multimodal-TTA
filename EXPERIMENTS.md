@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E130 DONE · PASS 699840 trạng thái, hai cực trị khớp mọi cap và brute force.
 - E129 DONE · PARTIAL 117 DOI, một truy vấn 429. Chồng ở SBFE, active model selection.
 - **Applied Intelligence · bản thảo sau E128** · [Bài chính](paper/main.pdf) và [phụ lục](paper/supplementary.pdf). Chuyển sang quyết định dừng chung. Không chạy thực nghiệm mới. Chưa xác minh hướng dẫn riêng của tạp chí.
 - **Sau E128 · [Dừng kiểm toán](neuro/stop.md) · NO-GO Neurocomputing. Giữ kết quả phương pháp để xem xét Q2.**
@@ -136,6 +137,7 @@
 | E127 | DONE | FAIL Chromium không tải URL file, chưa chạy phép kiểm. |
 | E128 | DONE | PASS Chromium 58320 trạng thái, ví dụ STOP và từ chối đầu vào sai. |
 | E129 | DONE | PARTIAL 117 DOI, một truy vấn 429. Chồng ở SBFE, active model selection. |
+| E130 | DONE | PASS 699840 trạng thái, hai cực trị khớp mọi cap và brute force. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -294,6 +296,12 @@ python neuro/browser.py cùng phép thử nạp HTML trực tiếp · results/E1
 PARTIAL 117 DOI, một truy vấn 429. Chồng ở SBFE, active model selection.
 
 python neuro/overlapB.py 129 tìm adaptive testing, elimination và stopping · results/E129
+
+### E130 · 2026-12-25T18:26:44Z · DONE
+
+PASS 699840 trạng thái, hai cực trị khớp mọi cap và brute force.
+
+python neuro/kernel.py kiểm tra kernel mọi cap và định lý mở rộng theo adaptive.md · results/E130
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
