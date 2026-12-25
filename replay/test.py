@@ -6,7 +6,7 @@ out.mkdir()
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
  page=b.new_page()
- page.goto(Path('replay/index.html').resolve().as_uri())
+ page.goto('http://127.0.0.1:8342/index.html')
  page.set_input_files('#data',list(Path('/tmp/cxr34').glob('rsna*.csv')))
  for case in ['valid','gap','cap','split','weight','corner','wrongfile']:
   proof=json.loads(Path('results/E075/certificate.json').read_text())
