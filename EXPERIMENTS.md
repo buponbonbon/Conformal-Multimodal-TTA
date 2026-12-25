@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E095 DONE · 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA.
 - E094 DONE · Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi.
 - E093 DONE · 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403.
 - E092 DONE · Khớp 620 panel. Đều +0,8065 điểm, mô hình +1,304 điểm cả 6 nguồn dương, nhãn lịch sử 144 lên 147. PASS sàng lọc, còn nguy cơ do cap 0. Tra được Adaptivity Gaps for SBFE, không nhận tính mới cho khoảng cách chung.
@@ -80,6 +81,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E095 | DONE | 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA. |
 | E094 | DONE | Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi. |
 | E093 | DONE | 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403. |
 | E092 | DONE | Khớp 620 panel. Đều +0,8065 điểm, mô hình +1,304 điểm cả 6 nguồn dương, nhãn lịch sử 144 lên 147. PASS sàng lọc, còn nguy cơ do cap 0. Tra được Adaptivity Gaps for SBFE, không nhận tính mới cho khoảng cách chung. |
@@ -133,6 +135,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E095 · 2026-12-25 UTC · DONE
+1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA.
+python metric/related.py và python metric/study.py cùng môi trường E092. E086 seed 6901 cắt 0,5, 2 đối thủ riêng, bỏ cặp có dự đoán không dương, thứ tự 9501, 75/90/100%, r=0/1/2, beta 0,5/1/2. Khớp mọi cực trị với quét số lượng và thêm chứng nhận so cận riêng ở ≥2 nguồn khi chưa đủ nhãn và r>0. Thăm dò. Mã cùng commit, results/E095.
 
 ### E094 · 2026-12-25 UTC · DONE
 Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi.
