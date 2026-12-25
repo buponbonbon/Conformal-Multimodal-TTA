@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E088 DONE · 46 ô ghép cap dương 31254/37359, giảm 16,34% PASS. Cả hai tìm cùng 77/372 phương án. Bỏ Waveform toàn cap 7590/8246. Không tuyên bố hơn SOTA.
 - E087 PARTIAL · 10/13 URL trực tiếp truy cập được. Cheung đã kiểm chứng chứng chỉ độc lập. Chen–Poss còn thiếu toàn văn. Xem transfer/overlap.md.
 - E086 DONE · 6 nguồn, 31/155 so 27 ở 75%, +2,58 điểm trên 3 nguồn FAIL. 27 ô ghép 11869 so 14456, 11 ô cho phép lỗi cả hai, PASS chi phí có điều kiện, không suy ra thời gian thực.
 - E085 DONE · E085 phân định 300/300 ô phụ thuộc. 75% có 29 khả thi và 121 loại trừ, kiểm Python 22 loại trừ bổ sung ở hai mức. Trần tăng 1,11 và 1,67 điểm, FAIL cổng cũ.
@@ -71,6 +72,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E088 | DONE | 46 ô ghép cap dương 31254/37359, giảm 16,34% PASS. Cả hai tìm cùng 77/372 phương án. Bỏ Waveform toàn cap 7590/8246. Không tuyên bố hơn SOTA. |
 | E087 | PARTIAL | 10/13 URL trực tiếp truy cập được. Cheung đã kiểm chứng chứng chỉ độc lập. Chen–Poss còn thiếu toàn văn. Xem transfer/overlap.md. |
 | E086 | DONE | 6 nguồn, 31/155 so 27 ở 75%, +2,58 điểm trên 3 nguồn FAIL. 27 ô ghép 11869 so 14456, 11 ô cho phép lỗi cả hai, PASS chi phí có điều kiện, không suy ra thời gian thực. |
 | E085 | DONE | E085 phân định 300/300 ô phụ thuộc. 75% có 29 khả thi và 121 loại trừ, kiểm Python 22 loại trừ bổ sung ở hai mức. Trần tăng 1,11 và 1,67 điểm, FAIL cổng cũ. |
@@ -117,6 +119,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E088 · 2026-12-25 UTC · DONE
+46 ô ghép cap dương 31254/37359, giảm 16,34% PASS. Cả hai tìm cùng 77/372 phương án. Bỏ Waveform toàn cap 7590/8246. Không tuyên bố hơn SOTA.
+PYTHONPATH=stress, OMP và OpenBLAS 1, python transfer/fixed.py. E086 cùng 6 nguồn hash, seed 6901–03, cap cố định 0/1/2/5, kiểm cả hai bằng Python. Đối chứng thêm trọng số biên 0,100. Giữ tín hiệu chi phí nếu giảm ≥5% trên ô ghép cap dương gộp, ≥2 nguồn, báo từng seed và bỏ Waveform. Không thay E071. Mã cùng commit, results/E088.
 
 ### E087 · 2026-12-25 UTC · PARTIAL
 10/13 URL trực tiếp truy cập được. Cheung đã kiểm chứng chứng chỉ độc lập. Chen–Poss còn thiếu toàn văn. Xem transfer/overlap.md.

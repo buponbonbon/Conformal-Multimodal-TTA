@@ -1,0 +1,43 @@
+ecoli cp
+ecoli im
+ecoli imU
+ecoli om
+ecoli pp
+yeast CYT
+yeast EXC
+yeast ME1
+yeast ME2
+yeast ME3
+yeast MIT
+yeast NUC
+yeast POX
+yeast VAC
+balance B
+balance L
+balance R
+segment BRICKFACE
+segment CEMENT
+segment FOLIAGE
+segment GRASS
+segment PATH
+segment SKY
+segment WINDOW
+vehicle bus
+vehicle opel
+vehicle saab
+vehicle van
+wave 0
+wave 1
+wave 2
+6901 all 124 26 26 14332 17354 ['balance', 'ecoli', 'segment', 'vehicle', 'wave', 'yeast']
+6901 positive 93 16 16 10304 12474 ['balance', 'segment', 'wave', 'yeast']
+6901 no_wave 112 14 14 2453 2732 ['balance', 'ecoli', 'segment', 'vehicle', 'yeast']
+6902 all 124 26 26 14655 17310 ['balance', 'ecoli', 'segment', 'vehicle', 'wave', 'yeast']
+6902 positive 93 16 16 10493 12421 ['balance', 'segment', 'vehicle', 'wave']
+6902 no_wave 112 14 14 2576 2777 ['balance', 'ecoli', 'segment', 'vehicle', 'yeast']
+6903 all 124 25 25 14903 17684 ['balance', 'ecoli', 'segment', 'vehicle', 'wave', 'yeast']
+6903 positive 93 14 14 10457 12464 ['balance', 'wave', 'yeast']
+6903 no_wave 112 13 13 2561 2737 ['balance', 'ecoli', 'segment', 'vehicle', 'yeast']
+None all 372 77 77 43890 52348 ['balance', 'ecoli', 'segment', 'vehicle', 'wave', 'yeast']
+None positive 279 46 46 31254 37359 ['balance', 'segment', 'vehicle', 'wave', 'yeast']
+None no_wave 336 41 41 7590 8246 ['balance', 'ecoli', 'segment', 'vehicle', 'yeast']
