@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E099 DONE · 270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm.
 - E098 PARTIAL · Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099.
 - **Sau E097 · Chọn E để kiểm tra ưu tiên, dừng A, HOLD ESWA** · [Ghi chú 3 trang](metric/note.pdf) và [quyết định](metric/README.md). F beta 203/696 so 89 cận chung số dương, bằng phương pháp chính xác. Bản thảo AUROC giữ nguyên.
 - E097 DONE · Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ.
@@ -85,6 +86,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E099 | DONE | 270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm. |
 | E098 | PARTIAL | Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099. |
 | E097 | DONE | Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ. |
 | E096 | DONE | 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại. |
@@ -142,6 +144,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E099 · 2026-12-25 UTC · DONE
+270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm.
+python metric/toy.py, cổng đã khóa metric/PLAN.md, so đúng cả nghiệm và kích thước. Mã cùng commit, results/E099.
 
 ### E098 · 2026-12-25 UTC · PARTIAL
 Timeout 90s tìm phản ví dụ. 4 truy vấn lỗi. Thay bằng chứng minh nội suy điều hòa, kiểm E099.
