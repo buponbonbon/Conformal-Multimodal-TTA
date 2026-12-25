@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E094 DONE · Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi.
 - E093 DONE · 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403.
 - E092 DONE · Khớp 620 panel. Đều +0,8065 điểm, mô hình +1,304 điểm cả 6 nguồn dương, nhãn lịch sử 144 lên 147. PASS sàng lọc, còn nguy cơ do cap 0. Tra được Adaptivity Gaps for SBFE, không nhận tính mới cho khoảng cách chung.
 - E091 DONE · k4 thêm 153/7680, k5 thêm 176/7680 so với thứ tự cố định tối ưu. 120/120 khớp DP mọi độ sâu. Hai ID không liên quan và URL lỗi không dùng. Không diễn giải là giảm chi phí.
@@ -79,6 +80,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E094 | DONE | Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi. |
 | E093 | DONE | 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403. |
 | E092 | DONE | Khớp 620 panel. Đều +0,8065 điểm, mô hình +1,304 điểm cả 6 nguồn dương, nhãn lịch sử 144 lên 147. PASS sàng lọc, còn nguy cơ do cap 0. Tra được Adaptivity Gaps for SBFE, không nhận tính mới cho khoảng cách chung. |
 | E091 | DONE | k4 thêm 153/7680, k5 thêm 176/7680 so với thứ tự cố định tối ưu. 120/120 khớp DP mọi độ sâu. Hai ID không liên quan và URL lỗi không dùng. Không diễn giải là giảm chi phí. |
@@ -131,6 +133,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E094 · 2026-12-25 UTC · DONE
+Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi.
+python metric/search.py và python metric/verify.py, so vét cạn tất cả trạng thái 3^6, cap 0..6, 12 cặp seed 9401, F beta bình phương 1/4,1,4, biên 0,01, cả hai mô hình có dự đoán dương. Bắt buộc khớp cực tiểu nhân chéo. Mã cùng commit, results/E094.
 
 ### E093 · 2026-12-25 UTC · DONE
 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403.
