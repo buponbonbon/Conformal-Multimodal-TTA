@@ -77,6 +77,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E092 | RUNNING | python sequential/near.py và PYTHONPATH=stress OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python sequential/panel.py. Tiêu chí khóa sequential/protocol.md. 2% UCI, 45+7, 620 panel phụ thuộc dự kiến. |
 | E091 | DONE | k4 thêm 153/7680, k5 thêm 176/7680 so với thứ tự cố định tối ưu. 120/120 khớp DP mọi độ sâu. Hai ID không liên quan và URL lỗi không dùng. Không diễn giải là giảm chi phí. |
 | E090 | DONE | r=0 giảm 440/11736, r=1 hòa 5146. Dừng lợi thế chi phí cố định. 17/24 truy vấn lỗi HTTP. Kuboyama đã có dừng thích nghi, DP quyết định Boolean đã có tiền lệ. |
 | E089 | DONE | Chromium xuất 20/20 biên nhận, Python kiểm 100 quyết định dương và 100 âm, từ chối 80/80 bản sửa. Dữ liệu tổng hợp. |
@@ -127,6 +128,9 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E092 · 2026-12-25 UTC · RUNNING
+python sequential/near.py và PYTHONPATH=stress OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python sequential/panel.py. Tiêu chí khóa sequential/protocol.md. 2% UCI, 45+7, 620 panel phụ thuộc dự kiến. Mã cùng commit, results/E092.
 
 ### E091 · 2026-12-25 UTC · DONE
 k4 thêm 153/7680, k5 thêm 176/7680 so với thứ tự cố định tối ưu. 120/120 khớp DP mọi độ sâu. Hai ID không liên quan và URL lỗi không dùng. Không diễn giải là giảm chi phí.
