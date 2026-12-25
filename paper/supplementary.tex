@@ -672,6 +672,35 @@ The pilot used breast cancer (malignant), wine (class 1), digits (odd), Australi
 For the three additional sources the primary rule saved 15 of 726 requests compared with the matched control. Under decreasing absolute score differences it saved 19 of 831. With a seeded random permutation it saved none of 1,311. Under the primary order, the Heart comparisons at seed 12302 saved 14 requests against the smaller network with $r=0$ and one against the tree with $r=1$. Each was an infeasibility decision. Full review required 2,292 requests summed over the 36 settings. Our development criteria required a reduction of at least 10\% relative to full review and 5\% relative to separate checks, improvements on two or more sources including a neural comparison, both terminal outcomes and no incorrect decisions. The incremental savings and source coverage criteria failed.
 
 The implementation is in \code{neuro/replay.py}, \code{neuro/stop.cpp} and \code{neuro/oracle.py}. The archived results E123, E124, E126 and E128 contain the enumeration, pilot, confirmation and browser checks respectively.
+
+\section{Error budgets, negative explanations and query costs}
+\head{S27.1. General-cap checks}
+We generated 40 seven-row tables with scores sampled from the grid $0,0.25,0.5,0.75,1$ and forced one positive prediction per model (seed 13000). For each of the $3^7$ states and eight caps from zero through seven, we compared the extremal prefix decisions with all compatible completions and direct pair counts. Both tests agreed in all 699,840 combinations. The predicate permits adversarial changes to either class. A cap large enough to remove an entire class prevents robust success.
+
+For an independent set of 40 tables (seed 14101) we enumerated every negative answer vector for which at least one successful vector existed at the same cap. A disclosure mask certifies failure exactly when it intersects the difference set between the observed vector and every successful vector. We minimized disclosure cost over all masks and over price-tier prefixes under unit and randomly assigned prices in $\{1,2,4\}$. All 16,440 comparisons agreed. These repeated algorithm checks are dependent. The mask calculation knows the answers and cannot be used to estimate prospective savings.
+
+\head{S27.2. Late-stage policy experiments}
+We reused the eight sources in S26, drawing stratified test panels of size 100. The eight undisclosed rows were selected by binary disagreement followed by absolute rank difference between the two neural networks, including when the challenger was compared with a tree. Remaining answers were fixed. We used the directions, preprocessing and network sizes in S26 and caps $0,1,2,5,10$. For the uniform reference law we enumerated all 256 assignments. Each query splits a cell of assignments into two subsets. Minimizing expected query cost and maximizing the probability of a negative certificate by a deadline are distinct objectives.
+
+For minimum expected cost, the adaptive recursion adds the active cell size to the sum of the two optimal child costs and divides the root value by 256. Terminal cells have zero cost. For fixed orders the probability that another query is needed depends only on the set already queried, so a subset recursion optimizes the order while retaining early stopping. In 80 settings (seed 13001) only 20 needed further answers. Both policies required 61.03125 additional requests in aggregate expectation and 66 in replay. With two, five, ten and twenty networks, a separate AUROC-only screen yielded 85 candidate occurrences that could defeat each rival separately and 74 that could defeat all rivals on a common completion. Across 160 settings, identifying the robust winner or its absence took 161 adaptive and 158 fixed-order requests in replay. A reduction in candidates need not save queries.
+
+\head{S27.3. Deadline experiment}
+Seeds 13701--13703 gave 240 planned settings. The German Credit tree at seed 13703 had no predicted positives, excluding five settings from the domain. An initial run stopped on that panel. We reran the same design with the exclusion recorded. Some neural fits reached the 2,000-iteration limit. Of 235 eligible settings, 185 were already terminal. Results below condition on the remaining 50. Each split seed generated prices independently of the labels by sampling uniformly from $\{1,2,4\}$ in row order. The stress schedule assigned $(4,4,2,2,1,1,1,1)$ in priority order. These prices are hypothetical.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Schedule & Budget & Adaptive / fixed paths & Adaptive / fixed replay & Cheap first\\
+\midrule
+Unit & 3 & 6656 / 6656 & 21 / 20 & 17\\
+Random prices & 6 & 6456 / 6456 & 19 / 20 & 17\\
+Stress & 6 & 6888 / 6808 & 19 / 18 & 19\\
+\bottomrule
+\end{tabular}
+\end{center}
+Path totals count negative decisions among 12,800 assignments per schedule. Replay counts use 50 actual answer vectors. Ties favor the earliest bit for adaptive choices and the cheapest then smallest mask for fixed choices. Neither primary schedule met both five-percentage-point improvement targets and the requirement to win on five sources. Retrospectively the minimum price and the cheapest minimum-size explanations both cost 120 units under random prices. Stress costs were 98 and 103.
+
+An exploratory sweep over every integer budget found a strict adaptive probability gain in 0 of 450 unit-price cells, 36 of 1,045 random-price cells and 92 of 850 stress cells. The corresponding numbers of settings with any gain were 0, 13 and 21. The browser reproduced all 2,345 pairs of scores. The sweep does not replace the primary budgets. Implementation files are \code{neuro/kernel.py}, \code{neuro/deadline.py}, \code{neuro/frontier\_ce.py} and \code{neuro/StopAudit.html}. Archived aggregate outputs are in E130--E135, E139 and E141--E142.
 \clearpage
 \begingroup
 \footnotesize\setlength{\parskip}{0pt}

@@ -16,7 +16,7 @@ Both documents use references.bib. Reference numbering is local to each PDF. Rep
 
 ## Reference checks
 
-The manuscript cites 82 entries. The prior DOI audit covers the original records. Additional entry sbfe was checked separately against Crossref (10.1137/1.9781611973402.107, SODA 2014, online 2013).
+The manuscript cites 107 entries. The 25 related records added after E136 have metadata in results/E137, E140 and E143. The latest supplement includes the general cap, query costs and all negative findings in S27. The prior DOI audit covers the original records. Additional entry sbfe was checked separately against Crossref (10.1137/1.9781611973402.107, SODA 2014, online 2013).
 
 Run `python3 check_doi.py` with Crossref and DataCite access. A nonzero exit indicates mismatches or incomplete access. The script never overwrites the audit. For the independent implementation see review/audit.py and review/certificate.py. Run them at the repository root with the external RSNA files in /tmp/cxr34 and claims/inputs.sha256 available. Use an empty results directory for E074 and E075.
 
