@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E103 DONE · Chromium 270/270, demo 8/16 với 1 lỗi, tải nhập, 390 và 1280 không tràn ngang.
 - E102 FAILED · Tệp demo 8/16 khớp. Playwright gọi nhầm hàm trả về với null trước đối chiếu. Sửa mã thử.
 - E100 DONE · 17 tối ưu, 130 bất khả thi, 13 cặp ngoài miền. Tổng 192 so 204, r dương 45 so 46.
 - E099 DONE · 270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm.
@@ -88,6 +89,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E103 | DONE | Chromium 270/270, demo 8/16 với 1 lỗi, tải nhập, 390 và 1280 không tràn ngang. |
 | E102 | FAILED | Tệp demo 8/16 khớp. Playwright gọi nhầm hàm trả về với null trước đối chiếu. Sửa mã thử. |
 | E101 | RUNNING | Như E100, python metric/jointstudy.py E101 full 900. 900 lần kiểm mỗi bài, không coi nghiệm bị giới hạn là tối ưu. Giữ toàn bộ dữ liệu kiểm định. |
 | E100 | DONE | 17 tối ưu, 130 bất khả thi, 13 cặp ngoài miền. Tổng 192 so 204, r dương 45 so 46. |
@@ -160,6 +162,10 @@ Như E100, python metric/jointstudy.py E101 full 900. 900 lần kiểm mỗi bà
 ### E102 · 2026-12-25 UTC · FAILED
 Tệp demo 8/16 khớp. Playwright gọi nhầm hàm trả về với null trước đối chiếu. Sửa mã thử.
 python metric/build.py và python metric/webtest.py E102 song song E101. Chromium đối chiếu E099 270 ca, tệp demo xuất và nhập thử, chiều rộng 390/1280. Mã cùng commit, results/E102.
+
+### E103 · 2026-12-25 UTC · DONE
+Chromium 270/270, demo 8/16 với 1 lỗi, tải nhập, 390 và 1280 không tràn ngang.
+python metric/webtest.py E103 giữ cổng E102. Mã cùng commit, results/E103.
 
 ### E099 · 2026-12-25 UTC · DONE
 270/270 khớp tối ưu hoặc bất khả thi, 90 nghiệm, tối đa 28 lần kiểm.

@@ -18,7 +18,7 @@ with sync_playwright() as pw:
  demo=p.evaluate('sample')
  assert plan(demo['B'],demo['A'],demo['y'],1)['size']==obj['size']
  (out/'example.json').write_text(json.dumps(obj)+'\n')
- p.evaluate('window.execute=Function(document.querySelector("#source").textContent+";return common")()')
+ p.evaluate('void (window.execute=Function(document.querySelector("#source").textContent+";return common")())')
  for j in range(90):
   n=8
   B=[1]+[rng.randrange(5)/4 for _ in range(n-1)]
