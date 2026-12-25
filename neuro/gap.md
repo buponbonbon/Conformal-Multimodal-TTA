@@ -1,0 +1,2 @@
+# Adaptivity gap · follow-up
+E144. Seek a counterexample to universal equality with unit prices. Three hidden bits, uniform law, budget two. Directly count AUROC wins and both F endpoints. Enumerate all three fixed pairs and all 12 deterministic two-query trees (second action may depend on the first). Search random discrete panels, seed 14401, n=5 to 10, r=0. This is a constructed witness search, not a prevalence estimate. Check the maximum possible difference over all 256 predicates independently.
