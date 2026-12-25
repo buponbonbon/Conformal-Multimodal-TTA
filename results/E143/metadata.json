@@ -1,0 +1,35 @@
+{
+  "zenodo": "HTTP Error 403: Forbidden",
+  "datacite": {
+    "titles": [
+      {
+        "title": "One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Rubinestock, Abraham",
+        "nameType": "Personal",
+        "givenName": "Abraham",
+        "familyName": "Rubinestock",
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0002-1451-5104",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      }
+    ],
+    "publicationYear": 2026,
+    "doi": "10.5281/zenodo.25139963"
+  },
+  "openalex": [
+    "One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions",
+    "https://doi.org/10.5281/zenodo.25139963",
+    2026,
+    [
+      "Abraham Rubinestock"
+    ]
+  ]
+}
