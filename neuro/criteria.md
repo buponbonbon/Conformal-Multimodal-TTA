@@ -6,3 +6,5 @@ Quyết định đầu tư thử nghiệm, không dự đoán chấp nhận.
 4. Có thể kiểm định trên ≥2 tập với ≥2 kiến trúc mạng, đối chứng cùng ngân sách và kiểm chứng độc lập. Nếu đạt 1–4 chạy thử. Chỉ cân nhắc nộp sau xác minh JCR, SCIE, phí, đối chiếu toàn văn bài gần nhất, kiểm định ngoài mẫu và hoàn thiện bản thảo.
 
 E118 · Pilot trước khi chạy. Breast cancer (malignant), wine (class 1), digits (odd), 3 split stratified 30% test seeds 11801–3. MLP (32,16) chống MLP (8) và cây sâu 2. Hướng cố định, r=0,1, biên >0,01 và beta 0,5–2, ngưỡng 0,5. 36 ô phụ thuộc. Giới hạn 3000 test solver mỗi ô. Kiểm lại từng tập trả về với oracle theo số dương và hai đầu mút, đối chứng top |B−A| và 20 hoán vị đều cùng ngân sách. So thêm hợp hai kế hoạch riêng. Điều kiện tiến tới kiểm định ngoài mẫu gồm 0 lỗi, ≥90% ô có kết luận tối ưu hoặc bất khả thi, ≥2 nguồn có nghiệm và vượt top disagreement trên ≥2 nguồn. Báo riêng mạng đối mạng. Không lấy việc vượt heuristic làm bằng chứng vượt SOTA.
+
+E119 · Chẩn đoán lại cùng 36 ô bằng metric/boxes.cpp từ đầu, 400000 nút cho mỗi bài toán, giữ tiêu chí E118, không gộp thành mẫu mới. Chỉ đóng khoảng nếu tái lập được trạng thái khả thi và kiểm tra độc lập.

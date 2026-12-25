@@ -8,6 +8,7 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.preprocessing import StandardScaler
 sys.path.insert(0,'metric')
 from interval import plan
+if len(sys.argv)>1:from solver import plan
 code=Path('metric/study.py').read_text()
 exec(code[code.index('def reference'):code.index('def separate')])
 def check(S):
@@ -40,11 +41,11 @@ with (out/'cells.csv').open('w') as f:
    B,L,T=[m.fit(sc.transform(x),z).predict_proba(sc.transform(t))[:,1] for m in models]
    for rival,A in [('mlp',L),('tree',T)]:
     for r in [0,1]:
-     args=B.tolist(),A.tolist(),y.tolist(),r,3000
+     args=B.tolist(),A.tolist(),y.tolist(),r,400000 if len(sys.argv)>1 else 3000
      start=time.perf_counter()
      P=plan(*args)
      elapsed=time.perf_counter()-start
-     assert check(range(n))==(P['size'] is not None)
+     if P["status"]!="unresolved":assert check(range(n))==(P['size'] is not None)
      ctrl=[None]*4
      if P['size'] is not None:
       assert check(P['cases'])
