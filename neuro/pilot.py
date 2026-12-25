@@ -26,12 +26,23 @@ def check(S):
         if np.any(100*(base+cost+free)<=2*p*(n-p)):return False
     return all(reference((B>=.5).astype(int),(A>=.5).astype(int),s,r,u,v)>0 for u,v in [(1,4),(4,1)])
 out=Path('results')/('E'+sys.argv[1] if len(sys.argv)>1 else 'E118')
-with (out/'cells.csv').open('w') as f:
- w=csv.writer(f,lineterminator='\n')
- w.writerow('sklearn data seed rival n r status size lower calls seconds disagreement random20 union separate_exact'.split())
+extra=out.name not in ['E118','E119']
+def sources():
  for name in ['breast_cancer','wine','digits']:
   X,Y=getattr(datasets,'load_'+name)(return_X_y=True)
-  Y=(Y==0).astype(int) if name=='breast_cancer' else Y%2
+  yield name,X,(Y==0).astype(int) if name=='breast_cancer' else Y%2
+ if extra:
+  import urllib.request,hashlib,io
+  for name,path,pos in [('australian','australian/australian.dat',1),('german','german/german.data-numeric',2)]:
+   url='https://archive.ics.uci.edu/ml/machine-learning-databases/statlog/'+path
+   raw=urllib.request.urlopen(url,timeout=25).read()
+   (out/(name+'.sha256')).write_text(hashlib.sha256(raw).hexdigest()+'  '+url+'\n')
+   a=np.loadtxt(io.BytesIO(raw))
+   yield name,a[:,:-1],(a[:,-1]==pos).astype(int)
+with (out/'cells.csv').open('w') as f:
+ w=csv.writer(f,lineterminator='\n')
+ w.writerow('sklearn data seed rival n r status size lower calls seconds disagreement random20 union separate_exact'.split()+(['best_union'] if extra else []))
+ for name,X,Y in sources():
   for seed in range(11801,11804):
    x,t,z,y=train_test_split(X,Y,stratify=Y,test_size=.3,random_state=seed)
    sc=StandardScaler().fit(x)
@@ -55,5 +66,14 @@ with (out/'cells.csv').open('w') as f:
       union=sorted(set(U['cases']+V['cases']))
       assert check(union)
       ctrl=[int(check(np.argsort(-abs(B-A),kind='stable')[:m])),sum(check(rng.permutation(n)[:m]) for _ in range(20)),len(union),int(U['status']==V['status']=='optimal')]
+     if extra:
+      best=None
+      if P['size'] is not None:
+       assert ctrl[-1]
+       Q=plan(*args,targets=(U['size'],V['size']))
+       assert Q['status']=='optimal' and check(Q['cases'])
+       best=Q['size']
+       assert P['size']<=best<=len(union)
+      ctrl.append(best)
      w.writerow([sklearn.__version__,name,seed,rival,n,r,P['status'],P['size'],P.get('lower'),P['calls'],round(elapsed,5),*ctrl])
      f.flush()

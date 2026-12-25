@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- **Sau E120 · [Thẩm định Neurocomputing](neuro/assessment.md) · Tạm dừng chuyển bản thảo.**
+- E120 DONE · NO-GO chuyển bài. 21 tối ưu 39 bất khả thi, 3 trong 30 MLP đôi. 1682 so 1688, hai nguồn mới 401 so 401, German không có cặp MLP đạt.
 - E119 DONE · PASS 17 tối ưu 19 bất khả thi, 36 khớp khả thi, chỉ 1 MLP với MLP. 1281 so 1397 phụ thuộc phá hòa. 0 trên 340 ngẫu nhiên và 0 trên 17 bất đồng.
 - E118 DONE · FAIL 30 trên 36 kết luận, 6 bounded Digits. 17 kế hoạch hợp lệ, 1 MLP với MLP. 0 thắng cho disagreement và 0 trên 340 ngẫu nhiên. 1281 so 1293 chưa tối ưu.
 - E117 DONE · Có 4 tóm tắt Neurocomputing và 2 nguồn ngoài. GO pilot theo assessment.md, chưa nộp.
@@ -113,6 +115,7 @@
 | E117 | DONE | Có 4 tóm tắt Neurocomputing và 2 nguồn ngoài. GO pilot theo assessment.md, chưa nộp. |
 | E118 | DONE | FAIL 30 trên 36 kết luận, 6 bounded Digits. 17 kế hoạch hợp lệ, 1 MLP với MLP. 0 thắng cho disagreement và 0 trên 340 ngẫu nhiên. 1281 so 1293 chưa tối ưu. |
 | E119 | DONE | PASS 17 tối ưu 19 bất khả thi, 36 khớp khả thi, chỉ 1 MLP với MLP. 1281 so 1397 phụ thuộc phá hòa. 0 trên 340 ngẫu nhiên và 0 trên 17 bất đồng. |
+| E120 | DONE | NO-GO chuyển bài. 21 tối ưu 39 bất khả thi, 3 trong 30 MLP đôi. 1682 so 1688, hai nguồn mới 401 so 401, German không có cặp MLP đạt. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -211,6 +214,12 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python neuro/pilot.py theo criteria.md 
 PASS 17 tối ưu 19 bất khả thi, 36 khớp khả thi, chỉ 1 MLP với MLP. 1281 so 1397 phụ thuộc phá hòa. 0 trên 340 ngẫu nhiên và 0 trên 17 bất đồng.
 
 g++ -O3 -std=c++17 metric/boxes.cpp -o /tmp/neuroboxes rồi cùng môi trường E118 python neuro/pilot.py 119 · results/E119
+
+### E120 · 2026-12-25T17:58:09Z · DONE
+
+NO-GO chuyển bài. 21 tối ưu 39 bất khả thi, 3 trong 30 MLP đôi. 1682 so 1688, hai nguồn mới 401 so 401, German không có cặp MLP đạt.
+
+Cùng cờ và binary E119, python neuro/pilot.py 120, kiểm soát phá hòa và hai nguồn mới · results/E120
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
