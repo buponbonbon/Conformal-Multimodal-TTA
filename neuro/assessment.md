@@ -1,0 +1,8 @@
+# Neurocomputing · GO cho pilot, chưa nộp
+E116 truy vấn Crossref theo độ liên quan, chọn thủ công 43 DOI khác nhau trong 160 lượt theo tạp chí, xem cả 33 lượt ngoài bộ lọc ISSN. Đây là mẫu có chủ đích từ 2024, không phải 43 bài mới nhất theo ngày. Tệp screen.tsv chỉ ra từng dòng gốc và vai trò. Truy vấn ngoài tạp chí có độ chính xác thấp. E117 có 4/10 tóm tắt Neurocomputing qua OpenAlex và 2/3 nguồn khác. Số 0 nghĩa là thiếu dữ liệu.
+- [3D](https://doi.org/10.1016/j.neucom.2026.133587) so sánh phát hiện nhiễu thực tế và nhân tạo. Cần tách kết quả NIH khỏi giả lập.
+- [Ảnh viễn thám](https://doi.org/10.1016/j.neucom.2026.134891) ước lượng và xếp hạng nhiễu nhãn, benchmark mở. Cần đối chứng cùng ngân sách.
+- [Meta-evaluation](https://doi.org/10.1016/j.neucom.2026.132651) kiểm tra bảy metric giải thích trên bốn tập với ba phép thử. Nên có kiểm định độc lập và ca không thể chứng nhận.
+- [ROC đa lớp](https://doi.org/10.1016/j.neucom.2024.127520) chỉ có tiêu đề về so sánh phi tham số. Phải đọc toàn văn trước khi chốt claim. Không tính làm một trong ba bằng chứng trên.
+- [Kuboyama](https://doi.org/10.48550/arXiv.2609.18622) đã có khái niệm tập nhãn đủ nhỏ nhất cho AUGRC. [Goyal](https://doi.org/10.5281/zenodo.23812960) đã xét đảo thứ hạng với ngân sách sửa nhãn. Không nhận ưu tiên cho chứng nhận xếp hạng hoặc tối thiểu hóa nhãn nói chung. Giữ phạm vi biên dương đồng thời AUROC và Fβ, nhãn tự do ngoài tập và giới hạn sai trong tập. Không thấy đối chứng trùng toàn bộ ở mức dữ liệu đọc được.
+- Có sẵn sklearn với ba nguồn và hai kiến trúc MLP, solver metric/interval.py cùng oracle độc lập. Đủ điều kiện đầu tư thử theo criteria.md. Còn thiếu xác minh JCR, phí, toàn văn và thử ngoài mẫu.
