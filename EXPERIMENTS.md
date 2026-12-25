@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E085 DONE · E085 phân định 300/300 ô phụ thuộc. 75% có 29 khả thi và 121 loại trừ, kiểm Python 22 loại trừ bổ sung ở hai mức. Trần tăng 1,11 và 1,67 điểm, FAIL cổng cũ.
 - E084 FAILED · Tên check_frontier cũng có trong claims. Chuyển sang nạp bằng đường dẫn tuyệt đối.
 - E083 FAILED · Trùng tên mô-đun claims/verify.py, dừng tại digits 8. Đổi tên trước khi chạy lại.
 - E082 PARTIAL · 35 lượt, 12 truy vấn OpenAlex lỗi 429. Bertsimas–Sim 10.1287/opre.1030.0065 đã có ngân sách bất định. Không nhận tính mới cho ngân sách.
@@ -68,6 +69,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E085 | DONE | E085 phân định 300/300 ô phụ thuộc. 75% có 29 khả thi và 121 loại trừ, kiểm Python 22 loại trừ bổ sung ở hai mức. Trần tăng 1,11 và 1,67 điểm, FAIL cổng cũ. |
 | E084 | FAILED | Tên check_frontier cũng có trong claims. Chuyển sang nạp bằng đường dẫn tuyệt đối. |
 | E083 | FAILED | Trùng tên mô-đun claims/verify.py, dừng tại digits 8. Đổi tên trước khi chạy lại. |
 | E082 | PARTIAL | 35 lượt, 12 truy vấn OpenAlex lỗi 429. Bertsimas–Sim 10.1287/opre.1030.0065 đã có ngân sách bất định. Không nhận tính mới cho ngân sách. |
@@ -111,6 +113,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E085 · 2026-12-25 UTC · DONE
+E085 phân định 300/300 ô phụ thuộc. 75% có 29 khả thi và 121 loại trừ, kiểm Python 22 loại trừ bổ sung ở hai mức. Trần tăng 1,11 và 1,67 điểm, FAIL cổng cũ.
+python transfer/test.py E085, giữ E084. Kiểm đường dẫn trực tiếp. Mã cùng commit, results/E085.
 
 ### E084 · 2026-12-25 UTC · FAILED
 Tên check_frontier cũng có trong claims. Chuyển sang nạp bằng đường dẫn tuyệt đối.

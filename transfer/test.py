@@ -1,3 +1,5 @@
+import runpy
+check_negative=runpy.run_path("transfer/check_frontier.py")["check_negative"]
 from pathlib import Path
 import sys,random,itertools,time
 out=Path('results')/sys.argv[1]
@@ -55,7 +57,6 @@ with sync_playwright() as pw:
      f=r["lower"]*r["bp"]//10000
      r["simple_exclusion"]=not all(passes(d.astype(int),z,np.ones(len(z),bool),f) for d in D)
     if r["baseline"]=="unresolved" and r["status"]=="excluded":
-     from check_frontier import check_negative
      check_negative(D.astype(np.int64),z,r)
     r.pop("trace",None)
     S=r.pop('cases')
