@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **Applied Intelligence · bản thảo sau E128** · [Bài chính](paper/main.pdf) và [phụ lục](paper/supplementary.pdf). Chuyển sang quyết định dừng chung. Không chạy thực nghiệm mới. Chưa xác minh hướng dẫn riêng của tạp chí.
 - **Sau E128 · [Dừng kiểm toán](neuro/stop.md) · NO-GO Neurocomputing. Giữ kết quả phương pháp để xem xét Q2.**
 - E128 DONE · PASS Chromium 58320 trạng thái, ví dụ STOP và từ chối đầu vào sai.
 - E127 DONE · FAIL Chromium không tải URL file, chưa chạy phép kiểm.

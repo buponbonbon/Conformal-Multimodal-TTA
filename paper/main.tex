@@ -1,7 +1,7 @@
-\documentclass[journal,10pt]{IEEEtran}
-\usepackage{amsmath,amssymb,booktabs,cite,graphicx,tikz,microtype}
-\usepackage[hyphens]{url}
-\usepackage[colorlinks=true,linkcolor=teal!60!black,citecolor=teal!60!black,urlcolor=teal!60!black]{hyperref}
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+\usepackage{amsmath,amssymb,booktabs,amsthm,graphicx,tikz,microtype}
+
+
 \definecolor{ink}{HTML}{153F50}
 \definecolor{sea}{HTML}{087E78}
 \definecolor{rust}{HTML}{AA4825}
@@ -12,29 +12,32 @@
 \newcommand{\rd}{\mathcal{R}}
 \newtheorem{prop}{Proposition}
 \newtheorem{theorem}{Theorem}
-\hypersetup{pdftitle={One Label Audit for AUROC, F-beta and Net Benefit},pdfauthor={Anonymous manuscript}}
-\markboth{Methods in Model Evaluation \quad / \quad Research manuscript}{One Label Audit for Multiple Measures}
+\hypersetup{pdftitle={When can a label audit stop? Joint guarantees for classifier comparisons},pdfauthor={Anonymous}}
+
 \begin{document}
-\title{One Label Audit for AUROC, $F_\beta$ and Net Benefit}
-\author{Anonymous manuscript for methodological review}
+\title[When can a label audit stop?]{When can a label audit stop? Joint guarantees for classifier comparisons}
+\author{Anonymous}
+\abstract{When an evaluation team checks test labels one at a time, it needs to know whether further review could still establish that one classifier outperforms another. Separate checks of ranking and classification can give misleading guidance because each may require a different assignment of the missing labels. We derive an exact stopping rule that tests whether a single assignment supports both a gain in the area under the receiver operating characteristic curve and a gain in the F-score across a continuous range of precision and recall preferences. The rule allows up to one error in the completed label table. It groups cases by their paired predictions and uses rank differences to test the most and least favorable assignments. Exhaustive enumeration agreed with the rule in 262,440 small test states. In a retrospective evaluation of 36 settings across three additional datasets, the joint rule required 711 label requests compared with 726 for separate checks in the same order. All 15 saved requests came from one dataset. The method identifies exactly when further review cannot establish the joint claim, although its incremental savings depended strongly on the dataset.}
+\keywords{Classifier evaluation, Label verification, Stopping rules, Robust optimization, Partial labels}
 \maketitle
-\begin{abstract}
-Which labels must be checked before one classifier can be declared better than another? We study fixed score tables where unchecked labels are unrestricted and a bounded number of reviewed answers may be wrong. For paired AUROC, a sorted scan verifies a proposed review set. We show that two endpoint checks suffice for a strict lead over a continuous range of $F_\beta$ scores. An exact search finds a smallest review set supporting both requirements. A separate interval-cover algorithm then adds the fewest labels needed to guarantee a net-benefit advantage over a range of decision thresholds while retaining that set. Across six classification datasets, 155 of 519 settings admitted the joint AUROC and $F_\beta$ guarantee. Joint planning required 2.29\% fewer reviews than the smallest union of individually optimal plans. Of those 155 settings, 81 could also support the net-benefit requirement throughout $[0.3,0.7]$, and 54 of the 81 needed additional labels. A separate imaging analysis shows why a larger review can lose a guarantee when its error allowance increases. All guarantees concern the specified tables and error bounds. They do not establish clinical effectiveness.
-\end{abstract}
-\begin{IEEEkeywords}
-Model evaluation, label verification, AUROC, $F_\beta$, decision curve analysis, robust optimization.
-\end{IEEEkeywords}
+
+
+
+
+
+
+
 
 \section{Introduction}
-\IEEEPARstart{A}{n} evaluation team has enough labels to establish that one classifier ranks cases better and has a higher $F_\beta$ score over a range of precision--recall preferences. Does the same evidence establish a net-benefit advantage at every threshold where a user might act? In our six-dataset study, 74 of 155 feasible plans could never support the added requirement over a broad threshold range, even with complete review. Of the remaining 81, only 27 sufficed without more labels.
+Suppose two classifiers disagree on cases whose reference labels are still under review. One possible assignment of those labels would establish a ranking advantage for the challenger. Another would establish a gain in classification performance. If the two requirements are incompatible, the team can stop reviewing cases for this claim even though each measure alone suggests that success remains possible.
 
-The planning problem begins before these checks. Separate evaluations can ask for different labels even when a single, smaller set would support both. In the other direction, two comparisons that fit an individual budget need not fit it together. On a chest radiograph table, 11,000 reviews suffice for either of two AUROC comparisons under the historical answers, but cannot certify both.
+Given the answers observed so far, can any single completion still establish both advantages under a fixed tolerance for label errors? A negative answer rules out the requested guarantee. A positive answer leaves a second question. Does every completion already establish it? Together these questions distinguish when to stop, when to certify the comparison and when to request another label.
 
 This distinction matters in medical imaging, where comparisons of increasingly complex models are frequently used to motivate further evaluation \cite{litjens,liu,nagendran}. A benchmark can compare networks at low marginal computational cost while still relying on a reference standard that is expensive to reproduce. Report-derived labels, independent readings, and adjudicated interpretations can disagree even on the same images \cite{wang,irvin,maj,nab}. In that setting, an evaluator needs to know what a fixed number of additional readings can establish.
 
-We fix the scores and allow every completion of the unchecked labels, together with an explicit bound on errors in the reviewed answers. The question is what conclusions survive all such assignments. Historical answers let us plan conditionally. Once the actual answers arrive, the guarantee must be checked again.
+We treat scores as fixed and consider two stages of an audit. Before review, a historical label table lets the team calculate a conditional minimum budget. During review, only revealed answers constrain the possible final tables. Changing a historical answer can invalidate the original plan.
 
-We first derive a verification rule and a planning complexity boundary for paired AUROC. We then exploit the structure of $F_\beta$ to find a smallest common plan for ranking and classification. Finally, we give an exact extension rule for decision thresholds when an existing review must be retained. The distinction between changing the initial plan and adding to it determines which cost is optimal.
+Our main result reduces the sequential decision to a search over four counts and two orderings within each group of predictions. We compare this rule with separate checks under identical information and review order. We also derive a planning algorithm for a shared set of labels and study the additional cost of requiring a net-benefit advantage.
 
 \section{Related Work and Scope}
 \subsection{Discrimination and imperfect labels}
@@ -45,7 +48,7 @@ AUROC is only one aspect of performance. Its interpretation depends on the decis
 Research on classification with noisy labels includes training with corrupted supervision and estimating which labels are likely erroneous \cite{noise,jiang18c,confident}. Test-set corrections can also destabilize benchmark rankings \cite{pervasive}. Our adversarial assignments are not a label-error detector. We use them to determine whether a specified claim could fail within a stated uncertainty set. We use the term \emph{distance to failure} for a precisely defined count below, avoiding ambiguity with other uses of fragility in binary classification \cite{yang}.
 
 \subsection{Selective evaluation and sufficient evidence}
-Active testing selects examples for efficient estimation of test performance \cite{kossen21a}. A different question is which observations suffice to force a fixed Boolean decision under domain constraints \cite{gorji}. With a fixed answer vector and no residual errors, our problem is an instance of the latter question. With residual errors, each violating assignment must disagree with the selected answers sufficiently many times. This connects review design to set covering \cite{k,chvatal} and budgeted uncertainty \cite{ben}. We make no novelty claim for these general formulations. Our analysis exploits the ordering and common denominator induced by paired AUROC and constructs comparisons realizable by actual score ranks.
+Active testing selects examples for efficient estimation of test performance \cite{kossen21a}. A different question is which observations suffice to force a fixed Boolean decision under domain constraints \cite{gorji}. With a fixed answer vector and no residual errors, our problem is an instance of the latter question. With residual errors, each violating assignment must disagree with the selected answers sufficiently many times. This connects review design to set covering \cite{k,chvatal} and budgeted uncertainty \cite{ben}. We make no novelty claim for these general formulations. Our analysis exploits the ordering and common denominator induced by paired AUROC and constructs comparisons realizable by actual score ranks. Stopping once a Boolean outcome is determined has a long history in stochastic Boolean function evaluation \cite{sbfe}. We study the decision induced by two classifier comparisons with a fixed error cap. We do not optimize the expected cost of the query order.
 
 The choice of what to review also differs from choosing an evaluation objective or correcting noisy labels. Robust profit measures address the value assigned to classification outcomes \cite{garrido}. Label correction in crowdsourcing addresses the reliability of annotations \cite{nicholson}. Here the auditor retains the answers and asks whether the claim survives a stated number of errors.
 
@@ -105,7 +108,7 @@ The ratio applies only when both classes exist. Since $\sum_i d_{ji}=0$, $M_j$ i
 \begin{theorem}\label{th:parity}
 For a fixed review set and error cap, the minimum of \eqref{eq:margin} for one contrast and an attaining assignment can be computed in $O(n\log n)$ operations, with a linear scan after sorting. This bound is uniform in $r$.
 \end{theorem}
-\begin{IEEEproof}
+\begin{proof}
 Let $P,N$ be the numbers of reviewed ones and zeros. Write $A,B_0,F$ for ascending prefix sums of their respective coefficients and of the unreviewed coefficients, starting at zero. Set $h$ equal to the number of reviewed entries assigned one in a completion. Let $j$ of these come from reviewed zeros. Then $P-h+2j$ answers disagree. Feasible $h$ run from $\max(0,P-r)$ to $\min(P+N,P+r)$. Define
 \begin{align}
  D(h)&=\min_j\{A(h-j)+B_0(j)\},\label{eq:dh}\\
@@ -116,15 +119,15 @@ Here $0\le f\le |\ud|$ and
  \max(0,h-P)\le j\le \min\{h,N,\lfloor(r+h-P)/2\rfloor\}.
 \]
 At each $h$ the two minimizations are independent. For $D$, merge both reviewed lists. The number of reviewed zeros in the first $h$ entries minimizes the unconstrained sum. Clip it at the upper limit because the sum is discrete convex in $j$. For $W$, the next free coefficient plus $2\delta(2h+2f+1-n)$ is the forward difference. It increases weakly in both arguments. The smallest optimal $f$ can therefore only decrease as $h$ increases. A pointer starting at $|\ud|$ makes at most $|\ud|$ downward moves. Retain the best counts over the scan and assign ones to those prefixes.
-\end{IEEEproof}
+\end{proof}
 
 \subsection{A local test for a global minimum}
 \begin{prop}\label{p:parity}
 The sequence $D(h)+W(h)$ is convex separately on the even and odd feasible values of $h$. A minimum on either nonempty subsequence is certified by comparing to the available neighbors two positions away.
 \end{prop}
-\begin{IEEEproof}
+\begin{proof}
 For $D$, take minimizing pairs $(x,j)=(h-j,j)$ at $h-2$ and $h+2$. Their midpoint sums to $h$. If integral, use it twice. Otherwise round the coordinates in opposite directions to form two integer pairs. The constraint $j-x\le r-P$ holds after both roundings: if tight at the midpoint it would be tight at both endpoints, forcing both coordinates to differ by two and making the midpoint integral. Otherwise the half-integer midpoint has integer difference with at least one unit of slack. Box bounds persist, and the two rounded costs sum to at most the original sum by convexity of the prefixes. For $W$, piecewise-linear interpolation of $F$ and of the quadratic penalty on their integer grids yields a jointly convex objective in $(h,f)$. Its minimum over real $f$ is convex in $h$ and attained at an integer breakpoint for integer $h$. This proves the assertion.
-\end{IEEEproof}
+\end{proof}
 
 
 \begin{prop}\label{p:block}
@@ -138,11 +141,11 @@ For a set of future answers $a$ on $\ud$, write $K(a)$ for the minimum number of
 \begin{theorem}\label{th:exact}
 For one contrast both $\K$ and $K(a)$ can be computed exactly in $O(n\log n)$ time for fixed $r$.
 \end{theorem}
-\begin{IEEEproof}
+\begin{proof}
 Order unreviewed cases by increasing $d_i$. For $x$ new zeros and $y$ new ones, a best plan places zeros at the low end and ones at the high end. To see this, order review states $0 < {?} < 1$. For an inversion at $i,j$ with $d_i\leq d_j$, sort those states and take any feasible truth after sorting. If the truth is $(0,1)$, swap the truth back when reverting the states. This preserves discrepancies and cannot increase the coefficient sum. For $(1,0)$ leave the truth unchanged when reverting the states, which cannot increase discrepancies. Equal truths need no change. In all cases the positive count is preserved. The old minimum is therefore no larger than the sorted minimum.
 
 With prescribed answers, exchange only among eligible zeros or among eligible ones. The same proof gives two eligible prefixes. Adding a review with $r$ unchanged only restricts the uncertainty set. Thus as $x$ increases, the smallest successful $y$ cannot increase where both are feasible. A scan of the two boundaries needs $O(m+1)$ tests. The prefix implementation in Supplementary Section S2 avoids sorting at each test.
-\end{IEEEproof}
+\end{proof}
 
 \subsection{A shared set of reviews}
 \begin{prop}\label{p:hard}
@@ -153,9 +156,9 @@ The exchange in Theorem~\ref{th:exact} then improves every row simultaneously. S
 \begin{theorem}\label{th:fixed}
 For fixed $q$, both joint review costs are computable in $n^{O(q)}$ operations, with polynomial bit complexity for rational margins. The result permits an input error cap and a cap specified separately for each review size.
 \end{theorem}
-\begin{IEEEproof}
+\begin{proof}
 Fix the size and cap. Guess the final category sizes. For each contrast guess one minimizing $h$ of each feasible parity and its two available neighbors. For each of these at most six positions, guess the minimizing $j,f$. By convexity each inner minimum needs only its adjacent feasible alternatives. Thus a constant number of prefix values per contrast suffice to verify these guesses, the outer local inequalities in Proposition~\ref{p:parity} and strict positivity. In each contrast order, guess a cutoff index for each required prefix. Process cases once, branching on their common status, and retain reachable vectors of prefix counts and sums. Counts are at most $n$ and sums have magnitude at most $2n^2$. The number of guesses and states is $n^{O(q)}$. Supplementary Section S12 specifies the checks. This is an existence bound with a large exponent.
-\end{IEEEproof}
+\end{proof}
 
 
 \subsection{A lower bound for two comparisons}
@@ -184,23 +187,39 @@ Fix a single rival $A$ and one binary prediction per model. We require positive 
 \begin{prop}
 For any nonnegative additive margin, the paired guarantee on a closed interval of finite positive $\beta$ is equivalent to the guarantees at both endpoints.
 \end{prop}
-\begin{IEEEproof}
+\begin{proof}
 At an interior $\lambda$, both models interpolate their respective endpoint values by the same weighted harmonic mean $H$. For weight $w\in(0,1)$ it satisfies
 \[
  H(x,y)=\min_{z\in[0,1]}\{xz^2/(1-w)+y(1-z)^2/w\}.
 \]
 This representation includes zero true positives. It gives monotonicity and superadditivity. If the smaller endpoint lead is $d>0$, the interior lead is at least $H(d,d)=d$. Apply the argument to each reference completion.
-\end{IEEEproof}
+\end{proof}
 For each endpoint, collect the four binary prediction pairs within each of three statuses (reviewed positive, reviewed negative, free). At fixed $p$, multiplying by the two positive denominators reduces the comparison to a sum of four possible row costs. Their order is independent of $p$. Supplementary Sections S19--S21 derive the exact penalty for allowing the two models different labels in the same group and eliminate the prevalence sweep by parity. Once the 12 counts are available, the fixed-margin test takes a bounded number of arithmetic operations. Integer bit lengths still depend on the inputs.
+
+\subsection{When can further review change the decision?}\label{sec:stop}
+Let $\mathcal C$ contain all binary tables $z$ agreeing with the answers observed so far. For each $z$, consider every reference table $y$ within Hamming distance $r$ of $z$. Let $H_A(z)$ mean that both classes occur and the AUROC gain exceeds the margin for every such $y$. Define $H_F(z)$ analogously for the entire $F_\beta$ interval, with positive prediction totals. Write $H(z)=H_A(z)\land H_F(z)$. Here $r$ applies to the final table. In the planning problem below, the error cap applies to reviewed cases.
+
+The audit stops for infeasibility if $\{z\in\mathcal C:H(z)\}$ is empty. It certifies the claim if this set equals $\mathcal C$. Otherwise it continues. With a fixed cap, revealing a label shrinks $\mathcal C$, so neither terminal decision can reverse. Infeasibility rules out the guarantee. The challenger may still perform better.
+
+\begin{theorem}
+For $r\in\{0,1\}$, partition unopened cases by the four pairs of binary predictions. For each vector of positive counts in these groups, assigning positives to the largest differences of midranks within each group suffices to test whether any completion satisfies $H$. Assigning them to the smallest differences suffices to test whether any completion fails.
+\end{theorem}
+\begin{proof}
+Within a group, exchanging a positive answer of lower rank difference with a negative answer of higher rank difference preserves the full threshold confusion counts and increases the nominal rank sum. For robust comparisons pair each edited labeling before the exchange with its permuted version afterwards. A single error cannot reverse both bits of the exchanged pair. The edited pair remains ordered or becomes equal. Hence no edited rank sum decreases, while prevalence and threshold counts are preserved. This proves that descending prefixes in each group suffice for existential success. Ascending prefixes suffice to find failure by the reverse argument.
+
+\end{proof}
+For $r=1$, evaluate AUROC on the unedited table and after each of two possible changes. Remove the positive with the largest midrank difference or add the negative with the smallest difference. Reject the guarantee if either class disappears. For $F_\beta$ test each possible one-bit change of group counts. After sorting, prefix sums and extrema give constant work per count tuple, hence $O(n\log n+\prod_g(1+u_g))$ time per state for unopened group sizes $u_g$, with linear space. The exchange proof makes no claim for two simultaneous errors.
+
+Supplementary Section S26 gives a separating example.
 
 \subsection{The smallest common plan}
 For this problem we plan from scratch with fixed historical answers $a_i$ and fixed cap $r$. Group cases by the two binary predictions and $a_i$. Within each of the eight groups sort by decreasing $(2a_i-1)d_i$, where $d_i$ is the doubled midrank difference.
 \begin{prop}
 A minimum plan for the paired AUROC and the entire $F_\beta$ interval can be chosen as eight prefixes.
 \end{prop}
-\begin{IEEEproof}
+\begin{proof}
 Exchange a selected case for a higher priority unselected case in the same group. Take any completion allowed after the exchange. If it was previously excluded, the newly selected bit agrees with its answer and the displaced bit disagrees. Interchange their truth bits to restore admissibility under the previous plan. This leaves prevalence and both true-positive counts unchanged and cannot increase the rank numerator. A previous guarantee thus survives the exchange.
-\end{IEEEproof}
+\end{proof}
 We binary-search the size and split boxes of prefix lengths. With the numbers of reviewed positives and negatives fixed, one optimistic assignment maximizes the signed rank contributions and another favors the threshold scores. If either fails its own requirement, the entire box fails. Otherwise a common witness or a split resolves the node. We also minimize the union over all pairs of individually optimal plans, so that a poor choice among tied solutions cannot create apparent savings (Supplementary Sections S22--S24).
 
 \subsection{Extending a plan to a decision curve}
@@ -217,12 +236,17 @@ For fixed cap $r$, a strict net-benefit guarantee is equivalent at each threshol
 \]
 A smallest set of additional reviews extending any fixed plan over the full threshold interval can be found in $O(n\log n)$ time.
 \end{theorem}
-\begin{IEEEproof}
+\begin{proof}
 Free choices minimize the numerator at $-tP_t-(1-t)N_t$. Each favorable reviewed answer adds one, and the adversary can remove $\min(r,g_t)$ units. The resulting strict inequality gives the claim. A favorable case contributes on a single interval between its scores. Between consecutive scores the required right-hand side is affine. Its endpoint and one-sided limits yield an integer coverage demand. Sweep in threshold order and cover each deficit with available intervals ending farthest to the right. Exchanging a shorter interval for one of these preserves coverage ahead, and earlier demands were already met by the retained choices. The incidence matrix has consecutive ones \cite{fulkerson}. Sorting and heaps give the time bound. Supplementary Section S25 specifies strict endpoint handling.
-\end{IEEEproof}
+\end{proof}
 This last step holds the existing reviews fixed. It need not find the smallest set when all three requirements are optimized from scratch.
 
 \section{Materials and Evaluation}
+\subsection{Sequential label disclosure}
+We compared a multilayer perceptron with hidden widths 32 and 16 against a single hidden layer of width 8 and a depth-two tree. We fixed the direction before revealing labels. The primary analysis requested threshold disagreements first and ordered each stratum by decreasing absolute rank difference. The matched control used the same order and stopped for infeasibility only if at least one measure had no successful completion. Its positive decision was identical. Thus any difference isolates the effect of requiring a common completion.
+
+We used five pilot datasets and three additional datasets for confirmation. Each contributed three stratified splits, two rivals and two error caps, giving twelve dependent settings. The score threshold was 0.5, the strict gain was 0.01 for both measures and $\beta$ ranged from 0.5 to 2. We recorded the first terminal decision. Our operational targets included a reduction of at least 5\% in total requests relative to separate checks and an improvement on at least two confirmation datasets. Supplementary Section S26 details the protocol.
+
 \subsection{Cross-metric study}
 We compared histogram gradient boosting separately with logistic regression and a depth-three tree on 31 one-versus-rest tasks from six public datasets. Three stratified splits allocated 40\% to testing. Direction, threshold 0.5, caps $0,1,2$ and strict lead 0.01 were fixed. We used $\beta\in[0.5,2]$. The secondary net-benefit analysis used the same numerical margin in net-benefit units and probability thresholds $[0.3,0.7]$ and $[0.4,0.6]$. These exploratory choices do not encode clinician preferences. The same data appear across splits and analyses. Totals count hypothetical reviews across settings, not unique people. Supplementary Sections S19--S25 describe the exact controls, data exclusions and cross-checks.
 
@@ -237,6 +261,25 @@ We measured the fewest changes that bring an observed advantage to at most 0.01,
 We evaluated whether each primary table contained at least one lead above 0.01 that could lose that margin within 1\% of the rows. For joint planning with $r=1$, we required at least 5\% savings over the union of the exact single plans, at least 1\% over a pruned union, and $(U_{\rm joint}-L_{\rm joint})/U_{\rm joint}\leq 5\%$ on both tables. Historical labels served as hypothetical answers. We used the NIH adjudicated answers to examine transfer of a historical-label plan, with a separate retrospective replay. Supplementary Sections S5--S7 give the controls, checks and source revisions.
 
 \section{Results}
+\subsection{How often did a common completion matter?}
+The joint rule agreed with exhaustive enumeration in 262,440 small states. In 614 states each measure admitted success separately but no completion supported both. Across the three confirmation datasets, 24 settings ended in infeasibility and 12 in certification. All decisions agreed with direct evaluation after full disclosure. Table~\ref{tab:stop} shows the distribution of savings. Fourteen of the 15 saved requests came from one comparison of neural networks. The remaining request came from the same Heart split with a tree as rival. Neither incremental target was met.
+
+\begin{table}[ht]
+\caption{Label requests summed across repeated settings. The last column counts settings in which the joint rule stopped earlier.}\label{tab:stop}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Panel & Full review & Separate & Joint & Earlier\\
+\midrule
+Pilot (five datasets) & 3720 & 936 & 934 & 1/60\\
+Seeds & 756 & 229 & 229 & 0/12\\
+Statlog Heart & 768 & 312 & 297 & 2/12\\
+Banknote & 768 & 185 & 185 & 0/12\\
+\midrule
+Confirmation total & 2292 & 726 & 711 & 2/36\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
 \subsection{Common plans and additional decisions}
 In a separate verification check with partial review and a positive error cap, enforcing shared label identities certified 203 of 696 single-$\beta$ comparisons versus 89 when only group counts were matched (Supplementary Section S21). For joint planning, 13 of 186 task--seed--rival combinations had at least one zero prediction total. The remaining 173 gave 519 settings across the three caps. Complete review failed the joint AUROC and $F_\beta$ requirements in 364. All 155 feasible settings were solved to minimum size. Chromium reproduced the status and minimum size in all 519 settings, and a separate Python implementation checked the returned plans. The median worker call took 21.33 ms on the test machine.
 
@@ -385,6 +428,8 @@ We compared a portfolio of review orders with absolute rank differences and equa
 
 
 \section{Discussion}
+Most of the reduction from 2,292 requests under full review to 711 under joint stopping was already available from separate checks. Only 15 requests depended on detecting incompatible completions. An auditor who already computes separate bounds should weigh the extra search over four counts against the cost of obtaining another label. Request counts alone cannot establish a reduction in staff time.
+
 The largest practical difference arose when the evaluation team changed the question. In the wide-band analysis, full review could not rescue almost half of the settings that passed both earlier measures. A count of missing labels alone cannot distinguish an inadequate budget from an unsupported claim. Checking complete-review feasibility first can prevent a futile search. When additional reviews can help, retaining earlier work gives a different optimization problem from redesigning the entire audit.
 
 Parity gives a local optimality test but the fixed-comparator algorithm still has too many states for the imaging cohorts. The RSNA lower bound can exclude a budget without solving the exact joint problem. Between proven bounds feasibility remains open.
@@ -392,16 +437,23 @@ Parity gives a local optimality test but the fixed-comparator algorithm still ha
 The NIH replay shows why a plan based on historical answers must be checked again when new answers arrive. A favorable bound cannot predict what a reviewer will find. Reporting should identify the source table, direction, margin and cap \cite{stard,tripod,claim,claim24}. If errors cluster, costs vary or previous readings change, the assumptions warrant reassessment.
 
 \subsection{Limitations}
+The sequential test used small panels, fixed orderings and retrospective answers. One split accounted for the entire incremental gain in confirmation. The cost totals count repeated requests across settings and do not estimate the number of distinct records reviewed in a deployment.
+
 The best-union comparison missed the 5\% savings target and Waveform contributed most of the savings. Augmentation is optimal only for the retained plan. The browser covers AUROC and $F_\beta$, while Python handles net benefit. All three measures were evaluated together only on nonmedical benchmarks. Neither calibration nor clinical preferences were established.
 
 Repeated splits and caps reuse labels. The two RSNA analyses overlap and NIH includes repeated images. We did not reproduce the training of the imaging models or rule out pretraining overlap. Deterministic bounds describe these tables without quantifying sampling error or controlling hypothesis tests. Clinical workflow claims require further evidence \cite{bias,kelly,decide,consort}, including direct measurement of reader time and decisions.
 
 \section{Conclusion}
-A single review set can certify a ranking advantage and an entire interval of $F_\beta$ comparisons. Net benefit introduces threshold-specific demands. For a fixed starting plan, the remaining cost can be computed exactly, including when no amount of additional review can establish the claim.
+A shared label table imposes a constraint that separate performance checks can miss. For at most one residual error, the four-group search decides exactly whether continued review can establish both advantages. The distinction was consequential on one confirmation dataset and absent on two others.
 
-\section*{Data and Code Availability}
-The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S25 describe input revisions, proof checks and the transfer protocol. The accompanying archive provides the Python checks, C++ solver and local browser planner. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript.
+\backmatter
+\section*{Supplementary information}
+The supplement contains proofs, data provenance, implementation checks and the sequential evaluation protocol.
+\section*{Data and code availability}
+The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S26 describe input revisions, proof checks and the transfer protocol. The project repository provides the Python checks, C++ solver and local browser planner. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript. The sequential implementation and aggregate results are available in the \href{https://github.com/buponbonbon/Conformal-Multimodal-TTA/tree/b6ce1f9/neuro}{versioned code repository} and its results directory.
+\section*{Use of generative artificial intelligence}
+OpenAI Codex assisted with method development, implementation, analysis and manuscript preparation. Supplementary Section S26 describes the computational checks.
 
-\bibliographystyle{IEEEtran}
+
 \bibliography{references}
 \end{document}

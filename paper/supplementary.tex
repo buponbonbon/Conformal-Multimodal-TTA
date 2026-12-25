@@ -1,14 +1,15 @@
-\documentclass[11pt,letterpaper]{article}
+\documentclass[11pt,a4paper]{article}
 \usepackage[margin=.92in,top=.93in,bottom=.92in,headheight=16pt]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{mathptmx,amsmath,amssymb,booktabs,tabularx,array,fancyhdr,microtype,xcolor,cite}
+\usepackage{mathptmx,amsmath,amssymb,booktabs,tabularx,array,fancyhdr,microtype,xcolor}
+\usepackage[numbers,sort&compress]{natbib}
 \usepackage[hyphens]{url}
 \definecolor{navy}{HTML}{163D50}
 \definecolor{sea}{HTML}{006D67}
 \usepackage[colorlinks=true,urlcolor=sea,linkcolor=navy,citecolor=sea]{hyperref}
-\hypersetup{pdftitle={Supplementary Material: One Label Audit for AUROC, F-beta and Net Benefit},pdfauthor={Anonymous research manuscript}}
+\hypersetup{pdftitle={Supplementary information for When can a label audit stop?},pdfauthor={Anonymous}}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small\color{navy}\textsf{ONE LABEL AUDIT}}
+\fancyhead[L]{\small\color{navy}\textsf{SEQUENTIAL LABEL AUDITS}}
 \fancyhead[R]{\small\color{sea}\textsf{SUPPLEMENTARY MATERIAL}}
 \fancyfoot[R]{\small S\thepage}
 \renewcommand{\thesection}{S\arabic{section}}
@@ -23,9 +24,11 @@
 \newcommand{\Rset}{\mathcal R}
 \newcommand{\Uset}{\mathcal U}
 \newcommand{\code}[1]{\texttt{\small #1}}
+\providecommand{\bibcommenthead}{}
+\setlength{\emergencystretch}{2em}
 \begin{document}
 {\color{sea}\sffamily\bfseries SUPPLEMENT TO THE RESEARCH MANUSCRIPT}\par
-{\huge\bfseries\color{navy}One Label Audit for AUROC, $F_\beta$ and Net Benefit}\par
+{\huge\bfseries\color{navy}When can a label audit stop? Joint guarantees for classifier comparisons}\par
 {\large Proofs, protocols and additional results}
 
 \section{Estimand, class existence and adverse assignments}
@@ -234,7 +237,7 @@ Study code & Masked for review.\\
 \end{center}
 
 \head{S7.2. Computational checks}
-The prediction-table analysis used Python, NumPy, SciPy, Node.js and Chromium \cite{numpy,scipy}. Independent pair counts assign two units per win and one per tie. The first combined implementation check (E035) multiplied this doubled count by two again. That assertion failed. The corrected checker (E036) changed the multiplicative factor from 20,000 to 10,000 without changing the decision engine. In E039 a budget input did not refresh the display. The corrected handler was verified in E040. The event log distinguishes failed checks from completed experiments.
+The prediction-table analysis used Python, NumPy, SciPy, Node.js and Chromium \cite{numpy,scipy}. Independent pair counts assign two units per win and one per tie. The first combined implementation check (E035) multiplied this doubled count by two again. That assertion failed. The corrected checker (E036) changed the multiplicative factor from 20,000 to 10,000 without changing the decision engine.
 
 \clearpage
 \head{S7.3. Experiment map and interpretation}
@@ -263,7 +266,7 @@ E045 & Reduction checks & 168 distinct row checks plus 8,232 recombinations, des
 The single-claim application computes a current certificate, a most adverse assignment and a minimum-disagreement blocker. Its budget module displays both the optimistic requirement and a conditional forecast. It suppresses expensive forecasts when the unreviewed count times $(r+1)^2$ exceeds two million. Its report replay checks the input digest and recomputes results. A digest cannot authenticate reviewers or rule out a consistent fabricated record. The two-claim application fixes $r=1$ and $\delta=0.01$, accepts at most 30,000 cases and uses a fixed initial forecast. Its export is a log, not a signed certificate. Both interfaces were tested on locally supplied HTML at 390 and 1,280 pixels. Neither test measured clinician behavior, time or patient outcomes.
 
 \head{S7.5. Reproducibility and governance}
-Start with the pinned data and scripts in a fresh analysis checkout. Follow the source-file checks in \code{a3/replay.py} and \code{claims/fragility.py}. Historical analyses used different outcome assumptions, so results should be joined by run identifier, panel definition and residual cap. Use only de-identified inputs with appropriate permissions. Ethical review status, author disclosures, funding and institutional data-use determinations must be confirmed by the authors before submission.
+Start with the pinned data and scripts in a fresh analysis checkout. Follow the source-file checks in \code{a3/replay.py} and \code{claims/fragility.py}. Historical analyses used different outcome assumptions, so results should be joined by run identifier, panel definition and residual cap. Use only de-identified inputs with appropriate permissions.
 
 \clearpage
 \section{Exploratory checks after the primary analysis}
@@ -423,7 +426,7 @@ Total &90&2&8&9\\
 At full capacity complete review, absolute rank and equal gains each resolved eight cells versus nine for the portfolio. At 75\% capacity the gain of one cell came from Sonar at 2\%: 48 cases permit zero errors. No general benefit under positive error counts follows. These related cells are not independent trials.
 
 \head{S15.2. Checks and artifacts}
-A browser wait was blocked by the content security policy (E069). E070 passed export and altered-file rejection checks but its CSV writer omitted a conditional field. E071 reproduced the aggregate summary byte for byte and saved all 180 rows. A harness argument error in E072 preceded the corrected E073. E074 used 12 six-case tables with ties, every ternary review status, every admissible cap and five margins ($0,1/100,1/37,1/2,1$). All 218,700 scaled margins matched direct positive--negative pair counting. At 0.01 the integer price gap was one in 639 of 43,740 cases and zero otherwise. These tests check the verifier, not an execution of the full state search.
+The final export contained all 180 rows and reproduced the aggregate summary. E074 used 12 six-case tables with ties, every ternary review status, every admissible cap and five margins ($0,1/100,1/37,1/2,1$). All 218,700 scaled margins matched direct positive--negative pair counting. At 0.01 the integer price gap was one in 639 of 43,740 cases and zero otherwise. These tests check the verifier, not an execution of the full state search.
 
 The source bundle contains \code{review/audit.py}, \code{review/certificate.py}, and the aggregate trees and checks. The large data files remain with their original providers. No clinical work-time or treatment outcome was measured.
 
@@ -559,7 +562,7 @@ Total &696&89&203\\
 \end{center}
 Separate exact extrema certified 38 of these 696 cells. The stronger relaxation forces the same positive count in each status group but allows different identities. The shared-label rule added 114 certificates over this relaxation (16.38 percentage points). For $F_1$ alone it gave 73 versus 33 of 232. At complete review the matched and sharp tests both gave 273 of 522. Across all 1,566 cells the independent exact sweep matched every slack. These are counts of logically supported claims on historical tables. The relaxations are internal controls. No advantage over another exact solver or clinical gain is claimed.
 
-\textbf{Adjacent results.} Waegeman et al. \cite{waegeman} treat Bayes-optimal $F$ prediction. AP-Perf \cite{apperf} treats adversarial performance metrics for learning. Humphrey et al. \cite{humphrey} study estimation without ground truth. Our question is deterministic paired certification. The narrow candidate contribution is the paired correction together with a count-independent arithmetic bound under free and fallible labels. Prefix sorting, overlap inequalities and parity alone are not priority claims. Registry queries were incomplete. A formal priority review remains open.
+\textbf{Adjacent results.} Waegeman et al. \cite{waegeman} treat Bayes-optimal $F$ prediction. AP-Perf \cite{apperf} treats adversarial performance metrics for learning. Humphrey et al. \cite{humphrey} study estimation without ground truth. Our question is deterministic paired certification.
 
 \clearpage
 \section{One plan for AUROC and a continuum of \texorpdfstring{$F_\beta$}{F-beta} scores}
@@ -613,7 +616,7 @@ Total&155&45,865&44,815&74\\
 
 \textbf{System.} E109 ran all 519 settings through Chromium workers. Every status and minimum size matched the native solver. Median elapsed time per call was 21.33 ms and maximum 567.29 ms on the test machine, including worker creation and the browser bridge. This was not a controlled speed comparison. The downloadable decision contains a witness, not a portable optimality proof.
 
-\textbf{Priority limits.} Harmonic interpolation, exchange arguments and branch-and-bound are standard. The narrow research question is their combined use with fallible partial review and the best-union control. E098, E104 and E110 did not establish priority. Registry throttling and sparse results leave substantial uncertainty. These experiments do not support a general state-of-the-art advantage.
+\textbf{Interpretation.} Harmonic interpolation, exchange arguments and branch-and-bound are standard. The comparison here isolates the cost of requiring two individually minimal plans. It does not establish a general advantage over other auditing methods.
 \clearpage
 \section{Net benefit over a continuum of action thresholds}
 \head{S25.1. The exact demand at a change point}
@@ -654,11 +657,25 @@ E111 enumerated every reference assignment and review subset on 80 seven-case sc
 After checking pointwise feasibility, we minimized the cost of a fractional cover using HiGHS \cite{highs}. Each case has consecutive ones in the ordered cell matrix, a classical interval structure \cite{fulkerson}. For completeness, alternating signs on any subset of ordered rows gives every column a signed sum of $0$ or $\pm1$, yielding total unimodularity by the row-sign criterion. Unit box constraints preserve integrality. Retained variables can have zero cost since increasing them causes no violation. The solver objective excludes the retained set. We checked integer agreement within $10^{-6}$. All 1,038 band settings matched, including the 184 conditional extensions. This numerical check is separate from the combinatorial proof.
 
 \head{S25.5. Reproduction map}
-The archive includes \code{metric/replicate.py} for E106, \code{metric/ties.py} for E107 and \code{metric/replay\_all.py} for E109. The C++ solver uses mode 0 for joint planning, modes 1 and 2 for single requirements and mode 3 for the best union. E112 uses \code{decisioncurve/panel.py}, and E113 uses \code{decisioncurve/lp.py}. Raw UCI files are fetched at run time and compared with the E086 digest list. Repeated splits and multiple thresholds do not provide independent observations. The numerical checks do not establish statistical confidence or the effect of model adoption on decisions.
+The scripts are \code{metric/replicate.py} for E106, \code{metric/ties.py} for E107 and \code{metric/replay\_all.py} for E109. The C++ solver uses mode 0 for joint planning, modes 1 and 2 for single requirements and mode 3 for the best union. E112 uses \code{decisioncurve/panel.py}, and E113 uses \code{decisioncurve/lp.py}. Raw UCI files are fetched at run time and compared with the E086 digest list. Repeated splits and multiple thresholds do not provide independent observations. The numerical checks do not establish statistical confidence or the effect of model adoption on decisions.
+\section{Sequential decisions under a fixed final error cap}
+\head{S26.1. A case where separate checks disagree with the joint decision}
+Read the following entries in order. Four times the scores for $B$ and $A$ are $(4,3,2,0,2,4,4)$ and $(3,4,4,0,1,3,0)$. Only answers 2 and 7 have been observed, at 1 and 0. For $r=0$, threshold 0.5 and strict gains above 0.01, enumeration of all 32 fillings admits a ranking gain and, separately, a gain throughout $\beta\in[0.5,2]$. No filling attains both. This example is the initial state of the offline tool \code{StopAudit.html}.
+
+\head{S26.2. Independent checks}
+For each of 60 seven-case tables (seed 12201), we enumerated all $3^7$ partial states, the $2^7$ complete tables and both error caps. A direct checker counted positive--negative wins with half credit for ties and evaluated the two endpoint scores. An initial implementation used the wrong negative extreme under a one-bit correction. After correction all 262,440 states agreed with enumeration, including 614 in which the individual guarantees were possible but incompatible. The browser implementation matched enumeration on 40 additional six-case tables (seed 12701), giving 58,320 checks. These are computational tests on small tables. The browser accepts at most 64 rows.
+
+\head{S26.3. Replay design}
+The pilot used breast cancer (malignant), wine (class 1), digits (odd), Australian Credit (1) and German Credit (2). The additional UCI tasks were Seeds (class 1), Statlog Heart (2) and Banknote Authentication (1). We retained the first 64 rows of each stratified 30\% test split, or all rows if fewer. Split and model seeds were 11801--11803 for the pilot and 12301--12303 for confirmation. Each predictor used training-set standardization. We fitted the two neural networks by limited-memory BFGS with at most 2,000 iterations and used the deeper network as challenger throughout. The order depended only on scores and a fixed tie order. An independent check used the complete answer table and each allowed flip after the replay.
+
+\head{S26.4. Sensitivity to ordering}
+For the three additional sources the primary rule saved 15 of 726 requests compared with the matched control. Under decreasing absolute score differences it saved 19 of 831. With a seeded random permutation it saved none of 1,311. Under the primary order, the Heart comparisons at seed 12302 saved 14 requests against the smaller network with $r=0$ and one against the tree with $r=1$. Each was an infeasibility decision. Full review required 2,292 requests summed over the 36 settings. Our development criteria required a reduction of at least 10\% relative to full review and 5\% relative to separate checks, improvements on two or more sources including a neural comparison, both terminal outcomes and no incorrect decisions. The incremental savings and source coverage criteria failed.
+
+The implementation is in \code{neuro/replay.py}, \code{neuro/stop.cpp} and \code{neuro/oracle.py}. The archived results E123, E124, E126 and E128 contain the enumeration, pilot, confirmation and browser checks respectively.
 \clearpage
 \begingroup
 \footnotesize\setlength{\parskip}{0pt}
-\bibliographystyle{IEEEtran}
+\bibliographystyle{sn-mathphys-num}
 \bibliography{references}
 \endgroup
 \end{document}

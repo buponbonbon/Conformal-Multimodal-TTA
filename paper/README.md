@@ -1,6 +1,6 @@
-# One Label Audit for AUROC, F-beta and Net Benefit
+# When can a label audit stop? Joint guarantees for classifier comparisons
 
-Compile each document independently from this directory with TeX Live (including IEEEtran class and bibliography style, TikZ and Times fonts).
+Applied Intelligence working draft. Compile independently with TeX Live, BibTeX, TikZ and Times fonts. The Springer Nature sn-jnl class and numerical sn-mathphys-num style are from the mirror https://github.com/DanySK/template-latex-springer-nature-sn-jnl at 2acc65a7388e6ea1dc293102aff5d27aa6976a1d. The journal guidelines returned HTTP 503. Check current length, style and review requirements before upload.
 
 ```sh
 for name in main supplementary
@@ -16,7 +16,7 @@ Both documents use references.bib. Reference numbering is local to each PDF. Rep
 
 ## Reference checks
 
-The main paper cites 79 works and two data sources. The audit covers 71 DOI-bearing works (66 Crossref and five DataCite) and eight publications retained without verified DOIs. The registry check compares normalized full titles and identifiers. It does not check all author lists or the scientific accuracy of citations. The earlier secondary evidence is retained for provenance. The year of the HiGHS paper follows its print issue (2018), following online publication in 2017.
+The manuscript cites 82 entries. The prior DOI audit covers the original records. Additional entry sbfe was checked separately against Crossref (10.1137/1.9781611973402.107, SODA 2014, online 2013).
 
 Run `python3 check_doi.py` with Crossref and DataCite access. A nonzero exit indicates mismatches or incomplete access. The script never overwrites the audit. For the independent implementation see review/audit.py and review/certificate.py. Run them at the repository root with the external RSNA files in /tmp/cxr34 and claims/inputs.sha256 available. Use an empty results directory for E074 and E075.
 
@@ -24,7 +24,7 @@ In the ZIP, the archived E074 and E075 outputs are under evidence/. Run from the
 
 ## Integrated study
 
-The files remain in the anonymous IEEEtran research layout. Verify journal-specific requirements before submission. The manuscript is not a submission package. Read metric/JOINT.md for joint optimization. The browser planner covers AUROC and F-beta. The Python extension decisioncurve/cover.py accepts probability scores, historical labels, an integer error cap and optional zero-based retained indices. Convert web indices by subtracting one. Use rational thresholds via fractions.Fraction. For the published experiments, run from the extracted root on a Linux system with the dependencies in metric/JOINT.md, including a C++17 compiler and internet access to UCI.
+See neuro/stop.md for the sequential stopping study and metric/JOINT.md for the earlier planning study. Historical venue assessments and review-vi.pdf refer to earlier manuscripts. Author identity, affiliations, contributions, ethics and data use determinations, funding and conflicts must be supplied or confirmed before submission. Review the AI disclosure and the repository link for the applicable anonymity policy.
 
     export PYTHONPATH=stress OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
     g++ -O3 -std=c++17 metric/boxes.cpp -o /tmp/jointboxes
