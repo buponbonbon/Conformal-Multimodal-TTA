@@ -1,0 +1,74 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,microtype}
+\usepackage[colorlinks,urlcolor=teal]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\tagline}[1]{{\small\color{teal}\bfseries PAIRED MODEL EVALUATION \quad / \quad #1}\par}
+\begin{document}
+emergencystretch=2em
+\tagline{Research note \quad E094--E097}
+{\LARGE\bfseries Sharp paired $F_\beta$ certificates with uncertain labels\par}
+\textbf{Question.} Two fixed binary predictions $B,A$ are evaluated on the same $n$ cases. Labels in one group are unrestricted. The other two groups have reviewed answers 1 and 0, with at most $r$ total errors. Can we guarantee $F_\beta(B)-F_\beta(A)>a/b$ for every admissible reference? We require positive prediction totals $m_B,m_A$, rational $\beta^2=u/v>0$ and nonnegative margin with $b>0$. Counts include all cases. No probabilistic calibration is assumed.
+
+\textbf{Result.} Twelve counts suffice. After one linear pass, the sign test needs a bounded number of exact arithmetic operations independent of $n$ and $r$. Integer bit lengths still depend on input size. The output is the least cross-multiplied slack. Its magnitude is not an $F$-score difference.
+
+\textbf{Reduction.} Let $p$ be the total number of positive reference labels, $U=up+vm_B$, $V=up+vm_A$, and $T_B,T_A$ the true positive counts. It suffices to minimize
+\[
+ Q=b(u+v)(VT_B-UT_A)-aUV .
+\]
+Within each status group write $(h,l,m,d)$ for counts with predictions $(B,A)=(0,0),(0,1),(1,0),(1,1)$. Fix $k$ reference positives there. The four costs for a positive are $0,-U,V,V-U$. The best separate bounds are $T_B\ge (k-l-h)_+$ and $T_A\le\min(k,l+d)$, where $x_+=\max(0,x)$.
+
+\textbf{Shared-label correction.} The exact minimum contribution to $VT_B-UT_A$ in that group is
+\[
+ V(k-l-h)_+-U\min(k,l+d)+\min(U,V)
+ \left[\min(k-l,d)-(k-l-h)_+\right]_+.
+\]
+\textit{Proof.} Fill $(0,1)$ first and $(1,0)$ last. When $l\le k\le l+h+d$, the feasible number of positives in $(1,1)$ ranges from $L=(k-l-h)_+$ to $H=\min(k-l,d)$. Separate extrema choose opposite ends. At a shared choice $t$, the penalty is $V(t-L)+U(H-t)$, minimized at the cheaper endpoint. Outside this range the separate extrema coexist. Summing over the three groups is exact once their positive counts are fixed. This is a specialization of elementary overlap bounds. The correction at fixed counts need not equal the difference of two globally minimized slacks.
+
+\textbf{Example.} Two free cases have predictions $(0,0)$ and $(1,1)$, with exactly one positive. The classifiers are identical. Separate optimization can assign a true positive to $A$ and none to $B$, although no common label vector does so. The correction cancels that spurious deficit exactly.
+\newpage
+\tagline{Algorithm \quad and \quad verification}
+{\LARGE\bfseries Eliminating the prevalence sweep\par}
+Let $x,y,z$ denote positives in the reviewed-one, reviewed-zero and free groups. With $P$ reviewed ones, feasibility requires $P-x+y\le r$ and $x+y+z=p$. In each group, the order of the four costs is independent of $p$ since $V-U=v(m_A-m_B)$. Consequently $T_B,T_A$ are affine in that group's positive count on at most four prefix segments, using one fixed tie order.
+
+\textbf{Step 1.} Choose one segment per group. Write their integer endpoints as $X_0,X_1$, $Y_0,Y_1$, $Z_0,Z_1$. At fixed $p$, $Q$ is affine in $x,y$. For $X_0\le x\le X_1$,
+\[
+ \max(Y_0,p-Z_1-x)\le y\le
+ \min(Y_1,p-Z_0-x,x+r-P).
+\]
+All bounds are integral. A minimizer therefore lies on one of these five lines.
+
+\textbf{Step 2.} Set $p=e+2t$, $e=0,1$. On a chosen line substitute $y=c+dt+hx$, where $d$ is even and $h\in\{-1,0,1\}$. All remaining restrictions take the form $Ax\le B+Gt$ with $|A|\le2$ and even $G$. For $A\ne0$ the rounded bound on $x$ is affine in integer $t$, since $G/A$ is integral. For $A=0$ the inequality restricts $t$ alone. The feasible $x$ form an interval. Its endpoints are among the finitely many rounded bounds. Enumerate each candidate endpoint and intersect every constraint, including $0\le e+2t\le n$, to obtain its feasible integer interval in $t$.
+
+\textbf{Step 3.} On each resulting path the slack is quadratic in $t$. Test both endpoints and the adjacent integers around an interior convex vertex. Taking the minimum covers an optimizer by Steps 1 and 2. Degenerate groups are singleton segments. This proves the stated operation bound for a fixed prediction pair and homogeneous error costs. A status change updates two histogram cells. This argument does not optimize which cases to review.
+
+\textbf{Checks.} E094 compared all $3^6$ status vectors and seven caps on twelve prediction pairs at three $\beta$ values. All 183,708 slacks agreed with direct enumeration. E097 checked 16,875 group-level cases and reproduced 1,566 empirical slacks by a separate count sweep. A stress run multiplied histogram counts by up to $10^{20}$ without row expansion. This tests integer handling, not speed or clinical validity.
+
+\textbf{Scope.} Standard binary $F_\beta$ is defined here even if the reference has no positives, since both prediction totals are positive. AUROC requires a separate class-existence check. A conjunction of robust claims can be verified separately per metric on the same admissible labels, but a joint review plan still has to be found.
+\newpage
+\tagline{Evidence \quad and \quad scope of novelty}
+{\LARGE\bfseries What changes when both models share labels?\par}
+E095--E096 reused the E086 split (seed 6901). HistGradientBoosting was compared separately with logistic regression and a depth-three tree on 31 one-versus-rest tasks. Threshold 0.5, margins 0.01, review fractions 75/90/100\%, caps 0/1/2 and $\beta=0.5,1,2$ were fixed. One randomized order per task used seed 9501. Four of 62 pairs had a zero prediction total (Yeast VAC and Balance Scale B versus each control) and were excluded. Cases within a cell are paired. Cells reuse labels.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Partial review, positive cap & Cells & Matched counts & Shared labels\\
+\midrule
+Balance Scale &48&11&22\\
+Ecoli&120&0&11\\
+Segmentation&168&33&38\\
+Vehicle&96&15&35\\
+Waveform&72&0&45\\
+Yeast&192&30&52\\
+\midrule
+Total &696&89&203\\
+\bottomrule
+\end{tabular}
+\end{center}
+Separate exact extrema certified 38 of these 696 cells. The stronger relaxation forces the same positive count in each status group but allows different identities. The shared-label rule added 114 certificates over this relaxation (16.38 percentage points). For $F_1$ alone it gave 73 versus 33 of 232. At complete review the matched and sharp tests both gave 273 of 522. Across all 1,566 cells the independent exact sweep matched every slack. These are counts of logically supported claims on historical tables. The relaxations are internal controls. No advantage over another exact solver or clinical gain is claimed.
+
+\textbf{Adjacent results.} \href{https://www.jmlr.org/papers/v15/waegeman14a.html}{Waegeman et al.} treat Bayes-optimal $F$ prediction. \href{https://proceedings.mlr.press/v108/fathony20a.html}{AP-Perf} treats adversarial performance metrics for learning. \href{https://doi.org/10.1093/mnrasl/slac120}{Estimating $F_1$ without ground truth} is adjacent but estimation differs from deterministic paired certification. The narrow candidate contribution is the paired correction together with a count-independent arithmetic bound under free and fallible labels. Prefix sorting, overlap inequalities and parity alone are not priority claims. Registry queries were incomplete. A formal priority review remains open.
+
+\textbf{Why the adaptive branch was paused.} \href{https://arxiv.org/abs/2609.18622}{Kuboyama} already covers adaptive stopping for AUGRC. \href{https://arxiv.org/abs/2208.03810}{Hellerstein et al.} analyze adaptive costs for Boolean evaluation. In E092 a cap jump from zero to one gave 147 versus 144 historical successes in 620 panels. With a jump from one to two in E093 both attained 72 of 620. Different panels and rates prevent a causal attribution. Neither study established a 10\% cost reduction.
+\end{document}

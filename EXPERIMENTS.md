@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **Sau E097 · Chọn E để kiểm tra ưu tiên, dừng A, HOLD ESWA** · [Ghi chú 3 trang](metric/note.pdf) và [quyết định](metric/README.md). F beta 203/696 so 89 cận chung số dương, bằng phương pháp chính xác. Bản thảo AUROC giữ nguyên.
 - E097 DONE · Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ.
 - E096 DONE · 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại.
 - E095 DONE · 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA.
