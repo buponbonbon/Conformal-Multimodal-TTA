@@ -1,0 +1,107 @@
+{
+ "10.1109/smc63593.2026.11788414": [
+  "AdaStop: Cost-Aware Early Stopping for DNN Test Selection",
+  843
+ ],
+ "10.46298/dmtcs.15917": [
+  "Instance complexity of Boolean functions",
+  1786
+ ],
+ "10.1016/j.dam.2017.10.022": [
+  "Submodular goal value of Boolean functions",
+  0
+ ],
+ "10.1016/j.disc.2024.113954": [
+  "Query complexity of Boolean functions on slices",
+  0
+ ],
+ "10.48550/arxiv.1003.3967": [
+  "Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization",
+  1070
+ ],
+ "10.5281/zenodo.25139963": [
+  "One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions",
+  1667
+ ],
+ "10.48550/arxiv.2004.06298": [
+  "Budget Learning via Bracketing",
+  1124
+ ],
+ "10.1007/978-3-031-18367-6_10": [
+  "Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem",
+  0
+ ],
+ "10.1137/22m1523492": [
+  "Simple Algorithms for Stochastic Score Classification with Small Approximation Ratios",
+  1468
+ ],
+ "10.1287/opre.2023.0431": [
+  "Nonadaptive Stochastic Score Classification and Explainable Half-Space Evaluation",
+  1180
+ ],
+ "10.1016/j.dam.2021.12.001": [
+  "The Stochastic Boolean Function Evaluation problem for symmetric Boolean functions",
+  0
+ ],
+ "10.1109/iccv51701.2025.00437": [
+  "Consensus-Driven Active Model Selection",
+  1309
+ ],
+ "10.1007/978-3-031-73229-4_19": [
+  "MetaAT: Active Testing for Label-Efficient Evaluation of Dense Recognition Tasks",
+  0
+ ],
+ "10.52202/079017-1581": [
+  "Contextual Active Model Selection",
+  1468
+ ],
+ "10.52202/068431-1783": [
+  "Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation",
+  699
+ ],
+ "10.52202/075280-1364": [
+  "Actively Testing Your Model While It Learns: Realizing Label-Efficient Learning in Practice",
+  1798
+ ],
+ "10.1016/j.neucom.2026.133587": [
+  "Evaluating automatic label noise detection in 3D segmentation with realistic label noise",
+  1012
+ ],
+ "10.1016/j.neucom.2026.134891": [
+  "Data-centric benchmark for label noise estimation and ranking in remote sensing Binary building segmentation",
+  1359
+ ],
+ "10.1016/j.neucom.2024.127520": [
+  "Comparing multi-class classifier performance by multi-class ROC analysis: A nonparametric approach",
+  0
+ ],
+ "10.1016/j.neucom.2026.132651": [
+  "Meta-evaluation of robustness metrics: An in-depth analysis",
+  1115
+ ],
+ "10.1007/s10489-025-07051-7": [
+  "UCRT: a two-stage noisy label learning framework with uniform consistency selection and robust training",
+  0
+ ],
+ "10.1038/s42256-024-00817-7": [
+  "The curious case of the test set AUROC",
+  0
+ ],
+ "10.1145/1089827.1089829": [
+  "Reinforcement learning for active model selection",
+  821
+ ],
+ "10.1613/jair.3278": "HTTP Error 404: Not Found",
+ "10.1145/3519269": [
+  "Time- and Query-optimal Quantum Algorithms Based on Decision Trees",
+  980
+ ],
+ "10.1007/3-540-46084-5_215": [
+  "Adaptive Model Selection for Digital Linear Classifiers",
+  0
+ ],
+ "10.48550/arxiv.2212.02370": [
+  "Two 6-approximation Algorithms for the Stochastic Score Classification Problem",
+  716
+ ]
+}

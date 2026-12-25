@@ -1,0 +1,316 @@
+{
+ "10.1109/smc63593.2026.11788414": {
+  "DOI": "10.1109/smc63593.2026.11788414",
+  "title": [
+   "AdaStop: Cost-Aware Early Stopping for DNN Test Selection"
+  ],
+  "author": [
+   {
+    "given": "Bonan",
+    "family": "Shen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wei-Jung",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xin",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiazhou",
+    "family": "Gao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tao",
+    "family": "Ning",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)"
+  ],
+  "type": "proceedings-article",
+  "page": "366-371"
+ },
+ "10.46298/dmtcs.15917": {
+  "DOI": "10.46298/dmtcs.15917",
+  "title": [
+   "Instance complexity of Boolean functions"
+  ],
+  "author": [
+   {
+    "given": "Alison Hsiang-Hsuan",
+    "family": "Liu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "id": [
+       {
+        "id": "https://ror.org/04pp8hn57",
+        "id-type": "ROR",
+        "asserted-by": "publisher"
+       }
+      ],
+      "name": "Utrecht University"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9520-7340",
+    "authenticated-orcid": false,
+    "given": "Nikhil S.",
+    "family": "Mande",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "id": [
+       {
+        "id": "https://ror.org/04xs57h96",
+        "id-type": "ROR",
+        "asserted-by": "publisher"
+       }
+      ],
+      "name": "University of Liverpool"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     21
+    ]
+   ]
+  },
+  "container-title": [
+   "Discrete Mathematics &amp; Theoretical Computer Science"
+  ],
+  "type": "journal-article",
+  "volume": "vol. 28:2",
+  "article-number": "15917"
+ },
+ "10.1016/j.dam.2017.10.022": {
+  "DOI": "10.1016/j.dam.2017.10.022",
+  "title": [
+   "Submodular goal value of Boolean functions"
+  ],
+  "author": [
+   {
+    "given": "Eric",
+    "family": "Bach",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "J\u00e9r\u00e9mie",
+    "family": "Dusart",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3743-7965",
+    "authenticated-orcid": false,
+    "given": "Lisa",
+    "family": "Hellerstein",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Devorah",
+    "family": "Kletenik",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     3
+    ]
+   ]
+  },
+  "container-title": [
+   "Discrete Applied Mathematics"
+  ],
+  "type": "journal-article",
+  "volume": "238",
+  "page": "1-13"
+ },
+ "10.1016/j.disc.2024.113954": {
+  "DOI": "10.1016/j.disc.2024.113954",
+  "title": [
+   "Query complexity of Boolean functions on slices"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-6154-0463",
+    "authenticated-orcid": false,
+    "given": "Farzan",
+    "family": "Byramji",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     6
+    ]
+   ]
+  },
+  "container-title": [
+   "Discrete Mathematics"
+  ],
+  "type": "journal-article",
+  "volume": "347",
+  "page": "113954",
+  "article-number": "113954"
+ },
+ "10.48550/arxiv.1003.3967": {
+  "title": [
+   "Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization"
+  ],
+  "author": [
+   {
+    "family": "Golovin",
+    "given": "Daniel"
+   },
+   {
+    "family": "Krause",
+    "given": "Andreas"
+   }
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "DOI": "10.48550/arxiv.1003.3967",
+  "type": "preprint"
+ },
+ "10.5281/zenodo.25139963": "HTTP Error 404: Not Found",
+ "10.48550/arxiv.2004.06298": {
+  "title": [
+   "Budget Learning via Bracketing"
+  ],
+  "author": [
+   {
+    "family": "Gangrade",
+    "given": "Aditya"
+   },
+   {
+    "family": "Acar",
+    "given": "Durmus Alp Emre"
+   },
+   {
+    "family": "Saligrama",
+    "given": "Venkatesh"
+   }
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.48550/arxiv.2004.06298",
+  "type": "preprint"
+ }
+}
