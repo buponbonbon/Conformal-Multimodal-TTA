@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **Sau E128 · [Dừng kiểm toán](neuro/stop.md) · NO-GO Neurocomputing. Giữ kết quả phương pháp để xem xét Q2.**
 - E128 DONE · PASS Chromium 58320 trạng thái, ví dụ STOP và từ chối đầu vào sai.
 - E127 DONE · FAIL Chromium không tải URL file, chưa chạy phép kiểm.
 - E126 DONE · NO-GO Neurocomputing 711 so 726 giảm 2,07%, chỉ Heart. STOP 24 CERTIFY 12. Đủ xem xét Q2 phương pháp.

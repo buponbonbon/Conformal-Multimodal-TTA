@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,booktabs,hyperref}
+\title{When Can a Label Audit Stop?\\\large Common completions for two performance guarantees}
+\author{Technical note accompanying One Label Audit}
+\date{}
+\begin{document}
+\maketitle
+\noindent
+A classifier may still be able to win on each metric separately, yet no single set of missing answers permits both wins. We test whether this distinction saves label requests. In a retrospective transfer test it saved 15 of 726 requests, all on one dataset.
+
+\section*{Which outcomes remain possible?}
+Let $z$ be a binary completion agreeing with the answers already opened. For every $y$ within Hamming distance $r\in\{0,1\}$ of $z$, require two nonempty classes and a strict advantage of B over A exceeding $0.01$ in both AUROC and $F_\beta$ for every $\beta\in[1/2,2]$. Both predictors must predict positives at threshold $0.5$. Let $H(z)$ indicate this robust success. STOP if no completion satisfies $H$, CERTIFY if all do, and CONTINUE otherwise. The cap applies to the final table, including previously unopened cases. With a fixed cap each revelation shrinks the set of completions, so either terminal result persists. STOP does not imply that B is worse.
+
+Write $p=\sum y_i$, $d_i$ for twice the difference of ascending midranks, $b,a$ for the true positive counts and $m_B,m_A$ for predicted positive counts. The rank-sum identity gives the AUROC test $50\sum d_i y_i>p(n-p)$. With $t=\beta^2$, the other test is
+\[
+100(1+t)[b(tp+m_A)-a(tp+m_B)]>(tp+m_A)(tp+m_B).
+\]
+Endpoints suffice. The score gap is $(1+t)(ct+e)/[(pt+m_B)(pt+m_A)]$ with $c=p(b-a)$ and $e=bm_A-am_B$. For completeness the endpoint argument follows below.
+
+\paragraph{Endpoint argument.}
+The gap derivative is
+$b(m_B-p)/(pt+m_B)^2-a(m_A-p)/(pt+m_A)^2$.
+If the terms have opposite signs before subtraction, the gap is monotone. Positive endpoints force a positive gap throughout since $ct+e$ is affine. For $m_A>m_B>p$ the ratio of the two positive terms decreases, excluding an interior minimum. For $p>m_B>m_A$ the ratio of absolute terms increases, also excluding an interior minimum. In the remaining strict orders an interior stationary minimum cannot be positive. Indeed, at stationarity the ratio of B's score to A's equals
+$[(m_A-p)/(m_B-p)] [(pt+m_B)/(pt+m_A)]$.
+Subtracting one gives a quantity with sign $(m_A-m_B)/(m_B-p)$, negative in those orders. Equal predicted totals or zero derivative terms give monotone or constant gaps. Thus positive endpoint margins imply the same margin throughout.
+\newpage
+\section*{A finite test for common completions}
+Partition unopened cases into the four pairs of threshold decisions. Fix the number of positive answers in each group. Within a group, exchanging a positive answer of lower rank difference with a negative answer of higher rank difference preserves the full threshold confusion counts and increases the nominal rank sum. For robust comparisons pair each edited labeling before the exchange with its permuted version afterwards. A single error cannot reverse both bits of the exchanged pair. The edited pair remains ordered or becomes equal. Hence no edited rank sum decreases, while prevalence and threshold counts are preserved. This proves that descending prefixes in each group suffice for existential success. Ascending prefixes suffice to find failure by the reverse argument.
+
+For $r=1$ check the unedited table, deletion of a positive with largest $d_i$ and addition of a negative with smallest $d_i$ for AUROC. For $F_\beta$ test each possible one-bit change of group counts. After sorting, prefix sums and extrema give constant work per count tuple, hence $O(n\log n+\prod_g(1+u_g))$ time per state for unopened group sizes $u_g$, with linear space. The exchange proof makes no claim for two simultaneous errors.
+
+\paragraph{A separating example.}
+With $r=0$, take four times the score vectors to be
+$(4,3,2,0,2,4,4)$ and $(3,4,4,0,1,3,0)$ respectively.
+Only answers 2 and 7 are open, at 1 and 0. Enumeration of the 32 completions permits each guarantee separately and excludes simultaneous success. The offline tool opens at this example.
+
+\section*{Retrospective evidence}
+Two hidden layers (32,16) were compared with one hidden layer (8) and a depth-two tree. Three stratified 70/30 splits per source, two caps and fixed direction yielded twelve dependent settings per source. We retained the first 64 test rows or all if fewer. Labels were revealed one at a time, first for threshold disagreements, then by decreasing absolute rank difference within each stratum. The matched baseline stops negatively when either individual robust guarantee has no completion. Its positive rule is identical. Totals count repeated requests across settings.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Panel & Full & Separate & Common\\\midrule
+Five pilot sources &3720&936&934\\
+Seeds &756&229&229\\
+Statlog Heart &768&312&297\\
+Banknote &768&185&185\\\bottomrule
+\end{tabular}
+\end{center}
+Across the three transfer sources, 24 settings stopped negatively and 12 positively. Two settings saved 14 and 1 requests. Random ordering saved zero relative to the matched rule, while absolute score difference saved 19 of 831. No terminal result disagreed with direct full-table evaluation. The primary gain of 2.07\% missed the 5\% and two-source gates. Neither prospective workflow impact nor superiority over statistical active testing was measured. The distinction from Boolean function evaluation concerns this specific predicate, not the general principle of stopping when a value is determined.
+\end{document}
