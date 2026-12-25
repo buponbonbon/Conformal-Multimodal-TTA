@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E132 DONE · FAIL D 161 so fixed 158. 85 ứng viên theo cặp còn 74 chung trên 160 ô. Hai cảnh báo LBFGS.
 - E131 DONE · FAIL B 80 ô, 20 còn mở. 66 bằng fixed 66, kỳ vọng đều 61,03125. Có cảnh báo LBFGS.
 - E130 DONE · PASS 699840 trạng thái, hai cực trị khớp mọi cap và brute force.
 - E129 DONE · PARTIAL 117 DOI, một truy vấn 429. Chồng ở SBFE, active model selection.
@@ -140,6 +141,7 @@
 | E129 | DONE | PARTIAL 117 DOI, một truy vấn 429. Chồng ở SBFE, active model selection. |
 | E130 | DONE | PASS 699840 trạng thái, hai cực trị khớp mọi cap và brute force. |
 | E131 | DONE | FAIL B 80 ô, 20 còn mở. 66 bằng fixed 66, kỳ vọng đều 61,03125. Có cảnh báo LBFGS. |
+| E132 | DONE | FAIL D 161 so fixed 158. 85 ứng viên theo cặp còn 74 chung trên 160 ô. Hai cảnh báo LBFGS. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -310,6 +312,12 @@ python neuro/kernel.py kiểm tra kernel mọi cap và định lý mở rộng t
 FAIL B 80 ô, 20 còn mở. 66 bằng fixed 66, kỳ vọng đều 61,03125. Có cảnh báo LBFGS.
 
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python neuro/policy.py 131 kiểm B theo adaptive.md · results/E131
+
+### E132 · 2026-12-25T18:27:46Z · DONE
+
+FAIL D 161 so fixed 158. 85 ứng viên theo cặp còn 74 chung trên 160 ô. Hai cảnh báo LBFGS.
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python neuro/eliminate.py 132 theo D AUROC · results/E132
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
