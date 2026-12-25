@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E112 DONE · Ngưỡng 0,3–0,7 cần thêm nhãn ở 54/81 ô có thể mở rộng, cả sáu nguồn, 85/98 vượt cận từng ngưỡng. 0,4–0,6 thêm ở 49/103.
 - E111 PARTIAL · 480/480 đúng, 168 khả thi. Net benefit quy về phủ khoảng. Ba trang ESWA lỗi 403, OpenAlex 503. Europe PMC tìm được 10.1002/bimj.201800240.
 - **Sau E110 · Dừng A, giữ E, HOLD ESWA.** [Ghi chú 6 trang](metric/note.pdf) · [Web](metric/Joint.html) · [Tái lập](metric/JOINT.md). E106–109 giải 519/519 ô hợp lệ, 155 tối ưu và 364 bất khả thi. 44815 so 45865, giảm 2,29% < 5%. Trần toán học chỉ cho bảng và giả thiết này. Chưa xác nhận ưu tiên.
 
@@ -100,6 +101,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E112 | DONE | Ngưỡng 0,3–0,7 cần thêm nhãn ở 54/81 ô có thể mở rộng, cả sáu nguồn, 85/98 vượt cận từng ngưỡng. 0,4–0,6 thêm ở 49/103. |
 | E111 | PARTIAL | 480/480 đúng, 168 khả thi. Net benefit quy về phủ khoảng. Ba trang ESWA lỗi 403, OpenAlex 503. Europe PMC tìm được 10.1002/bimj.201800240. |
 | E110 | DONE | Europe PMC 8 truy vấn, 4 rỗng, 12 lượt tiêu đề. Chưa kết luận ưu tiên. |
 | E109 | DONE | 519/519 Chromium khớp, Python kiểm mọi tập, trung vị 21,33 ms, tối đa 567,29 ms trên máy này. |
@@ -170,6 +172,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E112 · 2026-12-25 UTC · DONE
+Ngưỡng 0,3–0,7 cần thêm nhãn ở 54/81 ô có thể mở rộng, cả sáu nguồn, 85/98 vượt cận từng ngưỡng. 0,4–0,6 thêm ở 49/103.
+python decisioncurve/refs.py E112 song song g++ -O3 -std=c++17 metric/boxes.cpp -o /tmp/jointboxes và PYTHONPATH=stress OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python decisioncurve/panel.py E112. E106 519 ô, ngưỡng 0,3–0,7 và 0,4–0,6 so 0,5. Giữ extension nếu cần thêm nhãn ở ≥2 nguồn, không tuyên bố lợi ích lâm sàng. Mã cùng commit, results/E112.
 
 ### E111 · 2026-12-25 UTC · PARTIAL
 480/480 đúng, 168 khả thi. Net benefit quy về phủ khoảng. Ba trang ESWA lỗi 403, OpenAlex 503. Europe PMC tìm được 10.1002/bimj.201800240.
