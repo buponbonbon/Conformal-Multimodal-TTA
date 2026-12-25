@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E097 DONE · Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ.
 - E096 DONE · 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại.
 - E095 DONE · 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA.
 - E094 DONE · Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi.
@@ -82,6 +83,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E097 | DONE | Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ. |
 | E096 | DONE | 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại. |
 | E095 | DONE | 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA. |
 | E094 | DONE | Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi. |
@@ -137,6 +139,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E097 · 2026-12-25 UTC · DONE
+Hiệu chỉnh khớp 16875 phép thử nhóm và 1566 cực trị. Stress 10^20 dùng 62 đường ứng viên trên một cấu hình, không đo tốc độ.
+python metric/correction.py môi trường E095. Đẳng thức hiệu chỉnh phải khớp 1566 cực trị, vét cạn 4 ô 0..4 với ba quan hệ mẫu số. Stress số nguyên lớn đến hệ số 10^20, không khẳng định tối ưu độc lập ở kích thước này. Mã cùng commit, results/E097.
 
 ### E096 · 2026-12-25 UTC · DONE
 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại.

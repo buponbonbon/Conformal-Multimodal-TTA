@@ -1,0 +1,13 @@
+undefined yeast VAC logit
+undefined yeast VAC tree
+undefined balance B logit
+undefined balance B tree
+all 1566 615 329 ['balance', 'ecoli', 'segment', 'vehicle', 'wave', 'yeast']
+partial_positive 696 203 38 ['balance', 'ecoli', 'segment', 'vehicle', 'wave', 'yeast']
+full 522 273 262 ['ecoli', 'segment', 'vehicle', 'wave', 'yeast']
+F1 522 212 112 ['balance', 'ecoli', 'segment', 'vehicle', 'wave', 'yeast']
+group 16875
+scale 1 56 -72278
+scale 1000 62 -72278000000
+scale 1000000000 62 -72278000000000000000000
+scale 100000000000000000000 62 -722780000000000000000000000000000000000000000
