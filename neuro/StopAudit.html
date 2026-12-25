@@ -4,13 +4,14 @@
 body{margin:5vh auto;padding:0 20px;max-width:780px;background:#f4f6f1;color:#153f50;font:17px/1.55 system-ui}
 small{font-weight:700;letter-spacing:.08em;color:#087e78}h1{line-height:1.15}
 section{background:white;border-radius:16px;padding:20px;margin:15px 0}textarea{box-sizing:border-box;width:100%;border:1px solid #91a7a9;padding:12px;font:15px/1.5 monospace}
-button,select{font:inherit;padding:7px 14px;border:0;border-radius:8px}button{background:#086864;color:white;cursor:pointer}
+button,select,input{font:inherit;padding:7px 14px;border:0;border-radius:8px}button{background:#0868100;color:white;cursor:pointer}
 pre{white-space:pre-wrap;overflow-wrap:anywhere}#result{border-left:6px solid #087e78}
 </style>
 <small>ONE LABEL AUDIT / KIỂM TRA CỤC BỘ</small>
-<h1>Còn có thể chứng nhận B vượt A?</h1>
-<p>Yêu cầu đồng thời AUROC và Fβ cao hơn 0,01 với mọi β từ 0,5 đến 2. Ngưỡng phân loại 0,5. Chỉ dùng cho nghiên cứu trên bảng cố định.</p>
-<section>Mỗi dòng gồm điểm B, điểm A, nhãn đã mở (0, 1 hoặc ?). Từ 2 đến 64 dòng. Dùng dấu chấm thập phân.
+<h1>Còn cần kiểm tra nhãn nào?</h1>
+<select id="mode" aria-label="Mục tiêu"><option value="two">B vượt A · AUROC và Fβ</option><option value="many">Nhiều mô hình · chỉ AUROC</option></select>
+<p>Biên nghiêm ngặt &gt; 0,01. Với hai chỉ số, β từ 0,5 đến 2 và ngưỡng 0,5. Với nhiều mô hình, một cột phải thắng mọi cột khác trên cùng bảng cuối kể cả sau sửa lỗi.</p>
+<section>Nhập 2–100 dòng. Mỗi dòng là các điểm trong [0,1] cách nhau bằng khoảng trắng (B A hoặc 2–20 cột), cuối dòng là nhãn 0, 1 hoặc ?. Tối đa 8 dấu ? để lập kế hoạch. Với hai chỉ số và tối đa một lỗi, vẫn kiểm tra được nhiều hơn 8 dấu ?.
 <textarea id="table" rows="8">1 .75 ?
 .75 1 1
 .5 1 ?
@@ -18,13 +19,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere}#result{border-left:6px solid #0
 .5 .25 ?
 1 .75 ?
 1 0 0</textarea>
-Số lỗi cho phép trên bảng cuối <select id="cap"><option>0</option><option>1</option></select>
+Số lỗi cho phép trên bảng cuối <input id="cap" type="number" min="0" max="100" value="0">
 <button id="run">Kiểm tra</button></section>
-<section id="result" aria-live="polite"><small id="status"></small><p id="reason"></p><details><summary>Xem các cách điền minh họa</summary><pre id="proof"></pre></details></section>
+<section id="result" aria-live="polite"><small id="status"></small><p id="reason"></p><p id="plan"></p><details><summary>Xem các cách điền minh họa</summary><pre id="proof"></pre></details></section>
 <p>STOP chỉ có nghĩa là không thể đạt bảo đảm đã đặt. Dãy minh họa là nhãn giả định theo thứ tự dòng. Không dùng làm nhãn thực hoặc quyết định lâm sàng. Không gửi dữ liệu ra ngoài.</p>
 <script>
 function solve(rows,r){
- const n=rows.length, B=rows.map(t=>t[0]),A=rows.map(t=>t[1]),s=rows.map(t=>t[2]);
+ const n=rows.length, B=rows.map(t=>t[0]),A=rows.map(t=>t[1]),s=rows.map(t=>t.at(-1));
  const rank=(x,i)=>x.reduce((a,v)=>a+(v<x[i]?2:+(v===x[i])),0);
  const d=B.map((_,i)=>rank(B,i)-rank(A,i)),b=B.map(x=>+(x>=.5)),a=A.map(x=>+(x>=.5));
  const sum=x=>x.reduce((a,b)=>a+b,0),mb=sum(b),ma=sum(a);
@@ -58,22 +59,124 @@ function solve(rows,r){
  return {bits,w};
 }
 const el=id=>document.getElementById(id);
+// Exact late-stage fallback for arbitrary Hamming caps and several contenders.
+function robust(B,A,z,r,aucOnly=false){
+ const n=z.length, ranks=x=>x.map(a=>x.reduce((s,v)=>s+(v<a?2:+(v===a)),0));
+ const R=ranks(A),d=ranks(B).map((v,i)=>v-R[i]);
+ const sum=x=>x.reduce((a,b)=>a+b,0);
+ const p=sum(z),plus=[],minus=[],pos=[0,0,0,0],neg=[0,0,0,0];
+ for(let i=0;i<n;i++){
+  const g=2*(B[i]>=.5)+(A[i]>=.5);
+  if(z[i]){plus.push(d[i]);pos[g]++}else{minus.push(d[i]);neg[g]++}
+ }
+ const mb=pos[2]+pos[3]+neg[2]+neg[3],ma=pos[1]+pos[3]+neg[1]+neg[3];
+ if(!aucOnly&&(!mb||!ma))throw Error('Mỗi mô hình cần ít nhất một dự đoán dương.');
+ const base=sum(plus);plus.sort((a,b)=>b-a);minus.sort((a,b)=>a-b);
+ let mask=3,removed=0;
+ for(let i=0;i<=Math.min(r,p);i++){
+  if(i)removed+=plus[i-1];
+  let added=0;
+  for(let j=0;j<=Math.min(r-i,n-p);j++){
+   if(j)added+=minus[j-1];
+   const q=p-i+j;
+   if(50*(base-removed+added)<=q*(n-q))mask&=2;
+   if(aucOnly){if(!(mask&1))return 0;continue}
+   for(const u of [1,4]){
+    const U=u*q+(5-u)*mb,W=u*q+(5-u)*ma,coef=[0,-U,W,W-U];
+    const order=[0,1,2,3].sort((x,y)=>coef[x]-coef[y]);
+    let t=sum(pos.map((c,h)=>c*coef[h])),x=i,y=j;
+    for(const h of order){let a=Math.min(neg[h],y);y-=a;t+=a*coef[h]}
+    for(const h of order.reverse()){let a=Math.min(pos[h],x);x-=a;t-=a*coef[h]}
+    if(500*t<=U*W)mask&=1;
+   }
+  }
+ }
+ return aucOnly?mask&1:mask;
+}
+function policy(T,k){
+ const mass=Array(1<<k).fill(0),memo=new Map(),fm=new Map();
+ function opt(m,b){
+  const key=m*(1<<k)+b;
+  if(memo.has(key))return memo.get(key);
+  let v=-1,mixed=false,count=0;
+  for(let j=0;j<T.length;j++)if((j&m)===b){if(v>=0&&v!==T[j])mixed=true;v=T[j];count++}
+  if(!mixed)return [0,0,-1];
+  mass[m]+=count;
+  let e=Infinity,w=Infinity,next=-1;
+  for(let i=0;i<k;i++)if(!(m>>i&1)){
+   let h=1<<i,a=opt(m|h,b),c=opt(m|h,b|h),x=count+a[0]+c[0];
+   if(x<e){e=x;next=i}
+   w=Math.min(w,1+Math.max(a[1],c[1]));
+  }
+  memo.set(key,[e,w,next]);return [e,w,next]
+ }
+ function fixed(m){
+  if(!mass[m])return 0;
+  if(!fm.has(m)){
+   let best=Infinity;
+   for(let i=0;i<k;i++)if(!(m>>i&1))best=Math.min(best,fixed(m|1<<i));
+   fm.set(m,mass[m]+best);
+  }
+  return fm.get(m)
+ }
+ const [e,w,next]=opt(0,0);
+ return {expected:e/T.length,fixed:fixed(0)/T.length,worst:w,next};
+}
+function late(rows,r,multi){
+ const cols=rows[0].slice(0,-1).map((_,j)=>rows.map(t=>t[j]));
+ const z=rows.map(t=>t.at(-1)),ids=z.flatMap((x,i)=>x<0?[i]:[]);
+ if(ids.length>8)throw Error('Chế độ này hỗ trợ tối đa 8 nhãn chưa mở.');
+ const T=[],w={},pair=cols.map(()=>new Set());let bits=8;
+ for(let j=0;j<1<<ids.length;j++){
+  ids.forEach((i,k)=>z[i]=j>>k&1);
+  if(multi){
+   let winner=0;
+   for(let a=0;a<cols.length;a++){
+    for(let b=0;b<cols.length;b++)if(a!==b&&robust(cols[a],cols[b],z,r,true))pair[a].add(b);
+    let yes=true;
+    for(let b=0;b<cols.length;b++)if(a!==b&&!robust(cols[a],cols[b],z,r,true)){yes=false;break}
+    if(yes)winner=a+1
+   }
+   T.push(winner);w[winner]??=z.join('');
+  }else{
+   const h=robust(cols[0],cols[1],z,r);
+   if(h&1)w.AUROC??=z.join('');if(h&2)w.Fbeta??=z.join('');
+   if(h===3)w.joint??=z.join('');else w.failure??=z.join('');
+   bits|=h;if(h===3)bits|=4;else bits&=7;T.push(+(h===3))
+  }
+ }
+ const P=policy(T,ids.length);
+ return {bits,w,P,line:ids[P.next]+1,T,pair:pair.flatMap((s,i)=>s.size===cols.length-1?[i+1]:[])};
+}
+
 function update(){
+ const multi=el('mode').value==='many',r=el('cap').valueAsNumber;
+ el('plan').textContent='';
  el('proof').textContent='';
  try{
   const rows=el('table').value.trim().split(/\n/).map(line=>{
    let t=line.trim().split(/\s+/);
-   if(t.length!==3||!['?','0','1'].includes(t[2])||!t.slice(0,2).every(x=>Number.isFinite(+x)&&+x>=0&&+x<=1))throw Error('Kiểm tra điểm [0,1] và nhãn.');
-   return [+t[0],+t[1],t[2]==='?'?-1:+t[2]];
+   if((multi?(t.length<3||t.length>21):t.length!==3)||!['?','0','1'].includes(t.at(-1))||!t.slice(0,-1).every(x=>Number.isFinite(+x)&&+x>=0&&+x<=1))throw Error('Kiểm tra điểm [0,1] và nhãn.');
+   return [...t.slice(0,-1).map(Number),t.at(-1)==='?'?-1:+t.at(-1)];
   });
-  if(rows.length<2||rows.length>64)throw Error('Cần 2 đến 64 dòng.');
-  const {bits,w}=solve(rows,+el('cap').value);
-  el('status').textContent=(bits&8?'CERTIFY':bits&4?'CONTINUE':'STOP')+' · Đã mở '+rows.filter(t=>t[2]>=0).length+'/'+rows.length;
+  if(rows.length<2||rows.length>100)throw Error('Cần 2 đến 100 dòng.');
+  if(rows.some(t=>t.length!==rows[0].length)||!Number.isInteger(r)||r<0||r>rows.length)throw Error('Kiểm tra số cột và trần lỗi nguyên từ 0 đến số dòng.');
+  const count=rows.filter(t=>t.at(-1)<0).length;
+  const ans=multi||count<=8||r>1?late(rows,r,multi):solve(rows,r);
+  const {bits,w,P,line,T,pair}=ans;
+  if(P&&P.next>=0)el('plan').textContent='Đề xuất mở dòng '+line+' để giảm số lượt kỳ vọng. Nếu mọi cách điền đồng xác suất, cây thích nghi cần '+P.expected.toFixed(3)+' lượt, thứ tự cố định tối ưu cần '+P.fixed.toFixed(3)+'. Chính sách tối ưu riêng cho tình huống xấu nhất cần '+P.worst+' lượt. Không tính nhãn đã mở.';
+  if(multi){
+   const choices=[...new Set(T)], names=choices.filter(Boolean).sort((a,b)=>a-b);
+   el('status').textContent=choices.length>1?'CONTINUE':T[0]?'CERTIFY · cột '+T[0]:'STOP';
+   el('reason').textContent='Có thể thắng theo từng cặp: '+(pair.join(', ')||'không có')+'. Có thể thắng đồng thời: '+(names.join(', ')||'không có')+'. '+(choices.includes(0)?'Có trường hợp không cột nào đạt (mã 0).':'');
+  }else{
+  el('status').textContent=(bits&8?'CERTIFY':bits&4?'CONTINUE':'STOP')+' · Đã mở '+rows.filter(t=>t.at(-1)>=0).length+'/'+rows.length;
   el('reason').textContent=bits&8?'Mọi cách điền đều đạt bảo đảm.':bits&4?'Có cả cách đạt và cách không đạt. Hãy mở thêm nhãn.':bits===3?'Từng chỉ số còn có thể đạt riêng, nhưng không có cách điền chung.':'Không thể bảo đảm '+(!(bits&1)?'AUROC ':'')+(!(bits&2)?'Fβ':'')+'.';
+  }
   el('proof').textContent=JSON.stringify(w,null,2);
  }catch(e){el('status').textContent='Dữ liệu không hợp lệ';el('reason').textContent=e.message}
 }
-el('run').onclick=update;el('cap').onchange=update;
-el('table').oninput=()=>{el('status').textContent='Chưa kiểm tra';el('reason').textContent=el('proof').textContent=''};
+el('run').onclick=update;el('mode').onchange=update;
+el('table').oninput=el('cap').oninput=()=>{el('plan').textContent='';el('status').textContent='Chưa kiểm tra';el('reason').textContent=el('proof').textContent=''};
 update();
 </script></html>
