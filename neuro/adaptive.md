@@ -18,3 +18,5 @@ DP kích thước O(k·3^k) chuyển trạng thái cho k nhãn chưa mở, cộn
 
 ### Công cụ
 Mở StopAudit.html cục bộ. Chế độ B vượt A dùng AUROC và Fβ. Chế độ nhiều cột chỉ dùng AUROC. Điểm trong [0,1], trường cuối là nhãn. Với tối đa 8 dấu hỏi, công cụ tính chi phí kỳ vọng đều của hai chính sách và minimax, gợi ý dòng theo chính sách kỳ vọng nếu còn bất định. Điền nhãn thực ở dòng đó rồi kiểm tra lại. Trần lỗi áp dụng cho toàn bảng. Mã 0 ở đầu ra nhiều cột nghĩa là không có người thắng đạt bảo đảm. Không dùng để quyết định lâm sàng. Không có cơ sở thay thế bản thảo bằng tuyên bố tiết kiệm chi phí.
+
+E135–136. Kiểm tra chéo Chromium 61440 completion thuộc 240 cấu hình, cùng các chi phí và 17920 đầu ra nhỏ. Truy vấn ROC Crossref tiếp tục lỗi 429, đã chuyển sang OpenAlex (48 lượt tiêu đề, 4 truy vấn). Có tiền lệ trực tiếp về adaptivity gap và nonadaptive stochastic score classification. Phần ROC trả về nhiều nghiên cứu ước lượng, tối ưu và khoảng tin cậy. Không xác nhận ưu tiên dựa trên tiêu đề. Xem results/E136/prior.json.

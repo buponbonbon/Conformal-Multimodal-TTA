@@ -1,0 +1,250 @@
+{
+  "active evaluation classifier AUC label efficient": [
+    {
+      "title": "Deep ROC Analysis and AUC as Balanced Average Accuracy, for Improved Classifier Selection, Audit and Explanation",
+      "doi": "https://doi.org/10.1109/tpami.2022.3145392",
+      "publication_year": 2022
+    },
+    {
+      "title": "Evaluating classifier performance with highly imbalanced Big Data",
+      "doi": "https://doi.org/10.1186/s40537-023-00724-5",
+      "publication_year": 2023
+    },
+    {
+      "title": "Active Image Synthesis for Efficient Labeling",
+      "doi": "https://doi.org/10.1109/tpami.2020.2993221",
+      "publication_year": 2020
+    },
+    {
+      "title": "AUC Maximization in the Era of Big Data and AI: A Survey",
+      "doi": "https://doi.org/10.1145/3554729",
+      "publication_year": 2022
+    },
+    {
+      "title": "Model Evaluation in the Dark: Robust Classifier Metrics with Missing Labels",
+      "doi": "https://doi.org/10.48550/arxiv.2504.18385",
+      "publication_year": 2025
+    },
+    {
+      "title": "Graph Convolutional Label Noise Cleaner: Train a Plug-And-Play Action Classifier for Anomaly Detection",
+      "doi": "https://doi.org/10.1109/cvpr.2019.00133",
+      "publication_year": 2019
+    },
+    {
+      "title": "Deep Active Learning for Label-Efficient Refactoring Prediction",
+      "doi": "https://doi.org/10.3390/info17050420",
+      "publication_year": 2026
+    },
+    {
+      "title": "A stable, label-efficient classifier for AGN/SFG separation in the MIGHTEE-COSMOS field",
+      "doi": "https://doi.org/10.2139/ssrn.7589168",
+      "publication_year": 2026
+    },
+    {
+      "title": "An Efficient Classifier for Alzheimer\u2019s Disease Genes Identification",
+      "doi": "https://doi.org/10.3390/molecules23123140",
+      "publication_year": 2018
+    },
+    {
+      "title": "Evaluation of a machine learning classifier for metamodels",
+      "doi": "https://doi.org/10.1007/s10270-021-00913-x",
+      "publication_year": 2021
+    },
+    {
+      "title": "Reliable AUC Evaluation for Positive-Unlabeled Classifiers: Calibrated Confidence Intervals under an Unknown Class Prior",
+      "doi": "https://doi.org/10.21203/rs.3.rs-10874543/v1",
+      "publication_year": 2026
+    },
+    {
+      "title": "Label-efficient learning in agriculture: A comprehensive review",
+      "doi": "https://doi.org/10.1016/j.compag.2023.108412",
+      "publication_year": 2023
+    }
+  ],
+  "adaptive testing area under ROC curve": [
+    {
+      "title": "The use of the area under the ROC curve in the evaluation of machine learning algorithms",
+      "doi": "https://doi.org/10.1016/s0031-3203(96)00142-2",
+      "publication_year": 1997
+    },
+    {
+      "title": "Confidence Intervals for the Area Under the ROC Curve",
+      "doi": null,
+      "publication_year": 2004
+    },
+    {
+      "title": "Smooth non-parametric receiver operating characteristic (ROC) curves for continuous diagnostic tests",
+      "doi": "https://doi.org/10.1002/(sici)1097-0258(19971015)16:19<2143::aid-sim655>3.0.co;2-3",
+      "publication_year": 1997
+    },
+    {
+      "title": "Optimizing area under the ROC curve using semi-supervised learning",
+      "doi": "https://doi.org/10.1016/j.patcog.2014.07.025",
+      "publication_year": 2014
+    },
+    {
+      "title": "Evaluating the added predictive ability of a new marker: From area under the ROC curve to reclassification and beyond",
+      "doi": "https://doi.org/10.1002/sim.2929",
+      "publication_year": 2007
+    },
+    {
+      "title": "A relationship between the incremental values of area under the ROC curve and of area under the precision-recall curve",
+      "doi": "https://doi.org/10.1186/s41512-021-00102-w",
+      "publication_year": 2021
+    },
+    {
+      "title": "An experimental comparison of cross-validation techniques for estimating the area under the ROC curve",
+      "doi": "https://doi.org/10.1016/j.csda.2010.11.018",
+      "publication_year": 2010
+    },
+    {
+      "title": "Ranking Instances by Maximizing the Area under ROC Curve",
+      "doi": "https://doi.org/10.1109/tkde.2012.214",
+      "publication_year": 2013
+    },
+    {
+      "title": "Computationally efficient confidence intervals for cross-validated area under the ROC curve estimates",
+      "doi": "https://doi.org/10.1214/15-ejs1035",
+      "publication_year": 2015
+    },
+    {
+      "title": "A uniform convergence bound for the area under the ROC curve",
+      "doi": null,
+      "publication_year": 2005
+    },
+    {
+      "title": "Active Sampling for Rank Learning via Optimizing the Area under the ROC Curve",
+      "doi": "https://doi.org/10.1007/978-3-642-00958-7_10",
+      "publication_year": 2009
+    },
+    {
+      "title": "Test-dependent sampling design and semi-parametric inference for the ROC curve",
+      "doi": "https://doi.org/10.17615/3bbj-nf94",
+      "publication_year": 2014
+    }
+  ],
+  "adaptive model selection label budget": [
+    {
+      "title": "Label Adaptivity in Best-of-n Budget Selection",
+      "doi": "https://doi.org/10.5281/zenodo.23086433",
+      "publication_year": 2026
+    },
+    {
+      "title": "Comprehensive and Efficient Data Labeling via Adaptive Model Scheduling",
+      "doi": "https://doi.org/10.1109/icde48307.2020.00188",
+      "publication_year": 2020
+    },
+    {
+      "title": "Self-Guided Data Selection for Budget-Limited ASR Adaptation",
+      "doi": "https://doi.org/10.1109/ialp70789.2026.11787628",
+      "publication_year": 2026
+    },
+    {
+      "title": "Adaptive Classification for Prediction Under a Budget",
+      "doi": "https://doi.org/10.48550/arxiv.1705.10194",
+      "publication_year": 2017
+    },
+    {
+      "title": "Dynamic Model Selection for Prediction Under a Budget",
+      "doi": "https://doi.org/10.48550/arxiv.1704.07505",
+      "publication_year": 2017
+    },
+    {
+      "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+      "doi": "https://doi.org/10.48550/arxiv.2609.18622",
+      "publication_year": 2026
+    },
+    {
+      "title": "Toward Unsupervised Outlier Model Selection",
+      "doi": "https://doi.org/10.1109/icdm54844.2022.00088",
+      "publication_year": 2022
+    },
+    {
+      "title": "Exact Verification and Adaptive Evidence Acquisition for AI Model Selection under Shared Label Uncertainty: Reproducibility Archive",
+      "doi": "https://doi.org/10.5281/zenodo.24758833",
+      "publication_year": 2026
+    },
+    {
+      "title": "Adaptive Private-K-Selection with Adaptive K and Application to Multi-label PATE",
+      "doi": "https://doi.org/10.48550/arxiv.2203.16100",
+      "publication_year": 2022
+    },
+    {
+      "title": "Uncertainty Herding: One Active Learning Method for All Label Budgets",
+      "doi": "https://doi.org/10.48550/arxiv.2412.20644",
+      "publication_year": 2025
+    },
+    {
+      "title": "Adaptive LLM Routing under Budget Constraints",
+      "doi": "https://doi.org/10.18653/v1/2025.findings-emnlp.1301",
+      "publication_year": 2025
+    },
+    {
+      "title": "An effective targeted label adversarial attack on graph neural networks by strategically allocating the attack budget",
+      "doi": "https://doi.org/10.1016/j.knosys.2024.111689",
+      "publication_year": 2024
+    }
+  ],
+  "stochastic score classification adaptivity gap": [
+    {
+      "title": "Simple Algorithms for Stochastic Score Classification with Small Approximation Ratios",
+      "doi": "https://doi.org/10.1137/22m1523492",
+      "publication_year": 2024
+    },
+    {
+      "title": "Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem",
+      "doi": "https://doi.org/10.1007/978-3-031-18367-6_10",
+      "publication_year": 2022
+    },
+    {
+      "title": "Stochastic Knapsack: Semi-Adaptivity Gaps and Improved Approximation",
+      "doi": "https://doi.org/10.48550/arxiv.2602.24042",
+      "publication_year": 2026
+    },
+    {
+      "title": "Two 6-approximation Algorithms for the Stochastic Score Classification Problem",
+      "doi": "https://doi.org/10.48550/arxiv.2212.02370",
+      "publication_year": 2022
+    },
+    {
+      "title": "Nonadaptive Stochastic Score Classification and Explainable Half-Space Evaluation",
+      "doi": "https://doi.org/10.1287/opre.2023.0431",
+      "publication_year": 2024
+    },
+    {
+      "title": "A Stochastic Treatment of Learning to Rank Scoring Functions",
+      "doi": "https://doi.org/10.1145/3336191.3371844",
+      "publication_year": 2020
+    },
+    {
+      "title": "Spatially Adaptive Inference with Stochastic Feature Sampling and Interpolation",
+      "doi": "https://doi.org/10.1007/978-3-030-58452-8_31",
+      "publication_year": 2020
+    },
+    {
+      "title": "An Adaptive and Momental Bound Method for Stochastic Learning",
+      "doi": "https://doi.org/10.48550/arxiv.1910.12249",
+      "publication_year": 2019
+    },
+    {
+      "title": "Benchmarking state-of-the-art classification algorithms for credit scoring: An update of research",
+      "doi": "https://doi.org/10.1016/j.ejor.2015.05.030",
+      "publication_year": 2015
+    },
+    {
+      "title": "A Hybrid Stochastic Decision Tree Framework for High-Fidelity Classification and Semantic Analysis of Technical Interview Questions",
+      "doi": "https://doi.org/10.64771/jsetms.2026.v03.i04.pp436-450",
+      "publication_year": 2026
+    },
+    {
+      "title": "Stochastic Gradient Descent with Adaptive Data",
+      "doi": "https://doi.org/10.1287/opre.2024.1014",
+      "publication_year": 2026
+    },
+    {
+      "title": "Tip-Adapter: Training-Free Adaption of CLIP for Few-Shot Classification",
+      "doi": "https://doi.org/10.1007/978-3-031-19833-5_29",
+      "publication_year": 2022
+    }
+  ]
+}
