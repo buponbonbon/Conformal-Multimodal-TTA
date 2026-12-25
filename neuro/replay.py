@@ -6,7 +6,10 @@ exec(src[:src.index("with (out/")])
 def fresh():
  for name,path,pos in [('seeds','seeds/seeds_dataset.txt',1),('heart','statlog/heart/heart.dat',2),('banknote','banknote_authentication/data_banknote_authentication.txt',1)]:
     url='https://archive.ics.uci.edu/ml/machine-learning-databases/'+path
-    raw=u.urlopen(url,timeout=25).read()
+    import zipfile
+    url='https://archive.ics.uci.edu/static/public/'+dict(seeds='236/seeds',heart='145/statlog+heart',banknote='267/banknote+authentication')[name]+'.zip'
+    with zipfile.ZipFile(io.BytesIO(u.urlopen(url,timeout=25).read())) as zipf:
+        raw=zipf.read(next(f for f in zipf.namelist() if f.endswith(path.split('/')[-1])))
     (out/(name+'.sha256')).write_text(hashlib.sha256(raw).hexdigest()+'  '+url+'\n')
     a=np.loadtxt(io.BytesIO(raw),delimiter=',' if name=='banknote' else None)
     yield name,a[:,:-1],(a[:,-1]==pos).astype(int)
