@@ -1,0 +1,14 @@
+toy 15360
+digits 0 0.114
+digits 1 0.061
+digits 2 0.061
+digits 3 0.118
+digits 4 0.108
+digits 5 0.118
+digits 6 0.089
+digits 7 0.09
+digits 8 0.499
+Traceback (most recent call last):
+  File "/workspace/UMP-PEFT-Oncology/transfer/test.py", line 58, in <module>
+    from check_frontier import check_negative
+ImportError: cannot import name 'check_negative' from 'check_frontier' (/workspace/UMP-PEFT-Oncology/claims/check_frontier.py)

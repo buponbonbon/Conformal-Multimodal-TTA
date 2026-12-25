@@ -50,8 +50,12 @@ with sync_playwright() as pw:
    res=p.evaluate('x=>render(x)',data)
    print(name,j,round(time.monotonic()-st,3),flush=True)
    for r in res:
+    r["simple_exclusion"]=False
+    if r["baseline"]=="unresolved":
+     f=r["lower"]*r["bp"]//10000
+     r["simple_exclusion"]=not all(passes(d.astype(int),z,np.ones(len(z),bool),f) for d in D)
     if r["baseline"]=="unresolved" and r["status"]=="excluded":
-     from verify import check_negative
+     from check_frontier import check_negative
      check_negative(D.astype(np.int64),z,r)
     r.pop("trace",None)
     S=r.pop('cases')
