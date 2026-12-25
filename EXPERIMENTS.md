@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E096 DONE · 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại.
 - E095 DONE · 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA.
 - E094 DONE · Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi.
 - E093 DONE · 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403.
@@ -81,6 +82,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E096 | DONE | 203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại. |
 | E095 | DONE | 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA. |
 | E094 | DONE | Khớp 183708/183708 cực tiểu nhân chéo, 7668 dương. F beta ghép 12 ô, chưa xác nhận ưu tiên. 2 truy vấn lỗi. |
 | E093 | DONE | 1→2 chỉ +0,1426 điểm mô hình, nhãn lịch sử hòa 72. FAIL ứng dụng, chuyển E. Đã đọc Hellerstein et al. arXiv 2208.03810. Chen–Poss HAL 403. |
@@ -135,6 +137,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E096 · 2026-12-25 UTC · DONE
+203/696 so với 89 đối chứng cùng số dương từng nhóm, cả sáu nguồn. Đủ nhãn hòa 273/522. Chưa xác nhận ưu tiên. ID 1806.10051 không liên quan, loại.
+python metric/direct.py và python metric/strong.py cùng điều kiện E095. Đối chứng mạnh đồng nhất số dương trong từng nhóm trạng thái, yêu cầu không thua cận riêng, khớp mọi slack và thêm ở ≥2 nguồn khi thiếu nhãn r>0. Mã cùng commit, results/E096.
 
 ### E095 · 2026-12-25 UTC · DONE
 1566 cực trị khớp quét. Nhãn thiếu và r>0 đạt 203/696 so 38 cận riêng trên 6 nguồn. Bỏ 4 cặp, chưa so SOTA.
