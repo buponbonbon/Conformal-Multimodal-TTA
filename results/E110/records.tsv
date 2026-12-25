@@ -1,0 +1,16 @@
+("F1 score" OR "F-measure") AND "partial verification" AND "bounds"	International Society for Disease Surveillance Conference 2010: Enhancing the Synergy Between Research, Informatics, and Practice in Public Health	PMC3168217
+"F-beta" AND "classifier comparison"	empty
+"F-measure" AND "missing labels" AND "bounds"	Simple strategies for semi-supervised feature selection.	10.1007/s10994-017-5648-2
+"F1 score" AND "imperfect reference" AND "classifier comparison"	empty
+"verification bias" AND "paired ROC"	Improved positive predictive value of non-invasive prenatal testing through integration with second-trimester ultrasound soft markers for fetal chromosomal abnormalities: a retrospective cohort study.	10.3389/fendo.2026.1831332
+"verification bias" AND "paired ROC"	Diagnostic performance of RIPASA versus modified Alvarado score in acute appendicitis: a prospective diagnostic accuracy study from a tertiary centre in India.	10.1186/s12893-026-04020-w
+"verification bias" AND "paired ROC"	Diagnostic Performance of ACR TI-RADS, EU-TI-RADS, and Individual Ultrasound Features for Predicting Thyroid Malignancy: A Histopathology-Validated Analysis of Surgically Excised Nodules.	10.7759/cureus.115751
+"verification bias" AND "paired ROC"	Diagnostic performance of lung ultrasound and procalcitonin in differentiating early neonatal pneumonia from transient tachypnea of the newborn.	10.1186/s12887-026-06952-x
+"verification bias" AND "paired ROC"	Predicting Pediatric Appendicitis: A Comparative Explainable Machine Learning Analysis of Routine Laboratory Parameters.	10.3390/medsci14070798
+"verification bias" AND "paired ROC"	Self-collected first-void urine cytology as a non-invasive triage tool for endometrial cancer detection.	10.3389/fonc.2026.1910651
+"verification bias" AND "paired ROC"	A diagnostic performance study of multiplex polymerase chain reaction-based targeted next-generation sequencing for the accurate identification of &lt;i&gt;Mycobacterium&lt;/i&gt; tuberculosis in bronchoalveolar lavage fluid.	10.3389/fcimb.2026.1807848
+"verification bias" AND "paired ROC"	Diagnostic performance of abbreviated non-contrast liver MRI for detecting synchronous colorectal liver metastases.	10.1371/journal.pone.0348972
+"AUROC" AND "model ranking" AND "label errors"	empty
+"classifier comparison" AND "label budget"	empty
+"F-measure" AND "adversarial prediction"	Differentiable Optimization of Generalized Nondecomposable Functions using Linear Programs.	35387382
+"F-measure" AND "adversarial prediction"	Algorithmic Decision-Making Based on Machine Learning from Big Data: Can Transparency Restore Accountability?	10.1007/s13347-017-0293-z
