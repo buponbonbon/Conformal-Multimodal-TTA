@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E139 DONE · C 21 so 20, E 19 so 20 trong 50 ô mở, kỳ vọng hòa cả hai. 5 ô ngoài miền. Không đạt.
 - E138 DONE · PARTIAL dừng sau 615 hàng, mô hình không dự báo dương, ngoài miền F. Không dùng để chốt.
 - E137 DONE · 19 DOI có metadata, 1 lỗi 404. OpenAlex phát hiện AdaStop và Instance complexity.
 - **Sau E136 · [Thẩm định A B D](neuro/adaptive.md) · [Web](neuro/StopAudit.html)**. Giữ Applied Intelligence. B và D không đạt hiệu quả thích nghi. A có chứng minh mở rộng, chưa tích hợp bản thảo.
@@ -155,6 +156,7 @@
 | E136 | DONE | 48 lượt OpenAlex. Đã có adaptivity gap và stochastic score classification. Chưa xác nhận ưu tiên. |
 | E137 | DONE | 19 DOI có metadata, 1 lỗi 404. OpenAlex phát hiện AdaStop và Instance complexity. |
 | E138 | DONE | PARTIAL dừng sau 615 hàng, mô hình không dự báo dương, ngoài miền F. Không dùng để chốt. |
+| E139 | DONE | C 21 so 20, E 19 so 20 trong 50 ô mở, kỳ vọng hòa cả hai. 5 ô ngoài miền. Không đạt. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -367,6 +369,12 @@ python neuro/ce_refs.py Crossref và OpenAlex, các đối chứng trực tiếp
 PARTIAL dừng sau 615 hàng, mô hình không dự báo dương, ngoài miền F. Không dùng để chốt.
 
 python neuro/deadline.py 138 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 theo ce.md · results/E138
+
+### E139 · 2026-12-25T18:35:43Z · DONE
+
+C 21 so 20, E 19 so 20 trong 50 ô mở, kỳ vọng hòa cả hai. 5 ô ngoài miền. Không đạt.
+
+python neuro/deadline.py 139 cùng cờ E138, ghi ngoài miền vào excluded.txt không đổi tiêu chí · results/E139
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

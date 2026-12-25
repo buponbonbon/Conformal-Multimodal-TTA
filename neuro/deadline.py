@@ -53,6 +53,9 @@ if __name__=='__main__':
                 hidden=[int(np.where(Z[0]!=Z[1<<i])[0][0]) for i in range(N)]
                 fees=np.random.default_rng(seed).choice([1,2,4],size=100)[hidden].tolist()
                 for i in [1,2]:
+                    if min(scores[0].max(),scores[i].max())<.5:
+                        with (out/"excluded.txt").open("a") as f:print(name,seed,i,"no predicted positives",file=f)
+                        continue
                     for r,T in zip(caps,truth(scores[0],scores[i],Z,caps)):
                         for tag,c,b in [('C',[1]*N,3),('E',fees,6),('stress',[4,4,2,2,1,1,1,1],6)]:
                             w.writerow([seed,name,i,r,tag]+solve(T,j,c,b))
