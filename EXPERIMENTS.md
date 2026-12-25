@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E123 DONE · PASS 262440 phép kiểm trùng oracle, 614 trạng thái tách biệt.
 - E122 DONE · FAIL oracle r=1. Lấy sai cực tiểu trong nhóm âm chưa mở.
 - E121 DONE · 133 DOI. Đã có SBFE và active testing, chỉ khảo sát completion chung. Xem neuro stop.md.
 - **Sau E120 · [Thẩm định Neurocomputing](neuro/assessment.md) · Tạm dừng chuyển bản thảo.**
@@ -120,6 +121,7 @@
 | E120 | DONE | NO-GO chuyển bài. 21 tối ưu 39 bất khả thi, 3 trong 30 MLP đôi. 1682 so 1688, hai nguồn mới 401 so 401, German không có cặp MLP đạt. |
 | E121 | DONE | 133 DOI. Đã có SBFE và active testing, chỉ khảo sát completion chung. Xem neuro stop.md. |
 | E122 | DONE | FAIL oracle r=1. Lấy sai cực tiểu trong nhóm âm chưa mở. |
+| E123 | DONE | PASS 262440 phép kiểm trùng oracle, 614 trạng thái tách biệt. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -236,6 +238,12 @@ python neuro/prior.py 121 tìm chồng chéo dừng sớm · results/E121
 FAIL oracle r=1. Lấy sai cực tiểu trong nhóm âm chưa mở.
 
 python neuro/oracle.py sau khi biên dịch stop.cpp, 60 bảng seed 12201 · results/E122
+
+### E123 · 2026-12-25T18:05:35Z · DONE
+
+PASS 262440 phép kiểm trùng oracle, 614 trạng thái tách biệt.
+
+Sửa cực tiểu nhóm âm. g++ -O3 -std=c++17 -shared -fPIC neuro/stop.cpp -o /tmp/stop.so và python neuro/oracle.py 123 · results/E123
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

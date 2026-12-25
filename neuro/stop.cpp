@@ -16,7 +16,7 @@ extern "C" int audit(int n,int r,int*d,int*c,int*s){
   auto &a=g[j];sort(a.begin(),a.end(),greater<int>());
   int z=0;
   for(int k=0;k<=(int)a.size();k++){
-   v[j].push_back({z,k?a.front():-9999,k<(int)a.size()?a[k]:9999});
+   v[j].push_back({z,k?a.front():-9999,k<(int)a.size()?a.back():9999});
    if(k<(int)a.size())z+=a[k];
   }
  }
@@ -53,7 +53,7 @@ extern "C" int audit(int n,int r,int*d,int*c,int*s){
     int t=g[j].size()-k[j];
     z+=v[j].back().sum-v[j][t].sum;
     if(k[j])h=max(h,g[j][t]);
-    if(t)l=min(l,g[j].back());
+    if(t)l=min(l,g[j][t-1]);
    }
    if(!F||!auc(p,z)||(r&&(!auc(p-1,z-h)||!auc(p+1,z+l))))bits&=7;
   }
