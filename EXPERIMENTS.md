@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **Sau E115 · [Main 9 trang](paper/main.pdf) · [Supplement 28 trang](paper/supplementary.pdf) · [Đánh giá ESWA](paper/ASSESSMENT.md)**. One Label Audit for AUROC, Fβ and Net Benefit. 81/155 mở rộng được trên 0,3–0,7. Web hai chỉ số và Python cho phần mở rộng có điều kiện. 81 tài liệu, 71 DOI. Chưa gửi bài.
 - E115 DONE · 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
 - E114 DONE · Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung.
 - E113 DONE · Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS.

@@ -6,9 +6,9 @@
 \definecolor{navy}{HTML}{163D50}
 \definecolor{sea}{HTML}{006D67}
 \usepackage[colorlinks=true,urlcolor=sea,linkcolor=navy,citecolor=sea]{hyperref}
-\hypersetup{pdftitle={Supplementary Material: Robust Paired AUROC Comparisons},pdfauthor={Anonymous research manuscript}}
+\hypersetup{pdftitle={Supplementary Material: One Label Audit for AUROC, F-beta and Net Benefit},pdfauthor={Anonymous research manuscript}}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small\color{navy}\textsf{REFERENCE REVIEW FOR AUROC CLAIMS}}
+\fancyhead[L]{\small\color{navy}\textsf{ONE LABEL AUDIT}}
 \fancyhead[R]{\small\color{sea}\textsf{SUPPLEMENTARY MATERIAL}}
 \fancyfoot[R]{\small S\thepage}
 \renewcommand{\thesection}{S\arabic{section}}
@@ -25,11 +25,11 @@
 \newcommand{\code}[1]{\texttt{\small #1}}
 \begin{document}
 {\color{sea}\sffamily\bfseries SUPPLEMENT TO THE RESEARCH MANUSCRIPT}\par
-{\huge\bfseries\color{navy}Robust Paired AUROC Comparisons}\par
-{\large with Partially Reviewed Labels}
+{\huge\bfseries\color{navy}One Label Audit for AUROC, $F_\beta$ and Net Benefit}\par
+{\large Proofs, protocols and additional results}
 
 \section{Estimand, class existence and adverse assignments}
-The main text concerns empirical area under the receiver operating characteristic curve (AUROC) for fixed paired predictions. A case is one row in the supplied table. We assume all rows have the same review cost. Repeated images in one patient may therefore carry multiple units of cost. The guarantee is conditional on the score vectors, cohort, review answers, error cap and margin.
+The opening sections concern empirical area under the receiver operating characteristic curve (AUROC) for fixed paired predictions. A case is one row in the supplied table. We assume all rows have the same review cost. Repeated images in one patient may therefore carry multiple units of cost. The guarantee is conditional on the score vectors, cohort, review answers, error cap and margin.
 
 \begin{center}
 \begin{tabularx}{\linewidth}{@{}lX@{}}
@@ -461,7 +461,7 @@ Indeed, after the largest $r$ selected gains are removed, each remaining order s
 \]
 A cap at least $R(k)$ rules out every such set by S13. The strict inequality retains potential integer corrections when the relaxed bound is zero. Smaller caps need not admit a certificate. For multiple contrasts, one failing contrast suffices. Iterate over sizes with any supplied integer cap schedule. Different contrasts can use different prices, but ultimately require the same selected set.
 
-\emph{Complexity.} Sort the coefficients once within each historical class, descending for positives and ascending for negatives. Within either list the gain order is unchanged by the price. Merge the two lists at each integer price. The first prefix crossing the threshold above moves only forward as $k$ increases, since $P_t(k)$ is nondecreasing. A pointer can sit at $k+1$ until the next iteration. The full array takes $O(n^2)$ time per contrast and $O(n)$ working space. This concerns exclusions only. Joint rectangle subdivision has a separate cost. Independently checkable optimization proofs have precedent (Cheung, Gleixner and Steffy, \href{https://arxiv.org/abs/1611.08832}{Verifying Integer Programming Results}). The price sweep exploits the specific paired margin.
+\emph{Complexity.} Sort the coefficients once within each historical class, descending for positives and ascending for negatives. Within either list the gain order is unchanged by the price. Merge the two lists at each integer price. The first prefix crossing the threshold above moves only forward as $k$ increases, since $P_t(k)$ is nondecreasing. A pointer can sit at $k+1$ until the next iteration. The full array takes $O(n^2)$ time per contrast and $O(n)$ working space. This concerns exclusions only. Joint rectangle subdivision has a separate cost. Independently checkable optimization proofs have precedent (Cheung et al. \cite{cheung}). The price sweep exploits the specific paired margin.
 
 \head{S17.2. Checks}
 In Chromium, 60 seven-row tables with tied scores, two contrasts and 128 masks per table gave 15,360 comparisons against direct pair counts over all completions. No sound exclusion was contradicted. The browser tries joint price rectangles on unresolved sizes grouped by equal cap, returning unknown on search failure. For additional exclusions, Python separately sorted all gains at each price, searched prefixes, checked every supplied rectangle corner and checked size coverage. Positive plans were checked by enumerating additions and removals and minimizing over free counts. These checks share the mathematical assumptions.
@@ -499,8 +499,165 @@ E088 fixed caps at 0, 1, 2 and 5, repeated seeds 6901--6903 and added both singl
 \head{S18.3. Exported decisions}
 E089 exercised Chromium file input and download on 20 synthetic tables of 60--79 cases. A Python checker recomputed the two arrays, verified all 100 positive and 100 negative decisions, and rejected 80 mutations (missing row, changed rate, changed bound or reversed decision). These deliberate tests do not estimate a general detection probability. The checker assumes trusted data and checks mathematical claims, not provenance.
 \clearpage
+
+\section{Sharp paired \texorpdfstring{$F_\beta$}{F-beta} certificates with uncertain labels}
+\textbf{Question.} Two fixed binary predictions $B,A$ are evaluated on the same $n$ cases. Labels in one group are unrestricted. The other two groups have reviewed answers 1 and 0, with at most $r$ total errors. Can we guarantee $F_\beta(B)-F_\beta(A)>a/b$ for every admissible reference? We require positive prediction totals $m_B,m_A$, rational $\beta^2=u/v>0$ and nonnegative margin with $b>0$. Counts include all cases. No probabilistic calibration is assumed.
+
+\textbf{Result.} Twelve counts suffice. After one linear pass, the sign test needs a bounded number of exact arithmetic operations independent of $n$ and $r$. Integer bit lengths still depend on input size. The output is the least cross-multiplied slack. Its magnitude is not an $F$-score difference.
+
+\textbf{Reduction.} Let $p$ be the total number of positive reference labels, $U=up+vm_B$, $V=up+vm_A$, and $T_B,T_A$ the true positive counts. It suffices to minimize
+\[
+ Q=b(u+v)(VT_B-UT_A)-aUV .
+\]
+In each group let $(h,l,m,d)$ count predictions $(B,A)=(0,0),(0,1),(1,0),(1,1)$. Fix $k$ reference positives there. The four costs for a positive are $0,-U,V,V-U$. The best separate bounds are $T_B\ge (k-l-h)_+$ and $T_A\le\min(k,l+d)$, where $x_+=\max(0,x)$.
+
+\textbf{Shared-label correction.} The minimum of $VT_B-UT_A$ for this group is
+\[
+ V(k-l-h)_+-U\min(k,l+d)+\min(U,V)
+ \left[\min(k-l,d)-(k-l-h)_+\right]_+.
+\]
+\textit{Proof.} Fill $(0,1)$ first and $(1,0)$ last. When $l\le k\le l+h+d$, the feasible number of positives in $(1,1)$ ranges from $L=(k-l-h)_+$ to $H=\min(k-l,d)$. Separate extrema choose opposite ends. At a shared choice $t$, the penalty is $V(t-L)+U(H-t)$, minimized at the cheaper endpoint. Outside this range the separate extrema coexist. Summing over the three groups is exact once their positive counts are fixed. This is a specialization of elementary overlap bounds. The correction at fixed counts need not equal the difference of two globally minimized slacks.
+
+\textbf{Example.} Two free cases have predictions $(0,0)$ and $(1,1)$, with exactly one positive. The classifiers are identical. Separate optimization can assign a true positive to $A$ and none to $B$, although no common label vector does so. The correction cancels that spurious deficit exactly.
+\newpage
+\section{Eliminating the prevalence sweep}
+Let $x,y,z$ denote positives in the reviewed-one, reviewed-zero and free groups. With $P$ reviewed ones, feasibility requires $P-x+y\le r$ and $x+y+z=p$. In each group, the order of the four costs is independent of $p$ since $V-U=v(m_A-m_B)$. Consequently $T_B,T_A$ are affine in that group's positive count on at most four prefix segments, using one fixed tie order.
+
+\textbf{Step 1.} Choose one segment per group. Write their integer endpoints as $X_0,X_1$, $Y_0,Y_1$, $Z_0,Z_1$. At fixed $p$, $Q$ is affine in $x,y$. For $X_0\le x\le X_1$,
+\[
+ \max(Y_0,p-Z_1-x)\le y\le
+ \min(Y_1,p-Z_0-x,x+r-P).
+\]
+All bounds are integral. A minimizer therefore lies on one of these five lines.
+
+\textbf{Step 2.} Set $p=e+2t$, $e=0,1$. On a chosen line substitute $y=c+dt+hx$, where $d$ is even and $h\in\{-1,0,1\}$. All remaining restrictions take the form $Ax\le B+Gt$ with $|A|\le2$ and even $G$. For $A\ne0$ the rounded bound on $x$ is affine in integer $t$, since $G/A$ is integral. For $A=0$ the inequality restricts $t$ alone. The feasible $x$ form an interval. Its endpoints are among the finitely many rounded bounds. Enumerate each candidate endpoint and intersect every constraint, including $0\le e+2t\le n$, to obtain its feasible integer interval in $t$.
+
+\textbf{Step 3.} On each resulting path the slack is quadratic in $t$. Test both endpoints and the adjacent integers around an interior convex vertex. Taking the minimum covers an optimizer by Steps 1 and 2. Degenerate groups are singleton segments. This proves the stated operation bound for a fixed prediction pair and homogeneous error costs. A status change updates two histogram cells. This argument does not optimize which cases to review.
+
+\textbf{Checks.} E094 compared all $3^6$ status vectors and seven caps on twelve prediction pairs at three $\beta$ values. All 183,708 slacks agreed with direct enumeration. E097 checked 16,875 group-level cases and reproduced 1,566 empirical slacks by a separate count sweep. A stress run multiplied histogram counts by up to $10^{20}$ without row expansion. This tests integer handling, not speed or clinical validity.
+
+\textbf{Scope.} Standard binary $F_\beta$ is defined here even if the reference has no positives, since both prediction totals are positive. AUROC requires a separate class-existence check. A conjunction of robust claims can be verified separately per metric on the same admissible labels, but a joint review plan still has to be found.
+\newpage
+\section{What changes when both models share labels?}
+E095--E096 reused the E086 split (seed 6901). HistGradientBoosting was compared separately with logistic regression and a depth-three tree on 31 one-versus-rest tasks. Threshold 0.5, margins 0.01, review fractions 75/90/100\%, caps 0/1/2 and $\beta=0.5,1,2$ were fixed. One randomized order per task used seed 9501. Four of 62 pairs had a zero prediction total (Yeast VAC and Balance Scale B versus each control) and were excluded. Cases within a cell are paired. Cells reuse labels.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Partial review, positive cap & Cells & Matched counts & Shared labels\\
+\midrule
+Balance Scale &48&11&22\\
+Ecoli&120&0&11\\
+Segmentation&168&33&38\\
+Vehicle&96&15&35\\
+Waveform&72&0&45\\
+Yeast&192&30&52\\
+\midrule
+Total &696&89&203\\
+\bottomrule
+\end{tabular}
+\end{center}
+Separate exact extrema certified 38 of these 696 cells. The stronger relaxation forces the same positive count in each status group but allows different identities. The shared-label rule added 114 certificates over this relaxation (16.38 percentage points). For $F_1$ alone it gave 73 versus 33 of 232. At complete review the matched and sharp tests both gave 273 of 522. Across all 1,566 cells the independent exact sweep matched every slack. These are counts of logically supported claims on historical tables. The relaxations are internal controls. No advantage over another exact solver or clinical gain is claimed.
+
+\textbf{Adjacent results.} Waegeman et al. \cite{waegeman} treat Bayes-optimal $F$ prediction. AP-Perf \cite{apperf} treats adversarial performance metrics for learning. Humphrey et al. \cite{humphrey} study estimation without ground truth. Our question is deterministic paired certification. The narrow candidate contribution is the paired correction together with a count-independent arithmetic bound under free and fallible labels. Prefix sorting, overlap inequalities and parity alone are not priority claims. Registry queries were incomplete. A formal priority review remains open.
+
+\clearpage
+\section{One plan for AUROC and a continuum of \texorpdfstring{$F_\beta$}{F-beta} scores}
+\textbf{Decision.} Fix the two score vectors, threshold the predictions at 0.5, and assume a review returns the historical answer. Choose one set $S$ of minimum size. For every reference vector differing from the historical answers in at most $r$ positions of $S$, require a paired AUROC lead strictly above 0.01 and a paired $F_\beta$ lead strictly above 0.01 for every $\beta\in[0.5,2]$. One-class completions invalidate the AUROC claim. The cap is fixed across sizes. Costs are uniform. A proof is conditional on this model.
+
+\textbf{Endpoint lemma.} For any interval with finite positive endpoints and nonnegative additive margin $\delta$, the robust $F_\beta$ requirement is equivalent to the two endpoint requirements. For a fixed reference vector write $\lambda=\beta^2/(1+\beta^2)$. Then
+\[
+ F_\beta=\frac{T}{(1-\lambda)m+\lambda p}.
+\]
+Between the endpoint values of $\lambda$, each model therefore interpolates its endpoint scores by the same weighted harmonic mean $H(x,y)=xy/[(1-w)y+wx]$, $0<w<1$. Zero true positives give the constant zero function. For nonnegative inputs extend $H$ continuously at the origin. The representation
+\[
+ H(x,y)=\min_{z\in[0,1]}\left\{\frac{xz^2}{1-w}+
+ \frac{y(1-z)^2}{w}\right\}
+\]
+follows by completing the square. Thus $H$ is monotone and superadditive, as the minimum of these nonnegative linear forms. If both endpoint differences exceed $\delta$, let $d$ be the smaller difference. Coordinatewise monotonicity and $H(d,d)=d$ imply an interior lead of at least $d$. Apply this pointwise to every allowed reference. The converse follows by inclusion. The grid search in E098 timed out. The proof is independent of that search.
+
+\textbf{Eight chains.} Group rows by hard prediction pair and historical bit. Within each group order by decreasing $(2y_i-1)D_i$, where $D_i$ is candidate minus comparator doubled midrank. There exists an optimal set consisting of prefixes of the eight groups. To see this, replace a selected row by a higher-priority unselected row in its group. For a reference allowed after the swap, keep both bits if the old choice still allows it. Otherwise the new selected bit matches the historical answer and the old one disagrees. Swap their truth bits. This restores admissibility under the old plan. Counts and both true-positive totals stay fixed, and the old rank numerator cannot exceed the new one. Iterating proves the claim, including ties. For two nonempty classes the AUROC sign check is $50\sum_i D_i z_i>p(n-p)$.
+\clearpage
+\section{Detecting when separate plans waste reviews}
+\textbf{Search.} For fixed $r$, adding reviews can only restrict admissible references. Binary-search the least feasible size $k$. Enumerate the number of historical positives among the $k$ selected rows. This fixes how many rows to select for each historical bit. A node specifies lower and upper prefix lengths in every chain. Reject an inconsistent node.
+
+\textbf{Two optimistic assignments.} Starting from the mandatory prefixes, fill the remaining slots separately by historical bit. For AUROC take the highest remaining signed rank differences. For $F_\beta$ take the highest costs on historical positives and the lowest on historical negatives, using the four-category order in S19. This order works at every prevalence and both endpoints. Within a category use the chain order. Each assignment is at least as favorable for its own metric as every plan in the box. The exchange argument in S22 applies separately: the historical bit is preserved, and either the rank contribution or the fixed-prevalence cost improves. A failed optimistic assignment rules out the entire node. If either assignment passes the other test as well, return it. Otherwise split a coordinate on which the two prefix lengths differ at their integer midpoint. Both children are smaller, and they partition the node. This establishes completeness when the search finishes. There are at most $(n+1)^8$ prefix vectors for a single pair. This coarse bound does not extend unchanged to arbitrary comparator counts.
+
+\textbf{Strong union control.} Let $k_A,k_F$ denote the individual minima. A set $S$ contains a union of two individually minimum plans if and only if it contains an AUROC plan of size $k_A$ and an $F$ plan of size $k_F$. Use these two containment predicates in the same search. For each predicate enumerate the inner historical-positive count and fill the inner slots by the relevant order restricted to $S$. Counts impossible even on the whole table can be skipped. Replacing a member of $S$ by a better row of the same historical bit preserves the corresponding predicate: an inner witness either avoids the replaced row or can use its replacement. Hence the optimistic tests remain valid. Minimizing $|S|$ now yields the smallest union over all tie choices, not just a particular solution returned by a solver.
+
+\textbf{Checks.} E099 agreed with direct enumeration of all review masks and reference vectors in 270 eight-row settings. E107 verified the union control against all pairs of individually optimal masks in 66 feasible small settings. E106 restarted without the earlier lower bounds. Every positive witness was rechecked by a rank-count scan and an independent prevalence sweep. A node limit yields an interval rather than a proof of optimality. The browser uses a separate JavaScript implementation and checks its final witness again before export.
+\clearpage
+\section{A small but measurable cost of optimizing separately}
+The six sources in S18, 31 tasks and two comparator choices were evaluated at seeds 6901, 6902 and 6903. Models were trained on 60\% stratified splits. The candidate was histogram gradient boosting, with standardized logistic regression and a depth-three tree as separate rivals. The 40\% test folds had 84--2,000 rows. Thirteen of 186 task--seed--rival combinations had at least one zero prediction total and were outside the stated domain. Each remaining combination used fixed caps 0, 1 and 2.
+
+\textbf{Complete decisions.} Of 519 settings, 364 failed even at complete review. All 155 feasible settings were solved to minimum size. First optimizing separately and taking a particular union needed 46,308 reviews summed across those settings. Selecting the best union over all ties reduced this to 45,865. The common optimum was 44,815.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Source & Feasible & Best union & Joint & Strict savings\\
+\midrule
+Balance Scale&18&1,250&1,245&2\\
+Ecoli&14&814&808&6\\
+Segmentation&23&827&820&5\\
+Vehicle&31&4,556&4,447&20\\
+Waveform&34&29,133&28,334&16\\
+Yeast&35&9,285&9,161&25\\
+\midrule
+Total&155&45,865&44,815&74\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Interpretation.} The improvement was 2.29\%, below the 5\% target. For the 85 feasible positive-cap settings it was 25,358 versus 25,893. Waveform accounted for 799 of 1,050 saved reviews. The largest single difference was 153 (Waveform class 0 versus logistic regression, seed 6902, cap zero). Counts reuse cases across tasks, caps and splits. They do not estimate staff time or independent clinical effects. The matched-cost result in the earlier AUROC study concerns different controls and a different decision.
+
+\textbf{System.} E109 ran all 519 settings through Chromium workers. Every status and minimum size matched the native solver. Median elapsed time per call was 21.33 ms and maximum 567.29 ms on the test machine, including worker creation and the browser bridge. This was not a controlled speed comparison. The downloadable decision contains a witness, not a portable optimality proof.
+
+\textbf{Priority limits.} Harmonic interpolation, exchange arguments and branch-and-bound are standard. The narrow research question is their combined use with fallible partial review and the best-union control. E098, E104 and E110 did not establish priority. Registry throttling and sparse results leave substantial uncertainty. These experiments do not support a general state-of-the-art advantage.
+\clearpage
+\section{Net benefit over a continuum of action thresholds}
+\head{S25.1. The exact demand at a change point}
+Use the usual net benefit per case, with false positives weighted by $t/(1-t)$ \cite{vickers,pfeiffer}. Use the same threshold for both models and classify equality as positive. If $B_i>A_i$, a historical positive contributes one review unit on $(A_i,B_i]$. If $A_i>B_i$, a historical negative contributes one on $(B_i,A_i]$. No other review adds a unit. This describes an adversarial reference set at each threshold. The adversary may choose a different failing assignment at different thresholds, since a universal claim fails as soon as one pair of threshold and assignment violates it.
+
+Form sorted unique points from the two band endpoints and all scores strictly inside. Treat the first endpoint as a singleton. For each subsequent cell $(l,h]$, let
+\[
+ R(t)=tP_h+(1-t)(N_h+n\delta).
+\]
+The required coverage is $r+\max\{\lfloor R(h)\rfloor+1,\lceil R(l)\rceil\}$. At the included endpoint use strict inequality. At the open end equality with the limiting requirement is allowed, provided the included endpoint passes strictly. Linear interpolation then gives strict inequality throughout the cell. For the first singleton use only the strict rule. Rational arithmetic represents the input binary floating-point scores exactly and the declared band endpoints as decimal fractions.
+
+\head{S25.2. Conditional augmentation}
+Credit all intervals belonging to the retained plan before filling any deficit. Among unselected intervals covering the current cell select those ending latest until demand is met. An expired interval can never be used again. If too few intervals are available, full review fails. Each interval enters and leaves the heaps at most once. The same fixed cap is applied to all reviews together. Subtracting the cap twice would incorrectly treat the base and added reviews as separate populations. Every earlier certificate persists at a fixed cap because adding constraints shrinks the allowed set.
+
+\head{S25.3. Evaluation}
+For each eligible setting in S24 we retained the common plan returned by the compiled solver. For the numerical threshold experiment only, we treated the predicted class probabilities as scores on the unit interval. Bands and margins were exploratory design choices. Neither calibration nor preferences were estimated. The open-source browser solves the AUROC and $F_\beta$ stage. The decision-curve extension runs in Python.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Quantity & $[0.3,0.7]$ & $[0.4,0.6]$\\\midrule
+Net benefit feasible out of 519 &98&135\\
+Minimum exceeds maximum point demand &85&95\\
+Extendible out of 155 &81&103\\
+No additional labels &27&54\\
+Positive number of additional labels &54&49\\
+Base reviews on extendible settings &21,256&31,425\\
+After minimum augmentation &21,829&31,841\\
+After union with a separate curve plan &22,575&32,677\\\bottomrule
+\end{tabular}
+\end{center}
+\clearpage
+\head{S25.4. Independent checks and limits}
+The standalone control uses the greedy solution without crediting any previous labels, then takes its union with the base. Other ties can give different unions. The minimum extension is 573 versus 1,319 additions for the wide band, and 416 versus 1,252 for the narrow band. For the wider band the total reduction relative to this control is 746/22,575 (3.30\%). The 2.29\% best-union result in S24 addresses a different question. One cannot add these percentages.
+
+E111 enumerated every reference assignment and review subset on 80 seven-case score tables, with caps zero through two and either zero or two retained cases. All 480 decisions and optimum costs agreed, including 168 feasible cases. E113 independently formed point and right-limit constraints using the historical net benefit and the number of omitted favorable rows. At a given point, let $b$ be the historical numerator less the required margin numerator and let $g$ be the total number of favorable rows. A review set omitting $o$ favorable rows needs $b-o-r>0$, or weak inequality at an open limit. Thus point demand is $g+r-\lceil b\rceil+1$ and limit demand is $g+r-\lfloor b\rfloor$.
+
+After checking pointwise feasibility, we minimized the cost of a fractional cover using HiGHS \cite{highs}. Each case has consecutive ones in the ordered cell matrix, a classical interval structure \cite{fulkerson}. For completeness, alternating signs on any subset of ordered rows gives every column a signed sum of $0$ or $\pm1$, yielding total unimodularity by the row-sign criterion. Unit box constraints preserve integrality. Retained variables can have zero cost since increasing them causes no violation. The solver objective excludes the retained set. We checked integer agreement within $10^{-6}$. All 1,038 band settings matched, including the 184 conditional extensions. This numerical check is separate from the combinatorial proof.
+
+\head{S25.5. Reproduction map}
+The archive includes \code{metric/replicate.py} for E106, \code{metric/ties.py} for E107 and \code{metric/replay\_all.py} for E109. The C++ solver uses mode 0 for joint planning, modes 1 and 2 for single requirements and mode 3 for the best union. E112 uses \code{decisioncurve/panel.py}, and E113 uses \code{decisioncurve/lp.py}. Raw UCI files are fetched at run time and compared with the E086 digest list. Repeated splits and multiple thresholds do not provide independent observations. The numerical checks do not establish statistical confidence or the effect of model adoption on decisions.
+\clearpage
 \begingroup
-\small
+\footnotesize\setlength{\parskip}{0pt}
 \bibliographystyle{IEEEtran}
 \bibliography{references}
 \endgroup
