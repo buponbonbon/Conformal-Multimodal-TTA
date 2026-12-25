@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E089 DONE · Chromium xuất 20/20 biên nhận, Python kiểm 100 quyết định dương và 100 âm, từ chối 80/80 bản sửa. Dữ liệu tổng hợp.
 - E088 DONE · 46 ô ghép cap dương 31254/37359, giảm 16,34% PASS. Cả hai tìm cùng 77/372 phương án. Bỏ Waveform toàn cap 7590/8246. Không tuyên bố hơn SOTA.
 - E087 PARTIAL · 10/13 URL trực tiếp truy cập được. Cheung đã kiểm chứng chứng chỉ độc lập. Chen–Poss còn thiếu toàn văn. Xem transfer/overlap.md.
 - E086 DONE · 6 nguồn, 31/155 so 27 ở 75%, +2,58 điểm trên 3 nguồn FAIL. 27 ô ghép 11869 so 14456, 11 ô cho phép lỗi cả hai, PASS chi phí có điều kiện, không suy ra thời gian thực.
@@ -72,6 +73,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E089 | DONE | Chromium xuất 20/20 biên nhận, Python kiểm 100 quyết định dương và 100 âm, từ chối 80/80 bản sửa. Dữ liệu tổng hợp. |
 | E088 | DONE | 46 ô ghép cap dương 31254/37359, giảm 16,34% PASS. Cả hai tìm cùng 77/372 phương án. Bỏ Waveform toàn cap 7590/8246. Không tuyên bố hơn SOTA. |
 | E087 | PARTIAL | 10/13 URL trực tiếp truy cập được. Cheung đã kiểm chứng chứng chỉ độc lập. Chen–Poss còn thiếu toàn văn. Xem transfer/overlap.md. |
 | E086 | DONE | 6 nguồn, 31/155 so 27 ở 75%, +2,58 điểm trên 3 nguồn FAIL. 27 ô ghép 11869 so 14456, 11 ô cho phép lỗi cả hai, PASS chi phí có điều kiện, không suy ra thời gian thực. |
@@ -119,6 +121,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E089 · 2026-12-25 UTC · DONE
+Chromium xuất 20/20 biên nhận, Python kiểm 100 quyết định dương và 100 âm, từ chối 80/80 bản sửa. Dữ liệu tổng hợp.
+python transfer/receipt_test.py Chromium upload và tải xuống 20 bảng tổng hợp 60–79 hàng seed 8901, Python xác minh đầy đủ 20 biên nhận và từ chối 80 sửa đổi. Không kiểm tính xác thực nguồn nhãn. Mã cùng commit, results/E089.
 
 ### E088 · 2026-12-25 UTC · DONE
 46 ô ghép cap dương 31254/37359, giảm 16,34% PASS. Cả hai tìm cùng 77/372 phương án. Bỏ Waveform toàn cap 7590/8246. Không tuyên bố hơn SOTA.
