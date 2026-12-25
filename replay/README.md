@@ -1,0 +1,4 @@
+# RSNA proof replay
+Serve this directory locally with python -m http.server 8342 --bind 127.0.0.1 and visit http://127.0.0.1:8342/index.html in Chromium. Select the four original rsna CSVs named in claims/inputs.sha256. No patient files are bundled. The default proof is embedded. Replacement proofs must use the E075 schema. A successful replay checks mathematical sufficiency, not byte identity of the proof. Use trusted local files only.
+
+From repository root run python replay/build.py to rebuild index.html. For E079 place CSVs under /tmp/cxr34, start the local server above, install Playwright Python and system Chromium, then run python replay/test.py NEW_ID with a fresh output ID in a local checkout. E078 uses python replay/plan.py NEW_ID with NumPy. See supplementary S16. E077 used the prior plan in commit c9e6024.

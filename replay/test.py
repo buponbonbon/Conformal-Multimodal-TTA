@@ -14,7 +14,7 @@ with sync_playwright() as p:
   if case=='cap':proof[1]['r']+=1
   if case=='split':proof[0]['tree']=[1]
   if case=='weight':proof[0]['tree']=10001
-  if case=='corner':proof[-1]['tree']=0
+  if case=="corner":proof[-1]['tree']=0
   if case=='wrongfile':page.set_input_files('#data',[dict(name='rsna_labels.csv',mimeType='text/csv',buffer=b'x')])
   if case!='valid':page.set_input_files('#proof',dict(name='test.json',mimeType='application/json',buffer=json.dumps(proof).encode()))
   start=time.monotonic()
@@ -23,4 +23,4 @@ with sync_playwright() as p:
   msg=page.inner_text('#result')
   print(case,msg,flush=True)
   (out/(case+'.txt')).write_text(b.version+' '+str(time.monotonic()-start)+'\n'+msg+'\n')
-  assert ('309 leaves' in msg and '798350,128611' in msg and '124644750,-892030' in msg) if case=='valid' else msg.startswith('Unverified')
+  assert ('309 leaves' in msg and '190617,47607' in msg and '124644750,-892030' in msg) if case=='valid' else msg.startswith('Unverified')

@@ -26,7 +26,7 @@ run.onclick=()=>{
  if(d.error)return stop('Unverified · '+d.error)
  if(!d.report){result.textContent=d.blocks+' intervals · '+d.leaves+' leaves';return}
  const r=d.report
- stop('Verified · '+r.leaves+' leaves\nRate supremum between '+100*r.lower+'% and '+100*r.upper+'%\nScaled minima at 17,228 reviews (285 errors): '+r.selected+'\nFull review (286 errors): '+r.full+'\n\nErrors | Excluded through budget\n'+r.frontier.map(b=>b.r+' | '+b.limit).join('\n'))
+ stop('Verified · '+r.leaves+' leaves\nRate supremum between '+100*r.lower+'% and '+100*r.upper+'%\nScaled minima at 17,035 reviews (283 errors): '+r.selected+'\nFull review (286 errors): '+r.full+'\n\nErrors | Excluded through budget\n'+r.frontier.map(b=>b.r+' | '+b.limit).join('\n'))
  }
  w.postMessage([[...data.files],proof.files[0]])
 }

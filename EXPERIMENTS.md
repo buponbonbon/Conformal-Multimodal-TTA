@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E079 DONE · [S16](paper/supplementary.pdf) 18 trang, [web](replay/index.html) · 27,47 s, 309 lá, 6/6 lỗi bị từ chối, hai cực trị khớp E078, 283 lỗi cần 17006–17035 lượt. Biên supremum [284/17035,284/17006]. Cùng dữ liệu. HOLD ESWA, chưa đạt cổng chuyển giao E071.
 - E078 DONE · RSNA k=17035 r=283, cực trị 190617 và 47607, cận dưới 1,667155856%. Không so cùng cap.
 - E077 DONE · [Web](replay/index.html) 309 lá trong 32,82 s Chromium, từ chối 6/6 ca sai. Cận trên 1,669998824%, cải thiện rất nhỏ. HOLD ESWA.
 - E076 FAILED · Chromium chặn file URL trước khi kiểm tra, không có đầu ra. Chuyển sang HTTP localhost.
@@ -59,6 +60,7 @@
 - **Nguồn lực** 1 người, 16 GB RAM, 4 GB VRAM, ưu tiên CPU và embeddings đóng băng, ngân sách xuất bản 0 USD. Bài đầu hướng tới độc giả AI y tế, dự kiến IEEE JBHI. Hai đề tài cũ UMP-PEFT và digital twin đã dừng.
 
 ## Các giai đoạn và tiêu chí nghiệm thu
+| E079 | ĐẠT | E077 với chứng cứ E078 |
 
 | E078 | ĐẠT | Cận dưới > 1,665%, hai cực trị dương |
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
@@ -99,6 +101,9 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E079 · 2026-12-25 UTC · DONE
+python replay/test.py E079 như E077, bắt buộc khớp cả hai cực trị mới E078, results/E079.
 
 ### E078 · 2026-12-25 UTC · DONE
 python replay/plan.py E078. RSNA E074, tất định NumPy, quét giá và trọng số, trừ r lợi ích lớn nhất toàn tập trước khi chọn prefix, so cận 286/17228, kiểm E074. Thăm dò cùng dữ liệu, không CI. results/E078.

@@ -426,6 +426,27 @@ At full capacity complete review, absolute rank and equal gains each resolved ei
 A browser wait was blocked by the content security policy (E069). E070 passed export and altered-file rejection checks but its CSV writer omitted a conditional field. E071 reproduced the aggregate summary byte for byte and saved all 180 rows. A harness argument error in E072 preceded the corrected E073. E074 used 12 six-case tables with ties, every ternary review status, every admissible cap and five margins ($0,1/100,1/37,1/2,1$). All 218,700 scaled margins matched direct positive--negative pair counting. At 0.01 the integer price gap was one in 639 of 43,740 cases and zero otherwise. These tests check the verifier, not an execution of the full state search.
 
 The source bundle contains \code{review/audit.py}, \code{review/certificate.py}, and the aggregate trees and checks. The large data files remain with their original providers. No clinical work-time or treatment outcome was measured.
+
+\clearpage
+\section{Reusing exclusion proofs across error rates}
+\head{S16.1. From rectangles to a rate bound}
+Each certified rectangle corner gives an affine intercept plus the sum of the $k$ largest nonnegative weighted gains (S14). Sort once and retain the largest prefix length for which the sum including the intercept is strictly negative. Taking the minimum across all corners and leaves of one tree gives a limit $L_r$ for its fixed cap $r$. Every size through $L_r$ fails for any cap at least $r$, by nesting of the allowed label sets. The same proof thus supplies a family of exclusions without a new rectangle search.
+
+For any collection of these pairs define $b(k)=\min\{r:L_r\ge k\}$. Include $(286,n)$ from full review. For positive sizes, the smallest rate at which these exclusions alone cover every size is
+\[
+ \max_{1\le k\le n} b(k)/k.
+\]
+Indeed, coverage at size $k$ requires and suffices that $\lfloor\rho k\rfloor\ge b(k)$. Size zero is separately excluded at cap zero. Sorting by cap and discarding limits that do not extend the running maximum leaves steps of constant $b$. Only the first size of each step can attain the maximum there. This shows optimality relative to these recorded limits only.
+
+\head{S16.2. A matched-cap bracket}
+The 19 trees of E075 give $L_{283}=17005$ and $L_{284}=17069$. The maximum above occurs at size 17,006 with cap 284. For the constructive side, order rows by decreasing
+$130g_{i1}(12100)+870g_{i2}(13600)$, breaking ties by ascending identifier. At 17,035 rows and cap 283 the two scaled minima are 190,617 and 47,607. Thus the minimum feasible size at fixed cap 283 lies between 17,006 and 17,035 inclusive. The rate supremum lies in
+$[284/17035,284/17006]$. The displayed plan only ensures feasibility strictly below the left endpoint. These statements condition on the historical answers.
+
+E078 searched price grids 11,700 to 14,500 and 13,200 to 14,800 in steps of 200, with first weight 30 through 230 in steps of five out of 1,000. For each prefix, subtracting the top $r$ gains of the entire table bounds the loss from above. Prefix sums permit binary search for the first strictly positive lower bound for both contrasts for each cap 1 through 285. Exact verification follows selection. All tuning reused RSNA.
+
+\head{S16.3. Browser replay}
+The standalone worker checks input digests, recomputes ranks, enumerates removals and additions with binary search over the free positive count, and evaluates every corner of the supplied trees. Integer arithmetic stays below $2^{53}$ for this fixed profile: weighted gains sum to at most $10000n(101n)$ and the absolute weighted intercept is bounded by $10000(205n^2)$, together below the limit. The checker is specific to this profile. A rejected proof leaves the question unresolved. Test corruptions cover a missing block, wrong cap, malformed split, invalid weight, failed corner and substituted input. These tests do not validate the source labels or establish usability.
 \clearpage
 \begingroup
 \small

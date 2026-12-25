@@ -84,12 +84,12 @@ function replay([y,D],proof,progress=()=>{}){
   next=b.high+1
  }
  need(Math.floor(next*167/10000)>=286,'tail')
- const gain=(c,i)=>Math.max(0,(2*y[i]-1)*(c[i]-14660))
- const score=ids().map(i=>467*gain(D[0],i)+9533*gain(D[1],i))
+ const gain=(c,i)=>Math.max(0,(2*y[i]-1)*(c[i]-(c===D[0]?12100:13600)))
+ const score=ids().map(i=>130*gain(D[0],i)+870*gain(D[1],i))
  const order=ids().sort((i,j)=>score[j]-score[i]||i-j)
  const plan=k=>new Set(order.slice(0,k))
  const values=(k,r)=>D.map(c=>worst(c,y,plan(k),r))
- const selected=values(17228,285),full=values(n,286)
+ const selected=values(17035,283),full=values(n,286)
  need(Math.min(...selected)>0&&Math.min(...full)<=0,'boundary')
  const frontier=[]
  for(const {low,high,r,tree} of proof){
@@ -128,5 +128,5 @@ function replay([y,D],proof,progress=()=>{}){
   if(r)ratio=Math.max(ratio,r/(end+1))
   end=limit
  }
- return {selected,full,leaves,frontier,upper:ratio,lower:286/17228}
+ return {selected,full,leaves,frontier,upper:ratio,lower:284/17035}
 }
