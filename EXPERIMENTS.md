@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E107 DONE · 66 nghiệm nhỏ khớp. Hợp tốt nhất 45865 so 44815, giảm 2,29%, 74/155 ô tốt hơn. Không đạt 5%.
 - E106 DONE · 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm.
 - E105 DONE · 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104.
 - E104 DONE · 50/60 tối ưu, 10 còn khoảng tổng 264, 114 loại. 11 truy vấn OpenAlex đều 429.
@@ -93,6 +94,7 @@
 
 | Giai đoạn | Trạng thái | Bằng chứng để chuyển tiếp |
 |---|---|---|
+| E107 | DONE | 66 nghiệm nhỏ khớp. Hợp tốt nhất 45865 so 44815, giảm 2,29%, 74/155 ô tốt hơn. Không đạt 5%. |
 | E106 | DONE | 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm. |
 | E105 | DONE | 270/270 và đóng 10/10 khoảng. Cần xác nhận lại từ đầu không dùng cận E104. |
 | E104 | DONE | 50/60 tối ưu, 10 còn khoảng tổng 264, 114 loại. 11 truy vấn OpenAlex đều 429. |
@@ -158,6 +160,10 @@
 ## Nhật ký · mới nhất trước
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
+
+### E107 · 2026-12-25 UTC · DONE
+66 nghiệm nhỏ khớp. Hợp tốt nhất 45865 so 44815, giảm 2,29%, 74/155 ô tốt hơn. Không đạt 5%.
+g++ -O3 -std=c++17 metric/boxes.cpp -o /tmp/jointboxes và python metric/ties.py E107 như E106. So hợp nhỏ nhất mọi cặp nghiệm tối ưu riêng. Kiểm vét cạn 45 bảng n8 r0,1 trên ca khả thi. Giữ ngưỡng giảm 5%. Mã cùng commit, results/E107.
 
 ### E106 · 2026-12-25 UTC · DONE
 519/519 khớp kiểm tra, 155 khả thi 364 loại. 44815 so 46308 (3,22% dưới 5%). Cần đối chứng hợp tối ưu khi có nhiều nghiệm.

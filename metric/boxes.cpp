@@ -6,7 +6,7 @@ using Box=array<int,8>;
 int mode,n,r,k,ma,mb,goal[2],calls,cap;
 V D,Y,C,asc,catOrder,witness;
 array<V,8> groups;
-bool fcheck(const Box &t){
+bool rawF(const Box &t){
  if(mode==1)return true;
  int g[3][4]={};
  for(int i=0;i<8;i++){
@@ -40,7 +40,7 @@ V materialize(const Box&t){
  for(int g=0;g<8;g++)for(int j=0;j<t[g];j++)mask[groups[g][j]]=1;
  return mask;
 }
-bool acheck(const Box &t){
+bool rawA(const Box &t){
  if(mode==2)return true;
  V mask=materialize(t),plus,minus,freecost;
  long long base=0;
@@ -67,6 +67,49 @@ bool acheck(const Box &t){
  }
  return true;
 }
+
+// Under mode 3, the common set must contain a globally minimum
+// certificate for each metric. Each inner choice can use its own labels.
+int target[2];
+V allowed[2];
+Box fullbox;
+bool sub(const Box&t,int metric,int positives){
+ int old0=goal[0],old1=goal[1];
+ goal[0]=target[metric]-positives;goal[1]=positives;
+ Box pick={};
+ for(int s=0;s<2;s++){
+  int need=goal[s];
+  if(metric==1){
+   for(int j=0;j<4;j++){
+    int i=2*catOrder[s?3-j:j]+s;
+    pick[i]=min(need,t[i]);need-=pick[i];
+   }
+  }else{
+   while(need){
+    int idx=-1,v=INT_MIN;
+    for(int i=s;i<8;i+=2)if(pick[i]<t[i]){
+     int w=(2*s-1)*D[groups[i][pick[i]]];
+     if(w>v){idx=i;v=w;}
+    }
+    if(idx<0)break;
+    pick[idx]++;need--;
+   }
+  }
+  if(need){goal[0]=old0;goal[1]=old1;return false;}
+ }
+ bool pass=metric==1?rawF(pick):rawA(pick);
+ goal[0]=old0;goal[1]=old1;
+ return pass;
+}
+bool supports(const Box&t,int metric){
+ for(int p:allowed[metric]){
+  if(p>goal[1]||target[metric]-p>goal[0])continue;
+  if(sub(t,metric,p))return true;
+ }
+ return false;
+}
+bool acheck(const Box&t){return mode==3?supports(t,0):rawA(t);}
+bool fcheck(const Box&t){return mode==3?supports(t,1):rawF(t);}
 bool save(const Box&t){witness=materialize(t);return true;}
 bool dfs(Box l,Box h){
  if(++calls>cap)throw 1;
@@ -132,6 +175,14 @@ int main(int argc,char**argv){
  catOrder=ma<mb?V{1,3,0,2}:V{1,0,3,2};
  sort(asc.begin(),asc.end(),[](int i,int j){return D[i]<D[j];});
  for(auto &g:groups)sort(g.begin(),g.end(),[](int i,int j){return (2*Y[i]-1)*D[i]>(2*Y[j]-1)*D[j];});
+ if(mode==3){
+  for(int i=0;i<8;i++)fullbox[i]=groups[i].size();
+  for(int a=0;a<2;a++){
+   target[a]=atoi(argv[2+a]);
+   for(int j=0;j<=target[a];j++)if(sub(fullbox,a,j))allowed[a].push_back(j);
+   if(allowed[a].empty())return 2;
+  }
+ }
  try{
   while(lo<hi){
    int mid=(lo+hi)/2;
