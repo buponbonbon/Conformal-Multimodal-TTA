@@ -1,6 +1,9 @@
 import numpy as np,sys,time,csv
 from pystreed.instance_cost_sensitive_classification import STreeDInstanceCostSensitiveClassifier
 from gosdt import GOSDTClassifier
+import gosdt._classifier as gc
+from sklearn.utils.validation import check_array
+gc.check_array=lambda X,force_all_finite=True,**kw: check_array(X,ensure_all_finite=force_all_finite,**kw)
 d=np.load('/tmp/ext.npz')
 X=d['X'].astype(np.int32)
 m=sys.argv[2]
