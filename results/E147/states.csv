@@ -1,0 +1,481 @@
+seed,data,rival,cap,status,ordered,gaps
+13701,breast_cancer,1,0,open,1,0 0 0 0 0 0 0 0 0
+13701,breast_cancer,1,1,terminal,,
+13701,breast_cancer,1,2,terminal,,
+13701,breast_cancer,1,5,terminal,,
+13701,breast_cancer,1,10,terminal,,
+13701,breast_cancer,2,0,open,1,0 0 0 0 0 0 0 0 0
+13701,breast_cancer,2,1,terminal,,
+13701,breast_cancer,2,2,terminal,,
+13701,breast_cancer,2,5,terminal,,
+13701,breast_cancer,2,10,terminal,,
+13701,wine,1,0,open,1,0 0 0 0 0 0 0 0 0
+13701,wine,1,1,terminal,,
+13701,wine,1,2,terminal,,
+13701,wine,1,5,terminal,,
+13701,wine,1,10,terminal,,
+13701,wine,2,0,terminal,,
+13701,wine,2,1,terminal,,
+13701,wine,2,2,open,1,0 0 0 0 0 0 0 0 0
+13701,wine,2,5,terminal,,
+13701,wine,2,10,terminal,,
+13701,digits,1,0,open,1,0 0 0 0 0 0 0 0 0
+13701,digits,1,1,terminal,,
+13701,digits,1,2,terminal,,
+13701,digits,1,5,terminal,,
+13701,digits,1,10,terminal,,
+13701,digits,2,0,terminal,,
+13701,digits,2,1,terminal,,
+13701,digits,2,2,terminal,,
+13701,digits,2,5,open,1,0 0 0 0 0 0 0 0 0
+13701,digits,2,10,terminal,,
+13701,australian,1,0,open,1,0 0 0 0 0 0 0 0 0
+13701,australian,1,1,terminal,,
+13701,australian,1,2,terminal,,
+13701,australian,1,5,terminal,,
+13701,australian,1,10,terminal,,
+13701,australian,2,0,terminal,,
+13701,australian,2,1,terminal,,
+13701,australian,2,2,terminal,,
+13701,australian,2,5,terminal,,
+13701,australian,2,10,terminal,,
+13701,german,1,0,terminal,,
+13701,german,1,1,terminal,,
+13701,german,1,2,terminal,,
+13701,german,1,5,terminal,,
+13701,german,1,10,terminal,,
+13701,german,2,0,terminal,,
+13701,german,2,1,terminal,,
+13701,german,2,2,terminal,,
+13701,german,2,5,terminal,,
+13701,german,2,10,terminal,,
+13701,seeds,1,0,open,1,0 0 0 0 0 0 0 0 0
+13701,seeds,1,1,terminal,,
+13701,seeds,1,2,terminal,,
+13701,seeds,1,5,terminal,,
+13701,seeds,1,10,terminal,,
+13701,seeds,2,0,terminal,,
+13701,seeds,2,1,open,1,0 0 0 0 0 0 0 0 0
+13701,seeds,2,2,open,1,0 0 0 0 0 0 0 0 0
+13701,seeds,2,5,terminal,,
+13701,seeds,2,10,terminal,,
+13701,heart,1,0,open,1,0 0 0 0 0 0 0 0 0
+13701,heart,1,1,open,1,0 0 0 0 0 0 0 0 0
+13701,heart,1,2,terminal,,
+13701,heart,1,5,terminal,,
+13701,heart,1,10,terminal,,
+13701,heart,2,0,open,1,0 0 0 0 0 0 0 0 0
+13701,heart,2,1,terminal,,
+13701,heart,2,2,terminal,,
+13701,heart,2,5,terminal,,
+13701,heart,2,10,terminal,,
+13701,banknote,1,0,terminal,,
+13701,banknote,1,1,terminal,,
+13701,banknote,1,2,terminal,,
+13701,banknote,1,5,terminal,,
+13701,banknote,1,10,terminal,,
+13701,banknote,2,0,terminal,,
+13701,banknote,2,1,terminal,,
+13701,banknote,2,2,open,1,0 0 0 0 0 0 0 0 0
+13701,banknote,2,5,terminal,,
+13701,banknote,2,10,terminal,,
+13702,breast_cancer,1,0,open,1,0 0 0 0 0 0 0 0 0
+13702,breast_cancer,1,1,open,1,0 0 0 0 0 0 0 0 0
+13702,breast_cancer,1,2,terminal,,
+13702,breast_cancer,1,5,terminal,,
+13702,breast_cancer,1,10,terminal,,
+13702,breast_cancer,2,0,open,1,0 0 0 0 0 0 0 0 0
+13702,breast_cancer,2,1,open,1,0 0 0 0 0 0 0 0 0
+13702,breast_cancer,2,2,open,1,0 0 0 0 0 0 0 0 0
+13702,breast_cancer,2,5,terminal,,
+13702,breast_cancer,2,10,terminal,,
+13702,wine,1,0,terminal,,
+13702,wine,1,1,terminal,,
+13702,wine,1,2,terminal,,
+13702,wine,1,5,terminal,,
+13702,wine,1,10,terminal,,
+13702,wine,2,0,open,1,0 0 0 0 0 0 0 0 0
+13702,wine,2,1,open,1,0 0 0 0 0 0 0 0 0
+13702,wine,2,2,terminal,,
+13702,wine,2,5,terminal,,
+13702,wine,2,10,terminal,,
+13702,digits,1,0,open,1,0 0 0 0 0 0 0 0 0
+13702,digits,1,1,terminal,,
+13702,digits,1,2,terminal,,
+13702,digits,1,5,terminal,,
+13702,digits,1,10,terminal,,
+13702,digits,2,0,terminal,,
+13702,digits,2,1,terminal,,
+13702,digits,2,2,open,1,0 0 0 0 0 0 0 0 0
+13702,digits,2,5,terminal,,
+13702,digits,2,10,terminal,,
+13702,australian,1,0,open,1,0 0 0 0 0 0 0 0 0
+13702,australian,1,1,open,1,0 0 0 0 0 0 0 0 0
+13702,australian,1,2,open,1,0 0 0 0 0 0 0 0 0
+13702,australian,1,5,terminal,,
+13702,australian,1,10,terminal,,
+13702,australian,2,0,terminal,,
+13702,australian,2,1,terminal,,
+13702,australian,2,2,terminal,,
+13702,australian,2,5,terminal,,
+13702,australian,2,10,terminal,,
+13702,german,1,0,open,1,0 0 0 0 0 0 0 0 0
+13702,german,1,1,open,1,0 0 0 0 0 0 0 0 0
+13702,german,1,2,open,1,0 0 0 0 0 0 0 0 0
+13702,german,1,5,terminal,,
+13702,german,1,10,terminal,,
+13702,german,2,0,terminal,,
+13702,german,2,1,terminal,,
+13702,german,2,2,terminal,,
+13702,german,2,5,terminal,,
+13702,german,2,10,terminal,,
+13702,seeds,1,0,open,1,0 0 0 0 0 0 0 0 0
+13702,seeds,1,1,terminal,,
+13702,seeds,1,2,terminal,,
+13702,seeds,1,5,terminal,,
+13702,seeds,1,10,terminal,,
+13702,seeds,2,0,terminal,,
+13702,seeds,2,1,terminal,,
+13702,seeds,2,2,open,1,0 0 0 0 0 0 0 0 0
+13702,seeds,2,5,terminal,,
+13702,seeds,2,10,terminal,,
+13702,heart,1,0,open,1,0 0 0 0 0 0 0 0 0
+13702,heart,1,1,open,1,0 0 0 0 0 0 0 0 0
+13702,heart,1,2,open,1,0 0 0 0 0 0 0 0 0
+13702,heart,1,5,terminal,,
+13702,heart,1,10,terminal,,
+13702,heart,2,0,terminal,,
+13702,heart,2,1,terminal,,
+13702,heart,2,2,terminal,,
+13702,heart,2,5,terminal,,
+13702,heart,2,10,terminal,,
+13702,banknote,1,0,terminal,,
+13702,banknote,1,1,terminal,,
+13702,banknote,1,2,terminal,,
+13702,banknote,1,5,terminal,,
+13702,banknote,1,10,terminal,,
+13702,banknote,2,0,terminal,,
+13702,banknote,2,1,terminal,,
+13702,banknote,2,2,terminal,,
+13702,banknote,2,5,open,1,0 0 0 0 0 0 0 0 0
+13702,banknote,2,10,terminal,,
+13703,breast_cancer,1,0,terminal,,
+13703,breast_cancer,1,1,terminal,,
+13703,breast_cancer,1,2,terminal,,
+13703,breast_cancer,1,5,terminal,,
+13703,breast_cancer,1,10,terminal,,
+13703,breast_cancer,2,0,open,1,0 0 0 0 0 0 0 0 0
+13703,breast_cancer,2,1,terminal,,
+13703,breast_cancer,2,2,terminal,,
+13703,breast_cancer,2,5,terminal,,
+13703,breast_cancer,2,10,terminal,,
+13703,wine,1,0,open,1,0 0 0 0 0 0 0 0 0
+13703,wine,1,1,terminal,,
+13703,wine,1,2,terminal,,
+13703,wine,1,5,terminal,,
+13703,wine,1,10,terminal,,
+13703,wine,2,0,terminal,,
+13703,wine,2,1,terminal,,
+13703,wine,2,2,terminal,,
+13703,wine,2,5,terminal,,
+13703,wine,2,10,terminal,,
+13703,digits,1,0,terminal,,
+13703,digits,1,1,terminal,,
+13703,digits,1,2,terminal,,
+13703,digits,1,5,terminal,,
+13703,digits,1,10,terminal,,
+13703,digits,2,0,terminal,,
+13703,digits,2,1,terminal,,
+13703,digits,2,2,open,1,0 0 0 0 0 0 0 0 0
+13703,digits,2,5,open,0,0 0 0 0 0 0 0 0 0
+13703,digits,2,10,terminal,,
+13703,australian,1,0,open,1,0 0 0 0 0 0 0 0 0
+13703,australian,1,1,terminal,,
+13703,australian,1,2,terminal,,
+13703,australian,1,5,terminal,,
+13703,australian,1,10,terminal,,
+13703,australian,2,0,terminal,,
+13703,australian,2,1,terminal,,
+13703,australian,2,2,terminal,,
+13703,australian,2,5,terminal,,
+13703,australian,2,10,terminal,,
+13703,german,1,0,open,1,0 0 0 0 0 0 0 0 0
+13703,german,1,1,open,1,0 0 0 0 0 0 0 0 0
+13703,german,1,2,terminal,,
+13703,german,1,5,terminal,,
+13703,german,1,10,terminal,,
+13703,german,2,0,invalid,,
+13703,german,2,1,invalid,,
+13703,german,2,2,invalid,,
+13703,german,2,5,invalid,,
+13703,german,2,10,invalid,,
+13703,seeds,1,0,terminal,,
+13703,seeds,1,1,terminal,,
+13703,seeds,1,2,terminal,,
+13703,seeds,1,5,terminal,,
+13703,seeds,1,10,terminal,,
+13703,seeds,2,0,terminal,,
+13703,seeds,2,1,terminal,,
+13703,seeds,2,2,open,1,0 0 0 0 0 0 0 0 0
+13703,seeds,2,5,open,0,0 0 0 0 0 0 0 0 0
+13703,seeds,2,10,terminal,,
+13703,heart,1,0,open,1,0 0 0 0 0 0 0 0 0
+13703,heart,1,1,open,1,0 0 0 0 0 0 0 0 0
+13703,heart,1,2,open,1,0 0 0 0 0 0 0 0 0
+13703,heart,1,5,terminal,,
+13703,heart,1,10,terminal,,
+13703,heart,2,0,open,1,0 0 0 0 0 0 0 0 0
+13703,heart,2,1,terminal,,
+13703,heart,2,2,terminal,,
+13703,heart,2,5,terminal,,
+13703,heart,2,10,terminal,,
+13703,banknote,1,0,terminal,,
+13703,banknote,1,1,terminal,,
+13703,banknote,1,2,terminal,,
+13703,banknote,1,5,terminal,,
+13703,banknote,1,10,terminal,,
+13703,banknote,2,0,terminal,,
+13703,banknote,2,1,open,1,0 0 0 0 0 0 0 0 0
+13703,banknote,2,2,open,1,0 0 0 0 0 0 0 0 0
+13703,banknote,2,5,terminal,,
+13703,banknote,2,10,terminal,,
+14701,breast_cancer,1,0,terminal,,
+14701,breast_cancer,1,1,terminal,,
+14701,breast_cancer,1,2,terminal,,
+14701,breast_cancer,1,5,terminal,,
+14701,breast_cancer,1,10,terminal,,
+14701,breast_cancer,2,0,open,1,0 0 0 0 0 0 0 0 0
+14701,breast_cancer,2,1,terminal,,
+14701,breast_cancer,2,2,terminal,,
+14701,breast_cancer,2,5,terminal,,
+14701,breast_cancer,2,10,terminal,,
+14701,wine,1,0,open,1,0 0 0 0 0 0 0 0 0
+14701,wine,1,1,terminal,,
+14701,wine,1,2,terminal,,
+14701,wine,1,5,terminal,,
+14701,wine,1,10,terminal,,
+14701,wine,2,0,open,1,0 0 0 0 0 0 0 0 0
+14701,wine,2,1,open,1,0 0 0 0 0 0 0 0 0
+14701,wine,2,2,open,1,0 0 0 0 0 0 0 0 0
+14701,wine,2,5,terminal,,
+14701,wine,2,10,terminal,,
+14701,digits,1,0,terminal,,
+14701,digits,1,1,terminal,,
+14701,digits,1,2,terminal,,
+14701,digits,1,5,terminal,,
+14701,digits,1,10,terminal,,
+14701,digits,2,0,terminal,,
+14701,digits,2,1,terminal,,
+14701,digits,2,2,terminal,,
+14701,digits,2,5,terminal,,
+14701,digits,2,10,terminal,,
+14701,australian,1,0,open,0,0 0 0 0 0 0 0 6 0
+14701,australian,1,1,open,1,0 0 0 0 0 0 0 0 0
+14701,australian,1,2,open,1,0 0 0 0 0 0 0 0 0
+14701,australian,1,5,terminal,,
+14701,australian,1,10,terminal,,
+14701,australian,2,0,terminal,,
+14701,australian,2,1,terminal,,
+14701,australian,2,2,terminal,,
+14701,australian,2,5,terminal,,
+14701,australian,2,10,terminal,,
+14701,german,1,0,open,1,0 0 0 0 0 0 0 0 0
+14701,german,1,1,open,1,0 0 0 0 0 0 0 0 0
+14701,german,1,2,open,1,0 0 0 0 0 0 0 0 0
+14701,german,1,5,terminal,,
+14701,german,1,10,terminal,,
+14701,german,2,0,terminal,,
+14701,german,2,1,terminal,,
+14701,german,2,2,terminal,,
+14701,german,2,5,terminal,,
+14701,german,2,10,terminal,,
+14701,seeds,1,0,open,0,0 0 0 0 0 16 8 0 0
+14701,seeds,1,1,open,1,0 0 0 0 0 0 0 0 0
+14701,seeds,1,2,terminal,,
+14701,seeds,1,5,terminal,,
+14701,seeds,1,10,terminal,,
+14701,seeds,2,0,terminal,,
+14701,seeds,2,1,terminal,,
+14701,seeds,2,2,terminal,,
+14701,seeds,2,5,open,1,0 0 0 0 0 0 0 0 0
+14701,seeds,2,10,terminal,,
+14701,heart,1,0,terminal,,
+14701,heart,1,1,terminal,,
+14701,heart,1,2,terminal,,
+14701,heart,1,5,terminal,,
+14701,heart,1,10,terminal,,
+14701,heart,2,0,terminal,,
+14701,heart,2,1,terminal,,
+14701,heart,2,2,terminal,,
+14701,heart,2,5,terminal,,
+14701,heart,2,10,terminal,,
+14701,banknote,1,0,terminal,,
+14701,banknote,1,1,terminal,,
+14701,banknote,1,2,terminal,,
+14701,banknote,1,5,terminal,,
+14701,banknote,1,10,terminal,,
+14701,banknote,2,0,open,1,0 0 0 0 0 0 0 0 0
+14701,banknote,2,1,open,1,0 0 0 0 0 0 0 0 0
+14701,banknote,2,2,open,1,0 0 0 0 0 0 0 0 0
+14701,banknote,2,5,terminal,,
+14701,banknote,2,10,terminal,,
+14702,breast_cancer,1,0,open,1,0 0 0 0 0 0 0 0 0
+14702,breast_cancer,1,1,terminal,,
+14702,breast_cancer,1,2,terminal,,
+14702,breast_cancer,1,5,terminal,,
+14702,breast_cancer,1,10,terminal,,
+14702,breast_cancer,2,0,open,1,0 0 0 0 0 0 0 0 0
+14702,breast_cancer,2,1,open,1,0 0 0 0 0 0 0 0 0
+14702,breast_cancer,2,2,open,1,0 0 0 0 0 0 0 0 0
+14702,breast_cancer,2,5,terminal,,
+14702,breast_cancer,2,10,terminal,,
+14702,wine,1,0,open,1,0 0 0 0 0 0 0 0 0
+14702,wine,1,1,open,1,0 0 0 0 0 0 0 0 0
+14702,wine,1,2,terminal,,
+14702,wine,1,5,terminal,,
+14702,wine,1,10,terminal,,
+14702,wine,2,0,open,1,0 0 0 0 0 0 0 0 0
+14702,wine,2,1,open,1,0 0 0 0 0 0 0 0 0
+14702,wine,2,2,terminal,,
+14702,wine,2,5,terminal,,
+14702,wine,2,10,terminal,,
+14702,digits,1,0,open,0,0 0 0 0 0 0 8 4 0
+14702,digits,1,1,open,1,0 0 0 0 0 0 0 0 0
+14702,digits,1,2,terminal,,
+14702,digits,1,5,terminal,,
+14702,digits,1,10,terminal,,
+14702,digits,2,0,terminal,,
+14702,digits,2,1,terminal,,
+14702,digits,2,2,terminal,,
+14702,digits,2,5,open,1,0 0 0 0 0 0 0 0 0
+14702,digits,2,10,terminal,,
+14702,australian,1,0,open,1,0 0 0 0 0 0 0 0 0
+14702,australian,1,1,open,1,0 0 0 0 0 0 0 0 0
+14702,australian,1,2,terminal,,
+14702,australian,1,5,terminal,,
+14702,australian,1,10,terminal,,
+14702,australian,2,0,terminal,,
+14702,australian,2,1,terminal,,
+14702,australian,2,2,terminal,,
+14702,australian,2,5,terminal,,
+14702,australian,2,10,terminal,,
+14702,german,1,0,open,1,0 0 0 0 0 0 0 0 0
+14702,german,1,1,open,1,0 0 0 0 0 0 0 0 0
+14702,german,1,2,open,1,0 0 0 0 0 0 0 0 0
+14702,german,1,5,open,1,0 0 0 0 0 0 0 0 0
+14702,german,1,10,terminal,,
+14702,german,2,0,terminal,,
+14702,german,2,1,terminal,,
+14702,german,2,2,open,1,0 0 0 0 0 0 0 0 0
+14702,german,2,5,terminal,,
+14702,german,2,10,terminal,,
+14702,seeds,1,0,open,1,0 0 0 0 0 0 0 0 0
+14702,seeds,1,1,terminal,,
+14702,seeds,1,2,terminal,,
+14702,seeds,1,5,terminal,,
+14702,seeds,1,10,terminal,,
+14702,seeds,2,0,terminal,,
+14702,seeds,2,1,terminal,,
+14702,seeds,2,2,terminal,,
+14702,seeds,2,5,terminal,,
+14702,seeds,2,10,terminal,,
+14702,heart,1,0,open,1,0 0 0 0 0 0 0 0 0
+14702,heart,1,1,open,1,0 0 0 0 0 0 0 0 0
+14702,heart,1,2,open,1,0 0 0 0 0 0 0 0 0
+14702,heart,1,5,terminal,,
+14702,heart,1,10,terminal,,
+14702,heart,2,0,terminal,,
+14702,heart,2,1,terminal,,
+14702,heart,2,2,terminal,,
+14702,heart,2,5,open,1,0 0 0 0 0 0 0 0 0
+14702,heart,2,10,terminal,,
+14702,banknote,1,0,terminal,,
+14702,banknote,1,1,terminal,,
+14702,banknote,1,2,terminal,,
+14702,banknote,1,5,terminal,,
+14702,banknote,1,10,terminal,,
+14702,banknote,2,0,terminal,,
+14702,banknote,2,1,open,1,0 0 0 0 0 0 0 0 0
+14702,banknote,2,2,open,1,0 0 0 0 0 0 0 0 0
+14702,banknote,2,5,terminal,,
+14702,banknote,2,10,terminal,,
+14703,breast_cancer,1,0,terminal,,
+14703,breast_cancer,1,1,terminal,,
+14703,breast_cancer,1,2,terminal,,
+14703,breast_cancer,1,5,terminal,,
+14703,breast_cancer,1,10,terminal,,
+14703,breast_cancer,2,0,open,1,0 0 0 0 0 0 0 0 0
+14703,breast_cancer,2,1,terminal,,
+14703,breast_cancer,2,2,terminal,,
+14703,breast_cancer,2,5,terminal,,
+14703,breast_cancer,2,10,terminal,,
+14703,wine,1,0,open,1,0 0 0 0 0 0 0 0 0
+14703,wine,1,1,terminal,,
+14703,wine,1,2,terminal,,
+14703,wine,1,5,terminal,,
+14703,wine,1,10,terminal,,
+14703,wine,2,0,terminal,,
+14703,wine,2,1,terminal,,
+14703,wine,2,2,terminal,,
+14703,wine,2,5,terminal,,
+14703,wine,2,10,terminal,,
+14703,digits,1,0,terminal,,
+14703,digits,1,1,terminal,,
+14703,digits,1,2,terminal,,
+14703,digits,1,5,terminal,,
+14703,digits,1,10,terminal,,
+14703,digits,2,0,terminal,,
+14703,digits,2,1,terminal,,
+14703,digits,2,2,terminal,,
+14703,digits,2,5,terminal,,
+14703,digits,2,10,terminal,,
+14703,australian,1,0,open,1,0 0 0 0 0 0 0 0 0
+14703,australian,1,1,terminal,,
+14703,australian,1,2,terminal,,
+14703,australian,1,5,terminal,,
+14703,australian,1,10,terminal,,
+14703,australian,2,0,terminal,,
+14703,australian,2,1,terminal,,
+14703,australian,2,2,terminal,,
+14703,australian,2,5,terminal,,
+14703,australian,2,10,terminal,,
+14703,german,1,0,open,1,0 0 0 0 0 0 0 0 0
+14703,german,1,1,open,1,0 0 0 0 0 0 0 0 0
+14703,german,1,2,open,1,0 0 0 0 0 0 0 0 0
+14703,german,1,5,terminal,,
+14703,german,1,10,terminal,,
+14703,german,2,0,open,1,0 0 0 0 0 0 0 0 0
+14703,german,2,1,open,1,0 0 0 0 0 0 0 0 0
+14703,german,2,2,terminal,,
+14703,german,2,5,terminal,,
+14703,german,2,10,terminal,,
+14703,seeds,1,0,terminal,,
+14703,seeds,1,1,terminal,,
+14703,seeds,1,2,terminal,,
+14703,seeds,1,5,terminal,,
+14703,seeds,1,10,terminal,,
+14703,seeds,2,0,terminal,,
+14703,seeds,2,1,open,1,0 0 0 0 0 0 0 0 0
+14703,seeds,2,2,open,1,0 0 0 0 0 0 0 0 0
+14703,seeds,2,5,terminal,,
+14703,seeds,2,10,terminal,,
+14703,heart,1,0,open,1,0 0 0 0 0 0 0 0 0
+14703,heart,1,1,open,1,0 0 0 0 0 0 0 0 0
+14703,heart,1,2,open,1,0 0 0 0 0 0 0 0 0
+14703,heart,1,5,terminal,,
+14703,heart,1,10,terminal,,
+14703,heart,2,0,open,1,0 0 0 0 0 0 0 0 0
+14703,heart,2,1,terminal,,
+14703,heart,2,2,terminal,,
+14703,heart,2,5,terminal,,
+14703,heart,2,10,terminal,,
+14703,banknote,1,0,terminal,,
+14703,banknote,1,1,terminal,,
+14703,banknote,1,2,terminal,,
+14703,banknote,1,5,terminal,,
+14703,banknote,1,10,terminal,,
+14703,banknote,2,0,terminal,,
+14703,banknote,2,1,terminal,,
+14703,banknote,2,2,terminal,,
+14703,banknote,2,5,open,1,0 0 0 0 0 0 0 0 0
+14703,banknote,2,10,terminal,,
