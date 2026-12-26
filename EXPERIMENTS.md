@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E154 DONE · 140 ô mở. Fair 58,4152% hòa 4 baseline. Score 54,947%. Không đạt ứng dụng. Median speedup 16,14x so DP nội bộ fair. 1 cảnh báo hội tụ.
 - E153 DONE · 6912 điểm lưới khớp 12 cây, 1464 gap dương, 72 chạm 1 phần 4. Bốn heuristic đồng nhất khi fair.
 - E152 DONE · Đọc thuật toán EC2, EFFECXTIVE, ASR và các công trình về adaptivity. Khóa giao thức.
 - E151 DONE · PARTIAL 7 trên 9 truy vấn OpenAlex bị 429, chuyển sang Crossref và bài gốc.
@@ -187,6 +188,7 @@
 | E151 | DONE | PARTIAL 7 trên 9 truy vấn OpenAlex bị 429, chuyển sang Crossref và bài gốc. |
 | E152 | DONE | Đọc thuật toán EC2, EFFECXTIVE, ASR và các công trình về adaptivity. Khóa giao thức. |
 | E153 | DONE | 6912 điểm lưới khớp 12 cây, 1464 gap dương, 72 chạm 1 phần 4. Bốn heuristic đồng nhất khi fair. |
+| E154 | DONE | 140 ô mở. Fair 58,4152% hòa 4 baseline. Score 54,947%. Không đạt ứng dụng. Median speedup 16,14x so DP nội bộ fair. 1 cảnh báo hội tụ. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -489,6 +491,12 @@ python neuro/benchsrc.py đối chiếu Crossref và PDF gốc · results/E152
 6912 điểm lưới khớp 12 cây, 1464 gap dương, 72 chạm 1 phần 4. Bốn heuristic đồng nhất khi fair.
 
 python neuro/bench_verify.py kiểm định chính sách, cận và shortcut trên 6912 bài toán · results/E153
+
+### E154 · 2026-12-26T06:31:56Z · DONE
+
+140 ô mở. Fair 58,4152% hòa 4 baseline. Score 54,947%. Không đạt ứng dụng. Median speedup 16,14x so DP nội bộ fair. 1 cảnh báo hội tụ.
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python neuro/benchmark.py 154, 6 seed theo bench.md · results/E154
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
