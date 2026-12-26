@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E159 DONE · 18 exact matches at k8. Synthetic two groups k128 budget64 used 814385 planning states. No general speed claim.
 **Chốt E158** · GO cho cận lý thuyết và tăng tốc lập kế hoạch khi đồng xác suất. NO-GO cho tuyên bố cải thiện quyết định. Ba bộ giải khớp 140 trên 140. Main 18 trang, S33 nêu giao thức. Không đổi tiêu chí sau khi xem kết quả.
 
 - E158 DONE · DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative.
@@ -199,6 +200,7 @@
 | E156 | DONE | GOSDT normalized fit returned but sklearn removed force_all_finite. DL build pending. |
 | E157 | DONE | GOSDT matched all 140 optima with zero unsafe stops. DL85 optional booster import needs cvxpy. |
 | E158 | DONE | DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative. |
+| E159 | DONE | 18 exact matches at k8. Synthetic two groups k128 budget64 used 814385 planning states. No general speed claim. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -531,6 +533,12 @@ Rerun with sklearn API keyword compatibility shim and DL85 · results/E157
 DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative.
 
 DL85Classifier excluding unused booster imports · results/E158
+
+### E159 · 2026-12-26T19:54:21Z · DONE
+
+18 exact matches at k8. Synthetic two groups k128 budget64 used 814385 planning states. No general speed claim.
+
+python neuro/orbits.py 159. Exact grouped deadline DP vs singleton for k8 all deadlines, synthetic reversal stress k16 to 128, r1. Require equality and no truth array. · results/E159
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
