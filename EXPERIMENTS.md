@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+**Chốt E158** · GO cho cận lý thuyết và tăng tốc lập kế hoạch khi đồng xác suất. NO-GO cho tuyên bố cải thiện quyết định. Ba bộ giải khớp 140 trên 140. Main 18 trang, S33 nêu giao thức. Không đổi tiêu chí sau khi xem kết quả.
+
 - E158 DONE · DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative.
 - E157 DONE · GOSDT matched all 140 optima with zero unsafe stops. DL85 optional booster import needs cvxpy.
 - E156 DONE · GOSDT normalized fit returned but sklearn removed force_all_finite. DL build pending.
