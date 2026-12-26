@@ -1,0 +1,145 @@
+{
+  "Adaptive Submodular Ranking and Routing": "HTTP Error 429: Too Many Requests",
+  "Near-Optimal Bayesian Active Learning with Noisy Observations": "HTTP Error 429: Too Many Requests",
+  "Optimal Decision Trees via Dynamic Programming": "HTTP Error 429: Too Many Requests",
+  "Stochastic Function Certification with Correlations": "HTTP Error 429: Too Many Requests",
+  "Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem": "HTTP Error 429: Too Many Requests",
+  "Optimal decision tree learning for boolean functions": "HTTP Error 429: Too Many Requests",
+  "Decision Region Determination": [
+    {
+      "title": "A Strongly-Polynomial Polylogarithmic Approximation Algorithm for Decision Region Determination",
+      "doi": "https://doi.org/10.5281/zenodo.25430042",
+      "publication_year": 2026,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://zenodo.org/records/25430043/files/Voskresenskii_2026_Polylogarithmic_Approximation_DRD.pdf",
+        "any_repository_has_fulltext": true
+      }
+    },
+    {
+      "title": "Determination of the feasibility region for the decision variables in the coordinate control",
+      "doi": null,
+      "publication_year": 2011,
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      }
+    },
+    {
+      "title": "Determination of the HIFU Treatment Region Based on Wavelet and Fuzzy Decision",
+      "doi": null,
+      "publication_year": 2009,
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      }
+    },
+    {
+      "title": "Determination of Erosion-Prone Areas using GIS and Multi-Criteria Decision-Making Models: A Case Study: Bagheran Birjand Region",
+      "doi": "https://doi.org/10.47176/jwss.25.1.34902",
+      "publication_year": 2021,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://jstnar.iut.ac.ir/files/site1/user_files_df6acd/chezgi_javad-A-10-3490-2-d8800a4.pdf",
+        "any_repository_has_fulltext": false
+      }
+    },
+    {
+      "title": "Determination of the Decision to Choose Non-Subsidized Home Ownership Loans at PT. Bank Tabungan Negara North Sumatra Region",
+      "doi": "https://doi.org/10.47750/qas/23.191.07",
+      "publication_year": 2022,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://doi.org/10.47750/qas/23.191.07",
+        "any_repository_has_fulltext": false
+      }
+    },
+    {
+      "title": "Determination Towards Decision of Public Response in Flood Situation: Case Study in Urban Flood Prone Area in Central Region in Thailand",
+      "doi": "https://doi.org/10.35762/aer.2014.36.3.7",
+      "publication_year": 2014,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.tci-thaijo.org/index.php/aer/article/download/18801/16568",
+        "any_repository_has_fulltext": true
+      }
+    }
+  ],
+  "Stochastic score classification unit cost nonadaptive optimal threshold": [
+    {
+      "title": "Nonadaptive Stochastic Score Classification and Explainable Half-Space Evaluation",
+      "doi": "https://doi.org/10.1287/opre.2023.0431",
+      "publication_year": 2024,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2111.05687",
+        "any_repository_has_fulltext": true
+      }
+    },
+    {
+      "title": "Two 6-approximation Algorithms for the Stochastic Score Classification Problem",
+      "doi": "https://doi.org/10.48550/arxiv.2212.02370",
+      "publication_year": 2022,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2212.02370",
+        "any_repository_has_fulltext": true
+      }
+    },
+    {
+      "title": "Adaptive sensing beyond nonadaptive information limits: End-to-end codesign of geometry, policy, and inference",
+      "doi": "https://doi.org/10.1103/89c7-61d3",
+      "publication_year": 2026,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://doi.org/10.1103/89c7-61d3",
+        "any_repository_has_fulltext": true
+      }
+    },
+    {
+      "title": "Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem",
+      "doi": "https://doi.org/10.1007/978-3-031-18367-6_10",
+      "publication_year": 2022,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2208.03810",
+        "any_repository_has_fulltext": true
+      }
+    },
+    {
+      "title": "Stochastic Function Certification with Correlations",
+      "doi": "https://doi.org/10.48550/arxiv.2604.02611",
+      "publication_year": 2026,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2604.02611",
+        "any_repository_has_fulltext": true
+      }
+    },
+    {
+      "title": "Identifying Approximate Minimizers Under Stochastic Uncertainity",
+      "doi": "https://doi.org/10.4230/lipics.icalp.2025.8",
+      "publication_year": 2025,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol334-icalp2025/LIPIcs.ICALP.2025.8/LIPIcs.ICALP.2025.8.pdf",
+        "any_repository_has_fulltext": true
+      }
+    }
+  ],
+  "simple games desirability ordering threshold functions": "HTTP Error 429: Too Many Requests"
+}
