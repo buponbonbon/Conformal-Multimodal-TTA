@@ -3,6 +3,8 @@
 ## Tiếp tục từ đây
 
 **Chốt E160** · Main 20 trang và phụ lục 39 trang, mỗi bản 4 hình. DP theo nhóm chỉ hữu ích khi có chữ ký lặp. 128 nhãn trên mô phỏng hai nhóm, 23 trên 140 cấu hình thực sự gộp được ở mỗi phân phối. Giữ kết luận E158 về quyết định.
+- E160 DONE · 280 exact matches. Per law 23 of 140 compressed, median 256 representatives. LBFGS warning retained.
+- E159 DONE · 18 exact matches at k8. Synthetic two groups k128 budget64 used 814385 planning states. No general speed claim.
 **Chốt E158** · GO cho cận lý thuyết và tăng tốc lập kế hoạch khi đồng xác suất. NO-GO cho tuyên bố cải thiện quyết định. Ba bộ giải khớp 140 trên 140. Main 18 trang, S33 nêu giao thức. Không đổi tiêu chí sau khi xem kết quả.
 
 - E158 DONE · DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative.
