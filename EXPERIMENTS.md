@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E158 DONE · DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative.
 - E157 DONE · GOSDT matched all 140 optima with zero unsafe stops. DL85 optional booster import needs cvxpy.
 - E156 DONE · GOSDT normalized fit returned but sklearn removed force_all_finite. DL build pending.
 - E155 DONE · STreeD completed 140 panels. GOSDT false convergence on first unscaled fit. DL build retried with GCC.
@@ -195,6 +196,7 @@
 | E155 | DONE | STreeD completed 140 panels. GOSDT false convergence on first unscaled fit. DL build retried with GCC. |
 | E156 | DONE | GOSDT normalized fit returned but sklearn removed force_all_finite. DL build pending. |
 | E157 | DONE | GOSDT matched all 140 optima with zero unsafe stops. DL85 optional booster import needs cvxpy. |
+| E158 | DONE | DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -521,6 +523,12 @@ Normalized GOSDT and DL85 cross-check on E155 tables · results/E156
 GOSDT matched all 140 optima with zero unsafe stops. DL85 optional booster import needs cvxpy.
 
 Rerun with sklearn API keyword compatibility shim and DL85 · results/E157
+
+### E158 · 2026-12-26T06:37:04Z · DONE
+
+DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative.
+
+DL85Classifier excluding unused booster imports · results/E158
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
