@@ -1,4 +1,4 @@
-# When can a label audit stop? Joint guarantees for classifier comparisons
+# When does adaptive label auditing help? Joint guarantees for classifier comparisons
 
 Applied Intelligence working draft. Compile independently with TeX Live, BibTeX, TikZ and Times fonts. The Springer Nature sn-jnl class and numerical sn-mathphys-num style are from the mirror https://github.com/DanySK/template-latex-springer-nature-sn-jnl at 2acc65a7388e6ea1dc293102aff5d27aa6976a1d. The journal guidelines returned HTTP 503. Check current length, style and review requirements before upload.
 
@@ -16,7 +16,7 @@ Both documents use references.bib. Reference numbering is local to each PDF. Rep
 
 ## Reference checks
 
-The manuscript cites 107 entries. The 25 related records added after E136 have metadata in results/E137, E140 and E143. The latest supplement includes the general cap, query costs and all negative findings in S27. The prior DOI audit covers the original records. Additional entry sbfe was checked separately against Crossref (10.1137/1.9781611973402.107, SODA 2014, online 2013).
+The main and supplement together cite 112 distinct entries. E148 contains five additional bibliographic records. The 25 related records added after E136 have metadata in results/E137, E140 and E143. See S27 for query costs, S28 for the adaptivity tests and S29–S32 for the additional planning and imaging results. The prior DOI audit covers the original records. Additional entry sbfe was checked separately against Crossref (10.1137/1.9781611973402.107, SODA 2014, online 2013).
 
 Run `python3 check_doi.py` with Crossref and DataCite access. A nonzero exit indicates mismatches or incomplete access. The script never overwrites the audit. For the independent implementation see review/audit.py and review/certificate.py. Run them at the repository root with the external RSNA files in /tmp/cxr34 and claims/inputs.sha256 available. Use an empty results directory for E074 and E075.
 

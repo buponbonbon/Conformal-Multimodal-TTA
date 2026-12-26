@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- **Sau E150 · [Main 17 trang](paper/main.pdf) · [Supplement 43 trang](paper/supplementary.pdf) · [Adaptivity gap](neuro/gap.md)**. Trần 25 điểm cho hai truy vấn công bằng độc lập. Split mới 54 trên 57 qua điều kiện, 5 trên 513 mức có lợi, tối đa 6,25 điểm xác suất theo mô hình. Chưa đạt mục tiêu tiết kiệm thực địa.
 - E150 DONE · 20702 phép kiểm giá có thứ tự khớp
 - E149 DONE · 27 phép kiểm khớp. Seeds b=5 đạt 192 so 176 trên 256, không phải replay.
 - E148 DONE · Năm metadata khớp, bốn abstract. Liên quan simple games và SBFC có tương quan.
