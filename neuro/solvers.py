@@ -13,8 +13,8 @@ with open('results/E'+sys.argv[1]+'/'+m+'.csv','w') as file:
         model=STreeDInstanceCostSensitiveClassifier(max_depth=5,time_limit=4,verbose=False)
         model.fit(X,np.c_[257*t,1-t].astype(float))
     elif m=='go':
-        model=GOSDTClassifier(depth_budget=5,time_limit=4,regularization=.005)
-        model.fit(X,t,cost_matrix=np.array([[0.,257.],[1.,0.]]))
+        model=GOSDTClassifier(depth_budget=5,time_limit=4,regularization=1e-7,allow_small_reg=True)
+        model.fit(X,t,cost_matrix=np.array([[0.,257.],[1.,0.]])/(257*256))
     else:
         from pydl85 import DL85Classifier
         model=DL85Classifier(max_depth=5,time_limit=4)
