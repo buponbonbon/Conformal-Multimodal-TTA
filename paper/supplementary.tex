@@ -16,7 +16,7 @@
 \renewcommand{\theequation}{S\arabic{equation}}
 \renewcommand{\thetable}{S\arabic{table}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
+\setlength{\parskip}{3pt plus 1pt}
 \renewcommand{\arraystretch}{1.2}
 \newcommand{\head}[1]{\par\medskip{\color{navy}\bfseries #1}\par}
 \newcommand{\K}{K_{\star}}
@@ -26,7 +26,7 @@
 \newcommand{\code}[1]{\texttt{\small #1}}
 \providecommand{\bibcommenthead}{}
 \setlength{\emergencystretch}{2em}
-\usepackage{tikz,amsthm}
+\usepackage{graphicx,tikz,amsthm}
 \definecolor{ink}{HTML}{153F50}
 \definecolor{rust}{HTML}{AA4825}
 \renewcommand{\thefigure}{S\arabic{figure}}
@@ -75,7 +75,6 @@ For a reviewed set with $a$ positive answers, the number of positive labels can 
 
 For fixed reviewed changes $(u,v)$, let $s$ be the number of additional positives among unreviewed cases. Prefix sums give the minimum margin and the first $s$ unreviewed cases realizing it. We retain both the global minimum and a violating vector with the fewest reviewed differences. These need not coincide. If there are no failures, certification is immediate. Otherwise, a vector using $h$ reviewed disagreements remains feasible after any $r-h$ new reviews, as each answer consumes at most one unit of slack. Changing $r$ after a query would break this argument.
 
-\clearpage
 \section{Exact budget for one comparison}
 \head{S2.1. Exchange proof, including tied coefficients}
 Index two unreviewed positions by $i,j$ with $d_i\leq d_j$. A plan assigns status 0, unknown, or 1. An inversion is a pair of statuses ordered oppositely to $0 < {?} < 1$. Let $S'$ be the plan after sorting that pair. For every truth feasible under $S'$, construct a truth feasible under the original plan $S$ as follows.
@@ -108,7 +107,6 @@ A failed test rules out smaller $y$ at that $x$. Moving to larger $x$ never requ
 \head{S2.3. Avoiding repeated sorting}
 Precompute original prefix sums $F$ in ascending order, and eligible prefix sums $L$ ascending for zeros and $H$ descending for ones. Let $l_j,h_j$ count eligible zeros and ones in the first $j$ original positions. Of these, $\alpha=\min(x,l_j)$ and $\beta=\max(0,h_j-h+y)$ were removed. The retained prefix length is $j-\alpha-\beta$, with sum $F(j)-L(\alpha)-H(y)+H(y-\beta)$. These expressions apply to the optimistic case because $x+y\leq m$. The forward difference evaluated over original positions is nondecreasing even across deletions, as both coefficient and retained count are nondecreasing. Binary search therefore recovers the minimizing retained prefix. Only the first $r$ entries of the merged reviewed lists matter for adverse flips. This gives the stated $O(n\log n+(m+1)(r+1)^2\log(m+2))$ time and $O(n)$ space.
 
-\clearpage
 \section{Simultaneous claims and the complexity boundary}
 \head{S3.1. Quantifiers and common order}
 For any fixed plan, $\forall z\,\forall j$ is equivalent to $\forall j\,\forall z$. In contrast, requiring one plan that works for all comparisons is stronger than allowing a different plan for each. If all rows admit a common weak coefficient order, every exchange in Section S2 works on every row. Sorting by the sum of coefficients discovers a candidate order. Under coordinatewise comparability, equal sums imply identical vectors. Check monotonicity on each row before using this shortcut. Total time is at most $q$ times the single-contrast bound, including the search for a common order.
@@ -127,7 +125,6 @@ Conversely, suppose $t_j=0$ for some element. Set free upper set positions to ze
 \head{S3.3. Scope and finite checks}
 The reduction requires existing reviews and a variable number of comparators. Section S12 covers fixed comparator counts. For three sets and three elements, the construction was checked for $r=0,1,2$. Across all nonempty row patterns and selected set masks, 168 distinct rows were checked using direct pair counts. Combining rows gave $3\cdot7^3\cdot 8=8{,}232$ logical cases. These reuse row results and are not independent trials.
 
-\clearpage
 \section{Bounds for the shared two-comparator plan}
 \head{S4.1. Logical cover formulation}
 If a truth $z$ violates at least one claim and uses $h(z)\leq r$ disagreements on previously reviewed cases, it must be excluded by the new plan. With $x_{ib}=1$ if case $i$ is newly reviewed with answer $b$, the exact family of constraints is
@@ -152,7 +149,6 @@ For the upper bound take the union of the two exact single plans. Normalize each
 
 For RSNA at $r=1$, the gain over the raw union was $1{,}305/14{,}221=9.18\%$ and over the pruned union $185/13{,}101=1.41\%$. On Kermany the corresponding values were $10/313=3.19\%$ and $1/304=0.33\%$.
 
-\clearpage
 \section{Prediction tables, endpoints and additional results}
 \head{S5.1. Secondary analysis}
 We used public predictions from Pan \cite{pan}. Kermany test predictions were joined by unique basename after normalizing path separators, with a common binary label across the three files. RSNA predictions were joined by patientId to the target table with exactly matching keys. All scores were finite. The internal label was pneumonia \cite{kermany}. The primary RSNA label was lung opacity versus all other rows \cite{shih}. The subset omitted 11,821 rows designated abnormal without lung opacity. The underlying repository reports different pretraining for DenseNet and the other networks. An empirical winner was selected separately per pair. The common candidate for the later joint analysis was chosen after seeing these contrasts. No analysis was blinded to earlier phases.
@@ -183,7 +179,6 @@ At radii $0,1,2,5$, the two Kermany DenseNet leads passed at 0 and 1 only. The f
 \head{S5.3. Interpretation of a negative result}
 For the two primary samples, the largest permitted integer counts at 1\% were five and 266. Only Kermany met the criterion. The single change on the RSNA subset is an informative illustration of a near-threshold claim, but it cannot be used to replace the negative result on full RSNA. Candidate upper budgets need not improve substantially on existing heuristic plans to give informative lower bounds.
 
-\clearpage
 \section{Reader replay and a separate multi-panel check}
 \head{S6.1. Review sources and design}
 We matched 810 posteroanterior images for 532 people between the four-finding test set and the all-finding reader table \cite{labels,maj,nab}. We used pneumothorax, present as a separate binary field in both resources. The initial reference was the Pneumothorax token in NIH Finding Labels. Adjudication changed 43 negatives to positive and 57 positives to negative, giving 100 positives instead of 114. The references differ in construction, so these differences cannot all be interpreted as proven errors.
@@ -217,9 +212,8 @@ An earlier, distinct cost check used all six panels and $r=0$. For undoubled ran
 \max_{|t|\leq\delta n}\left[h(t)+\sum_{i\in S}(c_i-t)a_i+
 \sum_{i\notin S}\min(0,c_i-t)\right].
 \end{equation}
-The derivation and numerical validation continue on the following page.
 
-\clearpage
+
 \head{S6.4. Dual identity and hindsight computation}
 Let $q_0$ be the number of verified positives, $s$ a minimizing count of additional positives and $c_{(i)}$ the ordered unreviewed coefficients. With $p=q_0+s$, a price attaining equality belongs to
 \begin{equation}
@@ -251,7 +245,6 @@ Study code & Masked for review.\\
 \head{S7.2. Computational checks}
 The prediction-table analysis used Python, NumPy, SciPy, Node.js and Chromium \cite{numpy,scipy}. Independent pair counts assign two units per win and one per tie. The first combined implementation check (E035) multiplied this doubled count by two again. That assertion failed. The corrected checker (E036) changed the multiplicative factor from 20,000 to 10,000 without changing the decision engine.
 
-\clearpage
 \head{S7.3. Experiment map and interpretation}
 \begin{center}
 \small
@@ -280,7 +273,6 @@ The single-claim application computes a current certificate, a most adverse assi
 \head{S7.5. Reproducibility and governance}
 Start with the pinned data and scripts in a fresh analysis checkout. Follow the source-file checks in \code{a3/replay.py} and \code{claims/fragility.py}. Historical analyses used different outcome assumptions, so results should be joined by run identifier, panel definition and residual cap. Use only de-identified inputs with appropriate permissions.
 
-\clearpage
 \section{Exploratory checks after the primary analysis}
 \head{S8.1. Sensitivity to residual errors (E046, E048)}
 With full review let $p$ be the number of positive answers. For $a$ added positives take the $a$ smallest coefficients among negatives. For $b$ removals take the $b$ largest among positives. This minimizes the rank sum at each $(a,b)$. We find the smallest $a+b$ failing either strict inequality, counting a missing class as failure. For partial review, also minimize over prefixes of the sorted free coefficients. Results condition on historical answers for the CNNs and adjudication for NIH.
@@ -305,7 +297,6 @@ All 24 eight-case checks matched enumeration (10 feasible). At 45 seconds per in
 
 \head{S8.3. Transfer and software (E050--052)}
 On the \href{https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic}{Wisconsin diagnostic breast cancer data}, a stratified 40\% test split (228 cases, seed 5001, malignancy positive) gave histogram gradient boosting AUROC differences of $-0.00387$ versus standardized logistic regression and $+0.11415$ versus a depth-three tree. At score 0.5, sensitivity and specificity differences were $-0.0471,+0.0070$ and $+0.0471,+0.0350$, respectively. For each endpoint, sum signed prediction differences in its reference class. Sort the changes caused by toggling each class membership and stop at a nonpositive sum. First failure counts were 0 and 1 versus logistic regression, 4 and 5 versus the tree (100 synthetic endpoint checks). The offline export reproduced 40 Python counts across two viewport sizes. No human factors assessment was made.
-\clearpage
 \section{Estimation and certification}
 \head{S9.1. Sampling with replacement (E049)}
 On NIH let $h_i$ be the summed doubled rank difference divided by $10n$. Estimate the means of $z$ and $hz$ by their historical means plus the sample mean of each adjudication residual divided by $nq_i$, where $q_i$ is the draw probability. The plug-in ratio divides the estimated mean of $hz$ by $\hat p(1-\hat p)$ where $\hat p$ estimates prevalence. The ratio need not be unbiased. Uniform sampling used $1/n$. Targeted sampling mixed 20\% uniform with 80\% proportional to $|h_i|$. Each cell used 500 repetitions (seed 4901). One invalid prevalence in the uniform 100-draw cell was treated as no positive decision.
@@ -314,7 +305,6 @@ The adjudicated difference was 0.09440. At 300 draws uniform and targeted estima
 \head{S9.2. Sampling without replacement}
 On the same NIH table we applied the LURE weights of Kossen et al.\ \cite{kossen21a} separately to the two residual means in S9 (500 repetitions, seed 5401). We sampled without replacement, either uniformly or proportionally to fixed weights $0.2+0.8|h_i|/\overline{|h|}$ renormalized over remaining images. At 300 distinct images, uniform and targeted root mean squared errors were 0.01352 and 0.01184. All estimates exceeded 0.01. Of 500 estimates, 156 and 184 exceeded 0.10, respectively. At census both recovered the exact difference. These frequencies concern uncalibrated point decisions on one finite table. LURE corrects the component means, not the nonlinear ratio.
 
-\clearpage
 \section{Proportional residual caps and additional score tables}
 \head{S10.1. Conditional exclusion across review sizes (E054--056)}
 For a fixed answer vector $y$ and $k$ selected images, set $r(k)=\lfloor\rho k\rfloor$. The set of feasible review sizes need not be upward closed. We use monotonicity in the allowed number of errors for a \emph{fixed} selection instead. All statements below concern the historical-answer scenario. They do not rule out obtaining different answers.
@@ -335,7 +325,6 @@ On each interval upper-bound the concave $B$ by its active affine line at the mi
 For RSNA, the zero-error bound of 12,442 forces at least one permitted error at 2\%, hence the one-error lower bound of 12,454 applies. Through 14,299 reviews we can allow at least 249 errors. The rectangle bound excluded even 14,299 reviews at 249 errors. At 14,300 or more, 286 errors suffice to defeat the claim even after full review at that fixed cap. These intervals exhaust the budgets. In 800 small budget checks, all 620 exclusions agreed with enumeration. The argument gives a sufficient test for impossibility. Failure to exclude does not establish feasibility.
 
 For construction, order cases by a weighted sum of the two initial gains. For a fixed cap search the shortest passing prefix, then raise the cap to the floor implied by that size and verify again. At 0.1\%, 0.5\% and 1\% the equal-weight plans used 12,889, 13,531 and 14,688 images, respectively. Each was verified against unrestricted remaining labels. The plans are upper bounds, without an optimality claim.
-\clearpage
 \section{Cross-checks and source provenance}
 \head{S11.1. Offline review planner}
 The independent browser implementation uses a single price rectangle and a tangent at zero. If a plan requires at least $L$ reviews, it must tolerate at least $\lfloor\rho L\rfloor$ errors. Recompute the lower bound at this cap, retaining the larger lower bound, for at most eight updates. A bound exceeding the table size, or a forced cap reaching the first failure at full review, excludes every size. The search for a sufficient plan is limited to 20 updates and caps up to 350, with a separate full-review check. A timeout or inconclusive bound must not be interpreted as infeasibility.
@@ -352,7 +341,6 @@ We fixed ViT and Swin as candidates against DenseNet and EfficientNet, checked u
 ViT: \url{https://github.com/sogang-cxr-cad/CXR-CAD}\\Revision \code{3c59d010133d04e85aa7a4e57b9a3a59a2f3414d}.\\
 Swin: \url{https://github.com/Nadeeen232/Chest-XRay-ML-Project}\\Revision \code{a6fab12dd39780b3e0df74e8a000642d8824f9b5}.
 \normalsize
-\clearpage
 \section{Local certificates and fixed-comparator planning}
 \head{S12.1. A finite checklist at each contrast}
 The contrast order is increasing in the doubled midrank difference, with case index breaking coefficient ties. Each case ultimately belongs to one of three categories: reviewed one, reviewed zero, or free. Their ascending prefix sums are $A,B_0,F$. Let $P,N$ be the first two category sizes. For each integer $h$ from $\max(0,P-r)$ to $\min(P+N,P+r)$ the reviewed-positive count in a completion is $h$. The sum to be minimized is
@@ -370,7 +358,6 @@ For each guess initialize a set containing just the all-zero state. For each cas
 
 There are $O(q)$ counters, sums and guessed indices. Each counter or index has $O(n)$ possibilities and each integer sum has $O(n^2)$ possibilities. Rational margins enter only at comparisons, so a large denominator does not expand the state space. Enumerating sizes adds one polynomial factor. This establishes an upper bound for unit-cost rank data, not a practical implementation of that full state search.
 
-\clearpage
 \section{A second certificate and its integer correction}
 \head{S13.1. Price bound at $\delta=1/(4m)$}
 Let $m$ be a positive integer, $c=2m d$ and $S$ the reviewed set with answers $y$. Write $M=\min_z[c^\top z-p(n-p)]$ over admissible assignments. This is $2m$ times the minimum margin in the main text. With the functions $B,g_i$ of S10 (using this $c$), define
@@ -391,7 +378,6 @@ On 20 cases use comparator scores $(0,0,2,2,4,4,6,7,\ldots,19)$ and replace the 
 
 On 100 eight-case tables with every mask, two contrasts and caps 0 through 8, 460,800 individual values agreed with enumeration. The correction was active 2,720 times. The verification in S12 and the main text works without this arithmetic restriction on the margin.
 
-\clearpage
 \section{Reconstruction of the RSNA threshold}
 \head{S14.1. Feasible side}
 Use the pinned data and alignment of S5 with case identifiers in ascending order. The two comparators are EfficientNet and ResNet, in that order. Let $c=50d$. Sort by decreasing $467g_{i1}(14660)+9533g_{i2}(14660)$ from S10 with stable ties. The first 17,228 selected cases allow 285 errors at 166 basis points. The minimum scaled margins from an independently written scan were 798,350 and 128,611. With complete review at 285 errors they were 125,883,135 and 562,927. At 286 errors they were 124,644,750 and $-892,030$. These values are integer objectives, not AUROC differences.
@@ -412,7 +398,6 @@ The bound with $\lambda=0$ holds for any $F$ without the precondition. Use S10's
 At 167 basis points E073 used 17 blocks plus earlier bounds. E075 also checked sizes 0--8,000 and 8,001--12,453 directly. For each block use the largest size and the floor cap at the smallest size. A smaller valid plan could be extended to that size at that fixed cap. E075 orders gains by decreasing minimum endpoint value. It takes the shortest prefix of length at least $r$ satisfying both tail tests, or uses the zero fallback. The first $r$ form $F$. Split the longer price interval at the integer midpoint, splitting the first on ties. The saved trees encode left and right children, or a leaf weight $w$ with complementary weight $10000-w$. All 309 leaves passed a second complete sort of combined gains at each corner. These 19 blocks cover 0 through 17,125. Larger sizes allow at least 286 errors. Hence $286/17228\le\rho_*\le0.0167$.
 
 The reconstruction used new code and the same input data. It is a computational cross-check, not an independent cohort. Earlier browser forecasts in S11 are superseded for this table only.
-\clearpage
 \section{Transfer gate and audit record}
 \head{S15.1. Decision protocol}
 The transfer protocol was frozen before these runs, after the primary imaging work. We used scikit-learn 1.8.0, NumPy 2.3.5, one stratified 40\% test split per binary task and seed 6901. The candidate was histogram gradient boosting. The controls were standardized logistic regression (maximum 1,000 iterations) and a depth-three tree. We did not switch candidates. Tasks were digits, wine and iris from scikit-learn, each class against the rest, and UCI Ionosphere and Sonar with positive codes g and M. Rates were 0, 0.5, 1, 2 and 5 percent, each at 75\% and full capacity, with integer floors. These are nonmedical transfer checks.
@@ -442,7 +427,6 @@ The final export contained all 180 rows and reproduced the aggregate summary. E0
 
 The source bundle contains \code{review/audit.py}, \code{review/certificate.py}, and the aggregate trees and checks. The large data files remain with their original providers. No clinical work-time or treatment outcome was measured.
 
-\clearpage
 \section{Reusing exclusion proofs across error rates}
 \head{S16.1. From rectangles to a rate bound}
 Each certified rectangle corner gives an affine intercept plus the sum of the $k$ largest nonnegative weighted gains (S14). Sort once and retain the largest prefix length for which the sum including the intercept is strictly negative. Taking the minimum across all corners and leaves of one tree gives a limit $L_r$ for its fixed cap $r$. Every size through $L_r$ fails for any cap at least $r$, by nesting of the allowed label sets. The same proof thus supplies a family of exclusions without a new rectangle search.
@@ -462,7 +446,6 @@ E078 searched price grids 11,700 to 14,500 and 13,200 to 14,800 in steps of 200,
 
 \head{S16.3. Browser replay}
 The standalone worker checks input digests, recomputes ranks, enumerates removals and additions with binary search over the free positive count, and evaluates every corner of the supplied trees. Integer arithmetic stays below $2^{53}$ for this fixed profile: weighted gains sum to at most $10000n(101n)$ and the absolute weighted intercept is bounded by $10000(205n^2)$, together below the limit. The checker is specific to this profile. A rejected proof leaves the question unresolved. Test corruptions cover a missing block, wrong cap, malformed split, invalid weight, failed corner and substituted input. These tests do not validate the source labels or establish usability.
-\clearpage
 \section{A simultaneous bound for every size and error cap}
 \head{S17.1. Computing the envelope}
 At margin 0.01 use S13 notation. For a contrast and price $t$, sort the nonnegative gains of all cases in decreasing order. Let $P_t(k)$ denote their first $k$ terms summed, with $P_t(0)=0$. For $0\le r\le k$, the maximum of $G(t)$ over size-$k$ sets equals
@@ -483,7 +466,6 @@ In Chromium, 60 seven-row tables with tied scores, two contrasts and 128 masks p
 
 \head{S17.3. Interpretation}
 At 75\% capacity E085 closed six previously unresolved cells from S15, four by separate contrasts and two by joint bounds (Digits 8 and Ionosphere). The 9 feasible cells are therefore an upper bound as well as attained. Breast cancer (scikit-learn), Banknote, Spambase, Seeds and Glass added 60 cells at the same capacity. Of these, 20 were feasible versus 19 by equal gains, with five additional exclusions from separate bounds. Even an exact search cannot attain five additional percentage points in either panel. Decisions condition on the historical labels. No live human reviews were observed.
-\clearpage
 \section{Matched review effort and external replay}
 \head{S18.1. Locked extension}
 Before E086 we recorded the protocol in commit 60e3b11. Ecoli, Yeast, Balance Scale, Image Segmentation (training file), Statlog Vehicle and Waveform v1 provided 31 one-versus-rest tasks, requiring at least 20 cases of each binary class before splitting. We used S15's models, stratified split, rates and capacities. At 75\% capacity, equal gains produced 27 feasible decisions versus 31 for the portfolio. Additional successes occurred on Balance Scale, Vehicle and Waveform. The difference of 2.58 percentage points missed five points. All 19 previously unresolved cells were excluded, leaving 124 exclusions in total. At full capacity the same counts of feasible decisions and exclusions held. Thus at 75\% capacity the observed portfolio attained the feasibility ceiling on all three panels. This is not a general optimality guarantee.
@@ -513,7 +495,6 @@ E088 fixed caps at 0, 1, 2 and 5, repeated seeds 6901--6903 and added both singl
 
 \head{S18.3. Exported decisions}
 E089 exercised Chromium file input and download on 20 synthetic tables of 60--79 cases. A Python checker recomputed the two arrays, verified all 100 positive and 100 negative decisions, and rejected 80 mutations (missing row, changed rate, changed bound or reversed decision). These deliberate tests do not estimate a general detection probability. The checker assumes trusted data and checks mathematical claims, not provenance.
-\clearpage
 
 \section{Sharp paired \texorpdfstring{$F_\beta$}{F-beta} certificates with uncertain labels}
 \textbf{Question.} Two fixed binary predictions $B,A$ are evaluated on the same $n$ cases. Labels in one group are unrestricted. The other two groups have reviewed answers 1 and 0, with at most $r$ total errors. Can we guarantee $F_\beta(B)-F_\beta(A)>a/b$ for every admissible reference? We require positive prediction totals $m_B,m_A$, rational $\beta^2=u/v>0$ and nonnegative margin with $b>0$. Counts include all cases. No probabilistic calibration is assumed.
@@ -534,7 +515,6 @@ In each group let $(h,l,m,d)$ count predictions $(B,A)=(0,0),(0,1),(1,0),(1,1)$.
 \textit{Proof.} Fill $(0,1)$ first and $(1,0)$ last. When $l\le k\le l+h+d$, the feasible number of positives in $(1,1)$ ranges from $L=(k-l-h)_+$ to $H=\min(k-l,d)$. Separate extrema choose opposite ends. At a shared choice $t$, the penalty is $V(t-L)+U(H-t)$, minimized at the cheaper endpoint. Outside this range the separate extrema coexist. Summing over the three groups is exact once their positive counts are fixed. This is a specialization of elementary overlap bounds. The correction at fixed counts need not equal the difference of two globally minimized slacks.
 
 \textbf{Example.} Two free cases have predictions $(0,0)$ and $(1,1)$, with exactly one positive. The classifiers are identical. Separate optimization can assign a true positive to $A$ and none to $B$, although no common label vector does so. The correction cancels that spurious deficit exactly.
-\newpage
 \section{Eliminating the prevalence sweep}
 Let $x,y,z$ denote positives in the reviewed-one, reviewed-zero and free groups. With $P$ reviewed ones, feasibility requires $P-x+y\le r$ and $x+y+z=p$. In each group, the order of the four costs is independent of $p$ since $V-U=v(m_A-m_B)$. Consequently $T_B,T_A$ are affine in that group's positive count on at most four prefix segments, using one fixed tie order.
 
@@ -552,7 +532,6 @@ All bounds are integral. A minimizer therefore lies on one of these five lines.
 \textbf{Checks.} E094 compared all $3^6$ status vectors and seven caps on twelve prediction pairs at three $\beta$ values. All 183,708 slacks agreed with direct enumeration. E097 checked 16,875 group-level cases and reproduced 1,566 empirical slacks by a separate count sweep. A stress run multiplied histogram counts by up to $10^{20}$ without row expansion. This tests integer handling, not speed or clinical validity.
 
 \textbf{Scope.} Standard binary $F_\beta$ is defined here even if the reference has no positives, since both prediction totals are positive. AUROC requires a separate class-existence check. A conjunction of robust claims can be verified separately per metric on the same admissible labels, but a joint review plan still has to be found.
-\newpage
 \section{What changes when both models share labels?}
 E095--E096 reused the E086 split (seed 6901). HistGradientBoosting was compared separately with logistic regression and a depth-three tree on 31 one-versus-rest tasks. Threshold 0.5, margins 0.01, review fractions 75/90/100\%, caps 0/1/2 and $\beta=0.5,1,2$ were fixed. One randomized order per task used seed 9501. Four of 62 pairs had a zero prediction total (Yeast VAC and Balance Scale B versus each control) and were excluded. Cases within a cell are paired. Cells reuse labels.
 
@@ -576,23 +555,12 @@ Separate exact extrema certified 38 of these 696 cells. The stronger relaxation 
 
 \textbf{Adjacent results.} Waegeman et al. \cite{waegeman} treat Bayes-optimal $F$ prediction. AP-Perf \cite{apperf} treats adversarial performance metrics for learning. Humphrey et al. \cite{humphrey} study estimation without ground truth. Our question is deterministic paired certification.
 
-\clearpage
 \section{One plan for AUROC and a continuum of \texorpdfstring{$F_\beta$}{F-beta} scores}
 \textbf{Decision.} Fix the two score vectors, threshold the predictions at 0.5, and assume a review returns the historical answer. Choose one set $S$ of minimum size. For every reference vector differing from the historical answers in at most $r$ positions of $S$, require a paired AUROC lead strictly above 0.01 and a paired $F_\beta$ lead strictly above 0.01 for every $\beta\in[0.5,2]$. One-class completions invalidate the AUROC claim. The cap is fixed across sizes. Costs are uniform. A proof is conditional on this model.
 
-\textbf{Endpoint lemma.} For any interval with finite positive endpoints and nonnegative additive margin $\delta$, the robust $F_\beta$ requirement is equivalent to the two endpoint requirements. For a fixed reference vector write $\lambda=\beta^2/(1+\beta^2)$. Then
-\[
- F_\beta=\frac{T}{(1-\lambda)m+\lambda p}.
-\]
-Between the endpoint values of $\lambda$, each model therefore interpolates its endpoint scores by the same weighted harmonic mean $H(x,y)=xy/[(1-w)y+wx]$, $0<w<1$. Zero true positives give the constant zero function. For nonnegative inputs extend $H$ continuously at the origin. The representation
-\[
- H(x,y)=\min_{z\in[0,1]}\left\{\frac{xz^2}{1-w}+
- \frac{y(1-z)^2}{w}\right\}
-\]
-follows by completing the square. Thus $H$ is monotone and superadditive, as the minimum of these nonnegative linear forms. If both endpoint differences exceed $\delta$, let $d$ be the smaller difference. Coordinatewise monotonicity and $H(d,d)=d$ imply an interior lead of at least $d$. Apply this pointwise to every allowed reference. The converse follows by inclusion. The grid search in E098 timed out. The proof is independent of that search.
+The endpoint proposition in the main text reduces this interval to $\beta=0.5,2$ for each allowed reference. It also covers zero true positives. The E098 grid search timed out and plays no role in the proof.
 
 \textbf{Eight chains.} Group rows by hard prediction pair and historical bit. Within each group order by decreasing $(2y_i-1)D_i$, where $D_i$ is candidate minus comparator doubled midrank. There exists an optimal set consisting of prefixes of the eight groups. To see this, replace a selected row by a higher-priority unselected row in its group. For a reference allowed after the swap, keep both bits if the old choice still allows it. Otherwise the new selected bit matches the historical answer and the old one disagrees. Swap their truth bits. This restores admissibility under the old plan. Counts and both true-positive totals stay fixed, and the old rank numerator cannot exceed the new one. Iterating proves the claim, including ties. For two nonempty classes the AUROC sign check is $50\sum_i D_i z_i>p(n-p)$.
-\clearpage
 \section{Detecting when separate plans waste reviews}
 \textbf{Search.} For fixed $r$, adding reviews can only restrict admissible references. Binary-search the least feasible size $k$. Enumerate the number of historical positives among the $k$ selected rows. This fixes how many rows to select for each historical bit. A node specifies lower and upper prefix lengths in every chain. Reject an inconsistent node.
 
@@ -601,7 +569,6 @@ follows by completing the square. Thus $H$ is monotone and superadditive, as the
 \textbf{Strong union control.} Let $k_A,k_F$ denote the individual minima. A set $S$ contains a union of two individually minimum plans if and only if it contains an AUROC plan of size $k_A$ and an $F$ plan of size $k_F$. Use these two containment predicates in the same search. For each predicate enumerate the inner historical-positive count and fill the inner slots by the relevant order restricted to $S$. Counts impossible even on the whole table can be skipped. Replacing a member of $S$ by a better row of the same historical bit preserves the corresponding predicate: an inner witness either avoids the replaced row or can use its replacement. Hence the optimistic tests remain valid. Minimizing $|S|$ now yields the smallest union over all tie choices, not just a particular solution returned by a solver.
 
 \textbf{Checks.} E099 agreed with direct enumeration of all review masks and reference vectors in 270 eight-row settings. E107 verified the union control against all pairs of individually optimal masks in 66 feasible small settings. E106 restarted without the earlier lower bounds. Every positive witness was rechecked by a rank-count scan and an independent prevalence sweep. A node limit yields an interval rather than a proof of optimality. The browser uses a separate JavaScript implementation and checks its final witness again before export.
-\clearpage
 \section{A small but measurable cost of optimizing separately}
 The six sources in S18, 31 tasks and two comparator choices were evaluated at seeds 6901, 6902 and 6903. Models were trained on 60\% stratified splits. The candidate was histogram gradient boosting, with standardized logistic regression and a depth-three tree as separate rivals. The 40\% test folds had 84--2,000 rows. Thirteen of 186 task--seed--rival combinations had at least one zero prediction total and were outside the stated domain. Each remaining combination used fixed caps 0, 1 and 2.
 
@@ -629,7 +596,6 @@ Total&155&45,865&44,815&74\\
 \textbf{System.} E109 ran all 519 settings through Chromium workers. Every status and minimum size matched the native solver. Median elapsed time per call was 21.33 ms and maximum 567.29 ms on the test machine, including worker creation and the browser bridge. This was not a controlled speed comparison. The downloadable decision contains a witness, not a portable optimality proof.
 
 \textbf{Interpretation.} Harmonic interpolation, exchange arguments and branch-and-bound are standard. The comparison here isolates the cost of requiring two individually minimal plans. It does not establish a general advantage over other auditing methods.
-\clearpage
 \section{Net benefit over a continuum of action thresholds}
 \head{S25.1. The exact demand at a change point}
 Use the usual net benefit per case, with false positives weighted by $t/(1-t)$ \cite{vickers,pfeiffer}. Use the same threshold for both models and classify equality as positive. If $B_i>A_i$, a historical positive contributes one review unit on $(A_i,B_i]$. If $A_i>B_i$, a historical negative contributes one on $(B_i,A_i]$. No other review adds a unit. This describes an adversarial reference set at each threshold. The adversary may choose a different failing assignment at different thresholds, since a universal claim fails as soon as one pair of threshold and assignment violates it.
@@ -660,7 +626,6 @@ After minimum augmentation &21,829&31,841\\
 After union with a separate curve plan &22,575&32,677\\\bottomrule
 \end{tabular}
 \end{center}
-\clearpage
 \head{S25.4. Independent checks and limits}
 The standalone control uses the greedy solution without crediting any previous labels, then takes its union with the base. Other ties can give different unions. The minimum extension is 573 versus 1,319 additions for the wide band, and 416 versus 1,252 for the narrow band. For the wider band the total reduction relative to this control is 746/22,575 (3.30\%). The 2.29\% best-union result in S24 addresses a different question. One cannot add these percentages.
 
@@ -780,18 +745,9 @@ where $\delta\geq0$. A tie at the margin fails. Define $d_{ji}$ as twice the dif
 \end{equation}
 The ratio applies only when both classes exist. Since $\sum_i d_{ji}=0$, $M_j$ is zero at either single-class vector. Thus $\min_{j,z} M_j(z)>0$ is necessary and sufficient, including the class-existence requirement. At $\delta=b/10{,}000$, the implementation compares the integer $10{,}000M_j$ with zero. Minimizing this margin need not minimize the AUROC ratio.
 
-\begin{figure}[t]
+\begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
-\node[draw=ink,rounded corners,fill=ink!5,text width=7.45cm,align=center,inner sep=5pt] (a) at (0,0) {\textbf{Freeze the claim}\\Candidate, comparators, case order, $\delta$ and $r$};
-\node[fill=sea!9,text width=3.38cm,align=center,inner sep=5pt] (b) at (-2,-1.55) {\textbf{Plan}\\Historical labels give a conditional cost forecast.};
-\node[fill=rust!8,text width=3.38cm,align=center,inner sep=5pt] (c) at (2,-1.55) {\textbf{Verify}\\Only completed readings constrain the label set.};
-\draw[->,ink] (a) -- (b);
-\draw[->,ink] (a) -- (c);
-\node[draw=sea,text width=3.38cm,align=center,inner sep=5pt] (d) at (-2,-3.18) {Rule out an insufficient budget or propose a plan.};
-\node[draw=rust,text width=3.38cm,align=center,inner sep=5pt] (e) at (2,-3.18) {Return a certificate or a violating assignment.};
-\draw[->,ink] (b)--(d);\draw[->,ink] (c)--(e);
-\end{tikzpicture}
+\includegraphics[width=\linewidth]{verification.pdf}
 \caption{Planning and verification use different information. A favorable cost forecast cannot, by itself, certify a claim.}
 \label{fig:flow}
 \end{figure}
@@ -939,20 +895,9 @@ Total&155&45,865&44,815\\\bottomrule
 \end{table}
 The common plan improved on the best union in 74 settings (Table~\ref{tab:shared}). The reduction was 2.29\%, below the exploratory 5\% target. Arbitrary tie choices would have suggested 3.22\%. Waveform accounted for 799 of the 1,050 saved reviews.
 
-\begin{figure}[t]
+\begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
-\tikzset{stage/.style={rounded corners,fill=ink!6,draw=ink!60,text width=3.65cm,align=center,minimum height=.85cm,inner sep=3pt},side/.style={text width=3cm,align=left,text=rust,inner sep=2pt}}
-\node[stage] (all) at (0,0) {\textbf{519 eligible settings}\\after domain checks};
-\node[stage] (pair) at (0,-1.52) {\textbf{155 feasible}\\AUROC and $F_\beta$};
-\node[stage] (band) at (0,-3.04) {\textbf{81 extendible}\\net benefit over $[0.3,0.7]$};
-\node[stage,fill=sea!12,draw=sea] (done) at (0,-4.56) {\textbf{27 already sufficient}\\no extra reviews};
-\node[side] (bad) at (4.25,-.76) {\textbf{364 fail} even under complete review};
-\node[side] (bad2) at (4.25,-2.28) {\textbf{74 fail} the added threshold requirement};
-\node[side,text=sea] (more) at (4.25,-3.8) {\textbf{54 need more labels}\\573 extra reviews};
-\draw[->,ink] (all)--(pair);\draw[->,ink] (pair)--(band);\draw[->,ink] (band)--(done);
-\draw[->,rust] (0,-.76)--(bad);\draw[->,rust] (0,-2.28)--(bad2);\draw[->,sea] (0,-3.8)--(more);
-\end{tikzpicture}
+\includegraphics[width=\linewidth]{cascade.pdf}
 \caption{Adding a decision threshold requirement to the retained plan. The counts refer to dependent evaluation settings. Only the last split depends on which minimum starting plan is retained.}
 \label{fig:decision}
 \end{figure}
@@ -1091,6 +1036,12 @@ For an independent check we treated all 256 completions as inputs to depth-five 
 
 Median fit times were 5.155, 154.054 and 18.839 ms respectively, versus 0.597 ms for screened planning and 10.025 ms without screening. These single-pass local measurements exclude generation of the truth table and external prediction. They include estimator setup and DL8.5 row replication. Package interfaces and environments differ. Only the paired recursion comparison isolates screening. The experiment measures neither end-to-end speed nor clinical utility.
 
+\section{Counting interchangeable cases}
+E159 uses $2m$ free cases in equal groups. Binary scores for $B$ are one in the first group and zero in the second, with $A$ reversed. Write $u,v$ for the respective corrected positive counts and $p=u+v$. At $r=1$ check the original pair and each feasible unit change to one coordinate. Each must satisfy $0<p<2m$, $100m(u-v)>p(2m-p)$ and $100(a+b)(u-v)>ap+bm$ for $(a,b)=(1,4),(4,1)$. These are precisely the strict 0.01 tests. Independent positive probabilities were $(1/2,1/2)$ or $(3/4,1/4)$. We maximized the probability of detecting failure.
+
+At eight cases the grouped recursion agreed with the singleton recursion at all nine deadlines for both laws. With 16, 32, 64 and 128 cases and half the labels available, the respective numbers of memoized planning states were 495, 4845, 58,905 and 814,385 per law. These counts exclude the separate cache of feasibility checks. At 128 cases the two elapsed times were 4.57 and 4.63 seconds in a single local run including feasibility checks. Only $65^2$ different final count pairs are possible.
+
+E160 regenerated the 140 open panels of S33 and grouped only exact matches in doubled midrank difference, both hard predictions and answer probability. For each feasible count vector tested, we set the first required number of cases in each group to one and evaluated the robust predicate on this representative. All 280 budget-five probabilities agreed exactly with the full-table recursion. Under fair answers, 3 panels had six groups and 20 had seven. Under score probabilities, 23 had seven. The remaining 117 in each comparison had eight. Mean numbers of possible representatives were 244.34 and 245.49 respectively, out of 256. Generation of the reference panels still used the full table to identify open cases. This comparison validates values, not an end-to-end speed improvement.
 \clearpage
 \begingroup
 \footnotesize\setlength{\parskip}{0pt}

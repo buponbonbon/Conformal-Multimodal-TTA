@@ -2,6 +2,7 @@
 
 Applied Intelligence working draft. Compile independently with TeX Live, BibTeX, TikZ and Times fonts. The Springer Nature sn-jnl class and numerical sn-mathphys-num style are from the mirror https://github.com/DanySK/template-latex-springer-nature-sn-jnl at 2acc65a7388e6ea1dc293102aff5d27aa6976a1d. The journal guidelines returned HTTP 503. Check current length, style and review requirements before upload.
 
+The five vector PDF assets are required for compilation and included in the archive. Regenerate with python diagrams.py from this directory using Matplotlib. S34 reports E159 and E160. Run python neuro/orbits.py N and python neuro/orbit_check.py M from the project root with fresh results directories and the E154 environment for the latter.
 ```sh
 for name in main supplementary
 do

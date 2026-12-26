@@ -109,6 +109,12 @@ Let $\mathcal C$ contain all binary tables $z$ agreeing with the answers observe
 
 The audit stops for infeasibility if $\{z\in\mathcal C:H(z)\}$ is empty. It certifies the claim if this set equals $\mathcal C$. Otherwise it continues. With a fixed cap, revealing a label shrinks $\mathcal C$, so neither terminal decision can reverse. Infeasibility rules out the guarantee. The challenger may still perform better.
 
+Figure~\ref{fig:joint} separates the two levels of this test.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{joint-map.pdf}
+\caption{For each completed table $z$, both gains must survive every correction. The outer decision counts which completions pass, without assigning probabilities to corrections.}\label{fig:joint}
+\end{figure}
 \begin{theorem}
 For any integer $0\le r\le n$, partition unopened cases by the four pairs of binary predictions. For each vector of positive counts in these groups, assigning positives to the largest differences of midranks within each group suffices to test whether any completion satisfies $H$. Assigning them to the smallest differences suffices to test whether any completion fails.
 \end{theorem}
@@ -145,6 +151,19 @@ Adding a query cannot hurt, so the fixed optimum can always use the full budget.
 \]
 where $T_{i=v}$ fixes an unopened bit and removes it. The projection counts answer patterns compatible with robust success. This differs from deleting negative conditions in signed scenario certificates \cite{projGap}. These formulas distinguish the ability to change the second query from the ability to stop early.
 
+\subsection{Planning without a full truth table}
+\begin{prop}
+Partition the unopened cases into groups of sizes $m_g$ with identical doubled midrank differences, binary prediction pairs and independent answer probabilities within each group. With unit costs, an optimal deadline policy needs at most $\prod_g\binom{m_g+2}{2}$ states for a fixed starting budget.
+\end{prop}
+\begin{proof}
+Permutations within a group preserve the rank numerator, confusion counts and Hamming balls. They also preserve path probabilities. Let $[l_g,h_g]$ denote the possible final number of positives, from the observed positives to that count plus the remaining cases. Each interval determines the observed counts of both answers. Querying any remaining member raises $l_g$ on a one or lowers $h_g$ on a zero. At the deadline, failure is forced exactly when every vector in the box fails $H$, tested with one representative per count vector. A terminal decision may equivalently be carried forward to the deadline. Backward induction therefore needs only the intervals. Their widths determine elapsed queries and each group admits $\binom{m_g+2}{2}$ intervals.
+\end{proof}
+Figure~\ref{fig:counts} illustrates the reduction. The number of distinct complete counts is at most $\prod_g(m_g+1)$. For fixed group count both bounds are polynomial in the number of cases. With all signatures distinct the method recovers the exponential state space.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{counts.pdf}
+\caption{Five unopened cases in two groups. Querying two members of group I in either answer order leads to the same state after one positive and one negative. Group II stays unchanged.}\label{fig:counts}
+\end{figure}
 \subsection{A sharp two-query bound}
 \begin{theorem}\label{th:two}
 For any Boolean predicate on at least two independent bits with arbitrary biases, $0\le G_2\le 1/4$. Both extremes occur for joint audits at equal prices.
@@ -289,6 +308,14 @@ ASR &58.415&77&415&52.012&78&439\\
 
 Under fair answers, STreeD, GOSDT and DL8.5 \cite{stBench,goBench,dlBench} independently matched the optimum on every panel with zero false failure declarations. The order test passed on 130 panels. Against the same recursion without screening, median visited planning states fell from 2899.5 to 24. The median paired speed ratio was 16.14, excluding truth-table construction. It fell to 1.01 under the score model. Even there the gain over information gain was only 0.319 percentage points, with one additional detection for 69 extra requests in replay. The five-point improvement criterion failed under both laws.
 
+\subsection{Scaling with repeated signatures}
+In a synthetic reversal with two groups, the count recursion reached 128 unopened labels at budget 64 using 814,385 planning states in under five seconds per law. This example tests compressibility. STOP was rare at that deadline. On the 140 benchmark panels the recursion reproduced every deadline-five optimum under both laws, but only 23 panels per law admitted any merging (Fig.~\ref{fig:scale}). The median number of possible final count vectors remained 256. See Supplementary Section S34.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{scale.pdf}
+\caption{Compression depends on repeated signatures. Left, states at half budget in the synthetic reversal (log scale). Right, eight groups leave no cases to merge.}\label{fig:scale}
+\end{figure}
+
 \section{Discussion}
 The five-case example explains why two equally priced audits can behave differently. The third label switches which of the other two labels is decisive. Under the ordering condition, the same next case can be used on both branches. This supplies an explanation for 48 of the 50 earlier ties, while the two remaining ties show why a failed order check should lead to further analysis rather than an automatic recommendation to adapt.
 
@@ -306,7 +333,7 @@ Equal query prices permit a sharp 25-point advantage with two queries, yet one o
 \section*{Supplementary information}
 The supplement contains proofs, data provenance, implementation checks and the sequential evaluation protocol.
 \section*{Data and code availability}
-The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S33 describe input revisions, proof checks and the transfer protocol. The project repository provides the Python checks, C++ solver and local browser planner. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript. The sequential implementation and aggregate results are available in the \href{https://github.com/buponbonbon/Conformal-Multimodal-TTA/tree/main/neuro}{code repository} and its results directory.
+The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S34 describe input revisions, proof checks and the transfer protocol. The project repository provides the Python checks, C++ solver and local browser planner. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript. The sequential implementation and aggregate results are available in the \href{https://github.com/buponbonbon/Conformal-Multimodal-TTA/tree/main/neuro}{code repository} and its results directory.
 \section*{Use of generative artificial intelligence}
 OpenAI Codex assisted with method development, implementation, analysis and manuscript preparation. Supplementary Sections S26--S28 describe the computational checks.
 
