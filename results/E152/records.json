@@ -1,0 +1,786 @@
+{
+  "Adaptive Submodular Ranking and Routing": [
+    {
+      "DOI": "10.1287/opre.2019.1889",
+      "title": [
+        "Adaptive Submodular Ranking and Routing"
+      ],
+      "author": [
+        {
+          "given": "Fatemeh",
+          "family": "Navidi",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Industrial and Operations Engineering, University of Michigan, Ann Arbor, Michigan 48109"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Prabhanjan",
+          "family": "Kambadur",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bloomberg LP, New York, New York 10022"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9514-5581",
+          "authenticated-orcid": false,
+          "given": "Viswanath",
+          "family": "Nagarajan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Industrial and Operations Engineering, University of Michigan, Ann Arbor, Michigan 48109"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            5
+          ]
+        ]
+      },
+      "container-title": [
+        "Operations Research"
+      ],
+      "page": "856-877",
+      "volume": "68"
+    },
+    {
+      "DOI": "10.1007/978-3-319-59250-3_26",
+      "title": [
+        "Adaptive Submodular Ranking"
+      ],
+      "author": [
+        {
+          "given": "Prabhanjan",
+          "family": "Kambadur",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Viswanath",
+          "family": "Nagarajan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Fatemeh",
+          "family": "Navidi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      },
+      "container-title": [
+        "Lecture Notes in Computer Science",
+        "Integer Programming and Combinatorial Optimization"
+      ],
+      "page": "317-329"
+    },
+    {
+      "DOI": "10.23919/date69613.2026.11539174",
+      "title": [
+        "Submodular Maximization-inspired Adaptive Routing Bend Space Planning"
+      ],
+      "author": [
+        {
+          "given": "Siting",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Huawei Design Automation Lab"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Peng",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CUHK"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Peiyu",
+          "family": "Liao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CUHK"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Keren",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Fudan University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yibo",
+          "family": "Lin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Peking University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bei",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CUHK"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            20
+          ]
+        ]
+      },
+      "container-title": [
+        "2026 Design, Automation &amp;amp; Test in Europe Conference (DATE)"
+      ],
+      "page": "1-7"
+    }
+  ],
+  "Near-Optimal Bayesian Active Learning with Noisy Observations": [
+    {
+      "DOI": "10.1214/17-ejs1336si",
+      "title": [
+        "Near-optimal Bayesian active learning with correlated and noisy tests"
+      ],
+      "author": [
+        {
+          "given": "Yuxin",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "S. Hamed",
+          "family": "Hassani",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andreas",
+          "family": "Krause",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            1,
+            1
+          ]
+        ]
+      },
+      "container-title": [
+        "Electronic Journal of Statistics"
+      ],
+      "page": "4969-5017",
+      "volume": "11"
+    },
+    {
+      "DOI": "10.1109/allerton.2012.6483415",
+      "title": [
+        "Noisy Bayesian active learning"
+      ],
+      "author": [
+        {
+          "given": "Mohammad",
+          "family": "Naghshvar",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Tara",
+          "family": "Javidi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Kamalika",
+          "family": "Chaudhuri",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            10
+          ]
+        ]
+      },
+      "container-title": [
+        "2012 50th Annual Allerton Conference on Communication, Control, and Computing (Allerton)"
+      ],
+      "page": "1626-1633"
+    },
+    {
+      "DOI": "10.1609/aaai.v31i1.10783",
+      "title": [
+        "Near-Optimal Active Learning of Halfspaces via Query Synthesis in the Noisy Setting"
+      ],
+      "author": [
+        {
+          "given": "Lin",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Hamed",
+          "family": "Hassani",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Amin",
+          "family": "Karbasi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            2,
+            13
+          ]
+        ]
+      },
+      "container-title": [
+        "Proceedings of the AAAI Conference on Artificial Intelligence"
+      ],
+      "volume": "31"
+    }
+  ],
+  "Optimal binary decision trees": [
+    {
+      "DOI": "10.1007/978-3-540-85363-3_1",
+      "title": [
+        "Approximating Optimal Binary Decision Trees"
+      ],
+      "author": [
+        {
+          "given": "Micah",
+          "family": "Adler",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Brent",
+          "family": "Heeringa",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Lecture Notes in Computer Science",
+        "Approximation, Randomization and Combinatorial Optimization. Algorithms and Techniques"
+      ],
+      "page": "1-9"
+    },
+    {
+      "DOI": "10.1007/s00453-011-9510-9",
+      "title": [
+        "Approximating Optimal Binary Decision Trees"
+      ],
+      "author": [
+        {
+          "given": "Micah",
+          "family": "Adler",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Brent",
+          "family": "Heeringa",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2011,
+            4,
+            5
+          ]
+        ]
+      },
+      "container-title": [
+        "Algorithmica"
+      ],
+      "page": "1112-1121",
+      "volume": "62"
+    },
+    {
+      "DOI": "10.1016/0020-0190(76)90095-8",
+      "title": [
+        "Constructing optimal binary decision trees is NP-complete"
+      ],
+      "author": [
+        {
+          "given": "Laurent",
+          "family": "Hyafil",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ronald L.",
+          "family": "Rivest",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1976,
+            5
+          ]
+        ]
+      },
+      "container-title": [
+        "Information Processing Letters"
+      ],
+      "page": "15-17",
+      "volume": "5"
+    }
+  ],
+  "Adaptive greedy algorithm for decision region determination": [
+    {
+      "DOI": "10.32920/ryerson.14654985.v1",
+      "title": [
+        "Adaptive vector greedy splitting algorithm"
+      ],
+      "author": [
+        {
+          "given": "Evgeny",
+          "family": "Klavir",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            6,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "DOI": "10.32920/ryerson.14654985",
+      "title": [
+        "Adaptive vector greedy splitting algorithm"
+      ],
+      "author": [
+        {
+          "given": "Evgeny",
+          "family": "Klavir",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            6,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "DOI": "10.1109/icsess52187.2021.9522172",
+      "title": [
+        "An adaptive DNN Partition Algorithm Greedy Algorithm (ADPA)"
+      ],
+      "author": [
+        {
+          "family": "Zhanglei",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            8,
+            20
+          ]
+        ]
+      },
+      "container-title": [
+        "2021 IEEE 12th International Conference on Software Engineering and Service Science (ICSESS)"
+      ],
+      "page": "287-290"
+    }
+  ],
+  "A decision theoretic generalization of on-line learning and an application to boosting": "HTTP Error 429: Too Many Requests",
+  "Induction of decision trees": [
+    {
+      "DOI": "10.1007/bf00116251",
+      "title": [
+        "Induction of decision trees"
+      ],
+      "author": [
+        {
+          "given": "J. R.",
+          "family": "Quinlan",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1986,
+            3
+          ]
+        ]
+      },
+      "container-title": [
+        "Machine Learning"
+      ],
+      "page": "81-106",
+      "volume": "1"
+    },
+    {
+      "DOI": "10.1023/a:1022643204877",
+      "title": [
+        "Induction of Decision Trees"
+      ],
+      "author": [
+        {
+          "given": "J.R.",
+          "family": "Quinlan",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1986,
+            3
+          ]
+        ]
+      },
+      "container-title": [
+        "Machine Learning"
+      ],
+      "page": "81-106",
+      "volume": "1"
+    },
+    {
+      "DOI": "10.1109/icwapr.2015.7295951",
+      "title": [
+        "Induction of monotonic decision trees"
+      ],
+      "author": [
+        {
+          "given": "Jian",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Junhai",
+          "family": "Zhai",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Hong",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xizhao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            7
+          ]
+        ]
+      },
+      "container-title": [
+        "2015 International Conference on Wavelet Analysis and Pattern Recognition (ICWAPR)"
+      ],
+      "page": "203-207"
+    }
+  ],
+  "https://arxiv.org/pdf/1010.3091": "Near\u2013Optimal Bayesian Active Learning",
+  "https://arxiv.org/pdf/2111.05687": "Non-Adaptive Stochastic Score Classification and",
+  "https://arxiv.org/pdf/2208.03810": "Adaptivity Gaps for the Stochastic Boolean Function",
+  "https://arxiv.org/pdf/2604.02611": "Stochastic Function Certification with Correlations",
+  "https://arxiv.org/pdf/1606.01530": "Adaptive Submodular Ranking and Routing",
+  "https://arxiv.org/pdf/0809.0519": "Complexity of comparison of influence of players in simple games"
+}

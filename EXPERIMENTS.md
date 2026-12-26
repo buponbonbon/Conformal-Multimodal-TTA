@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E152 DONE · Đọc thuật toán EC2, EFFECXTIVE, ASR và các công trình về adaptivity. Khóa giao thức.
 - E151 DONE · PARTIAL 7 trên 9 truy vấn OpenAlex bị 429, chuyển sang Crossref và bài gốc.
 - **Sau E150 · [Main 17 trang](paper/main.pdf) · [Supplement 43 trang](paper/supplementary.pdf) · [Adaptivity gap](neuro/gap.md)**. Trần 25 điểm cho hai truy vấn công bằng độc lập. Split mới 54 trên 57 qua điều kiện, 5 trên 513 mức có lợi, tối đa 6,25 điểm xác suất theo mô hình. Chưa đạt mục tiêu tiết kiệm thực địa.
 - E150 DONE · 20702 phép kiểm giá có thứ tự khớp
@@ -183,6 +184,7 @@
 | E149 | DONE | 27 phép kiểm khớp. Seeds b=5 đạt 192 so 176 trên 256, không phải replay. |
 | E150 | DONE | 20702 phép kiểm giá có thứ tự khớp |
 | E151 | DONE | PARTIAL 7 trên 9 truy vấn OpenAlex bị 429, chuyển sang Crossref và bài gốc. |
+| E152 | DONE | Đọc thuật toán EC2, EFFECXTIVE, ASR và các công trình về adaptivity. Khóa giao thức. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -473,6 +475,12 @@ python neuro/gap_price.py kiểm tra hệ quả giá tăng theo thứ tự, tr�
 PARTIAL 7 trên 9 truy vấn OpenAlex bị 429, chuyển sang Crossref và bài gốc.
 
 python neuro/benchlit.py tìm bản đầy đủ các thuật toán đối chứng và công trình gần · results/E151
+
+### E152 · 2026-12-26T06:29:45Z · DONE
+
+Đọc thuật toán EC2, EFFECXTIVE, ASR và các công trình về adaptivity. Khóa giao thức.
+
+python neuro/benchsrc.py đối chiếu Crossref và PDF gốc · results/E152
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
