@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E148 DONE · Năm metadata khớp, bốn abstract. Liên quan simple games và SBFC có tương quan.
 - E147 DONE · 480 ô đầy đủ. Mới 54 trong 57 qua điều kiện, ba ô còn lại có gap dương tại 5 ngân sách, tối đa 16 trên 256.
 - E146 DONE · 65536 hàm. 1882 qua điều kiện, 33464 luôn hòa, không sai. Max 4 trên 16.
 - E145 DONE · OpenAlex 5 truy vấn, có tiền lệ simple games và stochastic certification.
@@ -174,6 +175,7 @@
 | E145 | DONE | OpenAlex 5 truy vấn, có tiền lệ simple games và stochastic certification. |
 | E146 | DONE | 65536 hàm. 1882 qua điều kiện, 33464 luôn hòa, không sai. Max 4 trên 16. |
 | E147 | DONE | 480 ô đầy đủ. Mới 54 trong 57 qua điều kiện, ba ô còn lại có gap dương tại 5 ngân sách, tối đa 16 trên 256. |
+| E148 | DONE | Năm metadata khớp, bốn abstract. Liên quan simple games và SBFC có tương quan. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -440,6 +442,12 @@ python neuro/gap_check.py 65536 bảng bốn bit và năm ngân sách · results
 480 ô đầy đủ. Mới 54 trong 57 qua điều kiện, ba ô còn lại có gap dương tại 5 ngân sách, tối đa 16 trên 256.
 
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python neuro/gap_test.py 147 tái lập và 3 split mới · results/E147
+
+### E148 · 2026-12-26T06:18:14Z · DONE
+
+Năm metadata khớp, bốn abstract. Liên quan simple games và SBFC có tương quan.
+
+python neuro/gap_lit.py tra DOI simple games và chứng nhận · results/E148
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

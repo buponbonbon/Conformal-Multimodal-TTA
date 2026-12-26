@@ -1,0 +1,224 @@
+{
+  "10.1007/s11238-017-9606-z": {
+    "DOI": "10.1007/s11238-017-9606-z",
+    "title": [
+      "On the characterization of weighted simple games"
+    ],
+    "author": [
+      {
+        "given": "Josep",
+        "family": "Freixas",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Marc",
+        "family": "Freixas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Sascha",
+        "family": "Kurz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          5,
+          31
+        ]
+      ]
+    },
+    "container-title": [
+      "Theory and Decision"
+    ],
+    "type": "journal-article",
+    "volume": "83",
+    "page": "469-498"
+  },
+  "10.48550/arxiv.0809.0519": {
+    "title": [
+      "Complexity of comparison of influence of players in simple games"
+    ],
+    "author": [
+      {
+        "family": "Aziz",
+        "given": "Haris"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.48550/arxiv.0809.0519",
+    "type": "preprint"
+  },
+  "10.48550/arxiv.2604.02611": {
+    "title": [
+      "Stochastic Function Certification with Correlations"
+    ],
+    "author": [
+      {
+        "family": "Ghuge",
+        "given": "Rohan"
+      },
+      {
+        "family": "Moondra",
+        "given": "Jai"
+      },
+      {
+        "family": "Singh",
+        "given": "Mohit"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.48550/arxiv.2604.02611",
+    "type": "preprint"
+  },
+  "10.1145/2876506": {
+    "DOI": "10.1145/2876506",
+    "title": [
+      "Approximation Algorithms for Stochastic Submodular Set Cover with Applications to Boolean Function Evaluation and Min-Knapsack"
+    ],
+    "author": [
+      {
+        "given": "Amol",
+        "family": "Deshpande",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Maryland, College Park, MD"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lisa",
+        "family": "Hellerstein",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "NYU School of Engineering, Brooklyn, NY"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Devorah",
+        "family": "Kletenik",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Brooklyn College, City University of New York, Brooklyn, NY"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          4,
+          25
+        ]
+      ]
+    },
+    "container-title": [
+      "ACM Transactions on Algorithms"
+    ],
+    "type": "journal-article",
+    "volume": "12",
+    "page": "1-28"
+  },
+  "10.3390/math14234479": {
+    "DOI": "10.3390/math14234479",
+    "title": [
+      "Exact Budget Thresholds for Positive Projections of Signed Scenario Certificates"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-6995-461X",
+        "authenticated-orcid": false,
+        "given": "Silvia",
+        "family": "Baeva",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Mathematical Modelling and Numerical Methods, Faculty of Applied Mathematics and Informatics, Technical University of Sofia, 1000 Sofia, Bulgaria"
+          },
+          {
+            "name": "CoE \u201cNational Center of Mechatronics and Clean Technologies\u201d, 1000 Sofia, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "Mathematics"
+    ],
+    "type": "journal-article",
+    "volume": "14",
+    "page": "4479"
+  }
+}
