@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E304b DONE · PASS 72 jobs all verified. End to end p50 628.46 ms p95 912.02 ms
+
 - E303b DONE · PASS 4100 UI states, 8 negative replay cases
 
 - E302c DONE · PASS demo and exports, history, invalid pin, two widths
@@ -622,6 +624,7 @@
 | E273f | DONE | Full text availability requires title check |
 | E302c | DONE | PASS demo and exports, history, invalid pin, two widths |
 | E303b | DONE | PASS 4100 UI states, 8 negative replay cases |
+| E304b | DONE | PASS 72 jobs all verified. End to end p50 628.46 ms p95 912.02 ms |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -695,6 +698,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E304b · 2026-12-27T22:37:08Z · v3 · DONE
+
+Base 952d94f, Python 3.12.14, python v3/endtoend.py 304b → results/E304b/. Repeat entire 72 job matrix on signed challenge API after E309b. Same protocol. Theo v3/GATES.md.
+
+PASS 72 jobs all verified. End to end p50 628.46 ms p95 912.02 ms
+
 
 ### E303b · 2026-12-27T22:36:52Z · v3 · DONE
 
