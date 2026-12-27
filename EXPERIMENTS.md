@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+**ESWA NO-GO E201** · [Báo cáo và cận dưới](eswa/DECISION.md). Giữ audit-v1.0 cho Applied Intelligence. Thử nghiệm này không thay đổi bản thảo đã khóa.
+
 - E201 DONE · Verified all seven dual certificates without LP via sorted counts and integer arithmetic. 12870 exceeds target 12543.
 - E200 DONE · 100 exhaustive tests passed. Lower bound 12870 total, hence 7.656 percent maximum saving vs 13937 in this setting.
 - E199 DONE · LP argument list negation TypeError before results. Retry with NumPy conversion.
