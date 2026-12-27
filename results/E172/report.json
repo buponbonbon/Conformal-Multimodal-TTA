@@ -1,0 +1,83 @@
+{
+ "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Certified Model Ranking under Limited Label Errors": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Certifying Remaining AUC with Selective Verification": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Exact Risk Certificates for Pairwise-Judged Reranking": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Adaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Two 6-approximation Algorithms for the Stochastic Score Classification Problem": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Budget Learning via Bracketing": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Complexity of comparison of influence of players in simple games": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "Stochastic Function Certification with Correlations": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "optimal decision trees under depth constraints 2025": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "stochastic Boolean function evaluation two queries adaptivity": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "optimal decision trees subproblem equivalence 2024": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "partial order query complexity monotone Boolean functions": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "drafting decision trees using SAT 2025": {
+  "oa": "HTTP Error 429: Too Many Requests",
+  "dblp": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "https://dblp.org/rec/journals/jair/GolovinK11.bib": "HTTP Error 500: Internal Server Error",
+ "https://proceedings.mlr.press/v125/gangrade20a.html": "HTTP Error 404: Not Found",
+ "https://arxiv.org/abs/2004.06298": [
+  "<title>[2004.06298] Budget Learning via Bracketing</title>",
+  "<td class=\"tablecell comments mathjax\">Slightly expanded version of a paper to be presented at AISTATS 2020</td>"
+ ],
+ "https://arxiv.org/abs/2212.02370": [
+  "<title>[2212.02370] Two 6-approximation Algorithms for the Stochastic Score Classification Problem</title>"
+ ],
+ "https://arxiv.org/abs/1003.3967": [
+  "<title>[1003.3967] Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization</title>",
+  "<td class=\"tablecell comments mathjax\">60 pages, 6 figures. Version 5 addresses a flaw in the proof of Theorem 13 identified by Nan and Saligrama (2017). The revision includes a weaker version of Theorem 13, guaranteeing"
+ ],
+ "https://arxiv.org/abs/0809.0519": [
+  "<title>[0809.0519] Complexity of comparison of influence of players in simple games</title>",
+  "<td class=\"tablecell comments mathjax\">Latex, 13 pages, COMSOC-2008: 2nd International Workshop on Computational Social Choice</td>"
+ ]
+}
