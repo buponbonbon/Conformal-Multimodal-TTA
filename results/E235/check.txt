@@ -1,0 +1,14 @@
+a9a 10 hybrid 9 9
+cod-rna 10 hybrid 8 8
+ijcnn1.tr.bz2 10 hybrid 5 5
+mushrooms 10 hybrid 7 7
+phishing 10 hybrid 8 9
+svmguide1 10 hybrid 8 8
+w8a 10 hybrid 7 7
+a9a 20 hybrid 11 11
+cod-rna 20 hybrid 13 14
+ijcnn1.tr.bz2 20 hybrid 8 8
+mushrooms 20 hybrid 6 7
+phishing 20 hybrid 13 14
+svmguide1 20 hybrid 8 10
+w8a 20 hybrid 13 14

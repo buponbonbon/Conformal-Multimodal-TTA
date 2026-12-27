@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E235 DONE · All verified. Width one and six. Two exact at twenty.
 - E234 DONE · 14 verified. Reduced conflicts improve twenty to width 19 but weaken lower bounds at ten.
 - E233 DONE · All 70 independently verified. Total width 1 vs 3 and 36 vs 38.
 - E232 DONE · Adaptive closes six of seven at ten and none at twenty. Timer checked between batches.
@@ -364,6 +365,7 @@
 | E232 | DONE | Adaptive closes six of seven at ten and none at twenty. Timer checked between batches. |
 | E233 | DONE | All 70 independently verified. Total width 1 vs 3 and 36 vs 38. |
 | E234 | DONE | 14 verified. Reduced conflicts improve twenty to width 19 but weaken lower bounds at ten. |
+| E235 | DONE | All verified. Width one and six. Two exact at twenty. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1152,6 +1154,12 @@ Independent check of all 70 bundles including exhaustive verdict subset coverage
 14 verified. Reduced conflicts improve twenty to width 19 but weaken lower bounds at ten.
 
 Exploratory maximal unblocked subset search with greedy obstruction reduction, same cap. · results/E234
+
+### E235 · 2026-12-27T17:42:47Z · DONE
+
+All verified. Width one and six. Two exact at twenty.
+
+Combine 15 percent depth first feasible search with descending subset buckets and reduced proofs. Same timer. · results/E235
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

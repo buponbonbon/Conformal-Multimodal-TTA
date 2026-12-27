@@ -1,0 +1,15 @@
+name,m,method,lo,hi,proofs,cpu
+a9a,10,hybrid,9,9,1,0.0322
+cod-rna,10,hybrid,8,8,10,0.0956
+ijcnn1.tr.bz2,10,hybrid,5,5,67,0.3068
+mushrooms,10,hybrid,7,7,35,0.2436
+phishing,10,hybrid,8,9,1,0.1061
+svmguide1,10,hybrid,8,8,10,0.0639
+w8a,10,hybrid,7,7,3,0.0138
+a9a,20,hybrid,11,11,540,0.8373
+cod-rna,20,hybrid,13,14,236,0.5849
+ijcnn1.tr.bz2,20,hybrid,8,8,708,1.0079
+mushrooms,20,hybrid,6,7,921,0.8791
+phishing,20,hybrid,13,14,365,0.6913
+svmguide1,20,hybrid,8,10,1504,1.1432
+w8a,20,hybrid,13,14,72,0.311
