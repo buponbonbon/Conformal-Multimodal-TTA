@@ -1,0 +1,5 @@
+condition,panels,flips,decisions,baseline_width,modified_width
+0.01,36,197,360,3573,4247
+0.05,36,235,360,3573,4203
+0.95,36,220,360,3573,4421
+0.99,36,209,360,3573,4329

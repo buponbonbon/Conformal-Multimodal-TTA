@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E292 DONE · PASS replay 144 modified archives. No invariance claim
+
 - E291 DONE · PASS replay 108 modified archives. No invariance claim
 
 - E290 DONE · PASS replay 108 modified archives. No invariance claim
@@ -535,6 +537,7 @@
 | E289 | DONE | PASS upper only 19.512s vs 2.312s reduction 88.15% |
 | E290 | DONE | PASS replay 108 modified archives. No invariance claim |
 | E291 | DONE | PASS replay 108 modified archives. No invariance claim |
+| E292 | DONE | PASS replay 144 modified archives. No invariance claim |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -608,6 +611,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E292 · 2026-12-27T22:26:57Z · v3 · DONE
+
+Base 795b013, Python 3.12.14, python v3/noise.py 292 → results/E292/. Construct prevalence 1, 5, 95 and 99 percent, explicitly synthetic, labels resampled independently. Theo v3/GATES.md.
+
+PASS replay 144 modified archives. No invariance claim
+
 
 ### E291 · 2026-12-27T22:26:46Z · v3 · DONE
 
