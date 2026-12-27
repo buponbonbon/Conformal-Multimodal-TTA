@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E221 DONE · 30 exhaustive checks passed. Stopped slow direct MILP after more than five unresolved cells made gate impossible. Partial only.
 - E220 DONE · Same portfolio summary. Only 21 of 50 tight. Fast oracle gap 0.96 to 1.72.
 - E219 DONE · E218 CSV nested rows caused parse failure before comparison.
 - E218 DONE · Portfolio 2.54 vs fast 2.56. Three wins. NO-GO.
@@ -334,6 +335,7 @@
 | E218 | DONE | Portfolio 2.54 vs fast 2.56. Three wins. NO-GO. |
 | E219 | DONE | E218 CSV nested rows caused parse failure before comparison. |
 | E220 | DONE | Same portfolio summary. Only 21 of 50 tight. Fast oracle gap 0.96 to 1.72. |
+| E221 | DONE | 30 exhaustive checks passed. Stopped slow direct MILP after more than five unresolved cells made gate impossible. Partial only. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1038,6 +1040,12 @@ Oracle retrospective ceiling bracket for all 50 cells. Target 90 percent exact a
 Same portfolio summary. Only 21 of 50 tight. Fast oracle gap 0.96 to 1.72.
 
 Replay same portfolio with flat CSV verify same summary then oracle bracket as E219 · results/E220
+
+### E221 · 2026-12-27T17:27:56Z · DONE
+
+30 exhaustive checks passed. Stopped slow direct MILP after more than five unresolved cells made gate impossible. Partial only.
+
+Discrete tangent exact cover MILP on 29 open cells. Same 90 percent and 0.25 gates. Exhaustive small validation. · results/E221
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
