@@ -1,0 +1,7 @@
+94 3577
+73 4096
+267 348
+468 4096
+545 'rice_cammeo_osmancik.xlsx'
+22 2172
+PASS 5 UCI sources and fitted panels hashed

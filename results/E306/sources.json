@@ -1,0 +1,42 @@
+[
+  {
+    "id": 94,
+    "source": "spambase",
+    "train": 3577,
+    "n": 4601,
+    "raw": "813ac1df8effac70463c09c9c4b11e8803eefcab54771af66150852bcdcd1636",
+    "scores": "72929501ddbc90db21594efbd73343ba079873b7cfee7c6136862687c7fda6af"
+  },
+  {
+    "id": 73,
+    "source": "mushroom",
+    "train": 4096,
+    "n": 8124,
+    "raw": "face32f32647e0d939f6233f36dd30dd5d619ae9f3f9b8e10bea4ac7e1f60b1a",
+    "scores": "3f8dc07cbac4136d617dddfe795b5d37ee13e9bac4a4eb1b664c72e2ff7b4c40"
+  },
+  {
+    "id": 267,
+    "source": "banknote+authentication",
+    "train": 348,
+    "n": 1372,
+    "raw": "1e2acd9a2085fadf3d8145c12d3d22af853320d52294a6590c2eaf75fdc05227",
+    "scores": "a5a01b7c122d4a984469d8ceef674d69447ea2343aafa232de03858e9f7eb8d8"
+  },
+  {
+    "id": 468,
+    "source": "online+shoppers+purchasing+intention+dataset",
+    "train": 4096,
+    "n": 12330,
+    "raw": "2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14",
+    "scores": "4a38d3cd6b219ba070c1c366461149a466aed4f88906d4325f27670a41fada5e"
+  },
+  {
+    "id": 22,
+    "source": "chess+king+rook+vs+king+pawn",
+    "train": 2172,
+    "n": 3196,
+    "raw": "bd2c3201aa5a70369bc4ab047180be3dda1805073a483d372cd7b1f31d0f1eb2",
+    "scores": "cb1300bc099e79a518fc6efc9847c3a36faeb3074cf135083886bcc4fe27de58"
+  }
+]
