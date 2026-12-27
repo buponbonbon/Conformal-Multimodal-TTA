@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E301 DONE · PASS 25 events cursor pages and verified store
+
 - E300 DONE · PASS role and project isolation and invalid submissions at both sizes
 
 - E299 DONE · PASS 1024x10 and 1024x20 API roundtrips
@@ -562,6 +564,7 @@
 | E298 | DONE | PASS 6 corrupt snapshots rejected and project filter verified |
 | E299 | DONE | PASS 1024x10 and 1024x20 API roundtrips |
 | E300 | DONE | PASS role and project isolation and invalid submissions at both sizes |
+| E301 | DONE | PASS 25 events cursor pages and verified store |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -635,6 +638,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E301 · 2026-12-27T22:28:57Z · v3 · DONE
+
+Base a0b21a4, Python 3.12.14, python v3/httpcheck.py 301 → results/E301/. Cursor pagination over 25 events, signed receipts, no row data in event list and replay from SQLite. Theo v3/GATES.md.
+
+PASS 25 events cursor pages and verified store
+
 
 ### E300 · 2026-12-27T22:28:51Z · v3 · DONE
 
