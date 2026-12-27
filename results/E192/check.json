@@ -1,0 +1,22 @@
+{
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-021-01595-0&format=json": [
+  [
+   "10.1038/s41591-021-01595-0",
+   "Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations.",
+   "34893776"
+  ]
+ ],
+ "https://www.nature.com/articles/s41591-021-01595-0": "HTTP Error 503: Service Unavailable",
+ "https://api.crossref.org/works/10.1038/s41591-021-01595-0/transform/application/vnd.citationstyles.csl+json": [
+  "10.1038/s41591-021-01595-0",
+  "Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations",
+  null
+ ],
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-024-00834-6&format=json": [],
+ "https://www.nature.com/articles/s42256-024-00834-6": "HTTP Error 503: Service Unavailable",
+ "https://api.crossref.org/works/10.1038/s42256-024-00834-6/transform/application/vnd.citationstyles.csl+json": [
+  "10.1038/s42256-024-00834-6",
+  "Publisher Correction: The curious case of the test set AUROC",
+  null
+ ]
+}
