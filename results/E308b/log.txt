@@ -1,0 +1,4 @@
+306 PASS 5 UCI sources and fitted panels hashed
+307 PASS mean gain 1.17879 decisions bootstrap CI 1.08485 to 1.26970
+307b Original five gain 1.16212 CI 1.04394 to 1.26970
+PASS 6 raw archives and score hashes, E307 table and both five-source intervals reproduced
