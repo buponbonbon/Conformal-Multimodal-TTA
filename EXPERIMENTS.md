@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E309 DONE · Review in results/E309/REVIEW.md. See disposition before freeze.
+
 - E273c DONE · Public repository lookup 10 responses including retrieval errors
 
 - E308 DONE · PASS clean code 4752 development bounds and 10 external ablations
@@ -598,6 +600,7 @@
 | E307b | DONE | Original five gain 1.16212 CI 1.04394 to 1.26970 |
 | E308 | DONE | PASS clean code 4752 development bounds and 10 external ablations |
 | E273c | DONE | Public repository lookup 10 responses including retrieval errors |
+| E309 | DONE | Review in results/E309/REVIEW.md. See disposition before freeze. |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -671,6 +674,11 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E309 · 2026-12-27T22:34:21Z · v3 · DONE
+
+Base 210e6f9. Đọc độc lập bởi tác nhân khác, không chạy số liệu, kiểm toán học, bằng chứng và giới hạn phần mềm theo v3/GATES.md. Kết quả results/E309/REVIEW.md.
+
 
 ### E273c · 2026-12-27T22:34:16Z · v3 · DONE
 
