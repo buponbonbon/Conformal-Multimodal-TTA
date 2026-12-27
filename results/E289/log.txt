@@ -1,0 +1,1 @@
+PASS upper only 19.512s vs 2.312s reduction 88.15%
