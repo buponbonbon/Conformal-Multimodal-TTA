@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+**E228 · GO nghiên cứu hậu kiểm, chưa nộp ESWA.** [Báo cáo](budgetlab/HINDSIGHT.md). Dừng đề xuất chọn mẫu trực tuyến. 24 trên 25 ô bổ sung khép kín.
+
 - E228 DONE · 109 of 110 tight. Best of six trails retrospective oracle by 92 to 93 total. Two metadata requests HTTP 429.
 - E227 DONE · 24 tight of 25 vs 18. Gap 1.28 to 1.32. Extra solver time 19.381 seconds.
 - E226 DONE · All five score arrays matched. Early runner stopped at file count while download ongoing. No decisions.
