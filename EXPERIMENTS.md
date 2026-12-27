@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E184 DONE · Confirmed proceedings titles and authors of SPLIT, Branches, ASR noisy and contextual selection.
 - E183 DONE · Venue screen found SPLIT, Branches, noisy ASR and contextual active model selection. E117 script preserved by moving extension to deadline_search.py.
 - E182 DONE · 3840 direct matches, 240 tied panels with 3 imbalance levels, 2 laws, 2 caps and 4 budgets.
 - E181 DONE · 588 multilevel plans completed. 168 small unrestricted matches and 147 E167 matches. Median k128 b5 209.812ms.
@@ -252,6 +253,7 @@
 | E181 | DONE | 588 multilevel plans completed. 168 small unrestricted matches and 147 E167 matches. Median k128 b5 209.812ms. |
 | E182 | DONE | 3840 direct matches, 240 tied panels with 3 imbalance levels, 2 laws, 2 caps and 4 budgets. |
 | E183 | DONE | Venue screen found SPLIT, Branches, noisy ASR and contextual active model selection. E117 script preserved by moving extension to deadline_search.py. |
+| E184 | DONE | Confirmed proceedings titles and authors of SPLIT, Branches, ASR noisy and contextual selection. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -734,6 +736,12 @@ F5 independent direct pair counting, all reference corrections and full-tree DP.
 Venue screen found SPLIT, Branches, noisy ASR and contextual active model selection. E117 script preserved by moving extension to deadline_search.py.
 
 F1 F3 F7 search journal and conference indexes and source abstracts on budgeted and exact trees. No unverified citation changes. · results/E183
+
+### E184 · 2026-12-27T07:29:48Z · DONE
+
+Confirmed proceedings titles and authors of SPLIT, Branches, ASR noisy and contextual selection.
+
+Primary metadata and algorithm objectives from ICML, JMLR, NeurIPS and recent software · results/E184
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
