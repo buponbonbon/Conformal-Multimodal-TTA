@@ -2,6 +2,9 @@
 
 ## Tiếp tục từ đây
 
+- E195 DONE · Four full texts plus ranking metadata. Verification failed on doubled pair count scale in checker before benchmarking.
+- E194 DONE · Seven sources downloaded, hashes matched and all 171 successive score transitions per source changed.
+- E193 DONE · Search partial. Reusable holdout, active selection and certification overlap. No priority claim.
 - E192 DONE · Europe PMC and Crossref verified remaining DOI title. All 109 DOI-title pairs now refreshed. Fifth correction title confirmed.
 - E191 DONE · 126 entries. 108 current and one archived DOI match, 17 publisher or source records. under refresh timed out.
 - E190 DONE · All 252 independent projection-DP matches. Fixed subsets tied for k8 12 16 and budgets 2 to 5. No inference on larger widths.
@@ -272,6 +275,9 @@
 | E190 | DONE | All 252 independent projection-DP matches. Fixed subsets tied for k8 12 16 and budgets 2 to 5. No inference on larger widths. |
 | E191 | DONE | 126 entries. 108 current and one archived DOI match, 17 publisher or source records. under refresh timed out. |
 | E192 | DONE | Europe PMC and Crossref verified remaining DOI title. All 109 DOI-title pairs now refreshed. Fifth correction title confirmed. |
+| E193 | DONE | Search partial. Reusable holdout, active selection and certification overlap. No priority claim. |
+| E194 | DONE | Seven sources downloaded, hashes matched and all 171 successive score transitions per source changed. |
+| E195 | DONE | Four full texts plus ranking metadata. Verification failed on doubled pair count scale in checker before benchmarking. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -808,6 +814,24 @@ F7 final five DOI checks with restricted fields and full ledger validation inclu
 Europe PMC and Crossref verified remaining DOI title. All 109 DOI-title pairs now refreshed. Fifth correction title confirmed.
 
 Final direct verification for under and curiousCE correction via Europe PMC and publisher metadata. · results/E192
+
+### E193 · 2026-12-27T15:09:42Z · DONE
+
+Search partial. Reusable holdout, active selection and certification overlap. No priority claim.
+
+ES1 targeted literature screening and source documents · results/E193
+
+### E194 · 2026-12-27T15:09:59Z · DONE
+
+Seven sources downloaded, hashes matched and all 171 successive score transitions per source changed.
+
+ES5 through ES7 train all seven sources and cache score trajectories outside Git. ExtraTrees depth 3 to 11, independent seeds. · results/E194
+
+### E195 · 2026-12-27T15:10:35Z · DONE
+
+Four full texts plus ranking metadata. Verification failed on doubled pair count scale in checker before benchmarking.
+
+ES1 primary text screening of active testing, model selection and certification. ES10 verify full extrema and interval transport before replay. · results/E195
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

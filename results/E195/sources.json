@@ -1,0 +1,53 @@
+{
+ "https://arxiv.org/pdf/2609.18622": [
+  63838,
+  {
+   "reuse": 0,
+   "incremental": 0,
+   "version": 3,
+   "certificate": 76,
+   "auroc": 0
+  }
+ ],
+ "https://arxiv.org/pdf/2612.01729": [
+  69065,
+  {
+   "reuse": 0,
+   "incremental": 1,
+   "version": 20,
+   "certificate": 9,
+   "auroc": 0
+  }
+ ],
+ "https://proceedings.mlr.press/v139/kossen21a/kossen21a.pdf": [
+  52435,
+  {
+   "reuse": 0,
+   "incremental": 0,
+   "version": 0,
+   "certificate": 0,
+   "auroc": 0
+  }
+ ],
+ "https://proceedings.neurips.cc/paper_files/paper/2024/file/5966e7c5c017d8449d215faeb1db4173-Paper-Conference.pdf": [
+  135941,
+  {
+   "reuse": 0,
+   "incremental": 2,
+   "version": 11,
+   "certificate": 0,
+   "auroc": 0
+  }
+ ],
+ "https://api.datacite.org/dois/10.5281/zenodo.23812960": [
+  1071,
+  {
+   "reuse": 0,
+   "incremental": 0,
+   "version": 0,
+   "certificate": 2,
+   "auroc": 0
+  }
+ ],
+ "https://www.sciencedirect.com/journal/expert-systems-with-applications/publish/guide-for-authors": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+}

@@ -1,0 +1,361 @@
+{
+ "reusable holdout adaptive data analysis": [
+  {
+   "title": [
+    "The reusable holdout: Preserving validity in adaptive data analysis"
+   ],
+   "DOI": "10.1126/science.aaa9375",
+   "published": {
+    "date-parts": [
+     [
+      2015,
+      8,
+      7
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Holdout Data"
+   ],
+   "DOI": "10.1007/978-0-387-30164-8_368",
+   "published": {
+    "date-parts": [
+     [
+      2011
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Holdout Data"
+   ],
+   "DOI": "10.1007/978-1-4899-7687-1_100199",
+   "published": {
+    "date-parts": [
+     [
+      2017
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Holdout Evaluation"
+   ],
+   "DOI": "10.1007/978-1-4899-7687-1_369",
+   "published": {
+    "date-parts": [
+     [
+      2017
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Holdout Set"
+   ],
+   "DOI": "10.1007/978-1-4899-7687-1_370",
+   "published": {
+    "date-parts": [
+     [
+      2017
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Reusable Primal-Dual Certificates for Massive Data Envelopment Analysis"
+   ],
+   "DOI": "10.2139/ssrn.7416878",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  }
+ ],
+ "active model selection testing classifiers label efficient comparative evaluation": [
+  {
+   "title": [
+    "Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation"
+   ],
+   "DOI": "10.52202/068431-1783",
+   "published": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Singular model selection for trustworthy label-free classifier evaluation"
+   ],
+   "DOI": "10.21203/rs.3.rs-10101757/v1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      24
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Instance selection for model-based classifiers"
+   ],
+   "DOI": "10.31274/etd-180810-2809"
+  },
+  {
+   "title": [
+    "Label-efficient class-conditional conformal recalibration for breast ultrasound classifiers at new hospitals"
+   ],
+   "DOI": "10.2139/ssrn.7592659",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Efficient Multi-Label Feature Selection Using Entropy-Based Label Selection"
+   ],
+   "DOI": "10.3390/e18110405",
+   "published": {
+    "date-parts": [
+     [
+      2016,
+      11,
+      15
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Reverse testing"
+   ],
+   "DOI": "10.1145/1150402.1150422",
+   "published": {
+    "date-parts": [
+     [
+      2006,
+      8,
+      20
+     ]
+    ]
+   }
+  }
+ ],
+ "efficient evaluation model updates regression testing machine learning": "The read operation timed out",
+ "incremental verification neural network updates reuse certificates": "The read operation timed out",
+ "certified model ranking limited label errors": [
+  {
+   "title": [
+    "Label-Aware Hierarchical Ranking Model for Multi-Label Text Classification"
+   ],
+   "DOI": "10.1109/access.2025.3599944",
+   "published": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Multi-Label Ranking: Mining Multi-Label and Label Ranking Data"
+   ],
+   "DOI": "10.1007/978-3-031-24628-9_23",
+   "published": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Ranking tournaments with no errors"
+   ],
+   "DOI": "10.5353/th_991043976599803414"
+  },
+  {
+   "title": [
+    "Certified Joint Pricing Errors in Rough Heston"
+   ],
+   "DOI": "10.2139/ssrn.7748463",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Figure 6: Ranking of attributes in cluster label classification."
+   ],
+   "DOI": "10.7717/peerj-cs.2019/fig-6"
+  },
+  {
+   "title": [
+    "Figure 7: Ranking of attributes in expert label classification."
+   ],
+   "DOI": "10.7717/peerj-cs.2019/fig-7"
+  }
+ ],
+ "active testing sample efficient model evaluation": [
+  {
+   "title": [
+    "Principles of Work Sample Testing. 2. Evaluation of Personnel Testing Programs"
+   ],
+   "DOI": "10.21236/ada072447",
+   "published": {
+    "date-parts": [
+     [
+      1979,
+      4,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Discordant pair analysis for sample efficient model evaluation"
+   ],
+   "DOI": "10.1038/s41598-023-48017-4",
+   "published": {
+    "date-parts": [
+     [
+      2023,
+      11,
+      28
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Principles of Work Sample Testing. 3. Construction and Evaluation of Work Sample Tests"
+   ],
+   "DOI": "10.21236/ada072448",
+   "published": {
+    "date-parts": [
+     [
+      1979,
+      4,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Active Code Learning: Benchmarking Sample-Efficient Training of Code Models_supp1-3376964.pdf"
+   ],
+   "DOI": "10.1109/tse.2024.3376964/mm1"
+  },
+  {
+   "title": [
+    "Efficient prevalence estimation and infected sample identification with group testing for SARS-CoV-2"
+   ],
+   "DOI": "10.37473/dac/10.1101/2020.05.01.20086801"
+  },
+  {
+   "title": [
+    "Pooled Sample Testing with Clustering (For Efficient COVID-19 Screening)"
+   ],
+   "DOI": "10.2139/ssrn.3737225",
+   "published": {
+    "date-parts": [
+     [
+      2020
+     ]
+    ]
+   }
+  }
+ ],
+ "Bayesian comparison classifiers active testing model selection": "The read operation timed out",
+ "efficient model evaluation model reuse labeled test data": [
+  {
+   "title": [
+    "IEEE Standard for Information Technology - Software Reuse - Data Model for Reuse Library Interoperability: Basic Interoperability Data Model (BIDM)"
+   ],
+   "DOI": "10.1109/ieeestd.1996.80829"
+  },
+  {
+   "title": [
+    "A Case Study-based Assessment of a Model-driven Testing Methodology for Applicability and Metrics of Model Reuse"
+   ],
+   "DOI": "10.61278/itea.45.4.1002",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      12,
+      22
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Table 1: Summary information on the training and test data used for model development and evaluation."
+   ],
+   "DOI": "10.7717/peerj.10981/table-1"
+  },
+  {
+   "title": [
+    "IEEE Supplement to Standard for Information Technology--Software Reuse--Data Model for Reuse Library Interoperability: Asset Certification Framework"
+   ],
+   "DOI": "10.1109/ieeestd.1996.339573"
+  },
+  {
+   "title": [
+    "CNN-based Data-Model Co-Design for Efficient Test-termination Prediction"
+   ],
+   "DOI": "10.1109/ets54262.2022.9810406",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Efficient B-spline imputation methods in functional structural equation model with missing data"
+   ],
+   "DOI": "10.1007/s11749-025-00987-5",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      9,
+      26
+     ]
+    ]
+   }
+  }
+ ]
+}
