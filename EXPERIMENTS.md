@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E223 DONE · Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails.
 - E222 DONE · 46 of 50 tight vs 21. Fast hindsight gap 1.30 to 1.38. Sixty exhaustive necessity checks.
 - E221 DONE · 30 exhaustive checks passed. Stopped slow direct MILP after more than five unresolved cells made gate impossible. Partial only.
 - E220 DONE · Same portfolio summary. Only 21 of 50 tight. Fast oracle gap 0.96 to 1.72.
@@ -338,6 +339,7 @@
 | E220 | DONE | Same portfolio summary. Only 21 of 50 tight. Fast oracle gap 0.96 to 1.72. |
 | E221 | DONE | 30 exhaustive checks passed. Stopped slow direct MILP after more than five unresolved cells made gate impossible. Partial only. |
 | E222 | DONE | 46 of 50 tight vs 21. Fast hindsight gap 1.30 to 1.38. Sixty exhaustive necessity checks. |
+| E223 | DONE | Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1054,6 +1056,12 @@ Discrete tangent exact cover MILP on 29 open cells. Same 90 percent and 0.25 gat
 46 of 50 tight vs 21. Fast hindsight gap 1.30 to 1.38. Sixty exhaustive necessity checks.
 
 Fixed prevalence rank loss plus directional quadratic remainder. Same gate, exhaustive necessity checks. · results/E222
+
+### E223 · 2026-12-27T17:30:04Z · DONE
+
+Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails.
+
+E194 transfer first 256 five adjacent pairs all budgets. Ablate directional correction vs r squared with identical solver on both cohorts. Target >=90 percent tight and >=10pp incremental on transfer. · results/E223
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

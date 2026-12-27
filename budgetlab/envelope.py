@@ -17,8 +17,9 @@ def sandwich(d,y,b):
         err.append(m*m)
     relax=margin+np.where(s>0,err,0)
     return G,relax,margin
-def attempt(d,y,b,lo,hi):
+def attempt(d,y,b,lo,hi,plain=False):
     G,relax,margin=sandwich(d,y,b)
+    if plain:relax=margin+(verdict(d,y)>0)*(len(y)-b)**2
     n=len(y);m=len(d)
     for h in [relax,margin]:
         if hi==lo:break
