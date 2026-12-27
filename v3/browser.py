@@ -1,3 +1,6 @@
+# RUN 303b Post-review full web interaction 4100 states.
+# RUN 305b Post-review end-to-end browser times with signed challenge and two screen sizes.
+# RUN 302c Repeat demo after receipt verification fix.
 # RUN 302b Retry E302 with locator text wait instead of CSP-incompatible test evaluator. No policy change.
 # RUN 302 Synthetic UI demo, signature and independent replay, invalid pin, history, JSON CSV and printed PDF at 390 and 1280.
 # RUN 303 Both full sizes, local file input, check all budgets and reject changed claims and false expiry in browser.

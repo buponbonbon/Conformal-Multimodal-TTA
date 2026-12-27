@@ -1,8 +1,9 @@
+# RUN 304b Repeat entire 72 job matrix on signed challenge API after E309b. Same protocol.
 # RUN 304 Full loopback 72 panel jobs including transfer, store, signature, read, independent replay. Report ms.
 from client import *
 from data import panels,csv,np
 times=[]
-with running() as (c,tokens,store),open('results/E304/timing.csv','w') as f:
+with running() as (c,tokens,store),open('results/E'+__import__('sys').argv[1]+'/timing.csv','w') as f:
     w=csv.writer(f,lineterminator='\n')
     w.writerow('panel solve_ms verify_store_ms read_ms client_check_ms total_ms'.split())
     for m in (10,20):
