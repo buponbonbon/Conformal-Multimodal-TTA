@@ -1,3 +1,4 @@
+# RUN 302b Retry E302 with locator text wait instead of CSP-incompatible test evaluator. No policy change.
 # RUN 302 Synthetic UI demo, signature and independent replay, invalid pin, history, JSON CSV and printed PDF at 390 and 1280.
 # RUN 303 Both full sizes, local file input, check all budgets and reject changed claims and false expiry in browser.
 # RUN 305 Wall time across real browser jobs, replay and render, two sizes and both widths, 3 repetitions each.
@@ -7,9 +8,9 @@ from data import panels
 from playwright.sync_api import sync_playwright
 import numpy as np
 
-k=int(sys.argv[1])
+k=int(sys.argv[1][:3])
 times=[]
-out=Path('results/E'+str(k))
+out=Path('results/E'+sys.argv[1])
 with running() as (c,tokens,store),sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
     page=browser.new_page()
@@ -38,7 +39,7 @@ with running() as (c,tokens,store),sync_playwright() as pw:
             page.wait_for_selector('#result')
             page.fill('#pin','0'*64)
             page.click('#demo')
-            page.wait_for_function("document.querySelector('#state').textContent.startsWith('Từ chối')")
+            page.locator('#state').filter(has_text='Từ chối').wait_for()
             assert page.locator('#result').is_hidden()
             page.fill('#pin',store.pub.public_bytes_raw().hex())
             continue
