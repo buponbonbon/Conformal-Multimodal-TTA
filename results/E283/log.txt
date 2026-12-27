@@ -1,0 +1,2 @@
+checked cuts or breakpoints 1980 max seconds 0.0965
+PASS width 1916 exact 1577 of 2376 reduction 0.000%
