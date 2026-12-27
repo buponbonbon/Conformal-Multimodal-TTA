@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E239 DONE · Chrome blocks file URI navigation. No replay. Retry in memory.
 - E238 DONE · Only phishing closes. Best combined 4 of 7 at twenty. Longer rerun alone regresses a9a lower.
 - E237 DONE · All 70 verified. Frozen half six exact at ten but only three at twenty. Width 1 and 5 vs 2 and 34. Fails exact gate.
 - E236 DONE · Verified 14. Six exact at ten and five at twenty after primal recovery.
@@ -372,6 +373,7 @@
 | E236 | DONE | Verified 14. Six exact at ten and five at twenty after primal recovery. |
 | E237 | DONE | All 70 verified. Frozen half six exact at ten but only three at twenty. Width 1 and 5 vs 2 and 34. Fails exact gate. |
 | E238 | DONE | Only phishing closes. Best combined 4 of 7 at twenty. Longer rerun alone regresses a9a lower. |
+| E239 | DONE | Chrome blocks file URI navigation. No replay. Retry in memory. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1184,6 +1186,12 @@ Frozen last 1024 same sources. Same gates vs four ablations. Additional directio
 Only phishing closes. Best combined 4 of 7 at twenty. Longer rerun alone regresses a9a lower.
 
 Exploratory ceiling probe 10 CPU seconds only for five open E237 intervals. No replacement of two second endpoint. · results/E238
+
+### E239 · 2026-12-27T17:45:12Z · DONE
+
+Chrome blocks file URI navigation. No replay. Retry in memory.
+
+Build offline verifier. Chromium replay 28 packets and malformed proofs, synthetic demo. · results/E239
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

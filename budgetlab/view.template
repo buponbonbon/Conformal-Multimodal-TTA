@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Audit replay • AUROC</title>
+<style>
+body{margin:0;background:#f4f3ec;color:#172f33;font:16px/1.5 system-ui}main{margin:auto;max-width:900px;padding:5vw}header{border-bottom:2px solid;padding-bottom:1em;display:flex;justify-content:space-between}h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia;margin-bottom:0}p{max-width:68ch}button,label{font:inherit;background:#143f43;color:white;border:none;display:inline-block;padding:10px 18px;margin:3px;cursor:pointer}button+button{background:#475d60}#result{background:white;padding:25px;margin-top:26px;border-top:5px solid #00816f}strong{font:normal 36px Georgia}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(114px,1fr));gap:5px;margin:16px 0}span{padding:12px;background:#e4eee9;font-size:14px}.FAIL{background:#e6ebf3}.OPEN{background:#fae7c1}small{color:#405859}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<main><header><b>AUROC / Audit replay</b>Offline verification</header>
+<h1>How many decisions were possible?</h1>
+<p>Inspect a retrospective audit with 716 of 1,024 labels. The verifier checks the selected rows and rules out larger groups using integer inequalities. All data stays in this tab.</p>
+<label>Open JSON<input type=file hidden id=file></label><button id=demo>Synthetic example</button><button id=exporter>Save verified JSON</button>
+<section id=result aria-live=polite></section>
+<p>PASS means the first model improves AUROC by more than 0.01 for every completion. FAIL means none clears the threshold. OPEN means the selected rows leave both outcomes possible. A single class counts as FAIL.</p>
+<details><summary>Data contract and limits</summary><p>JSON fields: scores (20 × 1,024 finite numbers), y (binary labels), m (10 adjacent disjoint pairs or 20 cyclic pairs starting at index zero), packet (rows, proof, lo, hi). Scores use binary64. This checks consistency with supplied data, not its origin. Only use complete historical datasets. Export includes every supplied label and score.</p></details></main>
+<script>
+CHECKER
+const $=id=>document.getElementById(id);let saved;
+function show(obj,title){
+ saved=null;$('exporter').disabled=true;
+ try{
+ const v=verify(obj);saved=obj;$('exporter').disabled=false;
+ $('result').innerHTML='<small></small><h2><strong>'+v.lo+(v.lo===v.hi?'':' – '+v.hi)+'</strong> / '+obj.m+' decisions</h2>'+(v.lo===v.hi?'Exact optimum verified':'Verified interval · optimum unresolved')+' · '+v.proofs+' exclusion proofs<div id=grid></div><details><summary>Selected row indices · zero based</summary><pre></pre></details>';
+ document.querySelector('#result small').textContent=title;
+ v.labels.forEach((x,i)=>{let e=document.createElement('span');e.className=x;e.textContent=(i+1)+' / '+x;$('grid').append(e)});
+ document.querySelector('pre').textContent=obj.packet.rows.join(', ');
+ }catch(e){$('result').textContent='Rejected · Check the input and proof.'}
+}
+$('demo').onclick=()=>show(EXAMPLE,'Synthetic data · demonstration only');
+$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{if(f.size>8000000)throw Error();show(JSON.parse(await f.text()),f.name)}catch{show(null,'')}};
+$('exporter').onclick=()=>{let a=document.createElement('a');a.download='verified.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(saved)]));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('demo').click()
+</script></html>
