@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E261 DONE · PASS events 17 objects 8 restart and restore equal
 - E260 DONE · PASS events 16 objects 8 restart and restore equal
 - E259 DONE · PASS events 16 objects 8 restart and restore equal
 - E258 DONE · PASS panels 30 explanations 483 deletion witnesses 907
@@ -421,6 +422,7 @@
 | E258 | DONE | PASS panels 30 explanations 483 deletion witnesses 907 |
 | E259 | DONE | PASS events 16 objects 8 restart and restore equal |
 | E260 | DONE | PASS events 16 objects 8 restart and restore equal |
+| E261 | DONE | PASS events 17 objects 8 restart and restore equal |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -494,6 +496,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E261 · 2026-12-27T20:48:18Z · v2 · DONE
+Result DONE · PASS events 17 objects 8 restart and restore equal
+
+Base 7b3235c, Python 3.12.14, python v2/test_history.py 261 → results/E261/. Seed 261. 8 archives, 16 POST et un rejet. E259 séquentiel, E260 quatre clients, E261 migration v1 SQLite E251. Yêu cầu phục hồi từng event và gói sau restart và restore, không CI.
 ### E260 · 2026-12-27T20:48:15Z · v2 · DONE
 Result DONE · PASS events 16 objects 8 restart and restore equal
 
