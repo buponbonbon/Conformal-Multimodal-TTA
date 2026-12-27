@@ -9,7 +9,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.model_selection import train_test_split
 from scipy.optimize import milp,LinearConstraint,Bounds
 def panel(key):
-    raw=urllib.request.urlopen(f'https://raw.githubusercontent.com/EpistasisLab/pmlb/master/datasets/{key}/{key}.tsv.gz',timeout=25).read()
+    raw=urllib.request.urlopen(f'https://media.githubusercontent.com/media/EpistasisLab/pmlb/master/datasets/{key}/{key}.tsv.gz',timeout=25).read()
     frame=pd.read_csv(io.BytesIO(raw),compression='gzip',sep='\t')
     y=frame.pop('target')
     assert y.nunique()==2

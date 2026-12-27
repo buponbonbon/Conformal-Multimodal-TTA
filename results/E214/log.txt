@@ -1,0 +1,10 @@
+chess (90, 91, 96) [91, 91]
+churn (55, 79, 101) [79, 79]
+clean1 (54, 68, 78) [68, 68]
+coil2000 (55, 80, 98) [80, 80]
+hypothyroid (93, 95, 113) [95, 95]
+magic (50, 68, 82) [69, 69]
+phoneme (55, 75, 85) [75, 75]
+spambase (54, 71, 94) [71, 71]
+titanic ValueError('Input X contains NaN.\nGradientBoostingClassifier does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which ac
+tic_tac_toe (60, 73, 77) [73, 73]
