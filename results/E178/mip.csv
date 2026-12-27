@@ -1,0 +1,4 @@
+name,lower,upper,rounds,extraCuts,status,ms,rssKiB
+german,0,0,1,0,ok,53.967,85216
+mushrooms,2,2,1,0,ok,85.521,89616
+w8a,0,4,1,0,timeout,10008.287,123068

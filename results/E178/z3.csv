@@ -1,0 +1,5 @@
+name,lower,upper,rounds,extraCuts,status,ms,rssKiB
+german,0,0,1,0,ok,168.863,109012
+mushrooms,2,2,1,0,ok,2059.745,126328
+phishing,1,1,1,0,ok,57.892,126328
+w8a,0,4,1,0,timeout,10084.711,377976

@@ -54,6 +54,20 @@ def run(b,a,s):
         for x in range(2):
             for y in range(2):alive[x,:,:,y]&=~((row==x)[:,None]&(row==y)[None,:])
     for row in z:cut(row)
+    if sys.argv[2]=='178':
+        # At each root, per group and second answer, a successful
+        # completion at its hardest position makes every easier literal safe.
+        d=rankdata(b)-rankdata(a)
+        g=2*(b>=.5)+(a>=.5)
+        for i in range(n):
+            for x in (0,1):
+                for y in (0,1):
+                    for group in range(4):
+                        ids=np.flatnonzero((g==group)&alive[x,i,:,y])
+                        if not len(ids):continue
+                        j=ids[np.argmin(d[ids]) if y else np.argmax(d[ids])]
+                        row=s.copy();row[i]=x;row[j]=y
+                        if call(row,0)&4:alive[x,i,ids,y]=False
     while True:
         record[2]+=1
         selected=master(alive.sum(3),end)
@@ -78,6 +92,7 @@ with open('results/E'+sys.argv[2]+'/'+engine+'.csv','w') as f:
  w=csv.writer(f,lineterminator='\n');w.writerow('name lower upper rounds extraCuts status ms rssKiB'.split())
  for n,k,b,a,s in panels():
     if k!=128:continue
+    if sys.argv[2]=='178' and n not in {r['name'] for r in csv.DictReader(open('results/E177/'+engine+'.csv')) if r['status']=='timeout'}:continue
     record=[0,4,0,0];t=time.perf_counter();end=t+10
     signal.alarm(10)
     try:run(b,a,s);status='ok'
