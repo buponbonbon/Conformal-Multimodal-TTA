@@ -1,0 +1,119 @@
+key,year,doi,legacy,live,title
+mann,1947,10.1214/aoms/1177730491,Crossref title and DOI matched,MATCH,On a test of whether one of two random variables is stochastically larger than the other
+hanley,1982,10.1148/radiology.143.1.7063747,Crossref title and DOI matched,MATCH,The meaning and use of the area under a receiver operating characteristic (ROC) curve
+delong,1988,10.2307/2531595,Crossref title and DOI matched,MATCH,Comparing the areas under two or more correlated receiver operating characteristic curves: A nonparametric approach
+fawcett,2006,10.1016/j.patrec.2005.10.010,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,An introduction to ROC analysis
+proc,2011,10.1186/1471-2105-12-77,Crossref title and DOI matched,MATCH,pROC: An open-source package for R and S+ to analyze and compare ROC curves
+hand,2009,10.1007/s10994-009-5119-5,Crossref title and DOI matched,MATCH,Measuring classifier performance: A coherent alternative to the area under the ROC curve
+davis,2006,10.1145/1143844.1143874,Crossref title and DOI matched,MATCH,The relationship between Precision-Recall and ROC curves
+saito,2015,10.1371/journal.pone.0118432,Crossref title and DOI matched,MATCH,The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets
+van,2019,10.1186/s12916-019-1466-7,Crossref title and DOI matched,MATCH,Calibration: The Achilles heel of predictive analytics
+vickers,2006,10.1177/0272989X06295361,Crossref title and DOI matched,MATCH,Decision curve analysis: A novel method for evaluating prediction models
+krenn,2024,10.1038/s41592-023-02151-z,Crossref title and DOI matched,MATCH,Metrics reloaded: Recommendations for image analysis validation
+pit,2024,10.1038/s41592-023-02150-0,Crossref title and DOI matched,MATCH,Understanding metric-related pitfalls in image analysis validation
+kermany,2018,10.1016/j.cell.2018.02.010,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Identifying medical diagnoses and treatable diseases by image-based deep learning
+maj,2020,10.1148/radiol.2019191293,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Chest radiograph interpretation with deep learning models: Assessment with radiologist-adjudicated reference standards and population-adjusted evaluation
+nab,2021,10.1038/s41598-021-93967-2,Crossref title and DOI matched,MATCH,Deep learning for distinguishing normal versus abnormal chest radiographs and generalization to two unseen diseases tuberculosis and COVID-19
+shih,2019,10.1148/ryai.2019180041,Crossref title and DOI matched,MATCH,Augmenting the National Institutes of Health chest radiograph dataset with expert annotations of possible pneumonia
+wang,2017,10.1109/CVPR.2017.369,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,ChestX-ray8: Hospital-scale chest X-ray database and benchmarks on weakly-supervised classification and localization of common thorax diseases
+he,2016,10.1109/CVPR.2016.90,Crossref title and DOI matched,MATCH,Deep residual learning for image recognition
+huang,2017,10.1109/CVPR.2017.243,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Densely connected convolutional networks
+irvin,2019,10.1609/aaai.v33i01.3301590,Crossref title and DOI matched,MATCH,CheXpert: A large chest radiograph dataset with uncertainty labels and expert comparison
+mimic,2019,10.1038/s41597-019-0322-0,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,"MIMIC-CXR, a de-identified publicly available database of chest radiographs with free-text reports"
+pad,2020,10.1016/j.media.2020.101797,Crossref title and DOI matched,MATCH,PadChest: A large chest X-ray image dataset with multi-label annotated reports
+vin,2022,10.1038/s41597-022-01498-w,Crossref title and DOI matched,MATCH,VinDr-CXR: An open dataset of chest X-rays with radiologist's annotations
+zech,2018,10.1371/journal.pmed.1002683,Crossref title and DOI matched,MATCH,Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: A cross-sectional study
+under,2021,10.1038/s41591-021-01595-0,Crossref title and DOI matched,MATCH,Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations
+gichoya,2022,10.1016/S2589-7500(22)00063-2,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,AI recognition of patient race in medical imaging: A modelling study
+shortcut2,2020,10.1038/s42256-020-00257-z,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Shortcut learning in deep neural networks
+litjens,2017,10.1016/j.media.2017.07.005,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,A survey on deep learning in medical image analysis
+liu,2019,10.1016/S2589-7500(19)30123-2,Crossref title and DOI matched,MATCH,A comparison of deep learning performance against health-care professionals in detecting diseases from medical imaging: A systematic review and meta-analysis
+nagendran,2020,10.1136/bmj.m689,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,"Artificial intelligence versus clinicians: Systematic review of design, reporting standards, and claims of deep learning studies"
+kelly,2019,10.1186/s12916-019-1426-2,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Key challenges for delivering clinical impact with artificial intelligence
+confident,2021,10.1613/jair.1.12125,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Confident learning: Estimating uncertainty in dataset labels
+noise,2014,10.1109/TNNLS.2013.2292894,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Classification in the presence of label noise: A survey
+stard,2015,10.1136/bmj.h5527,Crossref title and DOI matched,MATCH,STARD 2015: An updated list of essential items for reporting diagnostic accuracy studies
+tripod,2024,10.1136/bmj-2023-078378,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,TRIPOD+AI statement: Updated guidance for reporting clinical prediction models that use regression or machine learning methods
+claim,2020,10.1148/ryai.2020200029,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Checklist for Artificial Intelligence in Medical Imaging (CLAIM): A guide for authors and reviewers
+claim24,2024,10.1148/ryai.240300,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Checklist for Artificial Intelligence in Medical Imaging (CLAIM): 2024 update
+decide,2022,10.1038/s41591-022-01772-9,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI
+consort,2020,10.1038/s41591-020-1034-x,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: The CONSORT-AI extension
+bias,2019,10.7326/M18-1376,Crossref title and DOI matched,MATCH,PROBAST: A tool to assess the risk of bias and applicability of prediction model studies
+ben,2004,10.1287/opre.1030.0065,Crossref title and DOI matched,MATCH,The price of robustness
+k,1972,10.1007/978-1-4684-2001-2_9,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Reducibility among combinatorial problems
+chvatal,1979,10.1287/moor.4.3.233,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,A greedy heuristic for the set-covering problem
+efron,1979,10.1214/aos/1176344552,Crossref title and DOI matched,MATCH,Bootstrap methods: Another look at the jackknife
+scipy,2020,10.1038/s41592-019-0686-2,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,SciPy 1.0: Fundamental algorithms for scientific computing in Python
+numpy,2020,10.1038/s41586-020-2649-2,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Array programming with NumPy
+highs,2018,10.1007/s12532-017-0130-5,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Parallelizing the dual revised simplex method
+kossen21a,2021,,"No exact title in three Crossref candidates, proceedings retained",no DOI listed,Active testing: Sample-efficient model evaluation
+tan19a,2019,,"No exact title in three Crossref candidates, proceedings retained",no DOI listed,EfficientNet: Rethinking model scaling for convolutional neural networks
+recht19a,2019,,"No exact title in three Crossref candidates, proceedings retained",no DOI listed,Do ImageNet classifiers generalize to ImageNet?
+lipton18a,2018,,"No exact title in three Crossref candidates, proceedings retained",no DOI listed,Detecting and correcting for label shift with black box predictors
+jiang18c,2018,,"No exact title in three Crossref candidates, proceedings retained",no DOI listed,MentorNet: Learning data-driven curriculum for very deep neural networks on corrupted labels
+pervasive,2021,,"No exact title in three Crossref candidates, proceedings retained",no DOI listed,Pervasive label errors in test sets destabilize machine learning benchmarks
+gorji,2022,10.1609/aaai.v36i5.20507,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Sufficient reasons for classifier decisions in the presence of domain constraints
+yang,2023,10.1145/3580305.3599356,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Fragility index: A new approach for binary classification
+pan,,,,no DOI listed,Chest X-Ray Pneumonia Detection: DenseNet-121 vs. Baseline Models
+labels,,,,no DOI listed,Four Findings and All Findings expert annotation tables
+sunroc,2025,10.1002/sim.70327,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Likelihood-Based Non-Parametric Receiver Operating Characteristic Curve Analysis in the Presence of Imperfect Reference Standard
+zou,2026,10.1002/sim.70377,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Validation of a Risk-Prediction Model in the Presence of Outcome Misclassification
+wu,2024,10.1002/sim.10109,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Sample size calculation for comparing two screening tests when the gold standard is missing at random
+wanglabel,2023,10.1109/jbhi.2023.3237033,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Meta-Probability Weighting for Improving Reliability of DNNs to Label Noise
+wangret,2024,10.2196/52506,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Impact of Gold-Standard Label Errors on Evaluating Performance of Deep Learning Models in Diabetic Retinopathy Screening: Nationwide Real-World Validation Study
+gender,2024,10.1016/j.jbi.2024.104692,Crossref title and DOI matched,UNRESOLVED HTTP Error 429: Too Many Requests,Evaluating gender bias in ML-based clinical risk prediction models: A study on multiple use cases at different hospitals
+kub,2026,10.48550/arXiv.2609.18622,DataCite title and DOI matched,MATCH,How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction
+goyal,2026,10.5281/zenodo.23812960,DataCite title and DOI matched,MATCH,Certified Model Ranking under Limited Label Errors
+li,2026,10.48550/arXiv.2612.01729,DataCite title and DOI matched,MATCH,Certifying Remaining AUC with Selective Verification
+rerank,2026,10.48550/arXiv.2610.24347,DataCite title and DOI matched,MATCH,Exact Risk Certificates for Pairwise-Judged Reranking
+minami,2019,10.15807/jorsj.62.109,Crossref title and DOI matched,MATCH,Separable convex resource allocation problem with L1-distance constraint
+ando,1995,10.15807/jorsj.38.362,Crossref title and DOI matched,MATCH,A greedy algorithm for minimizing a separable convex function over a finite jump system
+murota,2006,10.1137/040618710,Crossref title and DOI matched,MATCH,M-Convex Functions on Jump Systems: A General Framework for Minsquare Graph Factor Problem
+shioura,2007,10.1137/060656899,Crossref title and DOI matched,MATCH,Polynomial-Time Algorithms for Linear and Convex Optimization on Jump Systems
+archer,2026,10.48550/arXiv.2612.01868,DataCite title and DOI matched,MATCH,Adaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation
+poss,2013,10.1007/s10288-012-0217-9,Crossref title and DOI matched,MATCH,Robust combinatorial optimization with variable budgeted uncertainty
+pfeiffer,2020,10.1002/bimj.201800240,Crossref title and DOI matched,MATCH,Estimating the decision curve and its precision from three study designs
+humphrey,2022,10.1093/mnrasl/slac120,Crossref title and DOI matched,MATCH,Machine-learning classification of astronomical sources: estimating F1-score in the absence of ground truth
+cheung,2017,10.1007/978-3-319-59250-3_13,Crossref title and DOI matched,MATCH,Verifying Integer Programming Results
+fulkerson,1965,10.2140/pjm.1965.15.835,Crossref title and DOI matched,MATCH,Incidence matrices and interval graphs
+waegeman,2014,,Publisher page checked,no DOI listed,On the Bayes-Optimality of F-Measure Maximizers
+apperf,2020,,Publisher page checked,no DOI listed,AP-Perf: Incorporating Generic Performance Metrics in Differentiable Learning
+garrido,2018,10.1016/j.eswa.2017.09.045,Crossref title and DOI matched,MATCH,A Robust profit measure for binary classification model evaluation
+nicholson,2016,10.1016/j.eswa.2016.09.003,Crossref title and DOI matched,MATCH,Label noise correction and application in crowdsourcing
+sbfe,2014,10.1137/1.9781611973402.107,,MATCH,Approximation Algorithms for Stochastic Boolean Function Evaluation and Stochastic Submodular Set Cover
+gapCE,2022,10.1007/978-3-031-18367-6_10,,MATCH,Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem
+simpleCE,2024,10.1137/22m1523492,,MATCH,Simple Algorithms for Stochastic Score Classification with Small Approximation Ratios
+nonadCE,2025,10.1287/opre.2023.0431,,MATCH,Nonadaptive Stochastic Score Classification and Explainable Half-Space Evaluation
+symCE,2022,10.1016/j.dam.2021.12.001,,MATCH,The Stochastic Boolean Function Evaluation problem for symmetric Boolean functions
+consensusCE,2025,10.1109/iccv51701.2025.00437,,MATCH,Consensus-Driven Active Model Selection
+metaCE,2024,10.1007/978-3-031-73229-4_19,,MATCH,MetaAT: Active Testing for Label-Efficient Evaluation of Dense Recognition Tasks
+contextCE,2024,10.52202/079017-1581,,MATCH,Contextual Active Model Selection
+surrogateCE,2022,10.52202/068431-1783,,MATCH,Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation
+duringCE,2023,10.52202/075280-1364,,MATCH,Actively Testing Your Model While It Learns: Realizing Label-Efficient Learning in Practice
+realisticCE,2026,10.1016/j.neucom.2026.133587,,MATCH,Evaluating automatic label noise detection in 3D segmentation with realistic label noise
+remoteCE,2026,10.1016/j.neucom.2026.134891,,UNRESOLVED HTTP Error 429: Too Many Requests,Data-centric benchmark for label noise estimation and ranking in remote sensing Binary building segmentation
+multiclassCE,2024,10.1016/j.neucom.2024.127520,,MATCH,Comparing multi-class classifier performance by multi-class ROC analysis: A nonparametric approach
+explainCE,2026,10.1016/j.neucom.2026.132651,,MATCH,Meta-evaluation of robustness metrics: An in-depth analysis
+ucrtCE,2025,10.1007/s10489-025-07051-7,,MATCH,UCRT: a two-stage noisy label learning framework with uniform consistency selection and robust training
+curiousCE,2024,10.1038/s42256-024-00817-7,,UNRESOLVED HTTP Error 429: Too Many Requests,The curious case of the test set AUROC
+reinforceCE,2005,10.1145/1089827.1089829,,UNRESOLVED HTTP Error 429: Too Many Requests,Reinforcement learning for active model selection
+digitalCE,2002,10.1007/3-540-46084-5_215,,UNRESOLVED HTTP Error 429: Too Many Requests,Adaptive Model Selection for Digital Linear Classifiers
+sixCE,2022,10.48550/arxiv.2212.02370,,MATCH,Two 6-approximation Algorithms for the Stochastic Score Classification Problem
+adaStopCE,2026,10.1109/smc63593.2026.11788414,,MATCH,AdaStop: Cost-Aware Early Stopping for DNN Test Selection
+instanceCE,2026,10.46298/dmtcs.15917,,UNRESOLVED HTTP Error 429: Too Many Requests,Instance complexity of Boolean functions
+goalCE,2018,10.1016/j.dam.2017.10.022,,MATCH,Submodular goal value of Boolean functions
+slicesCE,2024,10.1016/j.disc.2024.113954,,MATCH,Query complexity of Boolean functions on slices
+adaptiveCE,2010,10.48550/arxiv.1003.3967,,MATCH,Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization
+bracketCE,2020,10.48550/arxiv.2004.06298,,MATCH,Budget Learning via Bracketing
+extraCE,2026,10.5281/zenodo.25139963,,MATCH,One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions
+gamesGap,2017,10.1007/s11238-017-9606-z,,MATCH,On the characterization of weighted simple games
+influenceGap,2008,10.48550/arxiv.0809.0519,,MATCH,Complexity of comparison of influence of players in simple games
+corrGap,2026,10.48550/arxiv.2604.02611,,MATCH,Stochastic Function Certification with Correlations
+subGap,2016,10.1145/2876506,,MATCH,Approximation Algorithms for Stochastic Submodular Set Cover with Applications to Boolean Function Evaluation and Min-Knapsack
+projGap,2026,10.3390/math14234479,,MATCH,Exact Budget Thresholds for Positive Projections of Signed Scenario Certificates
+cutBench,2010,,,no DOI listed,Near-optimal Bayesian active learning with noisy observations
+asrBench,2020,10.1287/opre.2019.1889,,MATCH,Adaptive submodular ranking and routing
+igBench,1986,10.1007/BF00116251,,MATCH,Induction of decision trees
+stBench,2023,,,no DOI listed,Necessary and sufficient conditions for optimal decision trees using dynamic programming
+goBench,2020,,,no DOI listed,Generalized and scalable optimal sparse decision trees
+dlBench,2020,,,no DOI listed,Learning optimal decision trees using caching branch-and-bound search

@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E161 DONE · 8 sources 45 open splits 330 unique hidden rows on open panels. 68 live DOI matches 36 HTTP 429 and 14 without DOI.
 **Chốt E160** · Main 20 trang và phụ lục 39 trang, mỗi bản 4 hình. DP theo nhóm chỉ hữu ích khi có chữ ký lặp. 128 nhãn trên mô phỏng hai nhóm, 23 trên 140 cấu hình thực sự gộp được ở mỗi phân phối. Giữ kết luận E158 về quyết định.
 - E160 DONE · 280 exact matches. Per law 23 of 140 compressed, median 256 representatives. LBFGS warning retained.
 - E159 DONE · 18 exact matches at k8. Synthetic two groups k128 budget64 used 814385 planning states. No general speed claim.
@@ -204,6 +205,7 @@
 | E158 | DONE | DL85 matched 140 optima, zero unsafe stops. Fit medians ms STreeD 5.155 GOSDT 154.054 DL85 18.839. Quality gate remains negative. |
 | E159 | DONE | 18 exact matches at k8. Synthetic two groups k128 budget64 used 814385 planning states. No general speed claim. |
 | E160 | DONE | 280 exact matches. Per law 23 of 140 compressed, median 256 representatives. LBFGS warning retained. |
+| E161 | DONE | 8 sources 45 open splits 330 unique hidden rows on open panels. 68 live DOI matches 36 HTTP 429 and 14 without DOI. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -548,6 +550,12 @@ python neuro/orbits.py 159. Exact grouped deadline DP vs singleton for k8 all de
 280 exact matches. Per law 23 of 140 compressed, median 256 representatives. LBFGS warning retained.
 
 python neuro/orbit_check.py 160. All E154 open panels both laws budget five exact equality and compression frequency · results/E160
+
+### E161 · 2026-12-27T07:00:51Z · DONE
+
+8 sources 45 open splits 330 unique hidden rows on open panels. 68 live DOI matches 36 HTTP 429 and 14 without DOI.
+
+Audit of 118 bibliography entries and distinct test and hidden row indices on E154 splits · results/E161
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

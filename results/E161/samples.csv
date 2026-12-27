@@ -1,0 +1,9 @@
+name,raw,test,hidden,open_hidden,open_splits,panels
+breast_cancer,569,386,40,36,5,17
+wine,178,177,40,35,5,12
+digits,1797,515,45,45,6,14
+australian,690,416,46,38,5,13
+german,1000,461,45,45,6,26
+seeds,210,205,42,42,6,18
+heart,270,250,42,42,6,31
+banknote,1372,491,47,47,6,9
