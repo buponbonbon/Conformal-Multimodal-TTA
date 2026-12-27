@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+**E211 · Dừng giả thuyết chính, tiếp tục kiểm định năm cặp độc lập về mô hình, chưa nộp ESWA.** [Báo cáo](budgetlab/DECISION.md)
+
 - E211 DONE · Corrected witnesses pass n32 n160 n2400. Certified 1630 vs 1188 on sign cube.
 - E210 DONE · 116 verified. Star fails. Matching passes both screens. Manual cube witness missing rank scaling failed n32.
 - E209 DONE · All 50 balanced cells complete. Inference by source pending replay.
