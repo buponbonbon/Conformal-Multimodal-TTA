@@ -3,12 +3,12 @@ import sys,secrets,hmac,os,threading,time,json,logging
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager
-from fastapi import FastAPI,Depends,HTTPException,Request,Query
+from fastapi import FastAPI,Header,Depends,HTTPException,Request,Query
 from fastapi.security import HTTPBearer
 from fastapi.responses import FileResponse,JSONResponse
 from pydantic import BaseModel,ConfigDict,Field
 import uvicorn
-from storage import Store,validate
+from storage import Store,validate,digest
 from engine import solve,parse
 
 HERE=Path(__file__).parent
@@ -69,7 +69,7 @@ def create(store,users):
     @app.get(BASE+'/identity')
     def identity(u=Depends(user)):
         return dict(project=u[0],actor=u[1],role=u[2],key=store.pub.public_bytes_raw().hex())
-    def process(task,u,obj):
+    def process(task,u,obj,nonce):
         t=time.perf_counter()
         with mutex:jobs[task]['status']='running'
         try:
@@ -79,13 +79,15 @@ def create(store,users):
                 obj['proof']=solve(obj['archive'],m if m<=10 else 3,8 if m<=10 else 3)
             solved=time.perf_counter()
             receipt=store.write(u[0],u[1],obj,kind)
+            binding=digest(['frontier-job-v3',nonce,task,receipt['head']])
+            receipt['binding']=store.signer.sign(bytes.fromhex(binding)).hex()
             result=dict(status='done',receipt=receipt,solve_ms=(solved-t)*1000,
                         verify_store_ms=(time.perf_counter()-solved)*1000)
         except Exception:
             result=dict(status='rejected')
         with mutex:jobs[task].update(result)
     @app.post(BASE+'/jobs',status_code=202)
-    def submit(payload:Submission,u=Depends(user)):
+    def submit(payload:Submission,u=Depends(user),x_audit_nonce:str|None=Header(None,pattern='^[0-9a-f]{32}$')):
         if u[2]!='writer':raise HTTPException(403)
         obj=payload.model_dump(exclude_none=True)
         try:
@@ -98,7 +100,7 @@ def create(store,users):
             if len(jobs)>=256:
                 del jobs[next(i for i,j in jobs.items() if j['status'] in ('done','rejected'))]
             jobs[task]=dict(project=u[0],status='queued')
-        pool.submit(process,task,u,obj)
+        pool.submit(process,task,u,obj,x_audit_nonce or task)
         return dict(job=task)
     @app.get(BASE+'/jobs/{task}')
     def status(task:str,u=Depends(user)):

@@ -19,12 +19,20 @@ function ranks(row){
  }
  return r
 }
+function schema(x,keys){check(x&&canonical(Object.keys(x).sort())===canonical(keys.split(' ').sort()))}
 function replay(packet){
+ schema(packet,'dataset model archive proof')
+ for(const key of ['dataset','model'])check(typeof packet[key]==='string'&&[...packet[key]].length>=1&&[...packet[key]].length<=128)
+ schema(packet.archive,'labels pairs')
+ schema(packet.proof,'version degree rows cuts lo hi')
  const {archive:a,proof:p}=packet,y=a.labels,m=a.pairs.length,n=y.length
+ check([y,a.pairs,p.rows,p.cuts,p.lo,p.hi].every(Array.isArray))
+ check(Number.isInteger(p.degree)&&p.degree>=1&&p.degree<=m&&p.rows.every(Array.isArray))
+ check(p.cuts.every(c=>Array.isArray(c)&&c.length===2))
  check(n>=2&&n<=1024&&m>=1&&m<=20&&y.every(t=>t===0||t===1))
  check(p.version===3&&p.rows.length===m&&p.cuts.length<=4096&&p.lo.length===n+1&&p.hi.length===n+1)
  const d=a.pairs.map(pair=>{
-  check(pair.length===2&&pair.every(r=>r.length===n&&r.every(Number.isSafeInteger)))
+  check(Array.isArray(pair)&&pair.length===2&&pair.every(r=>Array.isArray(r)&&r.length===n&&r.every(Number.isSafeInteger)))
   const [l,r]=pair.map(ranks)
   return l.map((v,i)=>v-r[i])
  })
@@ -88,8 +96,8 @@ function replay(packet){
  for(let i=0;i<dead.length;i++)ends[size[i]]=Math.min(ends[size[i]],dead[i])
  for(let b=0;b<=n;b++)check(p.lo[b]===lo[b]&&p.hi[b]===ends.filter(e=>e<b).length-1&&lo[b]<=p.hi[b])
 }
-async function request(path,data){
- const r=await fetch('/api/v3/'+path,{method:data?'POST':'GET',headers:{Authorization:'Bearer '+el('token').value,'Content-Type':'application/json'},body:data?JSON.stringify(data):undefined})
+async function request(path,data,nonce){
+ const r=await fetch('/api/v3/'+path,{method:data?'POST':'GET',headers:{...(nonce?{'X-Audit-Nonce':nonce}:{}),Authorization:'Bearer '+el('token').value,'Content-Type':'application/json'},body:data?JSON.stringify(data):undefined})
  if(!r.ok)throw Error('HTTP '+r.status)
  return r.json()
 }
@@ -115,15 +123,22 @@ function download(name,content){
  a.href=URL.createObjectURL(new Blob([content]));a.download=name;a.click()
  setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 }
-async function show(id,receipt){
+async function validateReceipt(packet,id,receipt,ctx){
+ const {identity,data,nonce,job,pin}=ctx
+ check(receipt.event.length===6&&receipt.id===id&&await hash(packet)===id)
+ check(receipt.event[1]===identity.project&&receipt.event[3]===identity.actor)
+ check(receipt.event[5]===('proof' in data?'import':'create'))
+ for(const key of Object.keys(data))check(canonical(packet[key])===canonical(data[key]))
+ check(/^[a-f0-9]{64}$/.test(pin)&&receipt.event[2]===id&&await hash([receipt.previous,...receipt.event])===receipt.head)
+ const pk=await crypto.subtle.importKey('raw',hex(pin),'Ed25519',false,['verify'])
+ check(await crypto.subtle.verify('Ed25519',pk,hex(receipt.signature),hex(receipt.head)))
+ const binding=await hash(['frontier-job-v3',nonce,job,receipt.head])
+ check(await crypto.subtle.verify('Ed25519',pk,hex(receipt.binding),hex(binding)))
+}
+async function show(id,receipt,ctx){
  const packet=await request('audits/'+id)
  check(await hash(packet)===id)
- if(receipt){
-  const pin=el('pin').value.trim()
-  check(/^[a-f0-9]{64}$/.test(pin)&&receipt.event[2]===id&&await hash([receipt.previous,...receipt.event])===receipt.head)
-  const pk=await crypto.subtle.importKey('raw',hex(pin),'Ed25519',false,['verify'])
-  check(await crypto.subtle.verify('Ed25519',pk,hex(receipt.signature),hex(receipt.head)))
- }
+ if(receipt)await validateReceipt(packet,id,receipt,ctx)
  replay(packet)
  const p=packet.proof,n=p.lo.length-1,slider=el('budget')
  el('verified').textContent=receipt?'Đã kiểm chữ ký, mã gói và hai cận':'Đã kiểm mã gói và hai cận. Chưa đối chiếu chữ ký lịch sử.'
@@ -154,12 +169,13 @@ async function run(mode){
    const identity=await request('identity')
    check(identity.key===el('pin').value.trim())
    const data=mode==='demo'?{dataset:'Ví dụ',model:'Cặp A',archive:{labels:[0,1,1,0],pairs:[[[1,2,4,3],[4,2,1,3]],[[2,3,1,4],[3,1,4,2]]]}}:JSON.parse(await el('file').files[0].text())
-   const {job}=await request('jobs',data)
+   const nonce=crypto.randomUUID().replaceAll('-','')
+   const {job}=await request('jobs',data,nonce)
    for(let tries=0;tries<600;tries++){
     const res=await request('jobs/'+job)
     el('state').textContent=res.status
     check(res.status!=='rejected')
-    if(res.status==='done'){await show(res.receipt.id,res.receipt);break}
+    if(res.status==='done'){await show(res.receipt.id,res.receipt,{identity,data,nonce,job,pin:el('pin').value.trim()});break}
     await new Promise(r=>setTimeout(r,100))
    }
    check(!el('result').hidden)
