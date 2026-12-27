@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E196 DONE · 10000 matched extrema. All 5000 transferred bounds valid, 511 decisive.
 - E195 DONE · Four full texts plus ranking metadata. Verification failed on doubled pair count scale in checker before benchmarking.
 - E194 DONE · Seven sources downloaded, hashes matched and all 171 successive score transitions per source changed.
 - E193 DONE · Search partial. Reusable holdout, active selection and certification overlap. No priority claim.
@@ -278,6 +279,7 @@
 | E193 | DONE | Search partial. Reusable holdout, active selection and certification overlap. No priority claim. |
 | E194 | DONE | Seven sources downloaded, hashes matched and all 171 successive score transitions per source changed. |
 | E195 | DONE | Four full texts plus ranking metadata. Verification failed on doubled pair count scale in checker before benchmarking. |
+| E196 | DONE | 10000 matched extrema. All 5000 transferred bounds valid, 511 decisive. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -832,6 +834,12 @@ ES5 through ES7 train all seven sources and cache score trajectories outside Git
 Four full texts plus ranking metadata. Verification failed on doubled pair count scale in checker before benchmarking.
 
 ES1 primary text screening of active testing, model selection and certification. ES10 verify full extrema and interval transport before replay. · results/E195
+
+### E196 · 2026-12-27T15:11:21Z · DONE
+
+10000 matched extrema. All 5000 transferred bounds valid, 511 decisive.
+
+Correct brute pair scale to 50 for doubled wins, same seed 19501, no change to solver. · results/E196
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

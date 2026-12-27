@@ -21,7 +21,7 @@ if __name__=='__main__':
     prev=s.copy();prev[rng.random(n)<.3]=-1
     d,e=dif(B,A),dif(C,A)
     def direct(x,r):
-        z=(100*(pair(x)-pair(A))-p*(n-p))[((r<0)|(Z==r)).all(1)]
+        z=(50*(pair(x)-pair(A))-p*(n-p))[((r<0)|(Z==r)).all(1)]
         return z.min(),z.max()
     l,h=exact(d,prev)
     assert (l,h)==direct(B,prev)
@@ -30,4 +30,4 @@ if __name__=='__main__':
     lib.shift(n,ptr(e),ptr(d),ptr(s),ct.byref(lo),ct.byref(hi))
     assert lo.value<=a<=b<=hi.value
     reused+=int(lo.value>0 or hi.value<=0)
- Path('results/E195/check.txt').write_text(f'5000 trials; 10000 exact bounds matched; 5000 transfers enclosed; {reused} decisive bounds\n')
+ Path('results/E196/check.txt').write_text(f'5000 trials; 10000 exact bounds matched; 5000 transfers enclosed; {reused} decisive bounds\n')
