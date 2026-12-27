@@ -1,0 +1,2 @@
+total widths [5, 277, 5] exact [33, 1, 33]
+PASS 18 sources bootstrap CI 77.97 to 79.18 percent. exact 859 of 2376. b716 v1 33 grid 1 intersection 33 of 36

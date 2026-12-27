@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E270 DONE · PASS 18 sources bootstrap CI 77.97 to 79.18 percent. exact 859 of 2376. b716 v1 33 grid 1 intersection 33 of 36
 - E269 DONE · 2376 matched independent 4.313s shared 0.924s reduction 78.58% PASS
 - E267 DONE · PASS demo history reload 14 interactive budgets 2 widths 2 explanations
 - E266 DONE · PASS Chromium 60 mutated proofs rejected with recomputed ids
@@ -439,6 +440,7 @@
 | E266 | DONE | PASS Chromium 60 mutated proofs rejected with recomputed ids |
 | E267 | DONE | PASS demo history reload 14 interactive budgets 2 widths 2 explanations |
 | E269 | DONE | 2376 matched independent 4.313s shared 0.924s reduction 78.58% PASS |
+| E270 | DONE | PASS 18 sources bootstrap CI 77.97 to 79.18 percent. exact 859 of 2376. b716 v1 33 grid 1 intersection 33 of 36 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -512,6 +514,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E270 · 2026-12-27T20:51:25Z · v2 · DONE
+Result DONE · PASS 18 sources bootstrap CI 77.97 to 79.18 percent. exact 859 of 2376. b716 v1 33 grid 1 intersection 33 of 36
+
+Base 925b99a, Python 3.12.14, python v2/benchmark.py 270 → results/E270/. Đòi mọi cận giao E245 recovery tại 716 và tái lập 2376 ô. Đếm mức đóng riêng, bootstrap cặp 10000 theo 18 nguồn seed 270, CI percentile 95. Chỉ thay v1 nếu hẹp hơn.
 ### E269 · 2026-12-27T20:51:02Z · v2 · DONE
 Result DONE · 2376 matched independent 4.313s shared 0.924s reduction 78.58% PASS
 
