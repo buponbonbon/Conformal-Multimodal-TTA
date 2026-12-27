@@ -1,0 +1,180 @@
+[
+  {
+    "title": [
+      "Enumerating Minimal Explanations by Minimal Hitting Set Computation"
+    ],
+    "author": [
+      {
+        "given": "Ken",
+        "family": "Satoh",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Takeaki",
+        "family": "Uno",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1007/11811220_30",
+    "page": "354-365",
+    "published": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": [
+      "Lecture Notes in Computer Science",
+      "Knowledge Science, Engineering and Management"
+    ]
+  },
+  {
+    "title": [
+      "On the maximum feasible subsystem problem, IISs and IIS-hypergraphs"
+    ],
+    "author": [
+      {
+        "given": "Edoardo",
+        "family": "Amaldi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marc E.",
+        "family": "Pfetsch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leslie E.",
+        "family": "Trotter, Jr.",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1007/s10107-002-0363-5",
+    "page": "533-554",
+    "published": {
+      "date-parts": [
+        [
+          2003,
+          3,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Mathematical Programming"
+    ]
+  },
+  {
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "title": [
+      "Adaptive Submodular Ranking and Routing"
+    ],
+    "author": [
+      {
+        "given": "Fatemeh",
+        "family": "Navidi",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Industrial and Operations Engineering, University of Michigan, Ann Arbor, Michigan 48109"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Prabhanjan",
+        "family": "Kambadur",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bloomberg LP, New York, New York 10022"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9514-5581",
+        "authenticated-orcid": false,
+        "given": "Viswanath",
+        "family": "Nagarajan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Industrial and Operations Engineering, University of Michigan, Ann Arbor, Michigan 48109"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1287/opre.2019.1889",
+    "page": "856-877",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          5
+        ]
+      ]
+    },
+    "container-title": [
+      "Operations Research"
+    ]
+  },
+  {
+    "error": "HTTP Error 404: Not Found"
+  },
+  "[2609.18622] How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction"
+]
