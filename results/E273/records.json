@@ -1,0 +1,29 @@
+[
+  {
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "error": "HTTP Error 403: Forbidden"
+  },
+  [
+    "https://arxiv.org/pdf/1606.01530",
+    "8524e8afb8d2db96f163e9ae4232bdc9282f0e7f2fe8dff558bc8830d27432bd",
+    97516,
+    "Adaptive Submodular Ranking and Routing Fatemeh Navidi∗1 , Prabhanjan Kambadur†2 and Viswanath Nagarajan‡1 1 2 University of Michi"
+  ],
+  [
+    "https://proceedings.mlr.press/v139/kossen21a/kossen21a.pdf",
+    "394e91c5295d02a414ba368f603db2c75f4cbfb5a8cff03ad946d2f661b06c82",
+    52800,
+    "Active Testing: Sample–Efficient Model Evaluation Jannik Kossen * 1 Sebastian Farquhar * 1 Yarin Gal 1 Tom Rainforth 2 ×10−2 We in"
+  ],
+  [
+    "https://arxiv.org/pdf/2609.18622",
+    "c6826c102dca9dcde74dac2d7debd8212d31ed6a49712978b59f459d7b09647e",
+    64753,
+    "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction Tetsuji Kuboyama Computer Centre, Gakush"
+  ]
+]
