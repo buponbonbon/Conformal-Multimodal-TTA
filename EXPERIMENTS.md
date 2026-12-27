@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E225 DONE · All 85 exact by solver status after refinement. Gap totals 36 and 67. Development only.
 - E224 DONE · Small checks passed but worker pool stalled after parent HiGHS calls. Interrupted partial run.
 - E223 DONE · Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails.
 - E222 DONE · 46 of 50 tight vs 21. Fast hindsight gap 1.30 to 1.38. Sixty exhaustive necessity checks.
@@ -342,6 +343,7 @@
 | E222 | DONE | 46 of 50 tight vs 21. Fast hindsight gap 1.30 to 1.38. Sixty exhaustive necessity checks. |
 | E223 | DONE | Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails. |
 | E224 | DONE | Small checks passed but worker pool stalled after parent HiGHS calls. Interrupted partial run. |
+| E225 | DONE | All 85 exact by solver status after refinement. Gap totals 36 and 67. Development only. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1070,6 +1072,12 @@ E194 transfer first 256 five adjacent pairs all budgets. Ablate directional corr
 Small checks passed but worker pool stalled after parent HiGHS calls. Interrupted partial run.
 
 Sparse separation with FAIL tangents and PASS grid breakpoint slack. Same gates on reused 85 cells. Validate all witnesses. · results/E224
+
+### E225 · 2026-12-27T17:31:56Z · DONE
+
+All 85 exact by solver status after refinement. Gap totals 36 and 67. Development only.
+
+Retry identical sparse separation using clean spawned workers · results/E225
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

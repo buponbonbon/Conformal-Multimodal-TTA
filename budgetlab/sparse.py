@@ -67,6 +67,7 @@ if __name__=='__main__':
         goal=max(np.count_nonzero(verdict(d,np.where(x,y,-1))) for x in product((0,1),repeat=8) if sum(x)==b)
         l,h=refine(d,y,b,0,3)
         assert l<=goal<=h
-    with Pool(3) as pool,open('results/E224/out.csv','w') as f:
+    from multiprocessing import get_context
+    with get_context('spawn').Pool(3) as pool,open('results/E225/out.csv','w') as f:
         w=csv.writer(f,lineterminator='\n');w.writerow('source b fast lo hi'.split())
         for r in pool.imap(bench,list(csv.reader(open('results/E223/test.csv')))[1:]):w.writerow(r);f.flush()
