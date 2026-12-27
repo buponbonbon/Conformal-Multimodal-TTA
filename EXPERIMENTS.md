@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E297 DONE · PASS 20 committed events after crash and restore, wrong checkpoint and key rejected
+
 - E296 DONE · PASS 10000 events 1 unique 4 clients 27.26s p50 10.140 p95 15.548 ms
 
 - E295 DONE · PASS valid 30 negative cases rejected 180 false accepts 0
@@ -550,6 +552,7 @@
 | E294 | DONE | PASS valid 30 negative cases rejected 540 false accepts 0 |
 | E295 | DONE | PASS valid 30 negative cases rejected 180 false accepts 0 |
 | E296 | DONE | PASS 10000 events 1 unique 4 clients 27.26s p50 10.140 p95 15.548 ms |
+| E297 | DONE | PASS 20 committed events after crash and restore, wrong checkpoint and key rejected |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -623,6 +626,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E297 · 2026-12-27T22:28:04Z · v3 · DONE
+
+Base a00aae2, Python 3.12.14, python v3/database_test.py 297 → results/E297/. Snapshot restore, crash with uncommitted write, rollback checkpoint and wrong key. Theo v3/GATES.md.
+
+PASS 20 committed events after crash and restore, wrong checkpoint and key rejected
+
 
 ### E296 · 2026-12-27T22:27:33Z · v3 · DONE
 
