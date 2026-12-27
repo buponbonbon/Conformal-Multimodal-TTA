@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E286b DONE · PASS width 354 exact 2039 of 2376
+
 - E286 DONE · PASS width 797 exact 1765 of 2376 reduction 0.000%
 
 - E285 DONE · PASS width 797 exact 1765 of 2376 reduction 37.096%
@@ -514,6 +516,7 @@
 | E284 | DONE | PASS width 1267 exact 1687 of 2376 reduction 33.873% |
 | E285 | DONE | PASS width 797 exact 1765 of 2376 reduction 37.096% |
 | E286 | DONE | PASS width 797 exact 1765 of 2376 reduction 0.000% |
+| E286b | DONE | PASS width 354 exact 2039 of 2376 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -587,6 +590,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E286b · 2026-12-27T22:24:34Z · v3 · DONE
+
+Base dedf98e, Python 3.12.14, python v3/refine.py 286b → results/E286b/. Exploratory LP at first live budget per mask, 60 calls per cardinality maximum. Same gates 1782 closed and width at most 3691, no holdout tuning. Theo v3/GATES.md.
+
+PASS width 354 exact 2039 of 2376
+
 
 ### E286 · 2026-12-27T22:24:05Z · v3 · DONE
 
