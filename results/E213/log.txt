@@ -1,0 +1,10 @@
+chess <HTTPError 503: 'Service Unavailable'>
+churn BadGzipFile("Not a gzipped file (b've')")
+clean1 BadGzipFile("Not a gzipped file (b've')")
+coil2000 <HTTPError 503: 'Service Unavailable'>
+hypothyroid BadGzipFile("Not a gzipped file (b've')")
+magic BadGzipFile("Not a gzipped file (b've')")
+phoneme <HTTPError 503: 'Service Unavailable'>
+spambase BadGzipFile("Not a gzipped file (b've')")
+titanic BadGzipFile("Not a gzipped file (b've')")
+tic_tac_toe BadGzipFile("Not a gzipped file (b've')")
