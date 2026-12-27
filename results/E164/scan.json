@@ -1,0 +1,6975 @@
+{
+ "optimal sparse decision trees dynamic programming": [
+  {
+   "title": [
+    "Optimal Survival Trees: A Dynamic Programming Approach"
+   ],
+   "DOI": "10.1609/aaai.v38i11.29163",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      3,
+      24
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the AAAI Conference on Artificial Intelligence"
+   ],
+   "author": [
+    {
+     "given": "Tim",
+     "family": "Huisman",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jacobus G. M.",
+     "family": "Van der Linden",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Emir",
+     "family": "Demirovi\u0107",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Dynamic Decision Trees"
+   ],
+   "DOI": "10.3390/knowledge4040027",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      10,
+      16
+     ]
+    ]
+   },
+   "container-title": [
+    "Knowledge"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0007-6875-8706",
+     "authenticated-orcid": false,
+     "given": "Joseph",
+     "family": "Vidal",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Computer Science, Carnegie Mellon University, Pittsburgh, PA 15213, USA"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0005-9869-3531",
+     "authenticated-orcid": false,
+     "given": "Spriha",
+     "family": "Jha",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Computer Science Department, New York University, New York, NY 10012, USA"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Zhenyuan",
+     "family": "Liang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science, Duke University, Durham, NC 27705, USA"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0003-8862-5389",
+     "authenticated-orcid": false,
+     "given": "Ethan",
+     "family": "Delgado",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Computer Science Department, New York University, New York, NY 10012, USA"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0003-4594-3627",
+     "authenticated-orcid": false,
+     "given": "Bereket Siraw",
+     "family": "Deneke",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Computer Science Department, New York University Abu Dhabi, Abu Dhabi P.O. Box 129188, United Arab Emirates"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7036-3312",
+     "authenticated-orcid": false,
+     "given": "Dennis",
+     "family": "Shasha",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Computer Science Department, New York University, New York, NY 10012, USA"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "MAPTree: Beating \u201cOptimal\u201d Decision Trees with Bayesian Decision Trees"
+   ],
+   "DOI": "10.1609/aaai.v38i8.28751",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      3,
+      24
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the AAAI Conference on Artificial Intelligence"
+   ],
+   "author": [
+    {
+     "given": "Colin",
+     "family": "Sullivan",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Mo",
+     "family": "Tiwari",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Sebastian",
+     "family": "Thrun",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Research on Optimal Production Decision Based on Dynamic Programming Model"
+   ],
+   "DOI": "10.54097/68ckxf66",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      12,
+      28
+     ]
+    ]
+   },
+   "container-title": [
+    "Highlights in Business, Economics and Management"
+   ],
+   "author": [
+    {
+     "given": "Chujun",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "ODT: Optimal Decision Trees Algorithm"
+   ],
+   "DOI": "10.32614/cran.package.odt",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      10,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "CRAN: Contributed Packages"
+   ],
+   "author": [
+    {
+     "given": "Maddi",
+     "family": "Eceiza",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Lucia",
+     "family": "Ruiz",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Angel",
+     "family": "Rubio",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Katyna",
+     "family": "Sada Del Real",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Secure Outsourcing Evaluation for Sparse Decision Trees"
+   ],
+   "DOI": "10.1109/tdsc.2024.3372505",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      11
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Dependable and Secure Computing"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0009-1775-3352",
+     "authenticated-orcid": false,
+     "given": "Zhixiang",
+     "family": "Zhang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "College of Computer Science &#x0026; Technology, Qingdao University, Qingdao, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8869-6863",
+     "authenticated-orcid": false,
+     "given": "Hanlin",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Computer Science &#x0026; Technology, Qingdao University, Qingdao, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9927-0534",
+     "authenticated-orcid": false,
+     "given": "Xiangfu",
+     "family": "Song",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "National University of Singapore, Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3476-110X",
+     "authenticated-orcid": false,
+     "given": "Jie",
+     "family": "Lin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Electronic and Information Engineering, Xi&#x2019;an Jiaotong University, Xian, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-1369-6855",
+     "authenticated-orcid": false,
+     "given": "Fanyu",
+     "family": "Kong",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Software, Shandong University, Jinan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "decision diagrams decision tree optimization": [
+  {
+   "title": [
+    "An Introduction to Decision Diagrams for Optimization"
+   ],
+   "DOI": "10.1287/educ.2024.0276",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Tutorials in Operations Research: Smarter Decisions for a Better World"
+   ],
+   "author": [
+    {
+     "given": "Willem-Jan",
+     "family": "van Hoeve",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Tepper School of Business, Carnegie Mellon University, Pittsburgh, Pennsylvania 15213"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Decision tree enhancer (DTE): Improving decision trees with optimization"
+   ],
+   "DOI": "10.1016/j.knosys.2026.115597",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      4
+     ]
+    ]
+   },
+   "container-title": [
+    "Knowledge-Based Systems"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-6609-3949",
+     "authenticated-orcid": false,
+     "given": "Fl\u00e1vio Ara\u00fajo",
+     "family": "Lim-Apo",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0300-9337",
+     "authenticated-orcid": false,
+     "given": "Fabricio",
+     "family": "Oliveira",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3980-0342",
+     "authenticated-orcid": false,
+     "given": "Silvio",
+     "family": "Hamacher",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Faster Optimization of\u00a0Decision Tree Policies for\u00a0Markov Decision Processes"
+   ],
+   "DOI": "10.1007/978-3-032-32357-6_12",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "AI Verification"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-2547-9858",
+     "authenticated-orcid": false,
+     "given": "Dani\u00ebl",
+     "family": "Vos",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-9525-0333",
+     "authenticated-orcid": false,
+     "given": "Anna",
+     "family": "Lukina",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Heuristic Multiobjective Discrete Optimization Using Restricted Decision Diagrams"
+   ],
+   "DOI": "10.1007/978-3-032-27242-3_23",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Integration of Constraint Programming, Artificial Intelligence, and Operations Research"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-6845-2941",
+     "authenticated-orcid": false,
+     "given": "Rahul",
+     "family": "Patel",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-5844-9642",
+     "authenticated-orcid": false,
+     "given": "Elias B.",
+     "family": "Khalil",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5566-5224",
+     "authenticated-orcid": false,
+     "given": "David",
+     "family": "Bergman",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Decision Tree"
+   ],
+   "DOI": "10.1201/9781003366218-21",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "Business Analytics"
+   ],
+   "author": [
+    {
+     "given": "Susmita",
+     "family": "Bandyopadhyay",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Decision tree"
+   ],
+   "DOI": "10.1016/b978-0-443-33891-5.00015-6",
+   "published": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "container-title": [
+    "Transportation Big Data"
+   ],
+   "author": [
+    {
+     "given": "Zhiyuan",
+     "family": "Liu",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ziyuan",
+     "family": "Gu",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Pan",
+     "family": "Liu",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "symmetry reduction stochastic Boolean function evaluation": [
+  {
+   "title": [
+    "Symmetry-Based Synthesis for Interpretable Boolean Evaluation"
+   ],
+   "DOI": "10.1109/vlsid64188.2025.00077",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      1,
+      4
+     ]
+    ]
+   },
+   "container-title": [
+    "2025 38th International Conference on VLSI Design and 2024 23rd International Conference on Embedded Systems (VLSID)"
+   ],
+   "author": [
+    {
+     "given": "Andrea",
+     "family": "Costamagna",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "EPFL,Lausanne,Switzerland"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Alan",
+     "family": "Mishchenko",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "UC Berkeley,Berkeley,California"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Satrajit",
+     "family": "Chatterjee",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Kepler AI,Palo Alto,California"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Giovanni De",
+     "family": "Micheli",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "EPFL,Lausanne,Switzerland"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Control Flow-Based Symmetry Reduction for\u00a0Parameterised Boolean Equation Systems"
+   ],
+   "DOI": "10.1007/978-3-032-28187-6_3",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Formal Techniques for Distributed Objects, Components, and Systems"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0007-1400-5100",
+     "authenticated-orcid": false,
+     "given": "Menno",
+     "family": "Bartels",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8732-7580",
+     "authenticated-orcid": false,
+     "given": "Maurice",
+     "family": "Laveaux",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6117-9129",
+     "authenticated-orcid": false,
+     "given": "Thomas",
+     "family": "Neele",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3049-7962",
+     "authenticated-orcid": false,
+     "given": "Tim A. C.",
+     "family": "Willemse",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Unifying Decision and Function Queries in Stochastic Boolean Satisfiability"
+   ],
+   "DOI": "10.1609/aaai.v38i8.28637",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      3,
+      24
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the AAAI Conference on Artificial Intelligence"
+   ],
+   "author": [
+    {
+     "given": "Yu-Wei",
+     "family": "Fan",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Jie-Hong R.",
+     "family": "Jiang",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Stochastic Boolean Networks"
+   ],
+   "DOI": "10.1016/b978-0-443-29652-9.00012-9",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "container-title": [
+    "Mathematical Concepts and Methods in Modern Biology"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-9710-5025",
+     "authenticated-orcid": false,
+     "given": "David",
+     "family": "Murrugarra",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Daniel",
+     "family": "Plaugher",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Alan",
+     "family": "Veliz-Cuba",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Set Controllability of Boolean Control Networks Under Stochastic Function Perturbation"
+   ],
+   "DOI": "10.1109/tcsii.2023.3321291",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Circuits and Systems II: Express Briefs"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-7196-5753",
+     "authenticated-orcid": false,
+     "given": "Jie",
+     "family": "Zhong",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "College of Mathematical Sciences, Zhejiang Normal University, Jinhua, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shinan",
+     "family": "Lin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Mathematical Sciences, Zhejiang Normal University, Jinhua, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yong",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Mathematical Sciences, Zhejiang Normal University, Jinhua, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yaqi",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Engineering, Qufu Normal University, Rizhao, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Private decision tree evaluation via Boolean function design"
+   ],
+   "DOI": "10.1117/12.3093934",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Eighth International Conference on Artificial Intelligence and Pattern Recognition (AIPR 2025)"
+   ],
+   "author": [
+    {
+     "given": "Baodong",
+     "family": "Qin",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Zhenwu",
+     "family": "Guo",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adaptive stochastic function certification": [
+  {
+   "title": [
+    "Adaptive stabilizer-state-fidelity certification"
+   ],
+   "DOI": "10.1103/trg6-b2t9",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      26
+     ]
+    ]
+   },
+   "container-title": [
+    "Physical Review A"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-5289-4577",
+     "authenticated-orcid": true,
+     "given": "Kun",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/05d2yfz11",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "National University of Defense Technology"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "A Stochastic Objective-Function-Free Adaptive Regularization Method with Optimal Complexity"
+   ],
+   "DOI": "10.5802/ojmo.41",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      5,
+      20
+     ]
+    ]
+   },
+   "container-title": [
+    "Open Journal of Mathematical Optimization"
+   ],
+   "author": [
+    {
+     "given": "Serge",
+     "family": "Gratton",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Universit\u00e9 de Toulouse, INP, IRIT, Toulouse, France."
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Sadok",
+     "family": "Jerad",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Universit\u00e9 de Toulouse, INP, IRIT, Toulouse, France."
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Philippe L.",
+     "family": "Toint",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "NAXYS, University of Namur, Namur, Belgium."
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Optimal Adaptive Control of Linear Stochastic Systems With Quadratic Cost Function"
+   ],
+   "DOI": "10.1109/tac.2025.3568032",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Automatic Control"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-2093-5394",
+     "authenticated-orcid": false,
+     "given": "Nian",
+     "family": "Liu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Zhongguancun Laboratory, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2973-3553",
+     "authenticated-orcid": false,
+     "given": "Cheng",
+     "family": "Zhao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "State Key Laboratory of Mathematical Sciences, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-6549-9760",
+     "authenticated-orcid": false,
+     "given": "Shaolin",
+     "family": "Tan",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Zhongguancun Laboratory, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0275-8387",
+     "authenticated-orcid": false,
+     "given": "Jinhu",
+     "family": "L\u00fc",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Zhongguancun Laboratory, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Adaptive Biased Stochastic Optimization"
+   ],
+   "DOI": "10.1109/tpami.2025.3528193",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      4
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-8374-2928",
+     "authenticated-orcid": false,
+     "given": "Zhuang",
+     "family": "Yang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Technology, Soochow University, Suzhou, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Adaptive Stochastic Optimization Architecture"
+   ],
+   "DOI": "10.62311/nesx/rb-6sep-978-81-17475-94-2",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      30
+     ]
+    ]
+   },
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0007-1023-7035",
+     "authenticated-orcid": false,
+     "given": "Murali Krishna",
+     "family": "Pasupuleti",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/056nyzc72",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "National Education Services"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Partially adaptive multistage stochastic programming"
+   ],
+   "DOI": "10.1016/j.ejor.2024.09.034",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      2
+     ]
+    ]
+   },
+   "container-title": [
+    "European Journal of Operational Research"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4581-3393",
+     "authenticated-orcid": false,
+     "given": "Sezen Ece",
+     "family": "Kayac\u0131k",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3876-2559",
+     "authenticated-orcid": false,
+     "given": "Beste",
+     "family": "Basciftci",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8365-2204",
+     "authenticated-orcid": false,
+     "given": "Albert H.",
+     "family": "Schrotenboer",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Evrim",
+     "family": "Ursavas",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "optimal decision tree SAT depth constraints": [
+  {
+   "title": [
+    "DT-sampler: A SAT-based Decision Tree Ensemble"
+   ],
+   "DOI": "10.1145/3787470.3787484",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      30
+     ]
+    ]
+   },
+   "container-title": [
+    "ACM SIGKDD Explorations Newsletter"
+   ],
+   "author": [
+    {
+     "given": "Xiaotian",
+     "family": "Xue",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "The University of Tokyo, Tokyo, Japan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Chao",
+     "family": "Huang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "The University of Tokyo, Tokyo, Japan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Koji",
+     "family": "Tsuda",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "The University of Tokyo, Tokyo, Japan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Diptesh",
+     "family": "Das",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "The University of Tokyo, Tokyo, Japan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Learning Optimal Oblique Decision Trees with (Max)SAT"
+   ],
+   "DOI": "10.24963/ijcai.2025/285",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence"
+   ],
+   "author": [
+    {
+     "given": "Florent",
+     "family": "Avellaneda",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al (UQAM)"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "SAT-based Decision Tree Learning for Large Data Sets"
+   ],
+   "DOI": "10.1613/jair.1.15956",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      7,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Artificial Intelligence Research"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-6790-7158",
+     "authenticated-orcid": false,
+     "given": "Andre",
+     "family": "Schidler",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8994-1656",
+     "authenticated-orcid": false,
+     "given": "Stefan",
+     "family": "Szeider",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "SAT backdoors: Depth beats size"
+   ],
+   "DOI": "10.1016/j.jcss.2024.103520",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Computer and System Sciences"
+   ],
+   "author": [
+    {
+     "given": "Jan",
+     "family": "Dreier",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Sebastian",
+     "family": "Ordyniak",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Stefan",
+     "family": "Szeider",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Anytime Optimal Decision Tree Learning with\u00a0Continuous Features"
+   ],
+   "DOI": "10.1007/978-3-032-37664-0_18",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Machine Learning and Knowledge Discovery in Databases. Research Track"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-6972-9885",
+     "authenticated-orcid": false,
+     "given": "Harold",
+     "family": "Kiossou",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3153-8941",
+     "authenticated-orcid": false,
+     "given": "Pierre",
+     "family": "Schaus",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2678-1266",
+     "authenticated-orcid": false,
+     "given": "Siegfried",
+     "family": "Nijssen",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "A simple approximation algorithm for optimal decision tree"
+   ],
+   "DOI": "10.1016/j.orl.2025.107370",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Operations Research Letters"
+   ],
+   "author": [
+    {
+     "given": "Zhengjia",
+     "family": "Zhuo",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-9514-5581",
+     "authenticated-orcid": false,
+     "given": "Viswanath",
+     "family": "Nagarajan",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "desirability simple games shift maximal coalitions": [
+  {
+   "title": [
+    "The desirability relation of simple games"
+   ],
+   "DOI": "10.1016/0165-4896(85)90032-0",
+   "published": {
+    "date-parts": [
+     [
+      1985,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Mathematical Social Sciences"
+   ],
+   "author": [
+    {
+     "given": "Ezra",
+     "family": "Einy",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "On connected coalitions in dominated simple games"
+   ],
+   "DOI": "10.1007/bf01769888",
+   "published": {
+    "date-parts": [
+     [
+      1985,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "International Journal of Game Theory"
+   ],
+   "author": [
+    {
+     "given": "E.",
+     "family": "Einy",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "A coopetition index for coalitions in simple games"
+   ],
+   "DOI": "10.1007/s10479-025-06715-4",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      7,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Annals of Operations Research"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-5177-8176",
+     "authenticated-orcid": false,
+     "given": "Michele",
+     "family": "Aleandri",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2243-1026",
+     "authenticated-orcid": false,
+     "given": "Marco",
+     "family": "Dall\u2019Aglio",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Maximal and Stable Proper Sub-Coalitions in TU Coalitional Games"
+   ],
+   "DOI": "10.1142/s0219198926500222",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      28
+     ]
+    ]
+   },
+   "container-title": [
+    "International Game Theory Review"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-4254-2505",
+     "authenticated-orcid": false,
+     "given": "Uttiya",
+     "family": "Paul",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Economics, XIM University, Bhubaneswar, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-1999-2110",
+     "authenticated-orcid": false,
+     "given": "Tilak",
+     "family": "Sanyal",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Economics, Shibpur Dinobundhoo Institution (College), Howrah, India"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Quasi-weightings, Trading, and Desirability Relations in Simple Games"
+   ],
+   "DOI": "10.1006/game.1996.0089",
+   "published": {
+    "date-parts": [
+     [
+      1996,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Games and Economic Behavior"
+   ],
+   "author": [
+    {
+     "given": "Alan D.",
+     "family": "Taylor",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "William S.",
+     "family": "Zwicker",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Games and Coalitions"
+   ],
+   "DOI": "10.1017/9781009729017",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      3,
+      14
+     ]
+    ]
+   },
+   "author": [
+    {
+     "given": "Akira",
+     "family": "Okada",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "MurTree optimal classification trees": [
+  {
+   "title": [
+    "Optimal classification trees"
+   ],
+   "DOI": "10.1007/s10994-017-5633-9",
+   "published": {
+    "date-parts": [
+     [
+      2017,
+      4,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "Machine Learning"
+   ],
+   "author": [
+    {
+     "given": "Dimitris",
+     "family": "Bertsimas",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jack",
+     "family": "Dunn",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Optimal classification trees"
+   ],
+   "DOI": "10.1007/978-3-642-57678-2_58",
+   "published": {
+    "date-parts": [
+     [
+      2000
+     ]
+    ]
+   },
+   "container-title": [
+    "COMPSTAT"
+   ],
+   "author": [
+    {
+     "given": "Petr",
+     "family": "Savick\u00fd",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jan",
+     "family": "Klaschka",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jarom\u00edr",
+     "family": "Antoch",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Margin optimal classification trees"
+   ],
+   "DOI": "10.1016/j.cor.2023.106441",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Computers &amp; Operations Research"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-0584-5534",
+     "authenticated-orcid": false,
+     "given": "Federico",
+     "family": "D\u2019Onofrio",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Giorgio",
+     "family": "Grani",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6177-5964",
+     "authenticated-orcid": false,
+     "given": "Marta",
+     "family": "Monaci",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Laura",
+     "family": "Palagi",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Strong Optimal Classification Trees"
+   ],
+   "DOI": "10.1287/opre.2021.0034",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      7
+     ]
+    ]
+   },
+   "container-title": [
+    "Operations Research"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-3394-8864",
+     "authenticated-orcid": false,
+     "given": "Sina",
+     "family": "Aghaei",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Center for Artificial Intelligence in Society, University of Southern California, Los Angeles, California 90089"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3668-0653",
+     "authenticated-orcid": false,
+     "given": "Andr\u00e9s",
+     "family": "G\u00f3mez",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Industrial and Systems Engineering, University of Southern California, Los Angeles, California 90089"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7800-7235",
+     "authenticated-orcid": false,
+     "given": "Phebe",
+     "family": "Vayanos",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Center for Artificial Intelligence in Society, University of Southern California, Los Angeles, California 90089"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Optimal randomized classification trees"
+   ],
+   "DOI": "10.1016/j.cor.2021.105281",
+   "published": {
+    "date-parts": [
+     [
+      2021,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "Computers &amp; Operations Research"
+   ],
+   "author": [
+    {
+     "given": "Rafael",
+     "family": "Blanquero",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Emilio",
+     "family": "Carrizosa",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Cristina",
+     "family": "Molero-R\u00edo",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Dolores",
+     "family": "Romero Morales",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Nonlinear Optimal Classification Trees"
+   ],
+   "DOI": "10.1109/icmlca63499.2024.10754278",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      10,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "2024 5th International Conference on Machine Learning and Computer Application (ICMLCA)"
+   ],
+   "author": [
+    {
+     "given": "Sen",
+     "family": "Xue",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Mathematical Sciences, Zhejiang University,Hangzhou,China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Xiaoyu",
+     "family": "Luo",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Mathematical Sciences, Zhejiang University,Hangzhou,China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Chuanhou",
+     "family": "Gao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Mathematical Sciences, Zhejiang University,Hangzhou,China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Graph-based algorithms for boolean function manipulation": [
+  {
+   "title": [
+    "Graph-Based Algorithms for Boolean Function Manipulation"
+   ],
+   "DOI": "10.1109/tc.1986.1676819",
+   "published": {
+    "date-parts": [
+     [
+      1986,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Computers"
+   ],
+   "author": [
+    {
+     "family": "Bryant",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science, Carnegie-Mellon University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "A comment on \"Graph-based algorithm for Boolean function manipulation\""
+   ],
+   "DOI": "10.1109/12.895944",
+   "published": {
+    "date-parts": [
+     [
+      2000
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Computers"
+   ],
+   "author": [
+    {
+     "given": "L.",
+     "family": "Macchiarulo",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "E.",
+     "family": "Dubrova",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Evolution of the Boolean function manipulation"
+   ],
+   "DOI": "10.1109/scored.2002.1033059",
+   "container-title": [
+    "Student Conference on Research and Development"
+   ],
+   "author": [
+    {
+     "family": "Sim Poh Ching",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "family": "Chin Kui Fern",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "M.K.",
+     "family": "Suaidi",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "BoolGebra: Attributed Graph-Learning for Boolean Algebraic Manipulation"
+   ],
+   "DOI": "10.23919/date58400.2024.10546512",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      3,
+      25
+     ]
+    ]
+   },
+   "container-title": [
+    "2024 Design, Automation &amp;amp; Test in Europe Conference &amp;amp; Exhibition (DATE)"
+   ],
+   "author": [
+    {
+     "given": "Yingjie",
+     "family": "Li",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Maryland,MD,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Anthony",
+     "family": "Agnesina",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "NVIDIA,Austin,TX,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yanqing",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "NVIDIA,Santa Clara,CA,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Haoxing",
+     "family": "Ren",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "NVIDIA,Austin,TX,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Cunxi",
+     "family": "Yu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Maryland,MD,USA"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Test generation for sequential circuits based on boolean function manipulation"
+   ],
+   "DOI": "10.1002/ecjc.4430761207",
+   "published": {
+    "date-parts": [
+     [
+      1993,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Electronics and Communications in Japan (Part III: Fundamental Electronic Science)"
+   ],
+   "author": [
+    {
+     "given": "Hoyong",
+     "family": "Choi",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Takashi",
+     "family": "Kohara",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Nagisa",
+     "family": "Ishiura",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Isao",
+     "family": "Shirakawa",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Akira",
+     "family": "Motohara",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Boolean function manipulation on massively parallel computers"
+   ],
+   "DOI": "10.1109/fmpc.1992.234869",
+   "container-title": [
+    "[Proceedings 1992] The Fourth Symposium on the Frontiers of Massively Parallel Computation"
+   ],
+   "author": [
+    {
+     "given": "G.P.",
+     "family": "Cabodi",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "S.",
+     "family": "Gai",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "M.S.",
+     "family": "Reorda",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction": [
+  {
+   "title": [
+    "How many urologists does Canada need?"
+   ],
+   "DOI": "10.5489/cuaj.1812",
+   "published": {
+    "date-parts": [
+     [
+      2013,
+      12,
+      5
+     ]
+    ]
+   },
+   "container-title": [
+    "Canadian Urological Association Journal"
+   ],
+   "author": [
+    {
+     "given": "Peter",
+     "family": "Anderson",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "How many doctors does Britain need?"
+   ],
+   "DOI": "10.1136/bmj.306.6878.647-a",
+   "published": {
+    "date-parts": [
+     [
+      1993,
+      3,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "BMJ"
+   ],
+   "author": [
+    {
+     "given": "L M",
+     "family": "Eccles",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "S J",
+     "family": "Townsend",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "How many doctors does Britain need?"
+   ],
+   "DOI": "10.1136/bmj.306.6878.648",
+   "published": {
+    "date-parts": [
+     [
+      1993,
+      3,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "BMJ"
+   ],
+   "author": [
+    {
+     "given": "S D",
+     "family": "Hutton-Taylor",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "How many children does Serbia need?"
+   ],
+   "DOI": "10.2298/stnv0404029d",
+   "published": {
+    "date-parts": [
+     [
+      2004
+     ]
+    ]
+   },
+   "container-title": [
+    "Stanovnistvo"
+   ],
+   "author": [
+    {
+     "suffix": "S.",
+     "given": "Branislav",
+     "family": "Djurdjev",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Prirodno-matemati\u010dki fakultet, Departman za geografiju, turizam i hotelijerstvo, Novi Sad"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "How many doctors does Britain need?"
+   ],
+   "DOI": "10.1136/bmj.306.6878.647-c",
+   "published": {
+    "date-parts": [
+     [
+      1993,
+      3,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "BMJ"
+   ],
+   "author": [
+    {
+     "given": "C",
+     "family": "Collins",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "How many doctors does Britain need?"
+   ],
+   "DOI": "10.1136/bmj.306.6878.647-b",
+   "published": {
+    "date-parts": [
+     [
+      1993,
+      3,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "BMJ"
+   ],
+   "author": [
+    {
+     "given": "J",
+     "family": "Fry",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Certified Model Ranking under Limited Label Errors": [
+  {
+   "title": [
+    "Multi-Label Ranking: Mining Multi-Label and Label Ranking Data"
+   ],
+   "DOI": "10.1007/978-3-031-24628-9_23",
+   "published": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   },
+   "container-title": [
+    "Machine Learning for Data Science Handbook"
+   ],
+   "author": [
+    {
+     "given": "Lihi",
+     "family": "Dery",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Label-Aware Hierarchical Ranking Model for Multi-Label Text Classification"
+   ],
+   "DOI": "10.1109/access.2025.3599944",
+   "published": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Access"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6268-9072",
+     "authenticated-orcid": false,
+     "given": "Lama",
+     "family": "Ayash",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science, King Khalid University, Al Faraa, Abha, Aseer, Saudi Arabia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7556-958X",
+     "authenticated-orcid": false,
+     "given": "Abdulmohsen",
+     "family": "Algarni",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science, King Khalid University, Al Faraa, Abha, Aseer, Saudi Arabia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0001-6652-3512",
+     "authenticated-orcid": false,
+     "given": "Omar",
+     "family": "Alqahtani",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Computer Science, King Khalid University, Al Faraa, Abha, Aseer, Saudi Arabia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Label Ranking: A New Rule-Based Label Ranking Method"
+   ],
+   "DOI": "10.1007/978-3-642-31709-5_62",
+   "published": {
+    "date-parts": [
+     [
+      2012
+     ]
+    ]
+   },
+   "container-title": [
+    "Communications in Computer and Information Science",
+    "Advances on Computational Intelligence"
+   ],
+   "author": [
+    {
+     "given": "Massimo",
+     "family": "Gurrieri",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xavier",
+     "family": "Siebert",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Philippe",
+     "family": "Fortemps",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Salvatore",
+     "family": "Greco",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Roman",
+     "family": "S\u0142owi\u0144ski",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Label Ranking Forests"
+   ],
+   "DOI": "10.1111/exsy.12166",
+   "published": {
+    "date-parts": [
+     [
+      2016,
+      7,
+      29
+     ]
+    ]
+   },
+   "container-title": [
+    "Expert Systems"
+   ],
+   "author": [
+    {
+     "given": "Cl\u00e1udio Rebelo",
+     "family": "de S\u00e1",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "LIACS Universiteit Leiden  Leiden Netherlands"
+      },
+      {
+       "name": "INESCTEC Porto  Porto Portugal"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Carlos",
+     "family": "Soares",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Faculdade de Engenharia Universidade do Porto  Porto Portugal"
+      },
+      {
+       "name": "INESCTEC Porto  Porto Portugal"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Arno",
+     "family": "Knobbe",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "LIACS Universiteit Leiden  Leiden Netherlands"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Paulo",
+     "family": "Cortez",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "ALGORITMI Centre, Department of Information Systems University of Minho  Braga Portugal"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Certified Streaming Updates for Machine Learning Models Under Limited Throughput"
+   ],
+   "DOI": "10.1109/tpami.2026.3727989",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0004-8359-9182",
+     "authenticated-orcid": false,
+     "given": "Dongxie",
+     "family": "Wen",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Renmin University of China",
+       "place": [
+        "Beijing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0002-5302-755X",
+     "authenticated-orcid": false,
+     "given": "Lu",
+     "family": "Yi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Renmin University of China",
+       "place": [
+        "Beijing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Fengtai",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Industrial AI Solutions, Li Auto",
+       "place": [
+        "Beijing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shaoqiu",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Industrial AI Solutions, Li Auto",
+       "place": [
+        "Beijing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-7397-5632",
+     "authenticated-orcid": false,
+     "given": "Xiao",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Renmin University of China",
+       "place": [
+        "Beijing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-3620-5086",
+     "authenticated-orcid": false,
+     "given": "Zhewei",
+     "family": "Wei",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Renmin University of China",
+       "place": [
+        "Beijing, China"
+       ]
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "A label ranking method based on Gaussian mixture model"
+   ],
+   "DOI": "10.1016/j.knosys.2014.08.029",
+   "published": {
+    "date-parts": [
+     [
+      2014,
+      12
+     ]
+    ]
+   },
+   "container-title": [
+    "Knowledge-Based Systems"
+   ],
+   "author": [
+    {
+     "given": "Yangming",
+     "family": "Zhou",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Yangguang",
+     "family": "Liu",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Xiao-Zhi",
+     "family": "Gao",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Guoping",
+     "family": "Qiu",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Certifying Remaining AUC with Selective Verification": [
+  {
+   "title": [
+    "Verification of Certifying Computations"
+   ],
+   "DOI": "10.1007/978-3-642-22110-1_7",
+   "published": {
+    "date-parts": [
+     [
+      2011
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Computer Aided Verification"
+   ],
+   "author": [
+    {
+     "given": "Eyad",
+     "family": "Alkassar",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Sascha",
+     "family": "B\u00f6hme",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kurt",
+     "family": "Mehlhorn",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Christine",
+     "family": "Rizkallah",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Verified bytecode verification and type-certifying compilation"
+   ],
+   "DOI": "10.1016/j.jlap.2003.07.004",
+   "published": {
+    "date-parts": [
+     [
+      2004,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "The Journal of Logic and Algebraic Programming"
+   ],
+   "author": [
+    {
+     "given": "Gerwin",
+     "family": "Klein",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Martin",
+     "family": "Strecker",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Verification of Certifying Computations through AutoCorres and Simpl"
+   ],
+   "DOI": "10.1007/978-3-319-06200-6_4",
+   "published": {
+    "date-parts": [
+     [
+      2014
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "NASA Formal Methods"
+   ],
+   "author": [
+    {
+     "given": "Lars",
+     "family": "Noschinski",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Christine",
+     "family": "Rizkallah",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kurt",
+     "family": "Mehlhorn",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "A Framework for the Verification of Certifying Computations"
+   ],
+   "DOI": "10.1007/s10817-013-9289-2",
+   "published": {
+    "date-parts": [
+     [
+      2013,
+      6,
+      29
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Automated Reasoning"
+   ],
+   "author": [
+    {
+     "given": "Eyad",
+     "family": "Alkassar",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Sascha",
+     "family": "B\u00f6hme",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kurt",
+     "family": "Mehlhorn",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Christine",
+     "family": "Rizkallah",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "NLP verification: towards a general methodology for certifying robustness"
+   ],
+   "DOI": "10.1017/s0956792525000099",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      4,
+      2
+     ]
+    ]
+   },
+   "container-title": [
+    "European Journal of Applied Mathematics"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0001-7675-0743",
+     "authenticated-orcid": false,
+     "given": "Marco",
+     "family": "Casadio",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Heriot-Watt University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Tanvi",
+     "family": "Dinkar",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Heriot-Watt University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ekaterina",
+     "family": "Komendantskaya",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Heriot-Watt University"
+      },
+      {
+       "name": "University of Southampton"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Luca",
+     "family": "Arnaboldi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Birmingham"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Matthew L.",
+     "family": "Daggitt",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "University of Western Australia"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Omri",
+     "family": "Isac",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "The Hebrew University of Jerusalem"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Guy",
+     "family": "Katz",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "The Hebrew University of Jerusalem"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Verena",
+     "family": "Rieser",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Heriot-Watt University"
+      },
+      {
+       "name": "Google DeepMind"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Oliver",
+     "family": "Lemon",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Heriot-Watt University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "FairNNV: The Neural Network Verification Tool For Certifying Fairness"
+   ],
+   "DOI": "10.1145/3677052.3698677",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      11,
+      14
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 5th ACM International Conference on AI in Finance"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0000-1635-8793",
+     "authenticated-orcid": false,
+     "given": "Anne M",
+     "family": "Tumlin",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Vanderbilt University, US"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0721-1241",
+     "authenticated-orcid": false,
+     "given": "Diego",
+     "family": "Manzanas Lopez",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Vanderbilt University, US"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4906-2179",
+     "authenticated-orcid": false,
+     "given": "Preston",
+     "family": "Robinette",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Vanderbilt University, US"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-1302-6544",
+     "authenticated-orcid": false,
+     "given": "Yuying",
+     "family": "Zhao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Vanderbilt university, US"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0080-5998",
+     "authenticated-orcid": false,
+     "given": "Tyler",
+     "family": "Derr",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Vanderbilt University, US"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-8021-9923",
+     "authenticated-orcid": false,
+     "given": "Taylor T",
+     "family": "Johnson",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Vanderbilt University, US"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Exact Risk Certificates for Pairwise-Judged Reranking": [
+  {
+   "title": [
+    "Optimizing Visual Search Reranking via Pairwise Learning"
+   ],
+   "DOI": "10.1109/tmm.2010.2103931",
+   "published": {
+    "date-parts": [
+     [
+      2011,
+      4
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Multimedia"
+   ],
+   "author": [
+    {
+     "given": "Yuan",
+     "family": "Liu",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Tao",
+     "family": "Mei",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Flexible Margin Selection for Reranking with Full Pairwise Samples"
+   ],
+   "DOI": "10.1007/978-3-540-30211-7_47",
+   "published": {
+    "date-parts": [
+     [
+      2005
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Natural Language Processing \u2013 IJCNLP 2004"
+   ],
+   "author": [
+    {
+     "given": "Libin",
+     "family": "Shen",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Aravind K.",
+     "family": "Joshi",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Anchor-based Pairwise Comparison via Large Language Model for Recommendation Reranking"
+   ],
+   "DOI": "10.1145/3746252.3760859",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      11,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 34th ACM International Conference on Information and Knowledge Management"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0002-1425-4493",
+     "authenticated-orcid": false,
+     "given": "Qin",
+     "family": "Luo",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Huazhong University of Science and Technology, Wuhan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0009-7393-3956",
+     "authenticated-orcid": false,
+     "given": "Erjia",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Huazhong University of Science and Technology, Wuhan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0009-2584-6735",
+     "authenticated-orcid": false,
+     "given": "Zhao",
+     "family": "Shi",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Huazhong University of Science and Technology, Wuhan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0312-4805",
+     "authenticated-orcid": false,
+     "given": "Bang",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Huazhong University of Science and Technology, Wuhan, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Exact Cascade Uncertainty Under Pairwise Compression"
+   ],
+   "DOI": "10.67677/hwc30rbc",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      5
+     ]
+    ]
+   },
+   "container-title": [
+    "NSRI Student Research Journal"
+   ],
+   "author": [
+    {
+     "given": "Aditya",
+     "family": "Chandran Arvind",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Westwood High School"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Exact likelihood ratio calculations for pairwise cases"
+   ],
+   "DOI": "10.1016/j.fsigen.2017.04.018",
+   "published": {
+    "date-parts": [
+     [
+      2017,
+      7
+     ]
+    ]
+   },
+   "container-title": [
+    "Forensic Science International: Genetics"
+   ],
+   "author": [
+    {
+     "given": "Thore",
+     "family": "Egeland",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "N\u00e1dia",
+     "family": "Pinto",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ant\u00f3nio",
+     "family": "Amorim",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Exact Timestep for a Pairwise Coulomb Collision"
+   ],
+   "DOI": "10.2172/2530894",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      2,
+      24
+     ]
+    ]
+   },
+   "author": [
+    {
+     "name": "USDOE Office of Science (SC), Nuclear Physics (NP)",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-4754-4385",
+     "authenticated-orcid": false,
+     "given": "Stephen",
+     "family": "Brooks",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Brookhaven National Laboratory (BNL), Upton, NY (United States)"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "name": "Brookhaven National Laboratory (BNL), Upton, NY (United States)",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Adaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation": [
+  {
+   "title": [
+    "Robust Grouped Variable Selection Using Distributionally Robust Optimization"
+   ],
+   "DOI": "10.1007/s10957-022-02065-4",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      6,
+      28
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Optimization Theory and Applications"
+   ],
+   "author": [
+    {
+     "given": "Ruidi",
+     "family": "Chen",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3343-2913",
+     "authenticated-orcid": false,
+     "given": "Ioannis Ch.",
+     "family": "Paschalidis",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Adaptive Robust Control under Model Uncertainty"
+   ],
+   "DOI": "10.1137/17m1137917",
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "SIAM Journal on Control and Optimization"
+   ],
+   "author": [
+    {
+     "given": "Tomasz R.",
+     "family": "Bielecki",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Tao",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Igor",
+     "family": "Cialenco",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Areski",
+     "family": "Cousin",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Monique",
+     "family": "Jeanblanc",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "On the grouped selection and model complexity of the adaptive elastic net"
+   ],
+   "DOI": "10.1007/s11222-010-9181-4",
+   "published": {
+    "date-parts": [
+     [
+      2010,
+      5,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Statistics and Computing"
+   ],
+   "author": [
+    {
+     "given": "Samiran",
+     "family": "Ghosh",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "HASG-Net: Hierarchical Adaptive Sampling and Grouped Convolution Network"
+   ],
+   "DOI": "10.1145/3788149.3788242",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      12
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 2025 9th International Conference on Computer Science and Artificial Intelligence"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0009-0008-4834-0174",
+     "authenticated-orcid": false,
+     "given": "Boyan",
+     "family": "Zhang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "North China University of Technology, Beijing, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0241-6715",
+     "authenticated-orcid": false,
+     "given": "Tengyue",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "North China University of Technology, Beijing, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5909-9661",
+     "authenticated-orcid": false,
+     "given": "Wei",
+     "family": "Song",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "North China University of Technology, Beijing, Beijing, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Adaptive Classifier Selection on Hierarchical Context Modeling for Robust Vision Systems"
+   ],
+   "DOI": "10.1007/11893011_16",
+   "published": {
+    "date-parts": [
+     [
+      2006
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Knowledge-Based Intelligent Information and Engineering Systems"
+   ],
+   "author": [
+    {
+     "given": "SongGuo",
+     "family": "Jin",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Eun Sung",
+     "family": "Jung",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Md. Rezaul",
+     "family": "Bashar",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Mi Young",
+     "family": "Nam",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Phill Kyu",
+     "family": "Rhee",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "A Robust Adaptive Hierarchical Learning Crow Search Algorithm for Feature Selection"
+   ],
+   "DOI": "10.3390/electronics12143123",
+   "published": {
+    "date-parts": [
+     [
+      2023,
+      7,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Electronics"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-4175-6635",
+     "authenticated-orcid": false,
+     "given": "Yilin",
+     "family": "Chen",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Wuhan Institute of Technology, Wuhan 430073, China"
+      },
+      {
+       "name": "Hubei Key Laboratory of Intelligent Robot, Wuhan Institute of Technology, Wuhan 430073, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Zhi",
+     "family": "Ye",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Wuhan Institute of Technology, Wuhan 430073, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Bo",
+     "family": "Gao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science and Engineering, Wuhan Institute of Technology, Wuhan 430073, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Yiqi",
+     "family": "Wu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science, China University of Geosciences, Wuhan 100083, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-5657-5271",
+     "authenticated-orcid": false,
+     "given": "Xiaohu",
+     "family": "Yan",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Artificial Intelligence, Shenzhen Polytechnic, Shenzhen 518055, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Xiangyun",
+     "family": "Liao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, Shenzhen 518055, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Two 6-approximation Algorithms for the Stochastic Score Classification Problem": "The read operation timed out",
+ "Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization": [
+  {
+   "title": [
+    "Stochastic optimization: theory and applications"
+   ],
+   "DOI": "10.1007/s10479-020-03672-y",
+   "published": {
+    "date-parts": [
+     [
+      2020,
+      7,
+      14
+     ]
+    ]
+   },
+   "container-title": [
+    "Annals of Operations Research"
+   ],
+   "author": [
+    {
+     "given": "Giorgio",
+     "family": "Consigli",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Darinka",
+     "family": "Dentcheva",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Francesca",
+     "family": "Maggioni",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Stochastic Optimization: Theory and Applications"
+   ],
+   "DOI": "10.1155/2013/949131",
+   "published": {
+    "date-parts": [
+     [
+      2013
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Applied Mathematics"
+   ],
+   "author": [
+    {
+     "given": "Bin",
+     "family": "Wang",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Engineering Optimization and Smart Antenna Institute, School of Computer and Communication Engineering, Northeastern University at Qinhuangdao, Hebei, Qinhuangdao 066004, China"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Lotfollah",
+     "family": "Najjar",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Information System Quantitative Analysis, College of Information Science & Technology (IS&T), University of Nebraska at Omaha, Omaha, NE 68182, USA"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Neal N.",
+     "family": "Xiong",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "School of Computer Science, Colorado Technical University, 4435 North Chestnut Street, Colorado Springs, CO 80907, USA"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Rung Ching",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "College of Informatics Chaoyang University of Technology, 168 Jifong East Road, Wufong District, Taichung City 41349, Taiwan"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Adaptive Stochastic Optimization Techniques with Applications"
+   ],
+   "DOI": "10.1201/b19256",
+   "published": {
+    "date-parts": [
+     [
+      2015,
+      12,
+      2
+     ]
+    ]
+   },
+   "author": [
+    {
+     "given": "James A.",
+     "family": "Momoh",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Statistical Learning Theory and Stochastic Optimization"
+   ],
+   "DOI": "10.1007/b99352",
+   "published": {
+    "date-parts": [
+     [
+      2004
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Mathematics"
+   ],
+   "author": [
+    {
+     "given": "Olivier",
+     "family": "Catoni",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Stochastic Monotonicity, Convexity and Submodularity"
+   ],
+   "DOI": "10.1007/0-387-22779-2_2",
+   "published": {
+    "date-parts": [
+     [
+      2002
+     ]
+    ]
+   },
+   "container-title": [
+    "Dynamic Control of Quality in Production-Inventory Systems"
+   ],
+   "author": [
+    {
+     "given": "David D.",
+     "family": "Yao",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shaohui",
+     "family": "Zheng",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Stochastic dominance strategyproofness and submodularity"
+   ],
+   "DOI": "10.1016/j.mathsocsci.2026.102568",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Mathematical Social Sciences"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6289-8536",
+     "authenticated-orcid": false,
+     "given": "Ryo",
+     "family": "Tsukamoto",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Budget Learning via Bracketing": [
+  {
+   "title": [
+    "Learning Through Bracketing"
+   ],
+   "DOI": "10.5040/9781350033771.ch-004",
+   "published": {
+    "date-parts": [
+     [
+      2019
+     ]
+    ]
+   },
+   "container-title": [
+    "The Religious Studies Skills Book"
+   ]
+  },
+  {
+   "title": [
+    "Isospectral graphs via spectral bracketing"
+   ],
+   "DOI": "10.1016/j.laa.2024.04.027",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "Linear Algebra and its Applications"
+   ],
+   "author": [
+    {
+     "given": "John Stewart",
+     "family": "Fabila-Carrasco",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Fernando",
+     "family": "Lled\u00f3",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-0382-0157",
+     "authenticated-orcid": false,
+     "given": "Olaf",
+     "family": "Post",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Exposure bracketing via automatic exposure selection"
+   ],
+   "DOI": "10.1109/icip.2015.7350812",
+   "published": {
+    "date-parts": [
+     [
+      2015,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "2015 IEEE International Conference on Image Processing (ICIP)"
+   ],
+   "author": [
+    {
+     "given": "Reza",
+     "family": "Pourreza-Shahri",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Nasser",
+     "family": "Kehtarnavaz",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Bracketing"
+   ],
+   "DOI": "10.4135/9781412983907.n211",
+   "published": {
+    "date-parts": [
+     [
+      2005
+     ]
+    ]
+   },
+   "container-title": [
+    "Dictionary of Statistics &amp; Methodology"
+   ]
+  },
+  {
+   "title": [
+    "Bracketing"
+   ],
+   "DOI": "10.5040/9798216532095.ch-4",
+   "published": {
+    "date-parts": [
+     [
+      2013
+     ]
+    ]
+   },
+   "container-title": [
+    "Why Do We Go to the Zoo?"
+   ]
+  },
+  {
+   "title": [
+    "Error-Driven Learning with Bracketing Constraints"
+   ],
+   "DOI": "10.1007/11780885_15",
+   "published": {
+    "date-parts": [
+     [
+      2006
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Finite-State Methods and Natural Language Processing"
+   ],
+   "author": [
+    {
+     "given": "Takashi",
+     "family": "Miyata",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "K\u00f4iti",
+     "family": "Hasida",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions": [
+  {
+   "title": [
+    "Partial Boolean Functions With Exact Quantum Query Complexity One"
+   ],
+   "DOI": "10.3390/e23020189",
+   "published": {
+    "date-parts": [
+     [
+      2021,
+      2,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "Entropy"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-5520-667X",
+     "authenticated-orcid": false,
+     "given": "Guoliang",
+     "family": "Xu",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Institute of Quantum Computing and Computer Theory, School of Computer Science and Engineering, Sun Yat-sen University, Guangzhou 510006, China"
+      },
+      {
+       "name": "Guangdong Key Laboratory of Information Security Technology, Sun Yat-sen University, Guangzhou 510006, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-1275-7599",
+     "authenticated-orcid": false,
+     "given": "Daowen",
+     "family": "Qiu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Institute of Quantum Computing and Computer Theory, School of Computer Science and Engineering, Sun Yat-sen University, Guangzhou 510006, China"
+      },
+      {
+       "name": "Guangdong Key Laboratory of Information Security Technology, Sun Yat-sen University, Guangzhou 510006, China"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Expected query complexity of symmetric boolean functions"
+   ],
+   "DOI": "10.1109/allerton.2011.6120145",
+   "published": {
+    "date-parts": [
+     [
+      2011,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "2011 49th Annual Allerton Conference on Communication, Control, and Computing (Allerton)"
+   ],
+   "author": [
+    {
+     "given": "Jayadev",
+     "family": "Acharya",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Ashkan",
+     "family": "Jafarpour",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Alon",
+     "family": "Orlitsky",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Query complexity of Boolean functions on slices"
+   ],
+   "DOI": "10.1016/j.disc.2024.113954",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "Discrete Mathematics"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0001-6154-0463",
+     "authenticated-orcid": false,
+     "given": "Farzan",
+     "family": "Byramji",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Quantum Query Complexity of Boolean Functions with Small On-Sets"
+   ],
+   "DOI": "10.1007/978-3-540-92182-0_79",
+   "published": {
+    "date-parts": [
+     [
+      2008
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Algorithms and Computation"
+   ],
+   "author": [
+    {
+     "given": "Andris",
+     "family": "Ambainis",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kazuo",
+     "family": "Iwama",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Masaki",
+     "family": "Nakanishi",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Harumichi",
+     "family": "Nishimura",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Rudy",
+     "family": "Raymond",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Seiichiro",
+     "family": "Tani",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shigeru",
+     "family": "Yamashita",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Quantum query complexity of Boolean functions under indefinite causal order"
+   ],
+   "DOI": "10.1103/physrevresearch.6.l032020",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      7,
+      26
+     ]
+    ]
+   },
+   "container-title": [
+    "Physical Review Research"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-2759-633X",
+     "authenticated-orcid": true,
+     "given": "Alastair A.",
+     "family": "Abbott",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00n8d6z93",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Univ. Grenoble Alpes, Inria"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-4178-5396",
+     "authenticated-orcid": true,
+     "given": "Mehdi",
+     "family": "Mhalla",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/02rx3b187",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Univ. Grenoble Alpes"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0009-1566-0363",
+     "authenticated-orcid": true,
+     "given": "Pierre",
+     "family": "Pocreau",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00n8d6z93",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Univ. Grenoble Alpes, Inria"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/02rx3b187",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Univ. Grenoble Alpes"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "On the complexity of shortest disjunctive normal forms of Boolean functions"
+   ],
+   "DOI": "10.1090/trans2/135/06",
+   "published": {
+    "date-parts": [
+     [
+      1987
+     ]
+    ]
+   },
+   "container-title": [
+    "American Mathematical Society Translations: Series 2",
+    "Six Papers in Logic"
+   ],
+   "author": [
+    {
+     "given": "A. D.",
+     "family": "Korshunov",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Complexity of comparison of influence of players in simple games": [
+  {
+   "title": [
+    "Inferior players in simple games"
+   ],
+   "DOI": "10.1007/s001820100075",
+   "published": {
+    "date-parts": [
+     [
+      2001,
+      12,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "International Journal of Game Theory"
+   ],
+   "author": [
+    {
+     "given": "Stefan",
+     "family": "Napel",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Mika",
+     "family": "Widgr\u00e9n",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Simple complexity from imitation games"
+   ],
+   "DOI": "10.1016/j.geb.2009.10.003",
+   "published": {
+    "date-parts": [
+     [
+      2010,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "Games and Economic Behavior"
+   ],
+   "author": [
+    {
+     "given": "Andrew",
+     "family": "McLennan",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Rabee",
+     "family": "Tourky",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Coalition formation in simple games with dominant players"
+   ],
+   "DOI": "10.1007/bf01770068",
+   "published": {
+    "date-parts": [
+     [
+      1981,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "International Journal of Game Theory"
+   ],
+   "author": [
+    {
+     "given": "B.",
+     "family": "Peleg",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Simple Approximate Equilibria in Games with Many Players"
+   ],
+   "DOI": "10.1145/3033274.3085110",
+   "published": {
+    "date-parts": [
+     [
+      2017,
+      6,
+      20
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 2017 ACM Conference on Economics and Computation"
+   ],
+   "author": [
+    {
+     "given": "Itai",
+     "family": "Arieli",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Technion, Haifa, Israel"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Yakov",
+     "family": "Babichenko",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Technion, Haifa, Israel"
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "On the complexity of problems on simple games"
+   ],
+   "DOI": "10.1051/ro/2011115",
+   "published": {
+    "date-parts": [
+     [
+      2011,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "RAIRO - Operations Research"
+   ],
+   "author": [
+    {
+     "given": "Josep",
+     "family": "Freixas",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Xavier",
+     "family": "Molinero",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Martin",
+     "family": "Olsen",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "Maria",
+     "family": "Serna",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "How to Win Games and Influence Football\u00a0Players"
+   ],
+   "DOI": "10.1525/hsns.2022.52.1.120",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      2,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Historical Studies in the Natural Sciences"
+   ],
+   "author": [
+    {
+     "given": "Gian Marco",
+     "family": "Campagnolo",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Lecturer in science technology and innovation studies, the University of Edinburgh. High School Yard, Old Surgeons Hall, EH1 1LZ. g.campagnolo@ed.ac.uk."
+      }
+     ],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "Stochastic Function Certification with Correlations": [
+  {
+   "title": [
+    "Hierarchical certification of nonclassical network correlations"
+   ],
+   "DOI": "10.1103/physreva.110.022617",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      8,
+      23
+     ]
+    ]
+   },
+   "container-title": [
+    "Physical Review A"
+   ],
+   "author": [
+    {
+     "given": "Ming-Xing",
+     "family": "Luo",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00hn7w693",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Southwest Jiaotong University"
+      },
+      {
+       "name": "CAS Center for Excellence in Quantum Information and Quantum Physics"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3328-0673",
+     "authenticated-orcid": true,
+     "given": "Xue",
+     "family": "Yang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00hn7w693",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Southwest Jiaotong University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-3853-3545",
+     "authenticated-orcid": true,
+     "given": "Alejandro",
+     "family": "Pozas-Kerstjens",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/01swzsf04",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "University of Geneva"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/02f3v7194",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Constructor Institute"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/05e9bn444",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Instituto de Ciencias Matem\u00e1ticas"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/02gfc7t72",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "CSIC"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Certification and applications of quantum nonlocal correlations"
+   ],
+   "DOI": "10.1088/2515-7647/aced73",
+   "published": {
+    "date-parts": [
+     [
+      2023,
+      8,
+      22
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Physics: Photonics"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0003-4786-3746",
+     "authenticated-orcid": true,
+     "given": "A Elena",
+     "family": "Piceno-Mart\u00ednez",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0137-8999",
+     "authenticated-orcid": true,
+     "given": "Laura E C",
+     "family": "Rosales-Z\u00e1rate",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "P",
+     "family": "Ornelas-Cruces",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Stochastic Correlations and Crisis VaR"
+   ],
+   "DOI": "10.2139/ssrn.7079138",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-1985-3260",
+     "authenticated-orcid": true,
+     "given": "Tom",
+     "family": "Davis",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Rapidity correlations test stochastic hydrodynamics"
+   ],
+   "DOI": "10.1088/1742-6596/832/1/012043",
+   "published": {
+    "date-parts": [
+     [
+      2017,
+      4,
+      25
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Physics: Conference Series"
+   ],
+   "author": [
+    {
+     "given": "C",
+     "family": "Zin",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "S",
+     "family": "Gavin",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    },
+    {
+     "given": "G",
+     "family": "Moschelli",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Improved certification of Bell-operator correlations via optimization"
+   ],
+   "DOI": "10.1103/sglx-xq8z",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      19
+     ]
+    ]
+   },
+   "container-title": [
+    "Physical Review A"
+   ],
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-7137-5390",
+     "authenticated-orcid": true,
+     "given": "Weikang",
+     "family": "Li",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/03cve4549",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Tsinghua University"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/027bh9e22",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Universiteit Leiden"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/027bh9e22",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Leiden University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-2621-3365",
+     "authenticated-orcid": true,
+     "given": "Mengyao",
+     "family": "Hu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/027bh9e22",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Universiteit Leiden"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/027bh9e22",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Leiden University"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/01tgyzw49",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "National University of Singapore"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ke",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Shibo",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6087-5138",
+     "authenticated-orcid": true,
+     "given": "Zhide",
+     "family": "Lu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Shanghai Qi Zhi Institute"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jiachen",
+     "family": "Chen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yaozu",
+     "family": "Wu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Chuanyu",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-0789-8207",
+     "authenticated-orcid": true,
+     "given": "Feitong",
+     "family": "Jin",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xuhao",
+     "family": "Zhu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yu",
+     "family": "Gao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Zhengyi",
+     "family": "Cui",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Aosai",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ning",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yiren",
+     "family": "Zou",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Fanhao",
+     "family": "Shen",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jiarun",
+     "family": "Zhong",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0009-0007-9164-714X",
+     "authenticated-orcid": true,
+     "given": "Zehang",
+     "family": "Bao",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-8219-2311",
+     "authenticated-orcid": true,
+     "given": "Zitian",
+     "family": "Zhu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Pengfei",
+     "family": "Zhang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "ZJU-Hangzhou Global Scientific and Technological Innovation Center"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Hekang",
+     "family": "Li",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "ZJU-Hangzhou Global Scientific and Technological Innovation Center"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0003-1093-3405",
+     "authenticated-orcid": true,
+     "given": "Qiujiang",
+     "family": "Guo",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "ZJU-Hangzhou Global Scientific and Technological Innovation Center"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Zhen",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      },
+      {
+       "name": "Hefei National Laboratory"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Dong-Ling",
+     "family": "Deng",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/03cve4549",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Tsinghua University"
+      },
+      {
+       "name": "Shanghai Qi Zhi Institute"
+      },
+      {
+       "name": "Hefei National Laboratory"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-1853-9392",
+     "authenticated-orcid": true,
+     "given": "Chao",
+     "family": "Song",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      },
+      {
+       "name": "Hefei National Laboratory"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0001-5380-4297",
+     "authenticated-orcid": true,
+     "given": "H.",
+     "family": "Wang",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/00a2xv884",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Zhejiang University"
+      },
+      {
+       "name": "ZJU-Hangzhou Global Scientific and Technological Innovation Center"
+      },
+      {
+       "name": "Hefei National Laboratory"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-7274-4071",
+     "authenticated-orcid": true,
+     "given": "Patrick",
+     "family": "Emonts",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/027bh9e22",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Universiteit Leiden"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/027bh9e22",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Leiden University"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/032000t02",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Ulm University"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/01z25am55",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Center for Integrated Quantum Science and Technology"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-6123-1422",
+     "authenticated-orcid": true,
+     "given": "Jordi",
+     "family": "Tura",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "id": [
+        {
+         "id": "https://ror.org/027bh9e22",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Universiteit Leiden"
+      },
+      {
+       "id": [
+        {
+         "id": "https://ror.org/027bh9e22",
+         "id-type": "ROR",
+         "asserted-by": "publisher"
+        }
+       ],
+       "name": "Leiden University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": [
+    "Standard stochastic pulse signals: Applications, reproduction, certification"
+   ],
+   "DOI": "10.1007/bf02504376",
+   "published": {
+    "date-parts": [
+     [
+      1997,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "Measurement Techniques"
+   ],
+   "author": [
+    {
+     "given": "O. P.",
+     "family": "Bukhalo",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "role": "author",
+       "vocabulary": "crossref"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
