@@ -1,0 +1,4 @@
+  File "/workspace/UMP-PEFT-Oncology/budgetlab/portable.py", line 18
+    nonlocal lo,rows
+    ^^^^^^^^^^^^^^^^
+SyntaxError: no binding for nonlocal 'rows' found
