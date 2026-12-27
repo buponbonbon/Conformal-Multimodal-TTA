@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E258 DONE · PASS panels 30 explanations 483 deletion witnesses 907
 - E257 DONE · PASS panels 30 explanations 182 deletion witnesses 244
 - E256 DONE · PASS panels 30 explanations 450 deletion witnesses 838
 - E255 DONE · 325 matched. seconds independent 0.6686 shared 0.1455 reduction 78.24% PASS
@@ -415,6 +416,7 @@
 | E255 | DONE | 325 matched. seconds independent 0.6686 shared 0.1455 reduction 78.24% PASS |
 | E256 | DONE | PASS panels 30 explanations 450 deletion witnesses 838 |
 | E257 | DONE | PASS panels 30 explanations 182 deletion witnesses 244 |
+| E258 | DONE | PASS panels 30 explanations 483 deletion witnesses 907 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -488,6 +490,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E258 · 2026-12-27T20:47:32Z · v2 · DONE
+Result DONE · PASS panels 30 explanations 483 deletion witnesses 907
+
+Base 694d932, Python 3.12.14, python v2/explain.py 258 → results/E258/. Seed 258. 30 panel n=7 m=5. E256 ties, E257 trùng đảo và hằng, E258 nhãn đồng nhất. Đối chiếu mọi completion, mọi deletion và lifetime, oracle mọi b. Yêu cầu không lỗi. Không CI.
 ### E257 · 2026-12-27T20:47:30Z · v2 · DONE
 Result DONE · PASS panels 30 explanations 182 deletion witnesses 244
 
