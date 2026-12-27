@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E167 DONE · 147 matched grids including 70 open, 21 small direct checks. No timeouts. Peak process 83860 KiB.
 - E166 DONE · Both UCI recoveries valid. 21 eligible tasks. Training sizes at least 50.
 - E165 DONE · 20 valid score pairs but liver only 17 training rows excluded by gate. Two LIBSVM 404s. Five large sources.
 - E164 DONE · Crossref screening. Decision diagrams and symmetry known. No priority claim. Preprint query timeout for sixCE. Check publisher alternatives.
@@ -216,6 +217,7 @@
 | E164 | DONE | Crossref screening. Decision diagrams and symmetry known. No priority claim. Preprint query timeout for sixCE. Check publisher alternatives. |
 | E165 | DONE | 20 valid score pairs but liver only 17 training rows excluded by gate. Two LIBSVM 404s. Five large sources. |
 | E166 | DONE | Both UCI recoveries valid. 21 eligible tasks. Training sizes at least 50. |
+| E167 | DONE | 147 matched grids including 70 open, 21 small direct checks. No timeouts. Peak process 83860 KiB. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -596,6 +598,12 @@ G2 public binary LIBSVM sources plus sklearn and UCI holdouts. Seed 16501, 128 t
 Both UCI recoveries valid. 21 eligible tasks. Training sizes at least 50.
 
 G2 retry sonar and ionosphere from UCI. Exclude liver from all comparisons. · results/E166
+
+### E167 · 2026-12-27T07:08:23Z · DONE
+
+147 matched grids including 70 open, 21 small direct checks. No timeouts. Peak process 83860 KiB.
+
+G3 G5 G6 binary search per group on monotone root branch score, extreme second query. Compare full pair scan, direct enumeration k8. End to end from scores including ranks. 10 s per method. Seed 16501. · results/E167
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
