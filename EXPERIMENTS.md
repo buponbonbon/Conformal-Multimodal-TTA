@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E240 DONE · Chromium in memory verified 28 packets and rejected 28 zero-weight mutations. Mobile demo passed.
 - E239 DONE · Chrome blocks file URI navigation. No replay. Retry in memory.
 - E238 DONE · Only phishing closes. Best combined 4 of 7 at twenty. Longer rerun alone regresses a9a lower.
 - E237 DONE · All 70 verified. Frozen half six exact at ten but only three at twenty. Width 1 and 5 vs 2 and 34. Fails exact gate.
@@ -374,6 +375,7 @@
 | E237 | DONE | All 70 verified. Frozen half six exact at ten but only three at twenty. Width 1 and 5 vs 2 and 34. Fails exact gate. |
 | E238 | DONE | Only phishing closes. Best combined 4 of 7 at twenty. Longer rerun alone regresses a9a lower. |
 | E239 | DONE | Chrome blocks file URI navigation. No replay. Retry in memory. |
+| E240 | DONE | Chromium in memory verified 28 packets and rejected 28 zero-weight mutations. Mobile demo passed. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1192,6 +1194,12 @@ Exploratory ceiling probe 10 CPU seconds only for five open E237 intervals. No r
 Chrome blocks file URI navigation. No replay. Retry in memory.
 
 Build offline verifier. Chromium replay 28 packets and malformed proofs, synthetic demo. · results/E239
+
+### E240 · 2026-12-27T17:45:24Z · DONE
+
+Chromium in memory verified 28 packets and rejected 28 zero-weight mutations. Mobile demo passed.
+
+Use in-memory page fixture for offline JS replay. · results/E240
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

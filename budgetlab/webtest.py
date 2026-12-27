@@ -13,7 +13,7 @@ with sync_playwright() as driver:
     browser=driver.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
     page=browser.new_page(viewport=dict(width=390,height=844))
     page.on('pageerror',lambda e:print(e))
-    page.goto(file.resolve().as_uri())
+    page.set_content(file.read_text())
     assert page.locator('#grid span').count()==10
     assert page.evaluate('document.documentElement.scrollWidth<=390')
     print('demo ok',page.locator('h2').inner_text(),flush=True)
