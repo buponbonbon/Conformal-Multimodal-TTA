@@ -1,0 +1,146 @@
+{
+ "mann": [
+  "10.1214/aoms/1177730491",
+  "On a Test of Whether one of Two Random Variables is Stochastically Larger than the Other"
+ ],
+ "hanley": [
+  "10.1148/radiology.143.1.7063747",
+  "The meaning and use of the area under a receiver operating characteristic (ROC) curve."
+ ],
+ "delong": [
+  "10.2307/2531595",
+  "Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach"
+ ],
+ "fawcett": [
+  "10.1016/j.patrec.2005.10.010",
+  "An introduction to ROC analysis"
+ ],
+ "davis": [
+  "10.1145/1143844.1143874",
+  "The relationship between Precision-Recall and ROC curves"
+ ],
+ "saito": [
+  "10.1371/journal.pone.0118432",
+  "HTTP Error 429: Too Many Requests"
+ ],
+ "sunroc": [
+  "10.1002/sim.70327",
+  "Likelihood\u2010Based Non\u2010Parametric Receiver Operating Characteristic Curve Analysis in the Presence of Imperfect Reference Standard"
+ ],
+ "wu": [
+  "10.1002/sim.10109",
+  "Sample size calculation for comparing two screening tests when the gold standard is missing at random"
+ ],
+ "zou": [
+  "10.1002/sim.70377",
+  "Validation of a Risk\u2010Prediction Model in the Presence of Outcome Misclassification"
+ ],
+ "wangret": [
+  "10.2196/52506",
+  "Impact of Gold-Standard Label Errors on Evaluating Performance of Deep Learning Models in Diabetic Retinopathy Screening: Nationwide Real-World Validation Study"
+ ],
+ "confident": [
+  "10.1613/jair.1.12125",
+  "Confident Learning: Estimating Uncertainty in Dataset Labels"
+ ],
+ "li": [
+  "10.48550/arXiv.2612.01729",
+  "The read operation timed out"
+ ],
+ "goyal": [
+  "10.5281/zenodo.23812960",
+  "The read operation timed out"
+ ],
+ "kub": [
+  "10.48550/arXiv.2609.18622",
+  "The read operation timed out"
+ ],
+ "ben": [
+  "10.1287/opre.1030.0065",
+  "The Price of Robustness"
+ ],
+ "k": [
+  "10.1007/978-1-4684-2001-2_9",
+  "Reducibility among Combinatorial Problems"
+ ],
+ "chvatal": [
+  "10.1287/moor.4.3.233",
+  "A Greedy Heuristic for the Set-Covering Problem"
+ ],
+ "scipy": [
+  "10.1038/s41592-019-0686-2",
+  "SciPy 1.0: fundamental algorithms for scientific computing in Python"
+ ],
+ "numpy": [
+  "10.1038/s41586-020-2649-2",
+  "Array programming with NumPy"
+ ],
+ "highs": [
+  "10.1007/s12532-017-0130-5",
+  "Parallelizing the dual revised simplex method"
+ ],
+ "gorji": [
+  "10.1609/aaai.v36i5.20507",
+  "Sufficient Reasons for Classifier Decisions in the Presence of Domain Constraints"
+ ],
+ "instanceCE": [
+  "10.46298/dmtcs.15917",
+  "Instance complexity of Boolean functions"
+ ],
+ "goalCE": [
+  "10.1016/j.dam.2017.10.022",
+  "Submodular goal value of Boolean functions"
+ ],
+ "slicesCE": [
+  "10.1016/j.disc.2024.113954",
+  "Query complexity of Boolean functions on slices"
+ ],
+ "subGap": [
+  "10.1145/2876506",
+  "Approximation Algorithms for Stochastic Submodular Set Cover with Applications to Boolean Function Evaluation and Min-Knapsack"
+ ],
+ "asrBench": [
+  "10.1287/opre.2019.1889",
+  "Adaptive Submodular Ranking and Routing"
+ ],
+ "bdd86": [
+  "10.1109/TC.1986.1676819",
+  "Graph-Based Algorithms for Boolean Function Manipulation"
+ ],
+ "igBench": [
+  "10.1007/BF00116251",
+  "Induction of decision trees"
+ ],
+ "efron": [
+  "10.1214/aos/1176344552",
+  "Bootstrap Methods: Another Look at the Jackknife"
+ ],
+ "poss": [
+  "10.1007/s10288-012-0217-9",
+  "Robust combinatorial optimization with variable budgeted uncertainty"
+ ],
+ "iis": [
+  "10.1007/s10107-002-0363-5",
+  "On the maximum feasible subsystem problem, IISs and IIS-hypergraphs"
+ ],
+ "proof": [
+  "10.1609/aaai.v35i5.16494",
+  "Certifying Parity Reasoning Efficiently Using Pseudo-Boolean Proofs"
+ ],
+ "rf": [
+  "10.1023/a:1010933404324",
+  "Random Forests"
+ ],
+ "extra": [
+  "10.1007/s10994-006-6226-1",
+  "Extremely randomized trees"
+ ],
+ "stoch": [
+  "10.1007/978-3-031-18367-6_10",
+  "Adaptivity Gaps for\u00a0the\u00a0Stochastic Boolean Function Evaluation Problem"
+ ],
+ "cert": [
+  "10.1016/s0304-3975(01)00144-x",
+  "Complexity measures and decision tree complexity: a survey"
+ ]
+}
