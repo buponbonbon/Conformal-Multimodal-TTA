@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E268a DONE · Verified sources 18 of 18 PASS
 - E252 DONE · Đạt 1025 mức, 586 đóng, 268 siết cận trên, 10 tại 716. HOLD novelty. Xem v2 README, tiếp theo xác nhận ngoài mẫu.
 - E251 DONE · Đạt 13 gói qua restart, 13 POST lặp, 13 giải thích, loại 5 đầu vào sai và chặn 4 lượt đọc hỏng.
 - E250 DONE · Đạt 40 gói hợp lệ, loại 760 biến thể sai qua replay độc lập.
@@ -403,6 +404,7 @@
 | E250 | DONE | Đạt 40 gói hợp lệ, loại 760 biến thể sai qua replay độc lập. |
 | E251 | DONE | Đạt 13 gói qua restart, 13 POST lặp, 13 giải thích, loại 5 đầu vào sai và chặn 4 lượt đọc hỏng. |
 | E252 | DONE | Đạt 1025 mức, 586 đóng, 268 siết cận trên, 10 tại 716. HOLD novelty. Xem v2 README, tiếp theo xác nhận ngoài mẫu. |
+| E268a | DONE | Verified sources 18 of 18 PASS |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -476,6 +478,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E268a · 2026-12-27T20:46:04Z · v2 · DONE
+Result DONE · Verified sources 18 of 18 PASS
+
+Base 135c683, Python 3.12.14, python v2/sources.py → results/E268a/. Chuẩn bị trước benchmark. Tải song song 18 nguồn E243 vào tmp, chỉ nhận đúng SHA256. Không seed hoặc CI.
 ### E252 · 2026-12-27T20:37:59Z · v2 · DONE
 
 Base 9ffaa6e, Python 3.12.14, python v2/E252.py → results/E252/. Demo tổng hợp v1 nguyên 1024 hàng 10 cặp, không seed. Frontier khoảng bằng prefix E240 và phủ cần thiết độc lập b theo ceiling.py, trọng số đơn vị singleton và đôi. Đạt nếu khớp quét độc lập mọi b, không đảo cận, đúng 10 tại 716 và đôi siết ít nhất một cận trên so với singleton. Không CI. Chỉ giữ phần đạt.
