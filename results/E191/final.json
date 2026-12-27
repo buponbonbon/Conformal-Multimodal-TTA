@@ -1,0 +1,27 @@
+{
+  "van": {
+    "DOI": "10.1186/s12916-019-1466-7",
+    "title": [
+      "Calibration: the Achilles heel of predictive analytics"
+    ]
+  },
+  "huang": {
+    "DOI": "10.1109/cvpr.2017.243",
+    "title": [
+      "Densely Connected Convolutional Networks"
+    ]
+  },
+  "pad": {
+    "DOI": "10.1016/j.media.2020.101797",
+    "title": [
+      "PadChest: A large chest x-ray image dataset with multi-label annotated reports"
+    ]
+  },
+  "under": "The read operation timed out",
+  "stard": {
+    "DOI": "10.1136/bmj.h5527",
+    "title": [
+      "STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies"
+    ]
+  }
+}

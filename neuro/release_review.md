@@ -1,0 +1,11 @@
+# Frozen review record
+Scope is the manuscript and reproducibility archive. This version has not been submitted. Independent review was performed by a separate AI reviewer, not external journal referees.
+
+* F1. The venue and bibliographic screens E180 and E183–186 identified related work in sparse trees, noisy ranking and active model choice. Earlier E164 and E172 searches have timeouts and rate limits. No claim of exhaustive coverage or priority.
+* F2. Section on fixed-budget search proves a bound on completion calls for fixed b and D. The proof uses the same transposition along the whole continuation and a level-by-level count of intervals containing strict jumps. E181–182 and E190 check finite instances. No extension is claimed for arbitrary real-valued heterogeneous probabilities or growing budgets.
+* F3. E187 implements four adaptations from three papers (ICML 2025 and JMLR 2024). Unpenalized lookahead and AO* use the one-sided reward. The deterministic ranking rule duplicates ASR. No native package or leaderboard superiority is claimed.
+* F4. E181 covers seven widths on 21 sources, budgets 2–5. The projection study E190 checks only widths 8, 12 and 16. Larger widths at horizons above two have no exhaustive reference. Timings do not measure readers.
+* F5. E182 varies known-label imbalance, common or heterogeneous priors, ties and error cap. All 3840 tests passed. It is not a population-shift validation.
+* F6. The reviewer found no blocking proof or implementation fault on the tested domain. We clarified the difference between eight candidates and sixteen child calls, the historical redundant neighbor, the endpoint conjunction, timeout scope, shared kernels and the absence of a benefit against best fixed pairs in the large two-query study. Labels, scores and clinical use have not been validated prospectively.
+* F7. See E188–191 and the reference ledger. Five correction links are in the bibliography. Metadata checks do not establish that all full-text claims, retractions or preprint successors have been resolved.
+* F8. Two independent TeX builds, four figures per PDF, main at most twenty pages. The cover letter remains a draft. Journal guidance returned HTTP 503. Author identity, declarations, conflicts, funding, data permissions, originality and approval by authors need human confirmation before submission.

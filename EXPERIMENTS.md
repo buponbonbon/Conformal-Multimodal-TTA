@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E191 DONE · 126 entries. 108 current and one archived DOI match, 17 publisher or source records. under refresh timed out.
 - E190 DONE · All 252 independent projection-DP matches. Fixed subsets tied for k8 12 16 and budgets 2 to 5. No inference on larger widths.
 - E189 DONE · 16 further title matches and four direct correction titles. Five original updates and one correction not refreshed. Publisher guide 503.
 - E188 DONE · 88 DOI title matches, 21 rate limits. Five correction or erratum families. Applied Intelligence instructions returned 503.
@@ -266,6 +267,7 @@
 | E188 | DONE | 88 DOI title matches, 21 rate limits. Five correction or erratum families. Applied Intelligence instructions returned 503. |
 | E189 | DONE | 16 further title matches and four direct correction titles. Five original updates and one correction not refreshed. Publisher guide 503. |
 | E190 | DONE | All 252 independent projection-DP matches. Fixed subsets tied for k8 12 16 and budgets 2 to 5. No inference on larger widths. |
+| E191 | DONE | 126 entries. 108 current and one archived DOI match, 17 publisher or source records. under refresh timed out. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -790,6 +792,12 @@ Verify correction titles and remaining 21 records after rate limit. Retry publis
 All 252 independent projection-DP matches. Fixed subsets tied for k8 12 16 and budgets 2 to 5. No inference on larger widths.
 
 Secondary independent fixed-subset enumeration k8 12 16, all b2..5, all 21 sources. Exhaustive adaptive DP via projection masks. Report ties. · results/E190
+
+### E191 · 2026-12-27T07:34:59Z · DONE
+
+126 entries. 108 current and one archived DOI match, 17 publisher or source records. under refresh timed out.
+
+F7 final five DOI checks with restricted fields and full ledger validation including 2024 and 2025 proceeding locator matches · results/E191
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

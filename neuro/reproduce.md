@@ -31,3 +31,16 @@ This verifies the included scores, assumptions, branch outcomes and optimum. It 
 See gates.md for the criteria. The E154 application endpoint remains negative. Generic optimization packages are not a literature leaderboard.
 
 For the timeout follow-up run all three engines again replacing 177 by 178, then 179. E178 reads the E177 timeout subset. E179 restores the common terminal guard and uses endpoint filtering for every case. A run can finish in preprocessing without calling the optimization engine when no leaf remains. Do not interpret these hybrid checks as independent algorithm wins. E175 enumerates 473 partial states per table, including all states with at least two unanswered cases, for seven caps. E176 uses the project paper directory and source records from E161–174.
+
+## Release extension
+
+Run from a scratch checkout with regenerated /tmp/E165 and /tmp/E166 as above. Archive original results before creating fresh empty directories E181, E182, E187 and E190 under results. Regenerating E187 needs E154/cases.csv. Use a single BLAS thread. The ABI for the compiled search uses 32-bit case arrays, input copies and a Linux long for call counts. The implementation is for at most 512 total cases, 2–5 queries in the reported benchmark, caps 0 or 1, and denominator 2 or 4. The tree values are integer numerators over D raised to the budget. A negative numerator denotes timeout.
+
+    g++ -std=c++17 -O3 -shared -fPIC neuro/depth.cpp -o /tmp/depth.so
+    g++ -O3 -shared -fPIC neuro/projections.cpp -o /tmp/projection.so
+    python neuro/deadline_search.py
+    python neuro/check182.py
+    python neuro/run187.py 187
+    python neuro/project190.py
+
+The paper reports the full-width timings for the new search separately from E167. E190 materializes successful projections and should be used only through 16 hidden labels. See release_review.md for limits.
