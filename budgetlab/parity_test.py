@@ -17,6 +17,6 @@ def trial(task):
 if __name__=='__main__':
     files=sorted(Path('/tmp').glob('held_*.npz'))
     assert len(files)==5
-    with Pool(3) as pool,open('results/E226/test.csv','w') as f:
+    with Pool(3) as pool,open('results/E227/test.csv','w') as f:
         w=csv.writer(f,lineterminator='\n');w.writerow('task b fast initL initH plainL plainH propL propH L H baseSec extraSec'.split())
         for r in pool.imap(trial,[(p,b) for p in files for b in [128,153,179,204,230]]):w.writerow(r);f.flush()
