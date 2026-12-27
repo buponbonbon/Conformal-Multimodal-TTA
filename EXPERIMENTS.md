@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E211 DONE · Corrected witnesses pass n32 n160 n2400. Certified 1630 vs 1188 on sign cube.
 - E210 DONE · 116 verified. Star fails. Matching passes both screens. Manual cube witness missing rank scaling failed n32.
 - E209 DONE · All 50 balanced cells complete. Inference by source pending replay.
 - E208 DONE · Six cells completed on scaled satimage letter and shuttle. All five transfer panels available.
@@ -310,6 +311,7 @@
 | E208 | DONE | Six cells completed on scaled satimage letter and shuttle. All five transfer panels available. |
 | E209 | DONE | All 50 balanced cells complete. Inference by source pending replay. |
 | E210 | DONE | 116 verified. Star fails. Matching passes both screens. Manual cube witness missing rank scaling failed n32. |
+| E211 | DONE | Corrected witnesses pass n32 n160 n2400. Certified 1630 vs 1188 on sign cube. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -954,6 +956,12 @@ Exploratory balanced partition of same 25 directed pairs per transfer source int
 116 verified. Star fails. Matching passes both screens. Manual cube witness missing rank scaling failed n32.
 
 Independent integer replay of 116 score panels and fixed bootstrap. Check sign cube construction. · results/E210
+
+### E211 · 2026-12-27T17:12:31Z · DONE
+
+Corrected witnesses pass n32 n160 n2400. Certified 1630 vs 1188 on sign cube.
+
+Scale manual weights by reciprocal doubled rank gap n · results/E211
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
