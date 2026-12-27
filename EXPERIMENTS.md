@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E209 RUNNING · Exploratory balanced partition of same 25 directed pairs per transfer source into stars and matchings. Compare source mean gains.
 - E208 DONE · Six cells completed on scaled satimage letter and shuttle. All five transfer panels available.
 - E207 DONE · Three plain scale files misread as bzip2. No scores.
 - E206 DONE · Index HTTP 403. Construction and bootstrap postponed to separate logged runs.
@@ -306,6 +307,7 @@
 | E206 | DONE | Index HTTP 403. Construction and bootstrap postponed to separate logged runs. |
 | E207 | DONE | Three plain scale files misread as bzip2. No scores. |
 | E208 | DONE | Six cells completed on scaled satimage letter and shuttle. All five transfer panels available. |
+| E209 | RUNNING | Exploratory balanced partition of same 25 directed pairs per transfer source into stars and matchings. Compare source mean gains. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -938,6 +940,10 @@ Recover same three LIBSVM sources via scaled filenames. Preserve split, model or
 Six cells completed on scaled satimage letter and shuttle. All five transfer panels available.
 
 Read three plain scaled files and evaluate both graphs · results/E208
+
+### E209 · 2026-12-27T17:11:38Z · RUNNING
+
+Exploratory balanced partition of same 25 directed pairs per transfer source into stars and matchings. Compare source mean gains. · results/E209
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
