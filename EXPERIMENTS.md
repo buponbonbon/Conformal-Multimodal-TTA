@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E273b DONE · Screen only. No priority inference
+
 - E273 DONE · Available 3 of 6. Review identity manually
 
 - E272 DONE · Available 4 of 6. Review identity manually
@@ -469,6 +471,7 @@
 | E270e | DONE | PASS 2376 linked budget states at 390 and 1280 px. Totals match E270b |
 | E272 | DONE | Available 4 of 6. Review identity manually |
 | E273 | DONE | Available 3 of 6. Review identity manually |
+| E273b | DONE | Screen only. No priority inference |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -542,6 +545,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E273b · 2026-12-27T22:20:46Z · v3 · DONE
+
+Base 9203d26, Python 3.12.14, python v3/alternate.py 273b → results/E273b/. Alternate open author or institutional copies. Validate extracted title before inclusion. Theo v3/GATES.md.
+
+Screen only. No priority inference
+
 
 ### E273 · 2026-12-27T22:20:26Z · v3 · DONE
 

@@ -1,0 +1,9 @@
+https://www.csc.kth.se/~jakobn/publications/CertifyingParityReasoningEfficiently.pdf HTTP Error 404: Not Found
+https://jakobnordstrom.se/docs/publications/CertifyingParityReasoningEfficiently.pdf HTTP Error 404: Not Found
+https://www.nii.ac.jp/en/faculty/upload/uno_ksem06.pdf HTTP Error 404: Not Found
+https://research.nii.ac.jp/~uno/papers/0608KSEM.pdf HTTP Error 404: Not Found
+https://www.zib.de/userpage/pfetsch/Paper/MaxFS.pdf HTTP Error 404: Not Found
+https://opus4.kobv.de/opus4-zib/files/622/ZR-00-03.pdf HTTP Error 404: Not Found
+https://cdn.aaai.org/ojs/16494/16494-13-19988-1-2-20210518.pdf 71c79fe196ec15612abcef49ef21770ef3bffaea6169fe022c9753aa8985832b The Thirty-Fifth AAAI Conference on Artificial Intelligence (AAAI-21) Certifying Parity Reasoning Efficiently Using Pseudo-Boolean Proofs Stephan Gocht,1,2 Jako
+https://www.jakobnordstrom.se/docs/publications/ParityReasoning.pdf HTTP Error 404: Not Found
+Screen only. No priority inference
