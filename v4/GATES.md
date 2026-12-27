@@ -1,0 +1,9 @@
+# V4 · khóa trước E311
+
+Base e72a1bd, không đổi v1–3. Dữ liệu phát triển E244, E245 và tám ca khó E277b được dùng để thiết kế. Không xem chúng là xác nhận ngoài mẫu. Mỗi lần chạy định danh riêng, ghi kết quả âm, diff, commit và push. Chỉ lưu tổng hợp và chứng cứ không chứa nhãn hay điểm cá nhân. Chạy Python 3.12 không -O, một luồng BLAS.
+
+1. Mốc b=716, 36 panel mỗi cấu hình 10/20. Giữ ngưỡng v3 ít nhất 35 và 34 ô đóng. Không tin trạng thái infeasible của solver. Mọi cận mới cần chứng minh số nguyên và kiểm độc lập, mọi witness quét lại. Đếm chi phí bổ sung riêng. Không nhận nhanh hơn v1 nếu dùng thêm thời gian.
+2. Frontier 66 ngân sách 0..1024 bước 16 thêm 716. Mục tiêu m10 giảm ít nhất 25% tổng rộng từ E286b (354). M20 giảm ít nhất 30% từ E288 (3924). Không ô rộng hơn, đúng đơn điệu, replay từng cận. Không nâng claim cũ nếu so khác ablation. Giữ ngưỡng 10% cho lợi ích riêng của thay allowance theo b với cùng witness và cùng cut. Nếu vẫn không đạt thì loại khỏi đóng góp.
+3. Trước khi mở dữ liệu mới, khóa code và protocol xác nhận LP cho m10. Đối chứng là cùng tập chứng cứ trước LP, giữ cùng dữ liệu, anchor và lưới. Đòi giảm tổng rộng ≥25%, cận dưới CI percentile 95% theo nguồn dương (10000 mẫu seed 4311), 0 sai chứng thư. Báo chi phí, số nguồn, hiệu quả từng nguồn và hạn chế. Không đổi code theo holdout.
+4. Tra cứu phần còn thiếu của Satoh–Uno qua bản công khai hoặc do người dùng cấp, đối chiếu các phương pháp gần. Không tự chấm điểm mới hay suy ra độc quyền. Quyết định biên tập tách khỏi kết quả thuật toán.
+5. Hệ thống chỉ nghiên cứu cục bộ đến khi có kiểm chứng TLS, quản trị khóa, backup, kiểm soát truy cập, đo tải, quy trình bảo mật và thẩm định ngoài. Đánh giá nâng cấp phòng thủ bằng ca tốt và ca sai tổng hợp, không đưa bí mật vào Git. Không triển khai công khai, không gửi bài. Kết luận HOLD nếu thiếu điều kiện thực tế.
