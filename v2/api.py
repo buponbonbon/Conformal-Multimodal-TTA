@@ -62,6 +62,15 @@ class Handler(BaseHTTPRequestHandler):
         self.reply(201 if new else 200,{'id':key,'head':head})
 
     def do_GET(self):
+        if self.path in ("/","/check.js","/view.js"):
+            from pathlib import Path
+            body=Path(__file__).with_name(self.path[1:] or "index.html").read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type",("text/html" if self.path=="/" else "text/javascript")+"; charset=utf-8")
+            self.send_header("Content-Length",str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
         if self.path=='/history':
             try:
                 with closing(sqlite3.connect(self.server.path)) as db:
