@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E270c DONE · PASS 18 sources 36 subpanels n8 m5 324 budgets API SQLite restore Chromium
 - E271b DONE · PASS 12 valid, 24 extra fields rejected, 4 missing table cases blocked, explicit migration and 3 history regressions
 - E271 DONE · HOLD. Replayed 2376 cells and 750 cuts. Review found web extra fields and missing event table. Fix E271b.
 - E270b DONE · widths 6524 5369 5274 closed 1009 1070 1076 PASS
@@ -451,6 +452,7 @@
 | E270b | DONE | widths 6524 5369 5274 closed 1009 1070 1076 PASS |
 | E271 | DONE | HOLD. Replayed 2376 cells and 750 cuts. Review found web extra fields and missing event table. Fix E271b. |
 | E271b | DONE | PASS 12 valid, 24 extra fields rejected, 4 missing table cases blocked, explicit migration and 3 history regressions |
+| E270c | DONE | PASS 18 sources 36 subpanels n8 m5 324 budgets API SQLite restore Chromium |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -524,6 +526,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E270c · 2026-12-27T20:54:12Z · v2 · DONE
+Result DONE · PASS 18 sources 36 subpanels n8 m5 324 budgets API SQLite restore Chromium
+
+Base 2fade46, Python 3.12.14, python v2/system.py → results/E270c/. Bổ sung sau review. E244 seed 27003 lấy ngẫu nhiên 8 hàng không hoàn lại mỗi panel và 5 cặp đầu, midrank nhân hai. Bắt buộc 36 gói đi qua API, SQLite, restore với head, JS replay và cả 324 trạng thái tương tác khớp. Không CI, chỉ kiểm tích hợp.
 ### E271b · 2026-12-27T20:53:44Z · v2 · DONE
 Result DONE · PASS 12 valid, 24 extra fields rejected, 4 missing table cases blocked, explicit migration and 3 history regressions
 
