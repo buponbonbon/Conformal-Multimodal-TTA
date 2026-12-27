@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E174 DONE · PMLR v108 acar20a pp4109-4119 identified. Official author order differs from arXiv.
 - E173 DONE · Confirmed v5 changes, GOSDT and IJCAI 2025 oblique split objective. AISTATS guessed slug returned 404.
 - E172 DONE · OpenAlex 429 and DBLP non JSON. arXiv author notes redirect to AISTATS 2020 and COMSOC 2008. Preserve adaptiveCE corrected v5.
 - E171 DONE · Across 70 open settings no gain over best fixed pair. At 128 hidden on 20 open panels paired median speed 6.353 vs extreme seconds with all roots.
@@ -230,6 +231,7 @@
 | E171 | DONE | Across 70 open settings no gain over best fixed pair. At 128 hidden on 20 open panels paired median speed 6.353 vs extreme seconds with all roots. |
 | E172 | DONE | OpenAlex 429 and DBLP non JSON. arXiv author notes redirect to AISTATS 2020 and COMSOC 2008. Preserve adaptiveCE corrected v5. |
 | E173 | DONE | Confirmed v5 changes, GOSDT and IJCAI 2025 oblique split objective. AISTATS guessed slug returned 404. |
+| E174 | DONE | PMLR v108 acar20a pp4109-4119 identified. Official author order differs from arXiv. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -652,6 +654,12 @@ G1 G4 G8 targeted publisher and bibliographic searches, check DOI updates and ne
 Confirmed v5 changes, GOSDT and IJCAI 2025 oblique split objective. AISTATS guessed slug returned 404.
 
 AISTATS, arXiv v5 and direct matching publisher source checks · results/E173
+
+### E174 · 2026-12-27T07:12:31Z · DONE
+
+PMLR v108 acar20a pp4109-4119 identified. Official author order differs from arXiv.
+
+Locate Budget Learning via Bracketing using AISTATS proceedings index and check raw DOI audit data · results/E174
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
