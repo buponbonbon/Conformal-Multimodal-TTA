@@ -2,6 +2,9 @@
 
 ## Tiếp tục từ đây
 
+- E206 DONE · Index HTTP 403. Construction and bootstrap postponed to separate logged runs.
+- E205 DONE · Pendigits and USPS complete. Three unscaled filenames unavailable (404).
+- E204 DONE · 56 complete. Primary star and secondary matching preserved separately.
 - E203 DONE · 100 exhaustive panels all bounds valid including ties and constants.
 - E202 DONE · Kuboyama Thm 3 establishes sorted prelabel gains. Scope shifted to simultaneous unknown verdicts with coupled answer choices. Crossref search inconclusive on priority.
 **ESWA NO-GO E201** · [Báo cáo và cận dưới](eswa/DECISION.md). Giữ audit-v1.0 cho Applied Intelligence. Thử nghiệm này không thay đổi bản thảo đã khóa.
@@ -296,6 +299,9 @@
 | E201 | DONE | Verified all seven dual certificates without LP via sorted counts and integer arithmetic. 12870 exceeds target 12543. |
 | E202 | DONE | Kuboyama Thm 3 establishes sorted prelabel gains. Scope shifted to simultaneous unknown verdicts with coupled answer choices. Crossref search inconclusive on priority. |
 | E203 | DONE | 100 exhaustive panels all bounds valid including ties and constants. |
+| E204 | DONE | 56 complete. Primary star and secondary matching preserved separately. |
+| E205 | DONE | Pendigits and USPS complete. Three unscaled filenames unavailable (404). |
+| E206 | DONE | Index HTTP 403. Construction and bootstrap postponed to separate logged runs. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -898,6 +904,24 @@ Prelabel prior art. Review Kuboyama theorem 3, score-dependent certificates, sim
 100 exhaustive panels all bounds valid including ties and constants.
 
 Construct rational dual proof for every polarity, test 100 tied eight-row panels and 2–4 contrasts plus constant cases. Exhaustive all partial assignments. · results/E203
+
+### E204 · 2026-12-27T16:48:01Z · DONE
+
+56 complete. Primary star and secondary matching preserved separately.
+
+Locked pilot: score-only certificates for 56 cells. Primary incumbent 2048. Timeout 60 seconds each. All sources and both topologies. · results/E204
+
+### E205 · 2026-12-27T16:48:43Z · DONE
+
+Pendigits and USPS complete. Three unscaled filenames unavailable (404).
+
+Transfer replication of both graph types, five unused sources. Compare score-only warnings and check returned values from raw score tables. · results/E205
+
+### E206 · 2026-12-27T16:49:08Z · DONE
+
+Index HTTP 403. Construction and bootstrap postponed to separate logged runs.
+
+Check multiclass source index for missing filenames without changing locked datasets. Validate five-disjoint-pair construction and bootstrap checker. · results/E206
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
