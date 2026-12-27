@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E166 DONE · Both UCI recoveries valid. 21 eligible tasks. Training sizes at least 50.
 - E165 DONE · 20 valid score pairs but liver only 17 training rows excluded by gate. Two LIBSVM 404s. Five large sources.
 - E164 DONE · Crossref screening. Decision diagrams and symmetry known. No priority claim. Preprint query timeout for sixCE. Check publisher alternatives.
 - E163 DONE · GOSDT confirmed PMLR lin20g. All three solver versions match PyPI. AAAI page 403, DOI from Crossref. NIH mirror page yielded no csv names. instanceCE amp entity error.
@@ -214,6 +215,7 @@
 | E163 | DONE | GOSDT confirmed PMLR lin20g. All three solver versions match PyPI. AAAI page 403, DOI from Crossref. NIH mirror page yielded no csv names. instanceCE amp entity error. |
 | E164 | DONE | Crossref screening. Decision diagrams and symmetry known. No priority claim. Preprint query timeout for sixCE. Check publisher alternatives. |
 | E165 | DONE | 20 valid score pairs but liver only 17 training rows excluded by gate. Two LIBSVM 404s. Five large sources. |
+| E166 | DONE | Both UCI recoveries valid. 21 eligible tasks. Training sizes at least 50. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -588,6 +590,12 @@ G1 G4 G8 literature and preprint reconciliation · results/E164
 20 valid score pairs but liver only 17 training rows excluded by gate. Two LIBSVM 404s. Five large sources.
 
 G2 public binary LIBSVM sources plus sklearn and UCI holdouts. Seed 16501, 128 test, MLP32x16 vs MLP8, fit all available. Keep missing or invalid panels. · results/E165
+
+### E166 · 2026-12-27T07:07:53Z · DONE
+
+Both UCI recoveries valid. 21 eligible tasks. Training sizes at least 50.
+
+G2 retry sonar and ionosphere from UCI. Exclude liver from all comparisons. · results/E166
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
