@@ -66,7 +66,7 @@ if __name__=='__main__':
             rows=[]
             for b in [128,153,179,204,230]:
                 rows.append([run(d,y,S.mean(0),b,m) for m in names])
-                w.writerow([key,b,*rows])
+                w.writerow([key,b,*rows[-1]])
             X.append(rows)
             print(key,np.mean(rows,0))
     assert len(X)==10

@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E220 DONE · Same portfolio summary. Only 21 of 50 tight. Fast oracle gap 0.96 to 1.72.
 - E219 DONE · E218 CSV nested rows caused parse failure before comparison.
 - E218 DONE · Portfolio 2.54 vs fast 2.56. Three wins. NO-GO.
 - E217 DONE · All ten raw hashes and scores verified. Ranking and cover overlap requires narrower claim.
@@ -332,6 +333,7 @@
 | E217 | DONE | All ten raw hashes and scores verified. Ranking and cover overlap requires narrower claim. |
 | E218 | DONE | Portfolio 2.54 vs fast 2.56. Three wins. NO-GO. |
 | E219 | DONE | E218 CSV nested rows caused parse failure before comparison. |
+| E220 | DONE | Same portfolio summary. Only 21 of 50 tight. Fast oracle gap 0.96 to 1.72. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1030,6 +1032,12 @@ Fixed budget portfolio vs five controls. Exact verdicts across all completions. 
 E218 CSV nested rows caused parse failure before comparison.
 
 Oracle retrospective ceiling bracket for all 50 cells. Target 90 percent exact and mean gap at least 0.25 vs fast. · results/E219
+
+### E220 · 2026-12-27T17:27:15Z · DONE
+
+Same portfolio summary. Only 21 of 50 tight. Fast oracle gap 0.96 to 1.72.
+
+Replay same portfolio with flat CSV verify same summary then oracle bracket as E219 · results/E220
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

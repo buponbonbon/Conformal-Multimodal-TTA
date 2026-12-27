@@ -23,9 +23,9 @@ def ceiling(d,y,b):
         if lower:lo=max(lo,lower[1])
     return lo,hi
 if __name__=='__main__':
-    with open('results/E219/brackets.csv','w') as f:
+    with open('results/E220/brackets.csv','w') as f:
         w=csv.writer(f,lineterminator='\n');w.writerow(['key','b','fast','lo','hi'])
-        for r in csv.DictReader(open('results/E218/counts.csv')):
+        for r in csv.DictReader(open('results/E220/counts.csv')):
             k=r['source'];b=int(r['budget'])
             S=np.load('/tmp/nat_'+k+'.npy');y=np.load('/tmp/truth_'+k+'.npy')
             d=contrasts(S,[(i,i+1) for i in range(0,10,2)])
