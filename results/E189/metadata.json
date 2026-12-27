@@ -1,0 +1,260 @@
+{
+  "liu-notice": {
+    "title": [
+      "Correction to Lancet Digital Health 2019; 1: e271\u201397"
+    ],
+    "DOI": "10.1016/s2589-7500(19)30160-8",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": [
+      {
+        "DOI": "10.1016/s2589-7500(19)30123-2",
+        "type": "erratum",
+        "label": "Erratum",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2019,
+              11,
+              1
+            ]
+          ],
+          "date-time": "2019-11-01T00:00:00Z",
+          "timestamp": 1572566400000
+        }
+      }
+    ]
+  },
+  "tripod-notice": {
+    "title": [
+      "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods"
+    ],
+    "DOI": "10.1136/bmj.q902",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": [
+      {
+        "DOI": "10.1136/bmj-2023-078378",
+        "type": "correction",
+        "label": "Correction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              18
+            ]
+          ],
+          "date-time": "2024-04-18T00:00:00Z",
+          "timestamp": 1713398400000
+        }
+      }
+    ]
+  },
+  "decide-notice": {
+    "title": [
+      "Publisher Correction: Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI"
+    ],
+    "DOI": "10.1038/s41591-022-01951-8",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": [
+      {
+        "DOI": "10.1038/s41591-022-01772-9",
+        "type": "correction",
+        "label": "Correction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2022,
+              8,
+              12
+            ]
+          ],
+          "date-time": "2022-08-12T00:00:00Z",
+          "timestamp": 1660262400000
+        }
+      }
+    ]
+  },
+  "scipy-notice": {
+    "title": [
+      "Author Correction: SciPy 1.0: fundamental algorithms for scientific computing in Python"
+    ],
+    "DOI": "10.1038/s41592-020-0772-5",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": [
+      {
+        "DOI": "10.1038/s41592-019-0686-2",
+        "type": "correction",
+        "label": "Correction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2020,
+              2,
+              24
+            ]
+          ],
+          "date-time": "2020-02-24T00:00:00Z",
+          "timestamp": 1582502400000
+        }
+      }
+    ]
+  },
+  "curiousCE-notice": "HTTP Error 429: Too Many Requests",
+  "davis": {
+    "title": [
+      "The relationship between Precision-Recall and ROC curves"
+    ],
+    "DOI": "10.1145/1143844.1143874",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "saito": {
+    "title": [
+      "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets"
+    ],
+    "DOI": "10.1371/journal.pone.0118432",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "van": "HTTP Error 429: Too Many Requests",
+  "vickers": {
+    "title": [
+      "Decision Curve Analysis: A Novel Method for Evaluating Prediction Models"
+    ],
+    "DOI": "10.1177/0272989x06295361",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "krenn": {
+    "title": [
+      "Metrics reloaded: recommendations for image analysis validation"
+    ],
+    "DOI": "10.1038/s41592-023-02151-z",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "pit": {
+    "title": [
+      "Understanding metric-related pitfalls in image analysis validation"
+    ],
+    "DOI": "10.1038/s41592-023-02150-0",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "shih": {
+    "title": [
+      "Augmenting the National Institutes of Health Chest Radiograph Dataset                     with Expert Annotations of Possible Pneumonia"
+    ],
+    "DOI": "10.1148/ryai.2019180041",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "wang": {
+    "title": [
+      "ChestX-Ray8: Hospital-Scale Chest X-Ray Database and Benchmarks on Weakly-Supervised Classification and Localization of Common Thorax Diseases"
+    ],
+    "DOI": "10.1109/cvpr.2017.369",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "huang": "HTTP Error 429: Too Many Requests",
+  "pad": "HTTP Error 429: Too Many Requests",
+  "vin": {
+    "title": [
+      "VinDr-CXR: An open dataset of chest X-rays with radiologist\u2019s annotations"
+    ],
+    "DOI": "10.1038/s41597-022-01498-w",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "zech": {
+    "title": [
+      "Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: A cross-sectional study"
+    ],
+    "DOI": "10.1371/journal.pmed.1002683",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "under": "HTTP Error 429: Too Many Requests",
+  "gichoya": {
+    "title": [
+      "AI recognition of patient race in medical imaging: a modelling study"
+    ],
+    "DOI": "10.1016/s2589-7500(22)00063-2",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "litjens": {
+    "title": [
+      "A survey on deep learning in medical image analysis"
+    ],
+    "DOI": "10.1016/j.media.2017.07.005",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "nagendran": {
+    "title": [
+      "Artificial intelligence versus clinicians: systematic review of design, reporting standards, and claims of deep learning studies"
+    ],
+    "DOI": "10.1136/bmj.m689",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "stard": "HTTP Error 429: Too Many Requests",
+  "claim": {
+    "title": [
+      "Checklist for Artificial Intelligence in Medical Imaging (CLAIM): A Guide for Authors and Reviewers"
+    ],
+    "DOI": "10.1148/ryai.2020200029",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "consort": {
+    "title": [
+      "Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: the CONSORT-AI extension"
+    ],
+    "DOI": "10.1038/s41591-020-1034-x",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "k": {
+    "title": [
+      "Reducibility among Combinatorial Problems"
+    ],
+    "DOI": "10.1007/978-1-4684-2001-2_9",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  },
+  "wu": {
+    "title": [
+      "Sample size calculation for comparing two screening tests when the gold standard is missing at random"
+    ],
+    "DOI": "10.1002/sim.10109",
+    "subtitle": [],
+    "updated-by": null,
+    "update-to": null
+  }
+}
