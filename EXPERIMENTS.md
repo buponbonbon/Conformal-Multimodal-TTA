@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+**V2 · E249–271 và bổ sung** · [Kết luận](v2/README.md) · [Báo cáo](results/E270e/frontier.html). Giữ ESWA v1 ở 3e1f947. E269 giảm 78,58% thời gian cùng phương pháp, không thay v1. E270b đóng 1076 trên 2376 ô. E271d qua hồi quy sau phản biện. HOLD novelty. Tiếp theo khóa xác nhận trên nguồn mới.
+
 - E270e DONE · PASS 2376 linked budget states at 390 and 1280 px. Totals match E270b
 - E270d FAILED · Chromium blocked file URI.
 - E271d DONE · PASS 6 regression suites
