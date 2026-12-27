@@ -1,0 +1,26 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frontier · Phòng kiểm toán</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ee;color:#163e38;font:16px/1.5 system-ui}main{max-width:1100px;margin:auto;padding:3vw}header,section{padding:clamp(14px,3vw,30px);border-radius:16px;background:white;margin-bottom:15px}
+header{background:#133f38;color:#fff}small{color:#a5e0cd;letter-spacing:.16em}h1{font:clamp(27px,4vw,44px) Georgia;margin:12px 0}h2{font-size:20px;margin:0 0 10px}
+input,button,select{font:inherit;border:1px solid #abc5ba;border-radius:8px;padding:10px;max-width:100%;accent-color:#116657}input,select{width:100%}button{cursor:pointer;background:#155747;color:white;margin:5px 2px 5px 0}button:disabled{opacity:.45}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:13px}label,output{display:block;margin:7px 0;overflow-wrap:anywhere;min-width:0}
+article{background:#eff6f2;border-radius:12px;padding:12px}b{display:block;font-size:25px}canvas{width:100%;height:210px;cursor:pointer}p,details,li{overflow-wrap:anywhere}summary{cursor:pointer}#cuts{max-height:250px;overflow:auto}#state{font-weight:600}
+@media print{#controls,button{display:none}body{background:white}#cuts{max-height:none}details{display:none}}
+</style>
+<main><header><small>FRONTIER / 03 &nbsp; · &nbsp; AUROC</small><h1>Kiểm toán theo ngân sách</h1>Phân tích hậu kiểm · tối đa 1.024 hàng và 20 cặp</header>
+<section id="controls"><div class="grid">
+<label>Khóa truy cập<input type="password" id="token" autocomplete="off"></label>
+<label>Khóa công khai đã đối chiếu<input id="pin" placeholder="64 ký tự hex" autocomplete="off"></label></div>
+<label>Tệp JSON cục bộ<input id="file" type="file" accept=".json"></label>
+<button id="submit">Gửi tệp</button><button id="demo">Tạo ví dụ</button><button id="history">Xem lịch sử</button>
+<label id="picker" hidden>Lần ghi gần đây<select id="past"></select></label>
+<output id="state" role="status">Chưa có gói. Dùng dữ liệu đã được phép xử lý.</output></section>
+<section hidden id="result"><h2 id="name"></h2><p id="verified"></p>
+<div class="grid"><article>Đã chứng nhận<b id="low"></b></article><article>Cận trên<b id="high"></b></article><article>Nhóm đang bị loại<b id="count"></b></article></div>
+<canvas id="plot" width="980" height="270" aria-label="Miền giữa hai cận theo ngân sách"></canvas>
+<label>Ngân sách <span id="amount"></span> hàng<input type="range" id="budget" min="0"></label>
+<p>Miền màu xanh biểu thị các giá trị còn khả thi theo hai cận. Hai cận bằng nhau xác nhận số tối ưu.</p>
+<details><summary>Tập hàng làm chứng · đánh số từ 1</summary><p id="rows"></p></details>
+<details><summary>Nhóm bị loại và ngân sách cuối còn hiệu lực</summary><ol id="cuts"></ol></details>
+<p id="id"></p><button id="json">Tải JSON</button><button id="csv">Tải CSV</button><button id="print">In / PDF</button></section></main><script src="/dashboard.js"></script></html>
