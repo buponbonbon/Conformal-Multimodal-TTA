@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E177 DONE · k128: CP-SAT 20 of 21, HiGHS 18 and Z3 17 completed. All 55 exact and all eight timeout bounds consistent. Shared oracle, concurrent processes.
 - E176 DONE · 123 records. 109 DOI and title pairs linked to evidence, 14 source pages or archives. Full-text priority and retraction audit incomplete.
 - E175 DONE · 662200 partial-state and cap combinations including 70382 open cases. Endpoint and root monotonicity assertions passed. Caps 3 to 6 terminal only.
 - E174 DONE · PMLR v108 acar20a pp4109-4119 identified. Official author order differs from arXiv.
@@ -236,6 +237,7 @@
 | E174 | DONE | PMLR v108 acar20a pp4109-4119 identified. Official author order differs from arXiv. |
 | E175 | DONE | 662200 partial-state and cap combinations including 70382 open cases. Endpoint and root monotonicity assertions passed. Caps 3 to 6 terminal only. |
 | E176 | DONE | 123 records. 109 DOI and title pairs linked to evidence, 14 source pages or archives. Full-text priority and retraction audit incomplete. |
+| E177 | DONE | k128: CP-SAT 20 of 21, HiGHS 18 and Z3 17 completed. All 55 exact and all eight timeout bounds consistent. Shared oracle, concurrent processes. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -676,6 +678,12 @@ Independent finite check for general fixed-cap theorem on tied tables. 200 six-c
 123 records. 109 DOI and title pairs linked to evidence, 14 source pages or archives. Full-text priority and retraction audit incomplete.
 
 Current BibTeX ledger versus archived DOI and source page evidence · results/E176
+
+### E177 · 2026-12-27T07:15:48Z · DONE
+
+k128: CP-SAT 20 of 21, HiGHS 18 and Z3 17 completed. All 55 exact and all eight timeout bounds consistent. Shared oracle, concurrent processes.
+
+Post hoc G4 bridge. Lazy feasibility cuts for two-query maximization with CP-SAT, HiGHS and Z3. Same holdouts k128 all 21, 10s per solve including separation. Record gaps and timeouts, no quality threshold change. · results/E177
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
