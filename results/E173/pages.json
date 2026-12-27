@@ -1,0 +1,50 @@
+{
+  "https://proceedings.mlr.press/v108/gangrade20a.html": "HTTP Error 404: Not Found",
+  "https://arxiv.org/abs/1003.3967": [
+    "<title>[1003.3967] Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization</title>",
+    "<meta name=\"citation_title\" content=\"Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization\" />",
+    "<meta name=\"citation_author\" content=\"Golovin, Daniel\" />",
+    "<meta name=\"citation_author\" content=\"Krause, Andreas\" />",
+    "<meta name=\"citation_date\" content=\"2010/03/21\" />",
+    "<meta name=\"citation_online_date\" content=\"2017/12/06\" />",
+    "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/1003.3967\" />",
+    "<meta name=\"citation_arxiv_id\" content=\"1003.3967\" />",
+    "<meta name=\"citation_abstract\" content=\"Solving stochastic optimization problems under partial observability, where one needs to adaptively make decisions with uncertain outcomes, is a fundamental but notoriously difficult challenge. In this paper, we introduce the concept of adaptive submodularity, generalizing submodular set functions to adaptive policies. We prove that if a problem satisfies this property, a simple adaptive greedy algorithm is guaranteed to be competitive with the optimal policy. In addition to providing performance guarantees for both stochastic maximization and coverage, ",
+    "<td class=\"tablecell comments mathjax\">60 pages, 6 figures. Version 5 addresses a flaw in the proof of Theorem 13 identified by Nan and Saligrama (2017). The revision includes a weaker version of Theorem 13, guaranteeing squared logarithmic approximation under an additional strong adaptive submodularity condition. This condition is met by all applications considered in the paper, as discussed in the revised Sections 7, 8 and 9</td>"
+  ],
+  "https://www.jair.org/index.php/jair/article/view/10722": "HTTP Error 502: Bad Gateway",
+  "https://www.jair.org/index.php/jair/article/view/10722/25594": "HTTP Error 502: Bad Gateway",
+  "https://proceedings.mlr.press/v119/lin20g.html": [
+    "<title>Generalized and Scalable Optimal Sparse Decision Trees</title>",
+    "<meta name=\"citation_publisher\" content=\"PMLR\"/>",
+    "<meta name=\"citation_title\" content=\"Generalized and Scalable Optimal Sparse Decision Trees\"/>",
+    "<meta name=\"citation_language\" content=\"en\"/>",
+    "<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v119/lin20g.html\"/>",
+    "<meta name=\"citation_pdf_url\" content=\"http://proceedings.mlr.press/v119/lin20g/lin20g.pdf\">",
+    "<meta name=\"citation_firstpage\" content=\"6150\">",
+    "<meta name=\"citation_lastpage\" content=\"6160\">",
+    "<meta name=\"citation_author\" content=\"Jimmy Lin\">",
+    "<meta name=\"citation_author\" content=\"Chudi Zhong\">",
+    "<meta name=\"citation_author\" content=\"Diane Hu\">",
+    "<meta name=\"citation_author\" content=\"Cynthia Rudin\">",
+    "<meta name=\"citation_author\" content=\"Margo Seltzer\">",
+    "<meta name=\"citation_publication_date\" content=\"2020/11/21\">",
+    "<meta name=\"citation_inbook_title\" content=\"International Conference on Machine Learning\"/>",
+    "<meta name=\"citation_conference_title\" content=\"International Conference on Machine Learning\"/>",
+    "<meta name=\"citation_issn\" content=\"2640-3498\">"
+  ],
+  "https://www.ijcai.org/proceedings/2025/285": [
+    "<title>Learning Optimal Oblique Decision Trees with (Max)SAT | IJCAI</title>",
+    "<meta name=\"citation_title\" content=\"Learning Optimal Oblique Decision Trees with (Max)SAT\">",
+    "<meta name=\"citation_author\" content=\"Avellaneda, Florent\">",
+    "<meta name=\"citation_author_institution\" content=\"Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al (UQAM) , Montr\u00e9al , Canada\">",
+    "<meta name=\"citation_publication_date\" content=\"2025\">",
+    "<meta name=\"citation_conference_title\" content=\"Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence\">",
+    "<meta name=\"citation_publisher\" content=\"International Joint Conferences on Artificial Intelligence Organization\">",
+    "<meta name=\"citation_firstpage\" content=\"2558\">",
+    "<meta name=\"citation_lastpage\" content=\"2565\">",
+    "<meta name=\"citation_doi\" content=\"10.24963/ijcai.2025/285\">",
+    "<meta name=\"citation_pdf_url\" content=\"https://ijcai.org/proceedings/2025/0285.pdf\">",
+    "<meta name=\"citation_abstract_html_url\" content=\"https://ijcai.org/proceedings/2025/285\">"
+  ]
+}
