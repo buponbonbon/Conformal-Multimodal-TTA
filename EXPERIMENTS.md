@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E249 DONE · Đạt 800 ngân sách, 12800 ô, 629 xung đột nhóm theo ngân sách. 15 lượt tiêu đề, 5 lỗi 429. DOI 10.1007∕11811220_30 đã dùng hitting set giải thích. HOLD novelty.
 **ESWA research freeze v1 · E242–248** · [Quyết định](eswa-paper/DECISION.md) · [Main](eswa-paper/main.pdf) · [Supplement](eswa-paper/supplementary.pdf). 18 nguồn, 36.864 dòng test, 4 bộ giải và 4 ablation. 33/36 và 31/36 tối ưu. 45 tài liệu, 36 DOI khớp tiêu đề. Chưa nộp. Giữ audit-v1.0.
 
 - E248 DONE · All 36 DOI titles normalized match after four retries. Six vector figures built.
@@ -395,6 +396,7 @@
 | E245 | DONE | Completed 360 method runs across 18 sources. Recovery packets checked at creation. |
 | E246 | DONE | 72 verified. Exact 33 and 31 of 36. Mean primary advantage 5.194 CI 3.861 to 6.444. Edge identity passed all masks on 4 to 6 vertices. |
 | E247 | DONE | 288 controls verified. Best control widths 66 and 139. 32 of 36 DOI metadata queries returned. |
+| E249 | DONE | Đạt 800 ngân sách, 12800 ô, 629 xung đột nhóm theo ngân sách. 15 lượt tiêu đề, 5 lỗi 429. DOI 10.1007∕11811220_30 đã dùng hitting set giải thích. HOLD novelty. |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -468,6 +470,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E249 · 2026-12-27T20:35:21Z · v2 · DONE
+
+Base 3e1f947, Python 3.12.14, python v2/E249.py → results/E249/. Pilot tổng hợp seed 249, 100 panel n=7 m=4 kể cả ties. Đạt nếu mọi ngân sách và mọi coalition khớp vét cạn completion, mọi khoảng xung đột tối tiểu đúng, có xung đột nhiều phần tử. Không CI cho kiểm tra đồng nhất. Song song 8 truy vấn title, chỉ sàng lọc. Tiếp theo replay độc lập.
+Đạt 800 ngân sách, 12800 ô, 629 xung đột nhóm theo ngân sách. 15 lượt tiêu đề, 5 lỗi 429. DOI 10.1007∕11811220_30 đã dùng hitting set giải thích. HOLD novelty.
 
 Mẫu mỗi lần chạy: **ID · UTC · giai đoạn · RUNNING / DONE / FAILED / INTERRUPTED**. Ghi giả thuyết, lệnh, commit hoặc hash mã, môi trường, dữ liệu/split, seed, đối chứng, chỉ số và CI nếu có, đường dẫn kết quả, lỗi/sai lệch, kết luận nghiệm thu và bước kế. DONE chỉ nói lệnh chạy xong. Giữ phần đầu ngắn để phiên sau không phải đọc toàn bộ lịch sử.
 
