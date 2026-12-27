@@ -4,7 +4,7 @@
 \maketitle
 \vspace{-3em}
 \begin{abstract}
-A model registry may need to justify several release decisions using the same adjudicated cases. Given a fully labelled archive, how many paired AUROC verdicts could a single subset of labels establish regardless of the remaining outcomes? We prove NP-completeness even for binary scores against a constant reference. A directional bound on the loss from changing hidden labels yields weighted inequalities that exclude whole groups of decisions. A reviewer can check a feasible subset and an upper bound without rerunning the optimizer. Across 18 tabular datasets, two disjoint panels per dataset and 1,024 cases per panel, our method established the exact optimum in 33 of 36 ten-comparison audits and 31 of 36 twenty-comparison audits. For twenty comparisons, mean interval width was 0.19 decisions versus 5.39 for the strongest of four general solvers on a common relaxation under short time limits. Model composition matters. Only three of seven earlier cyclic stress panels closed under the same nominal limit. The certificates quantify hindsight opportunity on fixed records. They provide no guarantee of prospective savings.
+A model registry may need to justify several release decisions using the same adjudicated cases. Given a fully labelled archive, how many paired AUROC verdicts could a single subset of labels establish regardless of the remaining outcomes? We prove NP-completeness even for binary scores against a constant reference. A directional bound on the loss from changing hidden labels yields weighted inequalities that exclude whole groups of decisions. A reviewer can check a feasible subset and an upper bound without rerunning the optimizer. Across 18 tabular datasets, two disjoint panels per dataset and 1,024 cases per panel, our method established the exact optimum in 33 of 36 ten-comparison audits and 31 of 36 twenty-comparison audits. For twenty comparisons, mean interval width was 0.19 decisions versus 5.39 for the strongest of four general solvers on a common relaxation under short time limits. Model composition matters. Only three of seven earlier cyclic stress panels closed under the same nominal limit. On a separate five-source grid, higher-order exclusions reduced mean width by 1.16 decisions relative to singleton and pair exclusions using identical feasible witnesses. The certificates quantify hindsight opportunity on fixed records. They provide no guarantee of prospective savings.
 \end{abstract}
 \noindent\textbf{Keywords} \quad model evaluation, AUROC, verification, decision support, integer optimization
 
@@ -57,18 +57,19 @@ We used HiGHS via SciPy \cite{highs,scipy,numpy}, SCIP, CBC and CP-SAT \cite{sci
 The primary endpoint was $U-L$ for twenty comparisons. We averaged the two panels within each source and bootstrapped the 18 paired differences using 10,000 resamples \cite{efron}. We also considered the best solver chosen separately per panel. The internal protocol required at least five sevenths of panels to close at each size, successful packet verification and a positive lower bootstrap endpoint against the strongest aggregate solver. Nominal two-second limits apply to the search CPU timer and the engines' native solve timers. Single-worker call times include engine setup and exclude independent packet verification.
 
 \input{results}
+\input{frontier}
 \section{Discussion}
 If a team resolved $c$ questions under the same rules, $[\max(0,L-c),U-c]$ bounds its distance from an omniscient selection. A gap can reflect information the team never possessed. It does not identify negligent decisions. In an earlier ten-source exploratory replay, our prospective portfolio heuristic averaged 2.54 decisions versus 2.56 for prioritizing the apparently easiest comparison. We found no basis for recommending that acquisition heuristic.
 
 The method exploits the asymmetry between finding one feasible set and excluding every larger group. Sorted scans resolve the first task. The second may require many conflicts. Even an exhaustive search for weighted conflicts may fail when the necessary cover admits a set that cannot actually be certified. More computation alone does not repair this logical gap.
 
-The external comparison covers one margin, one budget and two related model families. Row-level splitting, shared training sets, potential dependence among financial sources and engineered endpoints restrict generalization. The results do not describe independent institutions. No user study establishes that managers make better decisions with the verifier. The subset table and access to complete historical outcomes also limit deployment.
+The primary solver comparison covers one margin, one budget and two related model families. Row-level splitting, shared training sets, potential dependence among financial sources and engineered endpoints restrict generalization. The results do not describe independent institutions. No user study establishes that managers make better decisions with the verifier. The subset table and access to complete historical outcomes also limit deployment.
 
 \section{Conclusion}
 A historical AUROC audit can provide evidence for both what a specific set of labels establishes and what any equally sized set could establish. The directional inequalities make the upper endpoint portable. On the external suite 64 of 72 portfolios closed. The eight remaining intervals and less favorable development results show why a reviewer should see both endpoints.
 
 \paragraph{Data and software.}
-The supplement identifies public datasets, the split procedure and verification code. The browser demo uses synthetic scores. Archive packets require the same controls as original outcome data.
+The supplement identifies public datasets, the split procedure and verification code. The local browser includes a synthetic example. A separate grid evaluation uses a portable verifier and higher-order exclusions. Archive packets require the same controls as original outcome data.
 \bibliographystyle{unsrtnat}
 \bibliography{references}
 \end{document}

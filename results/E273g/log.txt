@@ -1,0 +1,5 @@
+https://research.nii.ac.jp/~ksatoh/ 105938 True
+https://www.nii.ac.jp/en/faculty/informatics/satoh_ken/ HTTP Error 403: Forbidden
+https://dblp.org/rec/conf/ksem/SatohU06.html 3246 False
+https://link.springer.com/chapter/10.1007/11811220_30 HTTP Error 503: Service Unavailable
+HOLD no public author copy found

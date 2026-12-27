@@ -1,0 +1,43 @@
+\section{Reusing evidence over budgets}
+\label{sec:grid}
+A fixed archive permits a second question. If the reviewer can examine a different number of rows, which exclusions still apply? The following accounting rule separates the lifetime of an inequality from the unknown boundary of true feasibility.
+
+\paragraph{Propagation.}
+For a verified weighted conflict $C=(J,w)$, take the greatest tested budget $e_C$ at which its strict exclusion inequality holds. Write $H_j(b)$ for the allowance at budget $b$. Any smaller feasible row set could be padded to $e_C$ rows without losing a verdict. Thus the exclusion holds for every budget through $e_C$, even if the slack of the inequality itself is nonmonotone. An absent inequality gives no evidence of feasibility. For comparison set $S$ define
+\[
+ a(S)=\max\bigl(\{0\}\cup\{1+e_C:J\subseteq S\}\bigr),
+ \qquad A_k=\min_{|S|=k} a(S).
+\]
+Every feasible $S$ requires at least $a(S)$ rows. Consequently $U(b)=\max\{k:A_k\le b\}$ is an upper bound. A subset maximum transform computes all $a(S)$ in $O(m2^m)$ time and $O(2^m)$ space after the cuts have been built. Each verified witness of size $t$ resolving $k$ comparisons supplies $L(b)\ge k$ whenever $b\ge t$. Neither endpoint assumes nested optimal row sets.
+
+\paragraph{Development and ablations.}
+We reused the 36 panels above and evaluated budgets $0,16,\ldots,1024$ plus 716. Each panel contributes 66 dependent observations. The ten-comparison reference propagated both endpoints at 716, reused the selected rows in a prefix and extended the verified weighted conflicts. For each target count we then ordered comparisons by fractional demand, sorted rows by weighted gain and located the first successful prefix by binary search. Up to eight updates increased weights for poorly covered comparisons. A normalized group uses integer weights proportional to the reciprocal of its total positive loss per comparison, scaled to a maximum of $10^6$ and rounded with a minimum of one. This sum of gains is floored at one before taking the reciprocal.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Cumulative development configuration & Total width & Exact cells \\
+\midrule
+Reference using the 716 audit & 5274 & 1076 \\
+Separate witness prefix per target & 3749 & 1216 \\
+Include normalized singleton and pair cuts & 2785 & 1399 \\
+Reweight prefixes & 1916 & 1577 \\
+Recompute pair allowances by budget & 1916 & 1577 \\
+Include triples & 1267 & 1687 \\
+Enumerate groups through size ten & 797 & 1765 \\
+Additional LP proposals & 354 & 2039 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The fixed pair ablation used $H_j(0)$. Replacing it by the allowance at each budget left the aggregate width unchanged. The last row was exploratory. At the earliest unresolved grid point for a surviving group, a fractional minimum-row cover supplied candidate rankings and dual weights. We examined at most 60 groups per target count. We checked integer inequalities after rounding and rescanned selected rows. An independent calculation reconstructed all 2,376 intervals and checked 1,801 additional exclusions. The last row combines these proposals with evidence from the original 716 audit. Its 337 open intervals preclude an exact frontier claim.
+
+For twenty comparisons we capped normalized groups at three and used three weight updates. Intersecting those bounds with monotone propagation from 716 closed 1,221 of 2,376 cells. Across the same cut banks, extracting upper bounds at 66 budgets took 2.312 seconds in aggregate versus 19.512 seconds for repeated Boolean subset propagation. This measurement excludes witness search, constructing the cuts and verification. In a separate attempt to close the eight original open cases, fractional separation and additional feasible candidates closed one twenty-comparison case. We retain the original fixed-budget results above.
+
+\paragraph{Additional datasets.}
+We evaluated the portable method on UCI Spambase, Mushroom, Banknote Authentication, Online Shoppers Purchasing Intention and Rice (Cammeo and Osmancik) \cite{uciV3}. Each dataset contributed one stratified test split of 1,024 rows with seed 306. We trained on up to 4,096 remaining rows using the same ensemble recipe. Banknote had only 348 training rows. Within each panel and comparison count we kept the witnesses fixed and compared singleton and pair exclusions against groups through size ten for ten comparisons and triples for twenty. Neither arm used the previous 716 solution or the exploratory LP refinement.
+
+A file-format mismatch initially substituted Chess (King-Rook vs. King-Pawn) for Rice. After reading the Rice ARFF file, the five originally specified sources gave a mean reduction in interval width of 1.162 decisions, with a source bootstrap percentile interval of [1.044, 1.270] from 10,000 resamples. We first averaged over budgets and both comparison counts within each source. The initial substitution gave 1.179 [1.085, 1.270]. Five sources provide limited information about generalization. These results compare two nested families of inequalities. They do not validate the LP refinement or establish a benefit over a solver with the same total time budget.
+
+\paragraph{Verification and sensitivity.}
+On the original 36 ten-comparison panels, randomly inverting ten percent of labels changed 31 of 360 complete-data decisions. Replacing ten percent of score entries with uniform values changed 76. All modified files passed the check against their own inputs. A valid packet does not establish that the recorded labels are correct. The local service stores encrypted packets and signs event receipts. Its browser checks the submitted content, request binding, witnesses and weighted exclusions independently. The service uses the portable configuration without LP or a previous anchor. It is a research prototype for controlled local use.
