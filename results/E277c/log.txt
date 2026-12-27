@@ -1,0 +1,8 @@
+MiniBooNE_0_10 2 7 8 0.16
+MiniBooNE_1_10 1 6 7 0.08
+pol_1_10 2 6 7 0.16
+MiniBooNE_0_20 4 16 17 0.52
+MiniBooNE_1_20 1 15 16 0.11
+default-of-credit-card-clients_0_20 1 12 13 0.13
+house_16H_1_20 1 19 20 1.25
+HOLD tangent LP exact 33 32
