@@ -1,0 +1,11 @@
+source,m,pairs_width,high_order_width,pairs_exact,high_order_exact
+spambase,10,98,25,37,46
+spambase,20,252,164,25,26
+mushroom,10,74,25,45,49
+mushroom,20,273,184,33,34
+banknote+authentication,10,93,18,45,49
+banknote+authentication,20,268,165,32,36
+online+shoppers+purchasing+intention+dataset,10,119,48,31,31
+online+shoppers+purchasing+intention+dataset,20,224,135,27,30
+chess+king+rook+vs+king+pawn,10,77,18,47,50
+chess+king+rook+vs+king+pawn,20,228,146,34,36
