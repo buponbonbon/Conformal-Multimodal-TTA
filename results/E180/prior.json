@@ -1,0 +1,1231 @@
+{
+ "optimal adaptive query trees stochastic Boolean function evaluation": [
+  {
+   "title": [
+    "An Optimal Evaluation of Boolean Expressions in an On-Line Query System"
+   ],
+   "DOI": "10.1007/978-3-642-95289-0_16",
+   "published": {
+    "date-parts": [
+     [
+      1976
+     ]
+    ]
+   },
+   "container-title": [
+    "GI \u2014 6. Jahrestagung"
+   ]
+  },
+  {
+   "title": [
+    "Cost-Optimal Execution of Boolean Query Trees with Shared Streams"
+   ],
+   "DOI": "10.1109/ipdps.2014.13",
+   "published": {
+    "date-parts": [
+     [
+      2014,
+      5
+     ]
+    ]
+   },
+   "container-title": [
+    "2014 IEEE 28th International Parallel and Distributed Processing Symposium"
+   ]
+  },
+  {
+   "title": [
+    "Optimal sequential arrangement of evaluation trees for boolean functions"
+   ],
+   "DOI": "10.1016/0020-0255(76)90033-5",
+   "published": {
+    "date-parts": [
+     [
+      1976,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Information Sciences"
+   ]
+  },
+  {
+   "title": [
+    "The Stochastic Boolean Function Evaluation problem for symmetric Boolean functions"
+   ],
+   "DOI": "10.1016/j.dam.2021.12.001",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "Discrete Applied Mathematics"
+   ]
+  },
+  {
+   "title": [
+    "An optimal evaluation of Boolean expressions in an online query system"
+   ],
+   "DOI": "10.1145/359581.359600",
+   "published": {
+    "date-parts": [
+     [
+      1977,
+      5
+     ]
+    ]
+   },
+   "container-title": [
+    "Communications of the ACM"
+   ]
+  },
+  {
+   "title": [
+    "Comment on \u201can optimal evaluation of Boolean expressions in an online query system\u201d"
+   ],
+   "DOI": "10.1145/359156.359158",
+   "published": {
+    "date-parts": [
+     [
+      1979,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Communications of the ACM"
+   ]
+  },
+  {
+   "title": [
+    "From the sum-of-squares representation of a Boolean function to an optimal exact quantum query algorithm"
+   ],
+   "DOI": "10.1007/s11128-020-02975-0",
+   "published": {
+    "date-parts": [
+     [
+      2021,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Quantum Information Processing"
+   ]
+  },
+  {
+   "title": [
+    "Approximation Algorithms for Stochastic Boolean Function Evaluation and Stochastic Submodular Set Cover"
+   ],
+   "DOI": "10.1137/1.9781611973402.107",
+   "published": {
+    "date-parts": [
+     [
+      2013,
+      12,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the Twenty-Fifth Annual ACM-SIAM Symposium on Discrete Algorithms"
+   ]
+  }
+ ],
+ "desirability relation Boolean functions optimal querying order": "The read operation timed out",
+ "fixed budget stochastic Boolean function evaluation adaptivity": "The read operation timed out",
+ "query complexity of simple games complete simple games": "The read operation timed out",
+ "decision tree depth parameterized complexity monotone functions": "The read operation timed out",
+ "adaptive test selection budget limited optimal decision trees": "The read operation timed out",
+ "near optimal adaptive testing model selection labels": [
+  {
+   "title": [
+    "Near-Optimal Sparse Adaptive Group Testing"
+   ],
+   "DOI": "10.1109/isit44484.2020.9174448",
+   "published": {
+    "date-parts": [
+     [
+      2020,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "2020 IEEE International Symposium on Information Theory (ISIT)"
+   ]
+  },
+  {
+   "title": [
+    "Item Selection Strategies for Computerized Adaptive Testing with the Generalized Partial Credit Model"
+   ],
+   "DOI": "10.3724/sp.j.1041.2008.00618",
+   "published": {
+    "date-parts": [
+     [
+      2008,
+      10,
+      28
+     ]
+    ]
+   },
+   "container-title": [
+    "Acta Psychologica Sinica"
+   ]
+  },
+  {
+   "title": [
+    "Adaptive optimal stimulus selection in cognitive models using a model averaging approach"
+   ],
+   "DOI": "10.31234/osf.io/snhkp",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      4,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Based on the Optimal Path Selection between Two Places Adaptive Random Testing Algorithm"
+   ],
+   "DOI": "10.1061/41184(419)97",
+   "published": {
+    "date-parts": [
+     [
+      2011,
+      7,
+      13
+     ]
+    ]
+   },
+   "container-title": [
+    "ICTE 2011"
+   ]
+  },
+  {
+   "title": [
+    "Dynamic and Comprehensive Item Selection Strategies for Computerized Adaptive Testing Based on Graded Response Model"
+   ],
+   "DOI": "10.3724/sp.j.1041.2012.00400",
+   "published": {
+    "date-parts": [
+     [
+      2013,
+      4,
+      12
+     ]
+    ]
+   },
+   "container-title": [
+    "Acta Psychologica Sinica"
+   ]
+  },
+  {
+   "title": [
+    "Optimal and Near-Optimal Standards for Project Selection"
+   ],
+   "DOI": "10.2139/ssrn.2218972",
+   "published": {
+    "date-parts": [
+     [
+      2013
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Multidimensional Adaptive Testing with Optimal Design Criteria for Item Selection"
+   ],
+   "DOI": "10.1007/s11336-008-9097-5",
+   "published": {
+    "date-parts": [
+     [
+      2009,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "Psychometrika"
+   ]
+  },
+  {
+   "title": [
+    "Finite-horizon near optimal adaptive control of uncertain linear discrete-time systems"
+   ],
+   "DOI": "10.1002/oca.2143",
+   "published": {
+    "date-parts": [
+     [
+      2014,
+      10,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Optimal Control Applications and Methods"
+   ]
+  }
+ ],
+ "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction": [
+  {
+   "title": [
+    "How many labels does a trustworthy LLM judge need in a new domain? A large-scale audit of risk-controlled judging under task shift"
+   ],
+   "DOI": "10.21203/rs.3.rs-12004326/v1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      22
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Review for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v1/review1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Review for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v2/review2",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      28
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Review for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v1/review2",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Review for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v2/review1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      17
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Decision letter for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v2/decision1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Decision letter for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v1/decision1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Decision letter for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v3/decision1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      13
+     ]
+    ]
+   }
+  }
+ ],
+ "Certified Model Ranking under Limited Label Errors": [
+  {
+   "title": [
+    "REACH: Ceiling-Certified Reducible-Error Evaluation of Emotion Recognition under Human Label Variation"
+   ],
+   "DOI": "10.2139/ssrn.7346714",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Label-Aware Hierarchical Ranking Model for Multi-Label Text Classification"
+   ],
+   "DOI": "10.1109/access.2025.3599944",
+   "published": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Access"
+   ]
+  },
+  {
+   "title": [
+    "Multi-Label Ranking: Mining Multi-Label and Label Ranking Data"
+   ],
+   "DOI": "10.1007/978-3-031-24628-9_23",
+   "published": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   },
+   "container-title": [
+    "Machine Learning for Data Science Handbook"
+   ]
+  },
+  {
+   "title": [
+    "Ranking tournaments with no errors"
+   ],
+   "DOI": "10.5353/th_991043976599803414"
+  },
+  {
+   "title": [
+    "Earth embeddings improve cross-border crop mapping under limited local-label budgets"
+   ],
+   "DOI": "10.2139/ssrn.7675476",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Certified Joint Pricing Errors in Rough Heston"
+   ],
+   "DOI": "10.2139/ssrn.7748463",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Nursing Facility Certified Under Medicaid but Not Certified Under Medicare"
+   ],
+   "DOI": "10.32388/h516ez",
+   "published": {
+    "date-parts": [
+     [
+      2020,
+      2,
+      2
+     ]
+    ]
+   },
+   "container-title": [
+    "Definitions"
+   ]
+  },
+  {
+   "title": [
+    "Regularizing Label-Augmented Generative Adversarial Networks Under Limited Data"
+   ],
+   "DOI": "10.1109/access.2023.3259066",
+   "published": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Access"
+   ]
+  }
+ ],
+ "Certifying Remaining AUC with Selective Verification": [
+  {
+   "title": [
+    "Developing and certifying in Coq/MathComp of Datalog optimizations for network verification"
+   ],
+   "DOI": "10.70675/d5832d59z0bf0z4613za4e7zee6b849da2bd"
+  },
+  {
+   "title": [
+    "Table 5: AUC values of key lncRNA in EV verification data."
+   ],
+   "DOI": "10.7717/peerj.13641/table-5"
+  },
+  {
+   "title": [
+    "Method of certifying elevated temperature proof or yield stress products by selective testing"
+   ],
+   "DOI": "10.3403/30308868u"
+  },
+  {
+   "title": [
+    "Method of certifying elevated temperature proof or yield stress products by selective testing"
+   ],
+   "DOI": "10.3403/30308868"
+  },
+  {
+   "title": [
+    "Efficient numerical verification of probabilities and AUC in chemometric classification"
+   ],
+   "DOI": "10.2139/ssrn.7661496",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Verification of Certifying Computations"
+   ],
+   "DOI": "10.1007/978-3-642-22110-1_7",
+   "published": {
+    "date-parts": [
+     [
+      2011
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Computer Aided Verification"
+   ]
+  },
+  {
+   "title": [
+    "Certifying Model Checkers"
+   ],
+   "DOI": "10.1007/3-540-44585-4_2",
+   "published": {
+    "date-parts": [
+     [
+      2001
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Computer Aided Verification"
+   ]
+  },
+  {
+   "title": [
+    "Certifying Solutions for Numerical Constraints"
+   ],
+   "DOI": "10.1007/978-3-642-35632-2_27",
+   "published": {
+    "date-parts": [
+     [
+      2013
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Computer Science",
+    "Runtime Verification"
+   ]
+  }
+ ],
+ "Exact Risk Certificates for Pairwise-Judged Reranking": [
+  {
+   "title": [
+    "Truthful Adaptive Information Procurement for Exact Decision Certificates"
+   ],
+   "DOI": "10.2139/ssrn.7529186",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Complete Certificates for LOCC State Discrimination and the Exact Domino Value"
+   ],
+   "DOI": "10.2139/ssrn.7573038",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "hyperlaplace: calibrated intrinsic-dimension estimation with refusal, and exact multiplicative-dependence certificates\u200b"
+   ],
+   "DOI": "10.2139/ssrn.7570262",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "hyperlaplace: calibrated intrinsic-dimension estimation with refusal, and exact multiplicative-dependence certificates\u200b"
+   ],
+   "DOI": "10.2139/ssrn.7345683",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Cost Guarantees and Exact Certificates for Executing Dual-Sourcing Inventory Policies"
+   ],
+   "DOI": "10.2139/ssrn.7446638",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Exact Spectral Certificates and Ordering Geometry for Overlapping Block Matrix Inversion"
+   ],
+   "DOI": "10.21203/rs.3.rs-11357445/v1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      3
+     ]
+    ]
+   }
+  }
+ ],
+ "Adaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation": "The read operation timed out",
+ "Two 6-approximation Algorithms for the Stochastic Score Classification Problem": [
+  {
+   "title": [
+    "Stochastic Local Search Algorithms for the Graph Coloring Problem"
+   ],
+   "DOI": "10.1201/9781420010749-73",
+   "published": {
+    "date-parts": [
+     [
+      2007,
+      5,
+      15
+     ]
+    ]
+   },
+   "container-title": [
+    "Handbook of Approximation Algorithms and Metaheuristics"
+   ]
+  },
+  {
+   "title": [
+    "Algorithms for the Unit-Cost Stochastic Score Classification Problem"
+   ],
+   "DOI": "10.1007/s00453-022-00982-4",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      7,
+      11
+     ]
+    ]
+   },
+   "container-title": [
+    "Algorithmica"
+   ]
+  },
+  {
+   "title": [
+    "Simple Algorithms for Stochastic Score Classification with Small Approximation Ratios"
+   ],
+   "DOI": "10.1137/22m1523492",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      7,
+      4
+     ]
+    ]
+   },
+   "container-title": [
+    "SIAM Journal on Discrete Mathematics"
+   ]
+  },
+  {
+   "title": [
+    "2-approximation algorithms for two variants of the static stochastic joint replenishment problem"
+   ],
+   "DOI": "10.1016/j.orl.2025.107321",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "Operations Research Letters"
+   ]
+  },
+  {
+   "title": [
+    "LP-rounding approximation algorithms for two-stage stochastic fault-tolerant facility location problem"
+   ],
+   "DOI": "10.1016/j.apm.2017.12.009",
+   "published": {
+    "date-parts": [
+     [
+      2018,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "Applied Mathematical Modelling"
+   ]
+  },
+  {
+   "title": [
+    "Progressive Hedging and Sample Average Approximation for the Two-stage Stochastic Traveling Salesman Problem"
+   ],
+   "DOI": "10.5220/0006241304400446",
+   "published": {
+    "date-parts": [
+     [
+      2017
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 6th International Conference on Operations Research and Enterprise Systems"
+   ]
+  },
+  {
+   "title": [
+    "An Improved Approximation Algorithm for Two-Stage Stochastic Fault-Tolerant Facility Location Problem"
+   ],
+   "DOI": "10.2139/ssrn.4636348",
+   "published": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Asymptotic Properties of Stochastic Approximation Algorithms"
+   ],
+   "DOI": "10.1007/0-306-48166-9_3",
+   "container-title": [
+    "Nonconvex Optimization and Its Applications",
+    "Stochastic Approximation and Its Applications"
+   ]
+  }
+ ],
+ "Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization": [
+  {
+   "title": [
+    "Smart Grid and Adaptive Dynamic Stochastic Optimization"
+   ],
+   "DOI": "10.1201/b19256-17",
+   "published": {
+    "date-parts": [
+     [
+      2015,
+      12,
+      2
+     ]
+    ]
+   },
+   "container-title": [
+    "Adaptive Stochastic Optimization Techniques with Applications"
+   ]
+  },
+  {
+   "title": [
+    "Comments on the Proof of Adaptive Stochastic Set Cover Based on Adaptive Submodularity and Its Implications for the Group Identification Problem in \u201cGroup-Based Active Query Selection for Rapid Diagnosis in Time-Critical Situations\u201d"
+   ],
+   "DOI": "10.1109/tit.2017.2749505",
+   "published": {
+    "date-parts": [
+     [
+      2017,
+      11
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Transactions on Information Theory"
+   ]
+  },
+  {
+   "title": [
+    "Adaptive Sampling Stochastic Multigradient Algorithm for Stochastic Multiobjective Optimization"
+   ],
+   "DOI": "10.1007/s10957-023-02334-w",
+   "published": {
+    "date-parts": [
+     [
+      2023,
+      11,
+      15
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Optimization Theory and Applications"
+   ]
+  },
+  {
+   "title": [
+    "Stochastic and Adaptive Dynamic Programming Fundamentals"
+   ],
+   "DOI": "10.1201/b19256-9",
+   "published": {
+    "date-parts": [
+     [
+      2015,
+      11,
+      25
+     ]
+    ]
+   },
+   "container-title": [
+    "Adaptive Stochastic Optimization Techniques with Applications"
+   ]
+  },
+  {
+   "title": [
+    "Stochastic and Adaptive Dynamic Programming Fundamentals"
+   ],
+   "DOI": "10.1201/b19256-8",
+   "published": {
+    "date-parts": [
+     [
+      2015,
+      12,
+      2
+     ]
+    ]
+   },
+   "container-title": [
+    "Adaptive Stochastic Optimization Techniques with Applications"
+   ]
+  },
+  {
+   "title": [
+    "I Theory of Stochastic Optimization and Learning"
+   ],
+   "DOI": "10.1515/9780691245874-002",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      31
+     ]
+    ]
+   },
+   "container-title": [
+    "Optimization and Learning via Stochastic Gradient Search"
+   ]
+  },
+  {
+   "title": [
+    "Adaptive Stochastic Optimization Techniques with Applications"
+   ],
+   "DOI": "10.1201/b19256",
+   "published": {
+    "date-parts": [
+     [
+      2015,
+      12,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Adaptive Particle Swarm Optimization via Velocity Feedback"
+   ],
+   "DOI": "10.5687/sss.2005.357",
+   "published": {
+    "date-parts": [
+     [
+      2005,
+      5,
+      5
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the ISCIE International Symposium on Stochastic Systems Theory and its Applications"
+   ]
+  }
+ ],
+ "One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions": [
+  {
+   "title": [
+    "Partial Boolean Functions With Exact Quantum Query Complexity One"
+   ],
+   "DOI": "10.3390/e23020189",
+   "published": {
+    "date-parts": [
+     [
+      2021,
+      2,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "Entropy"
+   ]
+  },
+  {
+   "title": [
+    "Query complexity of Boolean functions on slices"
+   ],
+   "DOI": "10.1016/j.disc.2024.113954",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "Discrete Mathematics"
+   ]
+  },
+  {
+   "title": [
+    "How Low Can Approximate Degree and Quantum Query Complexity Be for Total Boolean Functions?"
+   ],
+   "DOI": "10.1109/ccc.2013.26",
+   "published": {
+    "date-parts": [
+     [
+      2013,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "2013 IEEE Conference on Computational Complexity"
+   ]
+  },
+  {
+   "title": [
+    "How Low can Approximate Degree and Quantum Query Complexity be for Total Boolean Functions?"
+   ],
+   "DOI": "10.1007/s00037-014-0083-2",
+   "published": {
+    "date-parts": [
+     [
+      2014,
+      5,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "computational complexity"
+   ]
+  },
+  {
+   "title": [
+    "Expected query complexity of symmetric boolean functions"
+   ],
+   "DOI": "10.1109/allerton.2011.6120145",
+   "published": {
+    "date-parts": [
+     [
+      2011,
+      9
+     ]
+    ]
+   },
+   "container-title": [
+    "2011 49th Annual Allerton Conference on Communication, Control, and Computing (Allerton)"
+   ]
+  },
+  {
+   "title": [
+    "The Complexity of Boolean Functions"
+   ],
+   "DOI": "10.1007/3-540-27477-4_16",
+   "container-title": [
+    "Complexity Theory"
+   ]
+  },
+  {
+   "title": [
+    "Quantum query complexity of Boolean functions under indefinite causal order"
+   ],
+   "DOI": "10.1103/physrevresearch.6.l032020",
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      7,
+      26
+     ]
+    ]
+   },
+   "container-title": [
+    "Physical Review Research"
+   ]
+  },
+  {
+   "title": [
+    "The upper complexity bound of the shortest disjunctive normal forms of almost all Boolean functions"
+   ],
+   "DOI": "10.1007/bf01094061",
+   "published": {
+    "date-parts": [
+     [
+      1972
+     ]
+    ]
+   },
+   "container-title": [
+    "Cybernetics"
+   ]
+  }
+ ],
+ "Complexity of comparison of influence of players in simple games": [
+  {
+   "title": [
+    "Simple complexity from imitation games"
+   ],
+   "DOI": "10.1016/j.geb.2009.10.003",
+   "published": {
+    "date-parts": [
+     [
+      2010,
+      3
+     ]
+    ]
+   },
+   "container-title": [
+    "Games and Economic Behavior"
+   ]
+  },
+  {
+   "title": [
+    "Evaluating the Complexity of Players\u2019 Strategies using MCTS Iterations"
+   ],
+   "DOI": "10.1109/cig.2019.8848122",
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "2019 IEEE Conference on Games (CoG)"
+   ]
+  },
+  {
+   "title": [
+    "Nash equilibrium when players account for the complexity of their forecasts"
+   ],
+   "DOI": "10.1016/s0899-8256(03)00024-1",
+   "published": {
+    "date-parts": [
+     [
+      2003,
+      8
+     ]
+    ]
+   },
+   "container-title": [
+    "Games and Economic Behavior"
+   ]
+  },
+  {
+   "title": [
+    "Can Video Games Influence Levels of Real Violence?"
+   ],
+   "DOI": "10.1057/978-1-137-57985-0_6",
+   "published": {
+    "date-parts": [
+     [
+      2016
+     ]
+    ]
+   },
+   "container-title": [
+    "Does Playing Video Games Make Players More Violent?"
+   ]
+  },
+  {
+   "title": [
+    "Players and Input"
+   ],
+   "DOI": "10.1007/978-1-4842-5639-8_6",
+   "published": {
+    "date-parts": [
+     [
+      2020
+     ]
+    ]
+   },
+   "container-title": [
+    "Beginning Unreal Game Development"
+   ]
+  },
+  {
+   "title": [
+    "Communication, complexity and coordination in games"
+   ],
+   "DOI": "10.1017/cbo9780511493164.015",
+   "published": {
+    "date-parts": [
+     [
+      2002,
+      2,
+      7
+     ]
+    ]
+   },
+   "container-title": [
+    "Simplicity, Inference and Modelling"
+   ]
+  },
+  {
+   "title": [
+    "Simple Approximate Equilibria in Games with Many Players"
+   ],
+   "DOI": "10.1145/3033274.3085110",
+   "published": {
+    "date-parts": [
+     [
+      2017,
+      6,
+      20
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the 2017 ACM Conference on Economics and Computation"
+   ]
+  },
+  {
+   "title": [
+    "Enumeration of simple games with two equivalence classes of players"
+   ],
+   "DOI": "10.1016/j.dam.2023.03.004",
+   "published": {
+    "date-parts": [
+     [
+      2023,
+      7
+     ]
+    ]
+   },
+   "container-title": [
+    "Discrete Applied Mathematics"
+   ]
+  }
+ ],
+ "Stochastic Function Certification with Correlations": "The read operation timed out"
+}

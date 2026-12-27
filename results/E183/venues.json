@@ -1,0 +1,90 @@
+{
+ "https://proceedings.mlr.press/v235/": {
+  "length": 2552122,
+  "hits": [
+   "Fully-Dynamic Approximate Decision Trees With Worst-Case Update Time Guarantees",
+   "Learning Decision Trees and Forests with Algorithmic Recourse",
+   "A Unified Adaptive Testing System Enabled by Hierarchical Structure Search"
+  ]
+ },
+ "https://proceedings.mlr.press/v238/": {
+  "length": 488994,
+  "hits": [
+   "Efficient Quantum Agnostic Improper Learning of Decision Trees",
+   "Online Learning of Decision Trees with Thompson Sampling"
+  ]
+ },
+ "https://proceedings.mlr.press/v247/": {
+  "length": 127018,
+  "hits": [
+   "Superconstant Inapproximability of Decision Tree Learning"
+  ]
+ },
+ "https://proceedings.mlr.press/v258/": {
+  "length": 665470,
+  "hits": [
+   "Bayesian Decision Theory on Decision Trees: Uncertainty Evaluation and Interpretability"
+  ]
+ },
+ "https://proceedings.mlr.press/v267/": {
+  "length": 3639340,
+  "hits": [
+   "Near-Optimal Decision Trees in a SPLIT Second",
+   "Branches: Efficiently Seeking Optimal Sparse Decision Trees via AO*",
+   "Mixed-curvature decision trees and random forests",
+   "Optimal Decision Tree Pruning Revisited: Algorithms and Complexity",
+   "Leveraging Predictive Equivalence in Decision Trees",
+   "Suitability Filter: A Statistical Framework for Classifier Evaluation in Real-World Deployment Settings",
+   "AutoAL: Automated Active Learning with Differentiable Query Strategy Search"
+  ]
+ },
+ "https://proceedings.mlr.press/v291/": {
+  "length": 145115,
+  "hits": []
+ },
+ "https://proceedings.neurips.cc/paper_files/paper/2024": {
+  "length": 3149090,
+  "hits": [
+   "RGMDT: Return-Gap-Minimizing Decision Tree Extraction in Non-Euclidean Metric Space",
+   "Contextual Active Model Selection",
+   "On the Power of Decision Trees in Auto-Regressive Language Modeling",
+   "Optimized Feature Generation for Tabular Data via LLMs with Decision Tree Reasoning",
+   "Computerized Adaptive Testing via Collaborative Ranking"
+  ]
+ },
+ "https://proceedings.neurips.cc/paper_files/paper/2025": {
+  "length": 54377,
+  "hits": []
+ },
+ "https://www.ijcai.org/proceedings/2024/": {
+  "length": 1244022,
+  "hits": [
+   "Knowledge Compilation for Incremental and Checkable Stochastic Boolean Satisfiability",
+   "Deriving Provably Correct Explanations for Decision Trees: The Impact of Domain Theories"
+  ]
+ },
+ "https://www.ijcai.org/proceedings/2025/": {
+  "length": 1538033,
+  "hits": [
+   "Learning Optimal Oblique Decision Trees with (Max)SAT",
+   "A Fast-Adaptive Cognitive Diagnosis Framework for Computerized Adaptive Testing Systems",
+   "Learning Accurate and Interpretable Decision Trees (Extended Abstract)"
+  ]
+ },
+ "https://www.jmlr.org/papers/v25/": {
+  "length": 179030,
+  "hits": [
+   "Optimal Decision Tree and Adaptive Submodular Ranking with Noisy Outcomes"
+  ]
+ },
+ "https://www.jmlr.org/papers/v26/": {
+  "length": 132209,
+  "hits": []
+ },
+ "https://www.jmlr.org/papers/v27/": {
+  "length": 122724,
+  "hits": [
+   "Approximation-Free Differentiable Oblique Decision Trees"
+  ]
+ }
+}

@@ -1,4 +1,4 @@
-from depth import *
+from deadline_search import *
 from functools import cache
 rng=np.random.default_rng(18201)
 def direct(B,A,s,q,r):
