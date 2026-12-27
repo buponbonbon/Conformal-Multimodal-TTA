@@ -2,6 +2,9 @@
 
 ## Tiếp tục từ đây
 
+- E182 RUNNING · F5 independent direct pair counting, all reference corrections and full-tree DP. 240 tied tables, uniform and heterogeneous quarter probabilities, review imbalance, two caps, four deadlines.
+- E181 DONE · 588 multilevel plans completed. 168 small unrestricted matches and 147 E167 matches. Median k128 b5 209.812ms.
+- E180 RUNNING · Prior-art verification for arbitrary fixed depth and latest methods. Check publication versions.
 **Chốt E179** · [Tiêu chí](neuro/gates.md) và [nghiệm thu](neuro/outcome.md). GO cho tăng tốc lập kế hoạch hai lượt. NO-GO cho tuyên bố vượt SOTA hoặc giảm số nhãn nhờ thích nghi. G1, G4 và G8 còn giới hạn về độ phủ học thuật. Chưa có xác nhận sử dụng lâm sàng. Bản chính 20 trang, phụ lục 40 trang. Lần sau đọc E167–E179 trước khi mở rộng.
 
 - E179 DONE · All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim.
@@ -244,6 +247,9 @@
 | E177 | DONE | k128: CP-SAT 20 of 21, HiGHS 18 and Z3 17 completed. All 55 exact and all eight timeout bounds consistent. Shared oracle, concurrent processes. |
 | E178 | DONE | Six recovered by extreme filtering. HiGHS and Z3 still timed out on initial terminal w8a, root shortcut absent in solver reduction. |
 | E179 | DONE | All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim. |
+| E180 | RUNNING | Prior-art verification for arbitrary fixed depth and latest methods. Check publication versions. |
+| E181 | DONE | 588 multilevel plans completed. 168 small unrestricted matches and 147 E167 matches. Median k128 b5 209.812ms. |
+| E182 | RUNNING | F5 independent direct pair counting, all reference corrections and full-tree DP. 240 tied tables, uniform and heterogeneous quarter probabilities, review imbalance, two caps, four deadlines. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -702,6 +708,20 @@ Secondary recovery on eight E177 timeouts. Keep 10 second failures. Add exact el
 All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim.
 
 Final secondary 63 checks: identical root terminal guard and endpoint pruning for all three masters and all k128 panels. Original timeout table retained. · results/E179
+
+### E180 · 2026-12-27T07:27:48Z · RUNNING
+
+Prior-art verification for arbitrary fixed depth and latest methods. Check publication versions. · results/E180
+
+### E181 · 2026-12-27T07:28:21Z · DONE
+
+588 multilevel plans completed. 168 small unrestricted matches and 147 E167 matches. Median k128 b5 209.812ms.
+
+F2 F4 multilevel interval search and unrestricted memoization, same oracle. 5s timeout, 21 sources 7 widths 4 budgets. · results/E181
+
+### E182 · 2026-12-27T07:28:50Z · RUNNING
+
+F5 independent direct pair counting, all reference corrections and full-tree DP. 240 tied tables, uniform and heterogeneous quarter probabilities, review imbalance, two caps, four deadlines. · results/E182
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
