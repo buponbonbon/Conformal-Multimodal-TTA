@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E294 DONE · PASS valid 30 negative cases rejected 540 false accepts 0
+
 - E293 DONE · PASS valid 30 negative cases rejected 0 false accepts 0
 
 - E292 DONE · PASS replay 144 modified archives. No invariance claim
@@ -541,6 +543,7 @@
 | E291 | DONE | PASS replay 108 modified archives. No invariance claim |
 | E292 | DONE | PASS replay 144 modified archives. No invariance claim |
 | E293 | DONE | PASS valid 30 negative cases rejected 0 false accepts 0 |
+| E294 | DONE | PASS valid 30 negative cases rejected 540 false accepts 0 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -614,6 +617,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E294 · 2026-12-27T22:27:28Z · v3 · DONE
+
+Base 57db29c, Python 3.12.14, python v3/traps.py 294 → results/E294/. Seed 294, proof structure, impossible rows, bad mask, false exclusion at full budget, claims, mismatched archives. Theo v3/GATES.md.
+
+PASS valid 30 negative cases rejected 540 false accepts 0
+
 
 ### E293 · 2026-12-27T22:27:25Z · v3 · DONE
 
