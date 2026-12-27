@@ -29,3 +29,5 @@ This verifies the included scores, assumptions, branch outcomes and optimum. It 
     python neuro/web169.py
 
 See gates.md for the criteria. The E154 application endpoint remains negative. Generic optimization packages are not a literature leaderboard.
+
+For the timeout follow-up run all three engines again replacing 177 by 178, then 179. E178 reads the E177 timeout subset. E179 restores the common terminal guard and uses endpoint filtering for every case. A run can finish in preprocessing without calling the optimization engine when no leaf remains. Do not interpret these hybrid checks as independent algorithm wins. E175 enumerates 473 partial states per table, including all states with at least two unanswered cases, for seven caps. E176 uses the project paper directory and source records from E161–174.

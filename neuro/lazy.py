@@ -45,6 +45,11 @@ def master(W,end):
     return [(x,i,j) for x,i,j,v in pairs if get(v)>.5]
 def run(b,a,s):
     n=len(s);rng=np.random.default_rng(17701);call=audit(b,a)
+    if sys.argv[2]=='179':
+        status=call(s,0)
+        if not status&4 or status&8:
+            record[:2]=[4*int(not status&4)]*2
+            return
     # 256 feasible-candidate draws, using ranks to enrich for positives.
     z=(rng.random((256,n))<(.5+np.linspace(0,.49,256)[:,None]*np.sign(rankdata(b)-rankdata(a)))).astype('i')
     z=z[truth(b,a,z,[0,1])[0].astype(bool)]
@@ -54,7 +59,7 @@ def run(b,a,s):
         for x in range(2):
             for y in range(2):alive[x,:,:,y]&=~((row==x)[:,None]&(row==y)[None,:])
     for row in z:cut(row)
-    if sys.argv[2]=='178':
+    if sys.argv[2] in ('178','179'):
         # At each root, per group and second answer, a successful
         # completion at its hardest position makes every easier literal safe.
         d=rankdata(b)-rankdata(a)

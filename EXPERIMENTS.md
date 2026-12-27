@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E179 DONE · All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim.
 - E178 DONE · Six recovered by extreme filtering. HiGHS and Z3 still timed out on initial terminal w8a, root shortcut absent in solver reduction.
 - E177 DONE · k128: CP-SAT 20 of 21, HiGHS 18 and Z3 17 completed. All 55 exact and all eight timeout bounds consistent. Shared oracle, concurrent processes.
 - E176 DONE · 123 records. 109 DOI and title pairs linked to evidence, 14 source pages or archives. Full-text priority and retraction audit incomplete.
@@ -240,6 +241,7 @@
 | E176 | DONE | 123 records. 109 DOI and title pairs linked to evidence, 14 source pages or archives. Full-text priority and retraction audit incomplete. |
 | E177 | DONE | k128: CP-SAT 20 of 21, HiGHS 18 and Z3 17 completed. All 55 exact and all eight timeout bounds consistent. Shared oracle, concurrent processes. |
 | E178 | DONE | Six recovered by extreme filtering. HiGHS and Z3 still timed out on initial terminal w8a, root shortcut absent in solver reduction. |
+| E179 | DONE | All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -692,6 +694,12 @@ Post hoc G4 bridge. Lazy feasibility cuts for two-query maximization with CP-SAT
 Six recovered by extreme filtering. HiGHS and Z3 still timed out on initial terminal w8a, root shortcut absent in solver reduction.
 
 Secondary recovery on eight E177 timeouts. Keep 10 second failures. Add exact elimination of impossible stopping literals using extreme second queries per root. Fresh comparison against E167 and E177. · results/E178
+
+### E179 · 2026-12-27T07:18:11Z · DONE
+
+All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim.
+
+Final secondary 63 checks: identical root terminal guard and endpoint pruning for all three masters and all k128 panels. Original timeout table retained. · results/E179
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
