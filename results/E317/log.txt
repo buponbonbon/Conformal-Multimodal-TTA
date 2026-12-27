@@ -1,0 +1,10 @@
+Invalid rejected 33
+MiniBooNE_0_10 7 7
+MiniBooNE_1_10 6 6
+pol_1_10 6 6
+MiniBooNE_0_20 16 16
+MiniBooNE_1_20 15 15
+default-of-credit-card-clients_0_20 12 12
+house_16H_1_20 20 20
+road-safety_1_20 14 14
+PASS m10 m20 36 36 integer exclusions 11
