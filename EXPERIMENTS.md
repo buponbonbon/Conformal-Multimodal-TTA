@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E305 DONE · PASS 12 browser jobs submit through rendering p50 0.947s p95 1.357s
+
 - E304 DONE · PASS 72 jobs all verified. End to end p50 636.58 ms p95 891.01 ms
 
 - E303 DONE · PASS 4100 UI states, 8 negative replay cases
@@ -577,6 +579,7 @@
 | E302b | DONE | PASS demo and exports, history, invalid pin, two widths |
 | E303 | DONE | PASS 4100 UI states, 8 negative replay cases |
 | E304 | DONE | PASS 72 jobs all verified. End to end p50 636.58 ms p95 891.01 ms |
+| E305 | DONE | PASS 12 browser jobs submit through rendering p50 0.947s p95 1.357s |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -650,6 +653,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E305 · 2026-12-27T22:32:04Z · v3 · DONE
+
+Base 379e5c2, Python 3.12.14, python v3/browser.py 305 → results/E305/. Wall time across real browser jobs, replay and render, two sizes and both widths, 3 repetitions each. Theo v3/GATES.md.
+
+PASS 12 browser jobs submit through rendering p50 0.947s p95 1.357s
+
 
 ### E304 · 2026-12-27T22:31:15Z · v3 · DONE
 

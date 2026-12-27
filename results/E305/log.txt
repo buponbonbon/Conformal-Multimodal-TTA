@@ -1,0 +1,1 @@
+PASS 12 browser jobs submit through rendering p50 0.947s p95 1.357s
