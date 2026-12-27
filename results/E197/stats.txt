@@ -1,0 +1,47 @@
+method          max  normalized   sum  transfer  gain
+source
+a9a            1974        1974  1979      1974     5
+cod-rna        2013        2006  2003      2006    -3
+ijcnn1.tr.bz2  2048        2048  2048      2048     0
+mushrooms      1964        1951  1944      1951    -7
+phishing       2041        2041  2040      2041    -1
+svmguide1      1992        1965  1962      1965    -3
+w8a            1961        1961  1961      1961     0
+method
+max           13993
+normalized    13946
+sum           13937
+transfer      13946
+gain             -9
+dtype: int64
+sum gain -0.0006457630767022771 wins 1 CI [-0.00193778  0.00064212]
+              new  transfers  audits          ms
+method
+max         13993          0  218042  3250.32330
+normalized  13946          0  214113  4413.96350
+sum         13937          0  219889  3499.82560
+transfer    13946       1043  213070  4302.28255
+first {'max': 13757, 'normalized': 13202, 'sum': 13540, 'transfer': 13202}
+opportunities 1197
+              new  transfers  audits           ms
+method
+max         78089          0  699665   8047.33873
+normalized  77941          0  690632  10145.57854
+sum         77924          0  698060   8157.24544
+transfer    77941       6809  683823   9476.12333
+first {'max': 74318, 'normalized': 72422, 'sum': 72764, 'transfer': 72422}
+opportunities 8064
+method         max  normalized    sum  transfer
+n    models
+256  5        1697        1690   1686      1690
+     10       1754        1750   1746      1750
+     20       1763        1757   1756      1757
+512  5        3468        3473   3474      3473
+     10       3511        3518   3518      3518
+     20       3541        3545   3543      3545
+1024 5        6877        6846   6832      6846
+     10       6968        6966   6955      6966
+     20       7065        7065   7049      7065
+2048 5       13555       13524  13582     13524
+     10      13897       13861  13846     13861
+     20      13993       13946  13937     13946

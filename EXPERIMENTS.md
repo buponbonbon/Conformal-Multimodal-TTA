@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E198 DONE · Exploratory dual lower bound on total reviews from paired sign conditions. Need stronger bounds to resolve feasibility.
+- E197 DONE · NO-GO. 13946 against 13937, one win out of seven. 1043 of 1197 transfers. Complete replay equality and zero invalid certificates.
 - E196 DONE · 10000 matched extrema. All 5000 transferred bounds valid, 511 decisive.
 - E195 DONE · Four full texts plus ranking metadata. Verification failed on doubled pair count scale in checker before benchmarking.
 - E194 DONE · Seven sources downloaded, hashes matched and all 171 successive score transitions per source changed.
@@ -280,6 +282,8 @@
 | E194 | DONE | Seven sources downloaded, hashes matched and all 171 successive score transitions per source changed. |
 | E195 | DONE | Four full texts plus ranking metadata. Verification failed on doubled pair count scale in checker before benchmarking. |
 | E196 | DONE | 10000 matched extrema. All 5000 transferred bounds valid, 511 decisive. |
+| E197 | DONE | NO-GO. 13946 against 13937, one win out of seven. 1043 of 1197 transfers. Complete replay equality and zero invalid certificates. |
+| E198 | DONE | Exploratory dual lower bound on total reviews from paired sign conditions. Need stronger bounds to resolve feasibility. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -840,6 +844,18 @@ ES1 primary text screening of active testing, model selection and certification.
 10000 matched extrema. All 5000 transferred bounds valid, 511 decisive.
 
 Correct brute pair scale to 50 for doubled wins, same seed 19501, no change to solver. · results/E196
+
+### E197 · 2026-12-27T15:12:03Z · DONE
+
+NO-GO. 13946 against 13937, one win out of seven. 1043 of 1197 transfers. Complete replay equality and zero invalid certificates.
+
+Full 7 x 4 x 3 x 4 policy matrix, 10 updates, fresh audits per decision and replay equality. Bootstrap per locked protocol. · results/E197
+
+### E198 · 2026-12-27T15:12:40Z · DONE
+
+Exploratory dual lower bound on total reviews from paired sign conditions. Need stronger bounds to resolve feasibility.
+
+Secondary stress: exact arithmetic lower bound on any valid policy using joint fractional cover dual. Same 2048 rows 19 challengers all updates. No change to gate. · results/E198
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
