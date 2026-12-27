@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E248 DONE · All 36 DOI titles normalized match after four retries. Six vector figures built.
 - E247 DONE · 288 controls verified. Best control widths 66 and 139. 32 of 36 DOI metadata queries returned.
 - E246 DONE · 72 verified. Exact 33 and 31 of 36. Mean primary advantage 5.194 CI 3.861 to 6.444. Edge identity passed all masks on 4 to 6 vertices.
 - E245 DONE · Completed 360 method runs across 18 sources. Recovery packets checked at creation.
@@ -392,6 +393,7 @@
 | E245 | DONE | Completed 360 method runs across 18 sources. Recovery packets checked at creation. |
 | E246 | DONE | 72 verified. Exact 33 and 31 of 36. Mean primary advantage 5.194 CI 3.861 to 6.444. Edge identity passed all masks on 4 to 6 vertices. |
 | E247 | DONE | 288 controls verified. Best control widths 66 and 139. 32 of 36 DOI metadata queries returned. |
+| E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1258,6 +1260,12 @@ Bootstrap by source, independent packet replay, edge gadget audit, screen induce
 288 controls verified. Best control widths 66 and 139. 32 of 36 DOI metadata queries returned.
 
 Supplementary paired ablations on 72 cells. Check DOI metadata against manuscript titles. · results/E247
+
+### E248 · 2026-12-27T19:07:09Z · DONE
+
+All 36 DOI titles normalized match after four retries. Six vector figures built.
+
+Retry four DOI lookups via OpenAlex and DataCite. Prepare figures and audit reference titles. · results/E248
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
