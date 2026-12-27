@@ -27,3 +27,5 @@ Rice 545 tải được ở dạng ARFF trong khi trình đọc E306 đòi XLSX.
 ## Duy trì và an toàn
 
 Giữ mã chạy thất bại và cổng HOLD trong Git để truy vết. Tác vụ mặc định dùng v3/service.py cùng engine.py và auditcheck.py, không nhập các mô-đun thử nghiệm LP. Các đường dẫn /tmp trong mã benchmark chỉ dành cho workspace nghiên cứu riêng. Không dùng thông tin thật trong demo. Kiểm chữ ký và ràng buộc nội dung không xác thực nguồn nhãn, người tạo dữ liệu hay khóa công khai được cấp nhầm. Giữ khóa, cấu hình và checkpoint tách biệt. Chưa có đánh giá của nhà phản biện bên ngoài, TLS, quản trị khóa tập trung hoặc nghiệm thu sử dụng lâm sàng.
+
+E308b kiểm bổ sung sau phản biện. Bản Git sạch, thư mục tạm cô lập, tải lại sáu nguồn UCI, huấn luyện lại, khớp hash dữ liệu và điểm, CSV E307 và hai khoảng bootstrap của E307 và E307b. Phản biện E309c chấp nhận phạm vi cục bộ sau sửa biên nhận. Chưa có thẩm định độc lập của chuyên gia bên ngoài.

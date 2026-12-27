@@ -1,5 +1,5 @@
 # RUN 306 Freeze E307 code before first evaluation. Download UCI in precommitted order, validate schema, fit models with seed 306 split.
-# RUN 307 External 5 sources, paired ablation, CI by source. Ten portable packets verified and saved temporarily.
+# RUN 307 External 5 sources, paired ablation, CI by source. Ten portable packets verified in memory.
 from data import *
 from engine import archive,solve,upper
 from auditcheck import verify

@@ -10,3 +10,5 @@
 | Satoh và Uno, doi 10.1007/11811220_30 | Enumerating minimal explanations by minimal hitting set computation. | Không nhận ưu tiên cho đối ngẫu hitting set. Phân biệt tối tiểu theo hàng với tối tiểu theo so sánh. | E272 metadata trang 354–365. Thiếu toàn văn |
 
 HOLD quyền ưu tiên. Đây là sàng lọc có mục tiêu trên sáu công trình được chỉ định. URLs trả lỗi trong nhật ký không phải nguồn trích dẫn. Cần phân biệt phép phủ cụ thể, phép tính thời hạn của một cut và tối ưu thật của cả nhóm. Không gán điểm novelty dạng xác suất.
+
+E273e và E273h xác nhận thêm hai danh mục tác giả của Satoh và Uno, gồm năm, tên bài và trang. E273c ghi trạng thái CLOSED trong nguồn chỉ mục và E273g không tìm thấy bản tác giả công khai. Không suy diễn nội dung kỹ thuật chi tiết hoặc xác lập quyền ưu tiên từ tiêu đề. E273f đã đọc bản Amaldi [tại đây](https://www2.mathematik.tu-darmstadt.de/~pfetsch/Publications/maxfs.pdf).

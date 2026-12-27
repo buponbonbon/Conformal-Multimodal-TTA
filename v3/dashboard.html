@@ -20,7 +20,7 @@ article{background:#eff6f2;border-radius:12px;padding:12px}b{display:block;font-
 <div class="grid"><article>Đã chứng nhận<b id="low"></b></article><article>Cận trên<b id="high"></b></article><article>Nhóm đang bị loại<b id="count"></b></article></div>
 <canvas id="plot" width="980" height="270" aria-label="Miền giữa hai cận theo ngân sách"></canvas>
 <label>Ngân sách <span id="amount"></span> hàng<input type="range" id="budget" min="0"></label>
-<p>Miền màu xanh biểu thị các giá trị còn khả thi theo hai cận. Hai cận bằng nhau xác nhận số tối ưu.</p>
+<p>Miền màu xanh là khoảng giữa hai cận, có thể chứa giá trị không khả thi. Hai cận bằng nhau xác nhận số tối ưu.</p>
 <details><summary>Tập hàng làm chứng · đánh số từ 1</summary><p id="rows"></p></details>
 <details><summary>Nhóm bị loại và ngân sách cuối còn hiệu lực</summary><ol id="cuts"></ol></details>
 <p id="id"></p><button id="json">Tải JSON</button><button id="csv">Tải CSV</button><button id="print">In / PDF</button></section></main><script src="/dashboard.js"></script></html>
