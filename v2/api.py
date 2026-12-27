@@ -50,12 +50,14 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(400,{'error':'invalid archive or proof'})
         try:
             with closing(sqlite3.connect(self.server.path)) as db, db:
+                db.execute("BEGIN IMMEDIATE")
+                export(db)
                 new = db.execute('INSERT OR IGNORE INTO audits VALUES (?,?)',
                                  (key,encode(obj))).rowcount
                 if not new:
                     read(db,key)
                 head = append(db,key,kind)
-        except (ValueError,TypeError,RecursionError,sqlite3.Error):
+        except (LookupError,ValueError,TypeError,RecursionError,sqlite3.Error):
             return self.reply(500,{'error':'storage integrity'})
         self.reply(201 if new else 200,{'id':key,'head':head})
 
@@ -76,7 +78,7 @@ class Handler(BaseHTTPRequestHandler):
                 obj = read(db,match[1])
         except LookupError:
             return self.reply(404,{})
-        except (ValueError,TypeError,RecursionError,sqlite3.Error):
+        except (LookupError,ValueError,TypeError,RecursionError,sqlite3.Error):
             return self.reply(500,{'error':'storage integrity'})
         self.reply(200,obj['proof']['conflicts'] if match[2] else obj)
 

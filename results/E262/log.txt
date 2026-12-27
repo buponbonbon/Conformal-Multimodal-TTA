@@ -1,0 +1,1 @@
+PASS invalid rejected 600 false accepts 0

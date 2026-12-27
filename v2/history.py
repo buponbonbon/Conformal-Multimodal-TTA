@@ -10,9 +10,10 @@ ROOT='0'*64
 
 
 def initialize(db):
+    migrate=not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='events'").fetchone()
     db.execute('CREATE TABLE IF NOT EXISTS audits(id TEXT PRIMARY KEY, body BLOB NOT NULL)')
     db.execute('CREATE TABLE IF NOT EXISTS events(seq INTEGER PRIMARY KEY, audit TEXT NOT NULL, kind TEXT NOT NULL, head TEXT NOT NULL)')
-    if not db.execute('SELECT 1 FROM events LIMIT 1').fetchone():
+    if migrate:
         for key, in db.execute('SELECT id FROM audits ORDER BY rowid'):
             read(db,key)
             append(db,key,'legacy')

@@ -23,7 +23,7 @@ def validate(a):
         if type(pair) is not list or len(pair)!=2:
             raise ValueError('pair')
         for row in pair:
-            if type(row) is not list or len(row)!=len(y) or any(type(t)!=int for t in row):
+            if type(row) is not list or len(row)!=len(y) or any(type(t)!=int or abs(t)>2**53-1 for t in row):
                 raise ValueError('scores')
     return len(y), len(pairs)
 
