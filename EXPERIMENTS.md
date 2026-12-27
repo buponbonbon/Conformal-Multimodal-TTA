@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E237 DONE · All 70 verified. Frozen half six exact at ten but only three at twenty. Width 1 and 5 vs 2 and 34. Fails exact gate.
 - E236 DONE · Verified 14. Six exact at ten and five at twenty after primal recovery.
 - E235 DONE · All verified. Width one and six. Two exact at twenty.
 - E234 DONE · 14 verified. Reduced conflicts improve twenty to width 19 but weaken lower bounds at ten.
@@ -368,6 +369,7 @@
 | E234 | DONE | 14 verified. Reduced conflicts improve twenty to width 19 but weaken lower bounds at ten. |
 | E235 | DONE | All verified. Width one and six. Two exact at twenty. |
 | E236 | DONE | Verified 14. Six exact at ten and five at twenty after primal recovery. |
+| E237 | DONE | All 70 verified. Frozen half six exact at ten but only three at twenty. Width 1 and 5 vs 2 and 34. Fails exact gate. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1168,6 +1170,12 @@ Combine 15 percent depth first feasible search with descending subset buckets an
 Verified 14. Six exact at ten and five at twenty after primal recovery.
 
 Use remaining CPU for primal recovery by balancing true margin losses on surviving subsets. · results/E236
+
+### E237 · 2026-12-27T17:43:42Z · DONE
+
+All 70 verified. Frozen half six exact at ten but only three at twenty. Width 1 and 5 vs 2 and 34. Fails exact gate.
+
+Frozen last 1024 same sources. Same gates vs four ablations. Additional directional MILP two second solver timer. Verify all. · results/E237
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

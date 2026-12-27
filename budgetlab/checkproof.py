@@ -54,5 +54,6 @@ if __name__=='__main__':
         obj=json.loads((root/f'{k}_{m}_{method}.json').read_text())
         assert (obj['lo'],obj['hi'])==(int(l),int(h))
         data=np.load('/tmp/trajectories194/'+k+'.npz')
-        check(data['S'][-1,:,:1024],data['z'][:1024],int(m),method,obj)
+        sl=slice(-1024,None) if sys.argv[1]=='237' else slice(1024)
+        check(data['S'][-1,:,sl],data['z'][sl],int(m),method,obj)
         print(k,m,method,l,h,flush=True)
