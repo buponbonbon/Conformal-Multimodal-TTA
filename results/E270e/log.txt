@@ -1,0 +1,1 @@
+PASS 2376 linked budget states at 390 and 1280 px. Totals match E270b

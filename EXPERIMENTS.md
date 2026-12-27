@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E270e DONE · PASS 2376 linked budget states at 390 and 1280 px. Totals match E270b
 - E270d FAILED · Chromium blocked file URI.
 - E271d DONE · PASS 6 regression suites
 - E271c FAILED · Static review cleared both blockers. Regression E264 failed because rollback removed empty schema. Retry E271d.
@@ -459,6 +460,7 @@
 | E271c | FAILED | Static review cleared both blockers. Regression E264 failed because rollback removed empty schema. Retry E271d. |
 | E271d | DONE | PASS 6 regression suites |
 | E270d | FAILED | Chromium blocked file URI. |
+| E270e | DONE | PASS 2376 linked budget states at 390 and 1280 px. Totals match E270b |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -532,6 +534,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E270e · 2026-12-27T22:12:52Z · v2 · DONE
+Result DONE · PASS 2376 linked budget states at 390 and 1280 px. Totals match E270b
+
+Base 486cffe, Python 3.12.14, python v2/report.py → results/E270e/. Giữ nguyên template và tiêu chí E270d. Nạp HTML từ bộ nhớ bằng set_content vì Chromium chặn URI tệp.
 ### E270d · 2026-12-27T22:12:37Z · v2 · FAILED
 Result FAILED · Chromium blocked file URI.
 
