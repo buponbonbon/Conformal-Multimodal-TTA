@@ -1,0 +1,108 @@
+{
+  "kub": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction\" /><meta name=\"citation_author\" content=\"Kuboyama, Tetsuji\" /><meta name=\"citation_date\" content=\"2026/09/16\" /><"
+  ],
+  "li": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"Certifying Remaining AUC with Selective Verification\" /><meta name=\"citation_author\" content=\"Li, Peida\" /><meta name=\"citation_date\" content=\"2026/12/01\" /><meta name=\"citation_online_date\" content=\"202"
+  ],
+  "rerank": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"Exact Risk Certificates for Pairwise-Judged Reranking\" /><meta name=\"citation_author\" content=\"Wang, Xinyu\" /><meta name=\"citation_author\" content=\"Tian, Jingrui\" /><meta name=\"citation_author\" content=\""
+  ],
+  "archer": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"Adaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation\" /><meta name=\"citation_author\" content=\"Archer, Denali\" /><meta name=\"citation_author\" content=\"Kelbel, F"
+  ],
+  "sixCE": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"Two 6-approximation Algorithms for the Stochastic Score Classification Problem\" /><meta name=\"citation_author\" content=\"Liu, Naifeng\" /><meta name=\"citation_date\" content=\"2022/12/05\" /><meta name=\"citat"
+  ],
+  "adaptiveCE": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization\" /><meta name=\"citation_author\" content=\"Golovin, Daniel\" /><meta name=\"citation_author\" content=\"Krause, An"
+  ],
+  "bracketCE": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"Budget Learning via Bracketing\" /><meta name=\"citation_author\" content=\"Gangrade, Aditya\" /><meta name=\"citation_author\" content=\"Acar, Durmus Alp Emre\" /><meta name=\"citation_author\" content=\"Saligrama,"
+  ],
+  "influenceGap": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"Complexity of comparison of influence of players in simple games\" /><meta name=\"citation_author\" content=\"Aziz, Haris\" /><meta name=\"citation_date\" content=\"2008/09/02\" /><meta name=\"citation_online_date"
+  ],
+  "corrGap": [
+    "  <script src=\"/static/browse/0.3.4/js/cite.js\" type=\"text/javascript\"></script><meta name=\"citation_title\" content=\"Stochastic Function Certification with Correlations\" /><meta name=\"citation_author\" content=\"Ghuge, Rohan\" /><meta name=\"citation_author\" content=\"Moondra, Jai\" /><meta name=\"citation_author\" content=\"Si"
+  ],
+  "ja": "HTTP Error 404: Not Found",
+  "nih": [
+    "README.md",
+    "all_findings_expert_labels",
+    "all_findings_expert_labels/LICENSE",
+    "all_findings_expert_labels/README.md",
+    "all_findings_expert_labels/test_individual_readers.csv",
+    "all_findings_expert_labels/test_labels.csv",
+    "four_findings_expert_labels",
+    "four_findings_expert_labels/ all_findings_expert_labels",
+    "four_findings_expert_labels/ all_findings_expert_labels/LICENSE",
+    "four_findings_expert_labels/ all_findings_expert_labels/README.md",
+    "four_findings_expert_labels/ all_findings_expert_labels/test_individual_readers.csv",
+    "four_findings_expert_labels/ all_findings_expert_labels/test_labels.csv",
+    "four_findings_expert_labels/LICENSE",
+    "four_findings_expert_labels/README.md",
+    "four_findings_expert_labels/individual_readers.csv",
+    "four_findings_expert_labels/test_labels.csv",
+    "four_findings_expert_labels/validation_labels.csv"
+  ],
+  "ml": "not found",
+  "dl": {
+    "title": [
+      "Learning Optimal Decision Trees Using Caching Branch-and-Bound Search"
+    ],
+    "author": [
+      {
+        "given": "Ga\u00ebl",
+        "family": "Aglin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Siegfried",
+        "family": "Nijssen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pierre",
+        "family": "Schaus",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "DOI": "10.1609/aaai.v34i04.5711",
+    "volume": "34",
+    "page": "3146-3153",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          4,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the AAAI Conference on Artificial Intelligence"
+    ]
+  }
+}

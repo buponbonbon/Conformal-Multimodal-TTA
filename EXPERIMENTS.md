@@ -2,7 +2,7 @@
 
 ## Tiếp tục từ đây
 
-- E170 RUNNING · G8 publisher records for older preprints, NIH data and sanity checks on author and title fields
+- E170 DONE · DL85 verified. NIH pinned commit contains both tables. Candidate JAIR endpoint returned 404, no COLT match on v125.
 - E169 DONE · JSON download validated and tamper rejected. Browser matched 1000 small tied panels and k24 check.
 - E168 DONE · 126 comparisons matched on k8 and k12. Three general engines only. Source speed 19.135 CI 12.61 to 28.37. 20 of 20 sources positive.
 - E167 DONE · 147 matched grids including 70 open, 21 small direct checks. No timeouts. Peak process 83860 KiB.
@@ -223,7 +223,7 @@
 | E167 | DONE | 147 matched grids including 70 open, 21 small direct checks. No timeouts. Peak process 83860 KiB. |
 | E168 | DONE | 126 comparisons matched on k8 and k12. Three general engines only. Source speed 19.135 CI 12.61 to 28.37. 20 of 20 sources positive. |
 | E169 | DONE | JSON download validated and tamper rejected. Browser matched 1000 small tied panels and k24 check. |
-| E170 | RUNNING | G8 publisher records for older preprints, NIH data and sanity checks on author and title fields |
+| E170 | DONE | DL85 verified. NIH pinned commit contains both tables. Candidate JAIR endpoint returned 404, no COLT match on v125. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -623,7 +623,9 @@ JSON download validated and tamper rejected. Browser matched 1000 small tied pan
 
 G7 local planner and independent brute test on 120 random cases plus witness and 24 hidden. G3 stress 1000 random tied score panels vs brute. · results/E169
 
-### E170 · 2026-12-27T07:10:52Z · RUNNING
+### E170 · 2026-12-27T07:10:52Z · DONE
+
+DL85 verified. NIH pinned commit contains both tables. Candidate JAIR endpoint returned 404, no COLT match on v125.
 
 G8 publisher records for older preprints, NIH data and sanity checks on author and title fields · results/E170
 
