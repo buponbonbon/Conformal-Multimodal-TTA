@@ -1,0 +1,10 @@
+clean1 verified
+phoneme verified
+churn verified
+tic_tac_toe verified
+hypothyroid verified
+spambase verified
+magic verified
+coil2000 verified
+titanic verified
+chess verified

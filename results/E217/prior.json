@@ -1,0 +1,324 @@
+{
+ "('oa', 'budgeted stochastic Boolean function evaluation multiple functions shared tests')": [
+  {
+   "title": "Learning with Boolean threshold functions",
+   "doi": "https://doi.org/10.1103/fpcf-fbsg"
+  },
+  {
+   "title": "Stochastic Function Certification with Correlations",
+   "doi": "https://doi.org/10.48550/arxiv.2604.02611"
+  },
+  {
+   "title": "Logical activation functions for training arbitrary probabilistic Boolean operations",
+   "doi": "https://doi.org/10.1016/j.ins.2024.120304"
+  },
+  {
+   "title": "Evolving Balanced Non-Linear Boolean Functions with Cellular Genetic Algorithms",
+   "doi": "https://doi.org/10.31181/dma412026185"
+  },
+  {
+   "title": "Interpretable Classification with Expressive Boolean Logic: A Stochastic and Quantum-Ready Optimization Framework",
+   "doi": "https://doi.org/10.68159/j180123147"
+  },
+  {
+   "title": "Recovering fitness gradients for interprocedural Boolean flags in search-based testing",
+   "doi": "https://doi.org/10.1145/3395363.3397358"
+  },
+  {
+   "title": "Distribution of symmetric partial Boolean functions by query complexity and real degree",
+   "doi": "https://doi.org/10.48550/arxiv.2611.38909"
+  },
+  {
+   "title": "Stochastic superoptimization",
+   "doi": "https://doi.org/10.1145/2451116.2451150"
+  }
+ ],
+ "('oa', 'adaptive submodular ranking multiple objectives shared queries')": [
+  {
+   "title": "Optimal Decision Tree and Adaptive Submodular Ranking with Noisy Outcomes",
+   "doi": "https://doi.org/10.48550/arxiv.2312.15357"
+  },
+  {
+   "title": "Ranking with submodular functions on the fly",
+   "doi": "https://doi.org/10.1137/1.9781611977653.ch68"
+  },
+  {
+   "title": "Sequential Submodular Maximization and Applications to Ranking an Assortment of Products",
+   "doi": "https://doi.org/10.1287/opre.2022.2370"
+  },
+  {
+   "title": "Learning Submodular Objectives for Team Environmental Monitoring",
+   "doi": "https://doi.org/10.1109/lra.2021.3135928"
+  },
+  {
+   "title": "Minimum Cost Adaptive Submodular Cover",
+   "doi": "https://doi.org/10.1287/moor.2024.0548"
+  },
+  {
+   "title": "The Power of Adaptivity for Stochastic Submodular Cover",
+   "doi": "https://doi.org/10.1287/opre.2022.2388"
+  },
+  {
+   "title": "Minimum Latency Submodular Cover",
+   "doi": "https://doi.org/10.1145/2987751"
+  },
+  {
+   "title": "Query-based Submodular Data Selection for Efficient Instruction Tuning",
+   "doi": "https://doi.org/10.48550/arxiv.2611.04059"
+  }
+ ],
+ "('oa', 'active model selection certificate label budget AUROC')": [
+  {
+   "title": "When Does an AUROC Comparison Survive a Change in Population Mix?",
+   "doi": "https://doi.org/10.48550/arxiv.2611.19762"
+  },
+  {
+   "title": "When Is Probe Energy an Information Budget? Disturbance-Boundary Geometry, Partial Observation and the Limits of Recoverability-Label Discrimination",
+   "doi": "https://doi.org/10.5281/zenodo.23987940"
+  },
+  {
+   "title": "An Information Budget for Label-Noise Memorization in Multilayer Perceptrons: What Does Statistical Complexity Track?",
+   "doi": "https://doi.org/10.48550/arxiv.2611.04199"
+  },
+  {
+   "title": "Embodied Deployment Constraints as a Design Variable: How Edge Inference Budgets, Tactile Representation, Temporal Decoupling, Credit Assignment, and Safety Certification Jointly Constrain Real-World Robot Policy Deployment",
+   "doi": "https://doi.org/10.5281/zenodo.20731138"
+  },
+  {
+   "title": "When Are Finite-Sample Certificates Non-Vacuous for Verifier-Guided RLVR?",
+   "doi": "https://doi.org/10.48550/arxiv.2609.33662"
+  },
+  {
+   "title": "Adaptive Experimentation Can Hide Model Error:Detection Limits and Falsification Budget",
+   "doi": "https://doi.org/10.48550/arxiv.2611.07529"
+  },
+  {
+   "title": "PathoSafe: Sub-1 KB Out-of-Distribution Rejection and Cluster-Aware Certification for Point-of-Care Pathogen Biosensing",
+   "doi": "https://doi.org/10.3390/bios16090518"
+  },
+  {
+   "title": "What a Deletion Certificate Covers, and Where It Expires: Auditable Removal from a Support-Vector Memory",
+   "doi": "https://doi.org/10.48550/arxiv.2607.12204"
+  }
+ ],
+ "('oa', 'anytime classification multiple threshold functions test costs')": [
+  {
+   "title": "Measuring universal intelligence: Towards an anytime intelligence test",
+   "doi": "https://doi.org/10.1016/j.artint.2010.09.006"
+  },
+  {
+   "title": "Towards Anytime Classification in Early-Exit Architectures by Enforcing Conditional Monotonicity",
+   "doi": "https://doi.org/10.52202/075280-2448"
+  },
+  {
+   "title": "Anytime Recognition of Objects and Scenes",
+   "doi": "https://doi.org/10.1109/cvpr.2014.80"
+  },
+  {
+   "title": "Anytime Active Learning",
+   "doi": "https://doi.org/10.1609/aaai.v28i1.9015"
+  },
+  {
+   "title": "SpeedMachines: Anytime Structured Prediction",
+   "doi": "https://doi.org/10.48550/arxiv.1312.0579"
+  },
+  {
+   "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+   "doi": "https://doi.org/10.48550/arxiv.2612.12943"
+  },
+  {
+   "title": "Anytime-Valid PAC-Bayes Certificates for Adaptive Test-Time Scaling",
+   "doi": "https://doi.org/10.48550/arxiv.2611.21241"
+  },
+  {
+   "title": "Anytime online novelty detection for vehicle safeguarding",
+   "doi": "https://doi.org/10.1109/robot.2010.5509357"
+  }
+ ],
+ "('oa', 'model comparison active testing selective prediction certificates')": [
+  {
+   "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+   "doi": "https://doi.org/10.48550/arxiv.2609.18622"
+  },
+  {
+   "title": "A case study of using AI for General Certificate of Secondary Education (GCSE) grade prediction in a selective independent school in England",
+   "doi": "https://doi.org/10.1016/j.caeai.2023.100129"
+  },
+  {
+   "title": "The Price of Choice in Selective Prediction",
+   "doi": "https://doi.org/10.48550/arxiv.2610.29067"
+  },
+  {
+   "title": "Trust but Verify: Prover-Verifier Deliberation for Selective LLM Prediction",
+   "doi": "https://doi.org/10.48550/arxiv.2605.25133"
+  },
+  {
+   "title": "The Price of Token Boundaries: Compression Certificates and Prediction",
+   "doi": "https://doi.org/10.48550/arxiv.2609.35869"
+  },
+  {
+   "title": "SMART TWISTING ACTIVE ROTOR (STAR) -PRE-TEST PREDICTIONS",
+   "doi": null
+  },
+  {
+   "title": "Numerical modelling and experimental validation in Selective Laser Melting",
+   "doi": "https://doi.org/10.1016/j.addma.2017.09.002"
+  },
+  {
+   "title": "Selective Prediction from Agreement: A Lipschitz-Consistent Version Space Approach",
+   "doi": "https://doi.org/10.1007/978-3-032-37673-2_34"
+  }
+ ],
+ "('cr', 'budgeted stochastic Boolean function evaluation multiple functions shared tests')": [
+  {
+   "title": [
+    "The Stochastic Boolean Function Evaluation problem for symmetric Boolean functions"
+   ],
+   "DOI": "10.1016/j.dam.2021.12.001"
+  },
+  {
+   "title": [
+    "Networks Computing Boolean Functions for Multiple Input Values"
+   ],
+   "DOI": "10.1017/cbo9780511526633.013"
+  },
+  {
+   "title": [
+    "Stochastic Theory of Boolean Functions"
+   ],
+   "DOI": "10.1007/978-3-642-45638-1_8"
+  },
+  {
+   "title": [
+    "Stochastic Theory of Boolean Indicator Processes"
+   ],
+   "DOI": "10.1007/978-3-642-45638-1_9"
+  },
+  {
+   "title": [
+    "On Read-Once Boolean Functions"
+   ],
+   "DOI": "10.1017/cbo9780511526633.004"
+  },
+  {
+   "title": [
+    "Efficient Evaluation of Multiple-Output Boolean Functions in Embedded Software or Firmware"
+   ],
+   "DOI": "10.4304/jsw.2.5.52-63"
+  },
+  {
+   "title": [
+    "Tests for multiple linear conglutinations of variables in Boolean functions"
+   ],
+   "DOI": "10.3103/s0278641913040079"
+  },
+  {
+   "title": [
+    "Tests for multiple monotone symmetric conglutinations of variables in Boolean functions"
+   ],
+   "DOI": "10.3103/s0278641914040050"
+  }
+ ],
+ "('cr', 'adaptive submodular ranking multiple objectives shared queries')": [
+  {
+   "title": [
+    "Adaptive Submodular Ranking and Routing"
+   ],
+   "DOI": "10.1287/opre.2019.1889"
+  },
+  {
+   "title": [
+    "Adaptive Submodular Ranking"
+   ],
+   "DOI": "10.1007/978-3-319-59250-3_26"
+  },
+  {
+   "title": [
+    "Ranking with Multiple Objectives"
+   ],
+   "DOI": "10.1007/978-3-642-46368-6_17"
+  },
+  {
+   "title": [
+    "Min-Max Submodular Ranking for Multiple Agents"
+   ],
+   "DOI": "10.1609/aaai.v37i6.25862"
+  },
+  {
+   "title": [
+    "Ranking Onan's International Investment Options to Best Meet Its Multiple Objectives"
+   ],
+   "DOI": "10.1287/inte.18.5.5"
+  },
+  {
+   "title": [
+    "Sequential Submodular Maximization and Applications to Ranking an Assortment of Products"
+   ],
+   "DOI": "10.2139/ssrn.3542382"
+  },
+  {
+   "title": [
+    "Optimal Feedback Rounds for Adaptive Submodular Maximization"
+   ],
+   "DOI": "10.2139/ssrn.7753920"
+  },
+  {
+   "title": [
+    "Ranking and selection of power expansion alternatives for multiple objectives under uncertainty"
+   ],
+   "DOI": "10.1016/j.energy.2007.06.001"
+  }
+ ],
+ "('cr', 'active model selection certificate label budget AUROC')": [
+  {
+   "title": [
+    "Table 2: AUROC of different variation model in ablation study."
+   ],
+   "DOI": "10.7717/peerj.17396/table-2"
+  },
+  {
+   "title": [
+    "Figure 2: AUROC of the model for NAFLD risk assessment."
+   ],
+   "DOI": "10.7717/peerj.13022/fig-2"
+  },
+  {
+   "title": [
+    "Hybridized Active Learning Model Based On Most Certain and Uncertain Label Selection"
+   ],
+   "DOI": "10.1109/pdgc.2018.8745769"
+  },
+  {
+   "title": [
+    "Towards Low-Budget Real-Time Active Learning for Text Classification via Proxy-Based Data Selection"
+   ],
+   "DOI": "10.5220/0011606000003393"
+  },
+  {
+   "title": [
+    "Certificate of Compromise: Offensive Operations against Active Directory Certificate Services"
+   ],
+   "DOI": "10.2139/ssrn.7205180"
+  },
+  {
+   "title": [
+    "Singular model selection for trustworthy label-free classifier evaluation"
+   ],
+   "DOI": "10.21203/rs.3.rs-10101757/v1"
+  },
+  {
+   "title": [
+    "Figure 2: Comparison of AUROC between ALBI, CAMD, aMAP, PAGE-B and mPAGE-B and Model (Age_DC_PLT_TBil)."
+   ],
+   "DOI": "10.7717/peerj.15014/fig-2"
+  },
+  {
+   "title": [
+    "Sample diversity selection strategy based on label distribution morphology for active label distribution learning"
+   ],
+   "DOI": "10.1016/j.patcog.2024.110322"
+  }
+ ],
+ "('cr', 'anytime classification multiple threshold functions test costs')": "HTTP Error 429: Too Many Requests",
+ "('cr', 'model comparison active testing selective prediction certificates')": "HTTP Error 429: Too Many Requests"
+}
