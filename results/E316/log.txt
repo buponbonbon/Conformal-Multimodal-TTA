@@ -1,0 +1,1 @@
+FAILED subprocess.CalledProcessError: Command '['g++', '-O3', '-shared', '-fPIC', 'v4/swap.cpp', '-o', '/tmp/tmpl1y81fcf/lib.so']' returned non-zero exit status 1.

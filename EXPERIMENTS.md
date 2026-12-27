@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E316 FAILED · FAILED subprocess.CalledProcessError: Command '['g++', '-O3', '-shared', '-fPIC', 'v4/swap.cpp', '-o', '/tmp/tmpl1y81fcf/lib.so']' returned non-zero exit status 1.
+
 - E315 DONE · PASS 320 cells integer exclusions 192 same count of invalid proofs rejected
 
 - E314 DONE · PASS m10 m20 36 35 integer exclusions 11
@@ -546,6 +548,7 @@
 | E313 | DONE | HOLD no witness from tangent MILP |
 | E314 | DONE | PASS m10 m20 36 35 integer exclusions 11 |
 | E315 | DONE | PASS 320 cells integer exclusions 192 same count of invalid proofs rejected |
+| E316 | FAILED | FAILED subprocess.CalledProcessError: Command '['g++', '-O3', '-shared', '-fPIC', 'v4/swap.cpp', '-o', '/tmp/tmpl1y81fcf/lib.so']' returned non-zero exit status 1. |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -619,6 +622,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E316 · 2026-12-27T22:47:13Z · v4 · FAILED
+
+Base 002c89b, Python 3.12.14, python v4/hunt.py 316 → results/E316/. Hidden-set cardinality preserving exchange on last open case, seeds 31600 to 31659. Never trust proposal energy; exact rank scan mandatory. Theo v4/GATES.md.
+
+FAILED subprocess.CalledProcessError: Command '['g++', '-O3', '-shared', '-fPIC', 'v4/swap.cpp', '-o', '/tmp/tmpl1y81fcf/lib.so']' returned non-zero exit status 1.
+
 
 ### E315 · 2026-12-27T22:46:41Z · v4 · DONE
 
