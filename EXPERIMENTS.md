@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E224 DONE · Small checks passed but worker pool stalled after parent HiGHS calls. Interrupted partial run.
 - E223 DONE · Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails.
 - E222 DONE · 46 of 50 tight vs 21. Fast hindsight gap 1.30 to 1.38. Sixty exhaustive necessity checks.
 - E221 DONE · 30 exhaustive checks passed. Stopped slow direct MILP after more than five unresolved cells made gate impossible. Partial only.
@@ -340,6 +341,7 @@
 | E221 | DONE | 30 exhaustive checks passed. Stopped slow direct MILP after more than five unresolved cells made gate impossible. Partial only. |
 | E222 | DONE | 46 of 50 tight vs 21. Fast hindsight gap 1.30 to 1.38. Sixty exhaustive necessity checks. |
 | E223 | DONE | Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails. |
+| E224 | DONE | Small checks passed but worker pool stalled after parent HiGHS calls. Interrupted partial run. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1062,6 +1064,12 @@ Fixed prevalence rank loss plus directional quadratic remainder. Same gate, exha
 Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails.
 
 E194 transfer first 256 five adjacent pairs all budgets. Ablate directional correction vs r squared with identical solver on both cohorts. Target >=90 percent tight and >=10pp incremental on transfer. · results/E223
+
+### E224 · 2026-12-27T17:30:34Z · DONE
+
+Small checks passed but worker pool stalled after parent HiGHS calls. Interrupted partial run.
+
+Sparse separation with FAIL tangents and PASS grid breakpoint slack. Same gates on reused 85 cells. Validate all witnesses. · results/E224
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
