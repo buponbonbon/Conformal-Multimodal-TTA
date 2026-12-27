@@ -1,0 +1,6 @@
+2609.18622 c6826c102dca9dcde74dac2d7debd8212d31ed6a49712978b59f459d7b09647e 64753 How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction Tetsuji Kuboyama Computer
+1606.01530 8524e8afb8d2db96f163e9ae4232bdc9282f0e7f2fe8dff558bc8830d27432bd 97516 Adaptive Submodular Ranking and Routing Fatemeh Navidi∗1 , Prabhanjan Kambadur†2 and Viswanath Nagarajan‡1 1 2 Univ
+1303.0726 3b434c994fa58bc4bc042577604566c95461f401412b658a2f4b038a75d9ec12 69261 arXiv:1303.0726v2 [cs.DS] 9 Aug 2013 Approximation Algorithms for Stochastic Boolean Function Evaluation and Stocha
+2103.05331 5d9773266089a3f476852c9c566b46867e708689931e26f48f32218d4c095f60 79090 Active Testing: Sample–Efficient Model Evaluation Jannik Kossen * 1 Sebastian Farquhar * 1 Yarin Gal 1 Tom Rainfort
+2312.15357 ae6570a2355e657a81f31d9d13571eac83d8169750c4d15c3e4260cea0575926 117589 ODT and ASR with Noisy Outcomes Optimal Decision Tree and Adaptive Submodular Ranking with Noisy Outcomes Su Jia sj
+1806.10660 ceb2881f61e6cec7502ee6ecb093137dfb2aed15dd2f5c1571b2e93d281049fb 73013 arXiv:1806.10660v1 [cs.DS] 27 Jun 2018 The Stochastic Score Classification Problem Dimitrios Gkenosis1 Nathaniel Gr
