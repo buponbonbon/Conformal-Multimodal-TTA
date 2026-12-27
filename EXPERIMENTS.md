@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E241 DONE · CLI demo round trip 10 of 10 and invalid label rejected.
 - E240 DONE · Chromium in memory verified 28 packets and rejected 28 zero-weight mutations. Mobile demo passed.
 - E239 DONE · Chrome blocks file URI navigation. No replay. Retry in memory.
 - E238 DONE · Only phishing closes. Best combined 4 of 7 at twenty. Longer rerun alone regresses a9a lower.
@@ -376,6 +377,7 @@
 | E238 | DONE | Only phishing closes. Best combined 4 of 7 at twenty. Longer rerun alone regresses a9a lower. |
 | E239 | DONE | Chrome blocks file URI navigation. No replay. Retry in memory. |
 | E240 | DONE | Chromium in memory verified 28 packets and rejected 28 zero-weight mutations. Mobile demo passed. |
+| E241 | DONE | CLI demo round trip 10 of 10 and invalid label rejected. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1200,6 +1202,12 @@ Build offline verifier. Chromium replay 28 packets and malformed proofs, synthet
 Chromium in memory verified 28 packets and rejected 28 zero-weight mutations. Mobile demo passed.
 
 Use in-memory page fixture for offline JS replay. · results/E240
+
+### E241 · 2026-12-27T17:45:59Z · DONE
+
+CLI demo round trip 10 of 10 and invalid label rejected.
+
+Package local CLI. Test synthetic roundtrip and reject malformed labels. · results/E241
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

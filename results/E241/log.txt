@@ -1,0 +1,2 @@
+Invalid label rejected
+10 10
