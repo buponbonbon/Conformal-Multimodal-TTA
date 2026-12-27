@@ -1,0 +1,2 @@
+checked cuts or breakpoints 0 max seconds 0.1891
+HOLD width 1916 exact 1577 of 2376 reduction 31.203%
