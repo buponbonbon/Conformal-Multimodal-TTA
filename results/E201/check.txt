@@ -1,0 +1,1 @@
+Verified seven bounds summing to 12870

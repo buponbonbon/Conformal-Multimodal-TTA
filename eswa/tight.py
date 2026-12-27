@@ -5,7 +5,7 @@ from scipy.optimize import linprog
 from scipy.sparse import csr_matrix
 from math import ceil
 # Capped dual of a necessary sign-attack cover over the union of requested labels.
-def cover(S,y):
+def cover(S,y,certificate=None):
     n=len(y);p=int(y.sum())
     D=(2*(rankdata(S[:,1:],axis=2)-rankdata(S[:,:1],axis=2))).reshape(-1,n).astype(np.int64)
     ok=50*(D@y)>p*(n-p)
@@ -33,6 +33,7 @@ def cover(S,y):
     gain=sum(v*int(r) for v,r in zip(w,rhs))
     penalty=sum(max(0,sum(v*int(r) for v,r in zip(w,col))-scale) for col in A.T)
     lower=max(0,(gain-penalty+scale-1)//scale)
+    if certificate is not None:certificate.update(weights=w,scale=scale,lower=lower)
     return lower
 def brute_test():
     rng=np.random.default_rng(19901)
@@ -47,9 +48,10 @@ def brute_test():
         diff=(Z[(T!=ref).any(1)]!=y).astype(int)
         opt=Z[((Z@diff.T)>0).all(1)].sum(1).min()
         assert cover(S,y)<=opt
-brute_test()
-with open('results/E200/bounds.csv','w') as f:
- w=csv.writer(f,lineterminator='\n');w.writerow(['source','first','all'])
- for file in sorted(Path('/tmp/trajectories194').glob('*.npz')):
+if __name__=='__main__':
+ brute_test()
+ with open('results/E200/bounds.csv','w') as f:
+  w=csv.writer(f,lineterminator='\n');w.writerow(['source','first','all'])
+  for file in sorted(Path('/tmp/trajectories194').glob('*.npz')):
     a=np.load(file);S=a['S'];y=a['z']
     w.writerow([file.stem,cover(S[:1],y),cover(S,y)]);f.flush()
