@@ -1,0 +1,28 @@
+10          width           tight   elapsed                lo         hi
+           sum      mean   sum      mean     max      mean       mean
+method                                                               
+CBC        103  2.861111     5  1.253631  2.1325  6.388889   9.250000
+SCIP        98  2.722222     5  1.549350  2.2234  6.388889   9.111111
+highs      100  2.777778     5  1.331044  2.1064  6.444444   9.222222
+recovery     5  0.138889    33  0.175681  0.9073  8.000000   8.138889
+sat        130  3.611111     5  2.031597  2.3535  6.388889  10.000000
+10 strongest SCIP 98 2.5833333333333335 [1.94444444 3.16666667] 16 0
+10 virtual SCIP 94 2.4722222222222223 [1.86111111 3.05555556] 16 0
+solver status {('CBC', '0'): 17, ('CBC', '1'): 19, ('SCIP', '0'): 13, ('SCIP', '1'): 23, ('highs', '0'): 17, ('highs', '1'): 19, ('recovery', 'verified'): 36, ('sat', 'FEASIBLE'): 25, ('sat', 'UNKNOWN'): 11}
+nontrivial 31
+20          width           tight   elapsed                 lo         hi
+           sum      mean   sum      mean     max       mean       mean
+method                                                                
+CBC        208  5.777778     4  1.666711  2.2939  13.194444  18.972222
+SCIP       194  5.388889     4  1.755389  2.2523  13.166667  18.555556
+highs      198  5.500000     4  1.567917  2.1103  13.277778  18.777778
+recovery     7  0.194444    31  0.529950  2.0590  15.916667  16.111111
+sat        246  6.833333     4  1.999064  2.2087  13.166667  20.000000
+20 strongest SCIP 194 5.194444444444445 [3.86111111 6.44444444] 17 0
+20 virtual SCIP 192 5.138888888888889 [3.80555556 6.38888889] 17 0
+solver status {('CBC', '0'): 10, ('CBC', '1'): 26, ('SCIP', '0'): 9, ('SCIP', '1'): 27, ('highs', '0'): 11, ('highs', '1'): 25, ('recovery', 'verified'): 36, ('sat', 'FEASIBLE'): 31, ('sat', 'OPTIMAL'): 3, ('sat', 'UNKNOWN'): 2}
+nontrivial 32
+72 packets independently replayed
+vertices masks graphs 4 32 64
+vertices masks graphs 5 64 1024
+vertices masks graphs 6 128 32768

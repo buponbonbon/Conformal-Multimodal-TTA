@@ -1,0 +1,361 @@
+{
+ "('oa', 'densest k subgraph maximizing number of certified classifiers rank AUC')": [
+  {
+   "title": "Accelerating Exact Optimization for Online Vehicle Routing Problem via Machine Learning-based Backbone Prediction",
+   "doi": null
+  },
+  {
+   "title": "Machine Learning Approaches for Breast Cancer Survivability Prediction",
+   "doi": null
+  },
+  {
+   "title": "Attacking Graph Foundation Models Through Their Shared Representation",
+   "doi": "https://doi.org/10.48550/arxiv.2607.18567"
+  },
+  {
+   "title": "Mining user behavior in location-based social networks",
+   "doi": "https://doi.org/10.11606/t.55.2017.tde-16112017-085356"
+  },
+  {
+   "title": "Analyzing and Detecting Internet of Things Malware Using Residual Static Graph- and String-Based Artifacts",
+   "doi": null
+  }
+ ],
+ "('oa', 'maximum feasible subsystem IIS hypergraphs Amaldi Pfetsch')": [
+  {
+   "title": "A Subgradient-Based Approach for Finding the Maximum Feasible Subsystem with Respect to a Set",
+   "doi": "https://doi.org/10.1137/18m1186320"
+  },
+  {
+   "title": "Irreducible Infeasible Subsystems of Semidefinite Systems",
+   "doi": "https://doi.org/10.1007/s10957-019-01480-4"
+  },
+  {
+   "title": "Identifying relatively irreducible infeasible subsystems of linear inequalities",
+   "doi": "https://doi.org/10.1007/s10479-021-04126-9"
+  },
+  {
+   "title": "Lower Bounds for Minimum-Cardinality Infeasible Subsystems in Mixed-Integer Linear Programs",
+   "doi": "https://doi.org/10.48550/arxiv.2611.39046"
+  },
+  {
+   "title": "Generating All Vertices of a Polyhedron Is Hard",
+   "doi": "https://doi.org/10.1007/s00454-008-9050-5"
+  },
+  {
+   "title": "The MIN PFS problem and piecewise linear model estimation",
+   "doi": "https://doi.org/10.1016/s0166-218x(01)00260-8"
+  },
+  {
+   "title": "Structural Ethical Infeasibility in AI-Enabled Infrastructure Systems: A Constraint-Based Diagnostic Framework",
+   "doi": "https://doi.org/10.3390/app16126222"
+  },
+  {
+   "title": "Exact computation of max weighted score estimators",
+   "doi": "https://doi.org/10.1016/j.jeconom.2008.05.018"
+  }
+ ],
+ "('oa', 'minimal sufficient explanations classifier decisions partial MaxSAT robustness')": [
+  {
+   "title": "MaxSAT Evaluation 2018 : Solver and Benchmark Descriptions",
+   "doi": null
+  },
+  {
+   "title": "Tractable Explanations for d-DNNF Classifiers",
+   "doi": "https://doi.org/10.1609/aaai.v36i5.20514"
+  },
+  {
+   "title": "Feature Necessity & Relevancy in ML Classifier Explanations",
+   "doi": "https://doi.org/10.1007/978-3-031-30823-9_9"
+  },
+  {
+   "title": "On Contrastive Explanations for Tree-Based Classifiers",
+   "doi": "https://doi.org/10.3233/faia230261"
+  },
+  {
+   "title": "Counterfactual Explanations for Optimization-Based Decisions in the Context of the GDPR",
+   "doi": "https://doi.org/10.24963/ijcai.2021/564"
+  },
+  {
+   "title": "Locally-Minimal Probabilistic Explanations",
+   "doi": "https://doi.org/10.3233/faia240601"
+  },
+  {
+   "title": "Trading Complexity for Sparsity in Random Forest Explanations",
+   "doi": "https://doi.org/10.1609/aaai.v36i5.20484"
+  },
+  {
+   "title": "On computing probabilistic abductive explanations",
+   "doi": "https://doi.org/10.1016/j.ijar.2023.108939"
+  }
+ ],
+ "('oa', 'complexity AUC comparison missing labels certificate subset')": [
+  {
+   "title": "Comparative Analysis of Regularization Methods for Predicting Student Certification",
+   "doi": "https://doi.org/10.1007/978-3-031-95365-1_5"
+  },
+  {
+   "title": "Sharp Identification of Bayes-Optimal AUC from Overlapping Risk Intervals",
+   "doi": "https://doi.org/10.5281/zenodo.25243121"
+  },
+  {
+   "title": "Sharp Target-Domain Certificates for Quantum-Kernel Advantage under Distribution Shift",
+   "doi": "https://doi.org/10.48550/arxiv.2610.00080"
+  },
+  {
+   "title": "Geometric Stability: The Missing Axis of Representations",
+   "doi": "https://doi.org/10.48550/arxiv.2601.09173"
+  },
+  {
+   "title": "Machine Learning Techniques for JetMET Data Certification of the CMS Detector at CERN",
+   "doi": null
+  },
+  {
+   "title": "Differentiable Kernel Methods with Error Certificates for Deep Learning Pipelines",
+   "doi": "https://doi.org/10.2139/ssrn.7415858"
+  },
+  {
+   "title": "Impact of inaccurately labeled data on the performance of multi-label classification for disease recognition",
+   "doi": "https://doi.org/10.1186/s12874-026-03093-8"
+  },
+  {
+   "title": "Assessing the Efficiency of Foreign Investment in a Certification Procedure Using an Ensemble Machine Learning Model",
+   "doi": "https://doi.org/10.3390/math12071020"
+  }
+ ],
+ "('oa', 'densest k subgraph approximation algorithms induced edges')": [
+  {
+   "title": "Detecting high log-densities: an O ( n \u00bc ) approximation for densest k -subgraph",
+   "doi": "https://doi.org/10.1145/1806689.1806719"
+  },
+  {
+   "title": "Exact and Approximation Algorithms for Densest k-Subgraph",
+   "doi": "https://doi.org/10.1007/978-3-642-36065-7_12"
+  },
+  {
+   "title": "Exact and approximation algorithms for densest k-subgraph",
+   "doi": null
+  },
+  {
+   "title": "Exact and superpolynomial approximation algorithms for the densest k-subgraph problem",
+   "doi": "https://doi.org/10.1016/j.ejor.2017.04.034"
+  },
+  {
+   "title": "Detecting High Log-Densities -- an O(n^1/4) Approximation for Densest k-Subgraph",
+   "doi": "https://doi.org/10.48550/arxiv.1001.2891"
+  },
+  {
+   "title": "Almost-polynomial ratio ETH-hardness of approximating densest k-subgraph",
+   "doi": "https://doi.org/10.1145/3055399.3055412"
+  },
+  {
+   "title": "Finding densest k -connected subgraphs",
+   "doi": "https://doi.org/10.1016/j.dam.2021.08.032"
+  },
+  {
+   "title": "Computing densest k-subgraph with structural parameters",
+   "doi": "https://doi.org/10.1007/s10878-022-00927-1"
+  }
+ ],
+ "('cr', 'densest k subgraph maximizing number of certified classifiers rank AUC')": [
+  {
+   "title": [
+    "Learning to rank by maximizing the AUC with linear programming for problems with binary output"
+   ],
+   "DOI": "10.17077/etd.j86eyqyc"
+  },
+  {
+   "title": [
+    "Figure 20: AUC vs. the number of frames for several non-temporally-aware classifiers (11 features)."
+   ],
+   "DOI": "10.7717/peerj.4732/fig-20"
+  },
+  {
+   "title": [
+    "Figure 6: AUC vs. the number of features for the three best non-temporally-aware classifiers."
+   ],
+   "DOI": "10.7717/peerj.4732/fig-6"
+  },
+  {
+   "title": [
+    "Figure 8: AUC vs. the number of frames for several non-temporally-aware classifiers (five features)."
+   ],
+   "DOI": "10.7717/peerj.4732/fig-8"
+  },
+  {
+   "title": [
+    "Densest k-subgraph"
+   ],
+   "DOI": "10.1145/3241304.3241317"
+  },
+  {
+   "title": [
+    "Objective Mismatch Limits Densest-Subgraph Detection of Money-Laundering Typologies"
+   ],
+   "DOI": "10.21203/rs.3.rs-10570168/v1"
+  },
+  {
+   "title": [
+    "Convex Optimization for the Densest Subgraph and Densest Submatrix Problems"
+   ],
+   "DOI": "10.1007/s43069-020-00020-5"
+  },
+  {
+   "title": [
+    "Robust Densest Subgraph Discovery"
+   ],
+   "DOI": "10.1109/icdm.2018.00157"
+  }
+ ],
+ "('cr', 'maximum feasible subsystem IIS hypergraphs Amaldi Pfetsch')": "HTTP Error 429: Too Many Requests",
+ "('cr', 'minimal sufficient explanations classifier decisions partial MaxSAT robustness')": [
+  {
+   "title": [
+    "Consistent Sufficient Explanations and Minimal Local Rules for Explaining the Decision of Any Classifier Or Regressor"
+   ],
+   "DOI": "10.52202/068431-0583"
+  },
+  {
+   "title": [
+    "Decision-information explanations (DIxAI): A bottleneck approach to minimal sufficient interpretability"
+   ],
+   "DOI": "10.1016/j.ins.2026.123651"
+  },
+  {
+   "title": [
+    "Na\u00efve Minimal Sufficient Cause"
+   ],
+   "DOI": "10.1201/9781482275773-10"
+  },
+  {
+   "title": [
+    "Minimal Sufficient Explanations for Factored Markov Decision Processes"
+   ],
+   "DOI": "10.1609/icaps.v19i1.13365"
+  },
+  {
+   "title": [
+    "Adversarial explanations for understanding image classification decisions and improved neural network robustness"
+   ],
+   "DOI": "10.1038/s42256-019-0104-6"
+  },
+  {
+   "title": [
+    "Natural language explanations of classifier behavior."
+   ],
+   "DOI": "10.11606/d.3.2020.tde-22012021-130945"
+  },
+  {
+   "title": [
+    "Sufficient Reasons for Classifier Decisions in the Presence of Domain Constraints"
+   ],
+   "DOI": "10.1609/aaai.v36i5.20507"
+  },
+  {
+   "title": [
+    "Advanced linguistic explanations of classifier decisions for users' annotation support"
+   ],
+   "DOI": "10.1109/is.2016.7737455"
+  }
+ ],
+ "('cr', 'complexity AUC comparison missing labels certificate subset')": [
+  {
+   "title": [
+    "Figure 5: Comparison of AUC."
+   ],
+   "DOI": "10.7717/peerj-cs.1496/fig-5"
+  },
+  {
+   "title": [
+    "Quantum certificate complexity"
+   ],
+   "DOI": "10.1109/ccc.2003.1214418"
+  },
+  {
+   "title": [
+    "Table 3: Experimental comparison on AUC."
+   ],
+   "DOI": "10.7717/peerj-cs.2949/table-3"
+  },
+  {
+   "title": [
+    "Figure 4: AUC score comparison of classifiers."
+   ],
+   "DOI": "10.7717/peerj-cs.3792/fig-4"
+  },
+  {
+   "title": [
+    "Table 5: AUC-ROC comparison across datasets."
+   ],
+   "DOI": "10.7717/peerj-cs.3752/table-5"
+  },
+  {
+   "title": [
+    "Cancer warning labels on alcohol: Mandating what\u2019s missing"
+   ],
+   "DOI": "10.21955/healthopenres.1115036.1"
+  },
+  {
+   "title": [
+    "Certificate Complexity and Exact Learning, 1995; Hellerstein, Pilliapakkamnatt, Raghavan, Wilkins"
+   ],
+   "DOI": "10.1007/springerreference_57585"
+  },
+  {
+   "title": [
+    "Figure 16: Subset images of winter wheat mapping for \u201cmissing value\u201d patterns."
+   ],
+   "DOI": "10.7717/peerj.5431/fig-16"
+  }
+ ],
+ "('cr', 'densest k subgraph approximation algorithms induced edges')": [
+  {
+   "title": [
+    "Densest k-subgraph"
+   ],
+   "DOI": "10.1145/3241304.3241317"
+  },
+  {
+   "title": [
+    "Densest k-Subgraph Approximation on Intersection Graphs"
+   ],
+   "DOI": "10.1007/978-3-642-18318-8_8"
+  },
+  {
+   "title": [
+    "In Search of the Densest Subgraph"
+   ],
+   "DOI": "10.3390/a12080157"
+  },
+  {
+   "title": [
+    "Exact and Approximation Algorithms for Densest k-Subgraph"
+   ],
+   "DOI": "10.1007/978-3-642-36065-7_12"
+  },
+  {
+   "title": [
+    "Constant factor approximation algorithms for the densest k-subgraph problem on proper interval graphs and bipartite permutation graphs"
+   ],
+   "DOI": "10.1016/j.ipl.2010.05.011"
+  },
+  {
+   "title": [
+    "Approximation algorithm for extracting densest subgraph over matching-like constraints"
+   ],
+   "DOI": "10.1016/j.dam.2025.10.060"
+  },
+  {
+   "title": [
+    "Sandwiching a densest subgraph by consecutive cores"
+   ],
+   "DOI": "10.1002/rsa.20543"
+  },
+  {
+   "title": [
+    "Exact and superpolynomial approximation algorithms for the densest k-subgraph problem"
+   ],
+   "DOI": "10.1016/j.ejor.2017.04.034"
+  }
+ ]
+}

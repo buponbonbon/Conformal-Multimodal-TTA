@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E246 DONE · 72 verified. Exact 33 and 31 of 36. Mean primary advantage 5.194 CI 3.861 to 6.444. Edge identity passed all masks on 4 to 6 vertices.
 - E245 DONE · Completed 360 method runs across 18 sources. Recovery packets checked at creation.
 - E244 DONE · 18 sources 360 forests 36864 test rows. Eight relevant DOI records. Discard one mismatch and one 404.
 - E243 DONE · 18 files. Solver imports verified after isolated installation completed.
@@ -388,6 +389,7 @@
 | E243 | DONE | 18 files. Solver imports verified after isolated installation completed. |
 | E244 | DONE | 18 sources 360 forests 36864 test rows. Eight relevant DOI records. Discard one mismatch and one 404. |
 | E245 | DONE | Completed 360 method runs across 18 sources. Recovery packets checked at creation. |
+| E246 | DONE | 72 verified. Exact 33 and 31 of 36. Mean primary advantage 5.194 CI 3.861 to 6.444. Edge identity passed all masks on 4 to 6 vertices. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1242,6 +1244,12 @@ Train 20 forests on each of 18 tasks and fetch primary citations. · results/E24
 Completed 360 method runs across 18 sources. Recovery packets checked at creation.
 
 Frozen 72 portfolio panels and four solver engines. 360 assessments. · results/E245
+
+### E246 · 2026-12-27T19:05:06Z · DONE
+
+72 verified. Exact 33 and 31 of 36. Mean primary advantage 5.194 CI 3.861 to 6.444. Edge identity passed all masks on 4 to 6 vertices.
+
+Bootstrap by source, independent packet replay, edge gadget audit, screen induced subgraph and certificate conflicts. · results/E246
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
