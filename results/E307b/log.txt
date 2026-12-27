@@ -1,0 +1,6 @@
+Citation_Request.txt
+Rice_Cammeo_Osmancik.arff
+shape (3810, 8) columns ['Area', 'Perimeter', 'Major_Axis_Length', 'Minor_Axis_Length', 'Eccentricity', 'Convex_Area', 'Extent', 'Class']
+rice 10 55
+rice 20 75
+Original five gain 1.16212 CI 1.04394 to 1.26970
