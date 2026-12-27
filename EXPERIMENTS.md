@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E186 DONE · Read SPLIT and LicketySPLIT Algorithms 2 and 3, Branches Algorithm 1 and Jia et al Algorithm 2. Compare adaptations, not native paper scores.
 - E185 DONE · JMLR text extracted. PMLR old PDF routes 404.
 - E184 DONE · Confirmed proceedings titles and authors of SPLIT, Branches, ASR noisy and contextual selection.
 - E183 DONE · Venue screen found SPLIT, Branches, noisy ASR and contextual active model selection. E117 script preserved by moving extension to deadline_search.py.
@@ -256,6 +257,7 @@
 | E183 | DONE | Venue screen found SPLIT, Branches, noisy ASR and contextual active model selection. E117 script preserved by moving extension to deadline_search.py. |
 | E184 | DONE | Confirmed proceedings titles and authors of SPLIT, Branches, ASR noisy and contextual selection. |
 | E185 | DONE | JMLR text extracted. PMLR old PDF routes 404. |
+| E186 | DONE | Read SPLIT and LicketySPLIT Algorithms 2 and 3, Branches Algorithm 1 and Jia et al Algorithm 2. Compare adaptations, not native paper scores. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -750,6 +752,12 @@ Primary metadata and algorithm objectives from ICML, JMLR, NeurIPS and recent so
 JMLR text extracted. PMLR old PDF routes 404.
 
 Read original methods and implementation availability for matched reruns. · results/E185
+
+### E186 · 2026-12-27T07:30:29Z · DONE
+
+Read SPLIT and LicketySPLIT Algorithms 2 and 3, Branches Algorithm 1 and Jia et al Algorithm 2. Compare adaptations, not native paper scores.
+
+Follow exact ICML 2025 PDF links from publisher landing pages and review assumptions. · results/E186
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
