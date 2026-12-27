@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E277b DONE · HOLD exact m10 m20 33 32
+
 - E277 DONE · HOLD exact m10 m20 33 32
 
 - E276 DONE · PASS 8 open panels classified by live coalition count
@@ -484,6 +486,7 @@
 | E275 | DONE | PASS 72 verified 8 open |
 | E276 | DONE | PASS 8 open panels classified by live coalition count |
 | E277 | DONE | HOLD exact m10 m20 33 32 |
+| E277b | DONE | HOLD exact m10 m20 33 32 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -557,6 +560,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E277b · 2026-12-27T22:22:23Z · v3 · DONE
+
+Base 104b655, Python 3.12.14, python v3/allhard.py 277b → results/E277b/. Exploratory expansion to all surviving groups at each target, same eight development cells and unchanged thresholds. Theo v3/GATES.md.
+
+HOLD exact m10 m20 33 32
+
 
 ### E277 · 2026-12-27T22:22:09Z · v3 · DONE
 
