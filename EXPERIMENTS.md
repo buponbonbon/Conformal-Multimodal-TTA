@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E273c DONE · Public repository lookup 10 responses including retrieval errors
+
 - E308 DONE · PASS clean code 4752 development bounds and 10 external ablations
 
 - E307b DONE · Original five gain 1.16212 CI 1.04394 to 1.26970
@@ -595,6 +597,7 @@
 | E307 | DONE | PASS mean gain 1.17879 decisions bootstrap CI 1.08485 to 1.26970 |
 | E307b | DONE | Original five gain 1.16212 CI 1.04394 to 1.26970 |
 | E308 | DONE | PASS clean code 4752 development bounds and 10 external ablations |
+| E273c | DONE | Public repository lookup 10 responses including retrieval errors |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -668,6 +671,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E273c · 2026-12-27T22:34:16Z · v3 · DONE
+
+Base a6a5a05, Python 3.12.14, python v3/discovery.py 273c → results/E273c/. Seek public repository full texts by DOI for two unresolved references. Theo v3/GATES.md.
+
+Public repository lookup 10 responses including retrieval errors
+
 
 ### E308 · 2026-12-27T22:33:22Z · v3 · DONE
 
