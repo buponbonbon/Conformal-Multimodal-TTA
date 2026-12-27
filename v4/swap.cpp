@@ -26,7 +26,7 @@ extern "C" double hunt(double *loss,double *limit,int n,int m,int *order,int r,i
             next+=excess(delta[j]);
         }
         double temp=0.18*exp(-6.*t/steps);
-        if(next<=e||random()<exp((e-next)/temp)){
+        if(next<=e||random(rng)<exp((e-next)/temp)){
             e=next;swap(x[i],x[k]);residual.swap(delta);
             if(e<best){
                 best=e;

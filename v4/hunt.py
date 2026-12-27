@@ -1,3 +1,4 @@
+# RUN 316b Fix missing RNG argument, unchanged E316 search and verification.
 # RUN 316 Hidden-set cardinality preserving exchange on last open case, seeds 31600 to 31659. Never trust proposal energy; exact rank scan mandatory.
 from base import *
 import ctypes as ct,subprocess,tempfile
@@ -44,5 +45,5 @@ for name,s,y,d,obj in panels(20,True):
         rows=search(d,y)
         if rows:
             check(s,y,20,'recovery',dict(lo=20,hi=20,rows=rows,proof=[]))
-            Path('results/E316/rows.json').write_text(json.dumps(rows))
+            Path('results/E316b/rows.json').write_text(json.dumps(rows))
         print('PASS 20 of 20 verified' if rows else 'HOLD no feasible witness found')
