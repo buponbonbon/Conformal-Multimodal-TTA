@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E312 DONE · Proposed exact 36 35 pending independent check
+
 - E311 DONE · E277b rechecked. Diagnostic only, r=308
 
 **ESWA v3 · E272–310 · HOLD công bố** · [Tiêu chí](v3/GATES.md) · [Quyết định](v3/DECISION.md) · [Đối chiếu ưu tiên](v3/CLAIMS.md) · [Bản thảo](results/E310/main.pdf) · [Dashboard](results/E310/frontier.html) · [API](v3/README.md).
@@ -534,6 +536,7 @@
 | E308b | DONE | PASS 6 raw archives and score hashes, E307 table and both five-source intervals reproduced |
 | E310 | DONE | PASS research artifacts and local package. HOLD publication, priority, standalone lifetime and fixed-budget replacement |
 | E311 | DONE | E277b rechecked. Diagnostic only, r=308 |
+| E312 | DONE | Proposed exact 36 35 pending independent check |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -607,6 +610,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E312 · 2026-12-27T22:45:19Z · v4 · DONE
+
+Base 5e6aa7f, Python 3.12.14, python v4/secant.py 312 → results/E312/. Integer secant closure, up to four passes, same 12 residual groups. Independent replay required before accepting. Theo v4/GATES.md.
+
+Proposed exact 36 35 pending independent check
+
 
 ### E311 · 2026-12-27T22:44:51Z · v4 · DONE
 
