@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E269 DONE · 2376 matched independent 4.313s shared 0.924s reduction 78.58% PASS
 - E267 DONE · PASS demo history reload 14 interactive budgets 2 widths 2 explanations
 - E266 DONE · PASS Chromium 60 mutated proofs rejected with recomputed ids
 - E265 DONE · PASS Chromium independent replay 20 packets
@@ -437,6 +438,7 @@
 | E265 | DONE | PASS Chromium independent replay 20 packets |
 | E266 | DONE | PASS Chromium 60 mutated proofs rejected with recomputed ids |
 | E267 | DONE | PASS demo history reload 14 interactive budgets 2 widths 2 explanations |
+| E269 | DONE | 2376 matched independent 4.313s shared 0.924s reduction 78.58% PASS |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -510,6 +512,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E269 · 2026-12-27T20:51:02Z · v2 · DONE
+Result DONE · 2376 matched independent 4.313s shared 0.924s reduction 78.58% PASS
+
+Base 0c01867, Python 3.12.14, python v2/benchmark.py 269 → results/E269/. Panel E244, sum abs d giảm dần stable, không dùng nhãn khi xếp. PLAN 65 mức và 716, 4 lượt, tính từ d y order. Đạt nếu khớp, đơn điệu và giảm ít nhất 30 phần trăm. CI tại E270.
 ### E267 · 2026-12-27T20:50:27Z · v2 · DONE
 Result DONE · PASS demo history reload 14 interactive budgets 2 widths 2 explanations
 
