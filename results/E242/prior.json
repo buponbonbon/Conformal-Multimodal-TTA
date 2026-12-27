@@ -1,0 +1,275 @@
+{
+ "('oa', 'maximum feasible subsystem conflict hypergraph IIS cover inequalities')": [
+  {
+   "title": "Lower Bounds for Minimum-Cardinality Infeasible Subsystems in Mixed-Integer Linear Programs",
+   "doi": "https://doi.org/10.48550/arxiv.2611.39046"
+  },
+  {
+   "title": "Last fifty years of integer linear programming: A focus on recent practical advances",
+   "doi": "https://doi.org/10.1016/j.ejor.2024.11.018"
+  },
+  {
+   "title": "Exact Minimum Integer Subtour Certificates, Fibonacci Witness Multiplicities, and the 2-Factor Component Polynomial of GP(6t-1,2) (RT-CUTPROBE, Part II)",
+   "doi": "https://doi.org/10.5281/zenodo.25576929"
+  },
+  {
+   "title": "Combining task and motion planning: A culprit detection problem",
+   "doi": "https://doi.org/10.1177/0278364915619022"
+  },
+  {
+   "title": "Learning Lotteries with Minimal Stakeholder Violations from Membership Queries",
+   "doi": "https://doi.org/10.48550/arxiv.2610.37828"
+  },
+  {
+   "title": "Dekomposition von Ganzzahligen Programmen mit Matching Struktur",
+   "doi": "https://doi.org/10.18154/rwth-2017-08718"
+  },
+  {
+   "title": "Noise minimization on houses around airports",
+   "doi": null
+  },
+  {
+   "title": "Understanding metabolic regulation and cellular resource allocation through optimization",
+   "doi": "https://doi.org/10.17169/refubium-13430"
+  }
+ ],
+ "('oa', 'proof logging pseudo boolean optimization certifying integer programming')": [
+  {
+   "title": "Certifying Parity Reasoning Efficiently Using Pseudo-Boolean Proofs",
+   "doi": "https://doi.org/10.1609/aaai.v35i5.16494"
+  },
+  {
+   "title": "Certified CNF Translations for Pseudo-Boolean Solving",
+   "doi": "https://doi.org/10.4230/lipics.sat.2022.16"
+  },
+  {
+   "title": "Certifying MIP-Based Presolve Reductions for $$0$$\u2013$$1$$ Integer Linear Programs",
+   "doi": "https://doi.org/10.1007/978-3-031-60597-0_20"
+  },
+  {
+   "title": "Engineering and Evaluating Multi-objective Pseudo-Boolean Optimizers",
+   "doi": "https://doi.org/10.1007/978-3-032-04587-4_8"
+  },
+  {
+   "title": "Pseudo-Boolean Proof Logging for Optimal Classical Planning",
+   "doi": "https://doi.org/10.1609/icaps.v35i1.36101"
+  },
+  {
+   "title": "Certifying combinatorial optimization using pseudo-Boolean reasoning",
+   "doi": null
+  },
+  {
+   "title": "Certified CNF Translations for Pseudo-Boolean Solving (Extended Abstract).",
+   "doi": "https://doi.org/10.24963/ijcai.2023/716"
+  },
+  {
+   "title": "Clausal Proofs for Pseudo-Boolean Reasoning",
+   "doi": "https://doi.org/10.1007/978-3-030-99524-9_25"
+  }
+ ],
+ "('oa', 'AUROC partial labels missing verification bounds rank uncertainty')": [
+  {
+   "title": "Constructed negatives determine the population a benchmark can rank over",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11252843/v4"
+  },
+  {
+   "title": "MAHE-Rheum: A Missingness-Aware Hierarchical Evidential Mixture-of-Experts Framework with Calibrated Uncertainty for Differential Diagnosis of Rheumatic and Autoimmune Diseases",
+   "doi": "https://doi.org/10.68212/2958-6453.1091"
+  },
+  {
+   "title": "SymboUQ: Symbolic Uncertainty Quantification for Spatial Reasoning in LLMs",
+   "doi": "https://doi.org/10.48550/arxiv.2608.00417"
+  },
+  {
+   "title": "A Survey on Uncertainty Quantification Methods for Deep Learning",
+   "doi": "https://doi.org/10.1145/3786319"
+  },
+  {
+   "title": "Uncertainty-Guided Belief World Models for Long-Horizon UAV Navigation under Partial Observability and Visual Degradation",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10749144/v1"
+  },
+  {
+   "title": "From model uncertainty to appropriate reliance: A large-scale multi-model evaluation of LLM uncertainty and a simulation of its communication",
+   "doi": "https://doi.org/10.1016/j.infsof.2026.108405"
+  },
+  {
+   "title": "Proper Scoring Rules for Agentic Uncertainty Quantification",
+   "doi": "https://doi.org/10.48550/arxiv.2605.24756"
+  },
+  {
+   "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+   "doi": "https://doi.org/10.5281/zenodo.23029983"
+  }
+ ],
+ "('oa', 'auditing model selection label certificates multiple classifiers')": [
+  {
+   "title": "Environmental Audits and Third Party Certification of Management Practices: Firms\u2019 Motives, Audit Orientations, and Satisfaction with Certification",
+   "doi": "https://doi.org/10.1111/ijau.12068"
+  },
+  {
+   "title": "Audit Grades in Food Safety Certification",
+   "doi": "https://doi.org/10.22004/ag.econ.252714"
+  },
+  {
+   "title": "Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
+   "doi": "https://doi.org/10.48550/arxiv.2611.34825"
+  },
+  {
+   "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+   "doi": "https://doi.org/10.48550/arxiv.2609.18622"
+  },
+  {
+   "title": "Risk-based audit selection of dairy farms",
+   "doi": "https://doi.org/10.3168/jds.2013-6604"
+  },
+  {
+   "title": "Gleason from Inside: Certification, Forgery, and the Audit Hierarchy of a Quantum Memory",
+   "doi": "https://doi.org/10.5281/zenodo.22014601"
+  },
+  {
+   "title": "A Loose Ceiling, Not a Certificate: Auditing Fisher-Separability Bounds on Hallucination Detectability Across Architectures",
+   "doi": "https://doi.org/10.5281/zenodo.23625497"
+  },
+  {
+   "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+   "doi": "https://doi.org/10.48550/arxiv.2611.41071"
+  }
+ ],
+ "('oa', 'certificates for maximum feasible subsystem infeasible subsets')": [
+  {
+   "title": "Irreducible Infeasible Subsystems of Semidefinite Systems",
+   "doi": "https://doi.org/10.1007/s10957-019-01480-4"
+  },
+  {
+   "title": "Lower Bounds for Minimum-Cardinality Infeasible Subsystems in Mixed-Integer Linear Programs",
+   "doi": "https://doi.org/10.48550/arxiv.2611.39046"
+  },
+  {
+   "title": "Efficient certification of feasibility and objective value of linear programs and its applications",
+   "doi": "https://doi.org/10.25358/openscience-4686"
+  },
+  {
+   "title": "Maximum Consensus Floating Point Solutions for Infeasible Low-Dimensional Linear Programs with Convex Hull as the Intermediate Representation",
+   "doi": "https://doi.org/10.1145/3656427"
+  },
+  {
+   "title": "Theory of Quantum System Certification",
+   "doi": "https://doi.org/10.1103/prxquantum.2.010201"
+  },
+  {
+   "title": "Elementary reformulation and succinct certificates in conic linear programming",
+   "doi": "https://doi.org/10.17615/kph8-3c84"
+  },
+  {
+   "title": "Shortest Path Routing Modelling, Infeasibility and Polyhedra",
+   "doi": null
+  },
+  {
+   "title": "Petri Net Relaxation for Infeasibility Explanation and Sequential Task Planning",
+   "doi": "https://doi.org/10.48550/arxiv.2602.22094"
+  }
+ ],
+ "('cr', 'maximum feasible subsystem conflict hypergraph IIS cover inequalities')": [
+  {
+   "title": [
+    "On the maximum feasible subsystem problem, IISs and IIS-hypergraphs"
+   ],
+   "DOI": "10.1007/s10107-002-0363-5"
+  },
+  {
+   "title": [
+    "Sparse Recovery, Classification, and Data Compression via Improved Maximum Feasible Subsystem Algorithms"
+   ],
+   "DOI": "10.22215/etd/2021-14748"
+  },
+  {
+   "title": [
+    "On Finding the Maximum Feasible Subsystem of a System of Linear Inequalities"
+   ],
+   "DOI": "10.1134/s1054661818020104"
+  },
+  {
+   "title": [
+    "A Maximum Feasible Subsystem for Globally Optimal 3D Point Cloud Registration"
+   ],
+   "DOI": "10.3390/s18020544"
+  },
+  {
+   "title": [
+    "Introduction"
+   ],
+   "DOI": "10.11126/stanford/9781503603677.003.0001"
+  },
+  {
+   "title": [
+    "Maximum Feasible Subsystem Algorithms for Recovery of Compressively Sensed Speech"
+   ],
+   "DOI": "10.1109/access.2020.2990155"
+  },
+  {
+   "title": [
+    "Fast Heuristics for the Maximum Feasible Subsystem Problem"
+   ],
+   "DOI": "10.1287/ijoc.13.3.210.12632"
+  },
+  {
+   "title": [
+    "Branch-and-Cut for the Maximum Feasible Subsystem Problem"
+   ],
+   "DOI": "10.1137/050645828"
+  }
+ ],
+ "('cr', 'proof logging pseudo boolean optimization certifying integer programming')": [
+  {
+   "title": [
+    "Bounds for Binary Integer Programming via Unconstrained Quadratic Pseudo-Boolean Optimization"
+   ],
+   "DOI": "10.3390/math14162968"
+  },
+  {
+   "title": [
+    "Branch and price: Integer programming with column generation; Decomposition techniques for MILP: Lagrangian relaxation; Integer linear complementary problem; Integer programming; Integer programming: Algebraic methods; Integer programming: Branch and bound methods; Integer programming: Branch and cut algorithms; Integer programming duality; Integer programming: Lagrangian relaxation; LCP: Pardalos\u2013Rosen mixed integer formulation; Mixed integer classification problems; Multi-objective integer linear programming; Multi-objective mixed integer programming; Multiparametric mixed integer linear programming; NP-complete problems and proof methodology; Parametric mixed integer nonlinear optimization; Set covering, packing and partitioning problems; Simplicial pivoting algorithms for integer programming; Stochastic integer programming: Continuity, stability, rates of convergence; Stochastic integer programs; Time-dependent traveling salesman problem INTEGER PROGRAMMING: CUTTING PLANE ALGORITHMS"
+   ],
+   "DOI": "10.1007/0-306-48332-7_216"
+  },
+  {
+   "title": [
+    "Pseudo-Boolean programming"
+   ],
+   "DOI": "10.1007/bfb0073943"
+  },
+  {
+   "title": [
+    "Proceedings Seventh Workshop on Proof eXchange for Theorem Proving"
+   ],
+   "DOI": "10.4204/eptcs.336.5"
+  },
+  {
+   "title": [
+    "Airline optimization; Alignment problem; Branch and price: Integer programming with column generation; Decomposition techniques for MILP: Lagrangian relaxation; Graph coloring; Integer linear complementary problem; Integer programming; Integer programming: Algebraic methods; Integer programming: Branch and bound methods; Integer programming: Branch and cut algorithms; Integer programming: Cutting plane algorithms; Integer programming duality; Integer programming: Lagrangian relaxation; LCP: Pardalos\u2013Rosen mixed integer formulation; Maximum satisfiability problem; Mixed integer classification problems; Multi-objective integer linear programming; Multi-objective mixed integer programming; Multidimensional knapsack problems; Multiparametric mixed integer linear programming; Optimization in leveled graphs; Parametric mixed integer nonlinear optimization; Quadratic knapsack; Set covering, packing and partitioning problems; Simplicial pivoting algorithms for integer programming: Stochastic integer programming: Continuity, stability, rates of convergence; Stochastic integer programs; Time-dependent traveling salesman problem; Vehicle scheduling INTEGER PROGRAMMING"
+   ],
+   "DOI": "10.1007/0-306-48332-7_212"
+  },
+  {
+   "title": [
+    "Stochastic Pseudo-Boolean Optimization"
+   ],
+   "DOI": "10.21236/ada564073"
+  },
+  {
+   "title": [
+    "Branch and price: Integer programming with column generation; Decomposition techniques for MILP: Lagrangian relaxation; Integer linear complementary problem; Integer programming; Integer programming: Algebraic methods; Integer programming: Branch and bound methods; Integer programming: Branch and cut algorithms; Integer programming: Cutting plane algorithms; Integer programming duality; Lagrange, Joseph-Louis; Lagrangian multipliers methods for convex programming; LCP: Pardalos\u2013Rosen mixed integer formulation; Mixed integer classification problems; Multi-objective integer linear programming; Multi-objective mixed integer programming; Multi-objective optimization: Lagrange duality; Multiparametric mixed integer linear programming; Parametric mixed integer nonlinear optimization; Set covering, packing and partitioning problems; Simplicial pivoting algorithms for integer programming; Stochastic integer programming: Continuity, stability, rates of convergence; Stochastic integer programs; Time-dependent traveling salesman problem INTEGER PROGRAMMING: LAGRANGIAN RELAXATION"
+   ],
+   "DOI": "10.1007/0-306-48332-7_218"
+  },
+  {
+   "title": [
+    "Pseudo-Boolean Proof Logging for Optimal Classical Planning"
+   ],
+   "DOI": "10.1609/icaps.v35i1.36101"
+  }
+ ],
+ "('cr', 'AUROC partial labels missing verification bounds rank uncertainty')": "HTTP Error 429: Too Many Requests",
+ "('cr', 'auditing model selection label certificates multiple classifiers')": "HTTP Error 429: Too Many Requests",
+ "('cr', 'certificates for maximum feasible subsystem infeasible subsets')": "HTTP Error 429: Too Many Requests"
+}
