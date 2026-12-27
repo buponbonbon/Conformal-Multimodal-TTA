@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/UMP-PEFT-Oncology/eswa/tight.py", line 50, in <module>
+    brute_test()
+  File "/workspace/UMP-PEFT-Oncology/eswa/tight.py", line 49, in brute_test
+    assert cover(S,y)<=opt
+           ^^^^^^^^^^
+  File "/workspace/UMP-PEFT-Oncology/eswa/tight.py", line 28, in cover
+    lp=linprog(np.ones(n),A_ub=-csr_matrix(A),b_ub=-rhs,bounds=(0,1),method='highs')
+                                                   ^^^^
+TypeError: bad operand type for unary -: 'list'
