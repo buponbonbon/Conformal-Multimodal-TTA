@@ -2,7 +2,7 @@
 
 ## Tiếp tục từ đây
 
-- E182 RUNNING · F5 independent direct pair counting, all reference corrections and full-tree DP. 240 tied tables, uniform and heterogeneous quarter probabilities, review imbalance, two caps, four deadlines.
+- E182 DONE · 3840 direct matches, 240 tied panels with 3 imbalance levels, 2 laws, 2 caps and 4 budgets.
 - E181 DONE · 588 multilevel plans completed. 168 small unrestricted matches and 147 E167 matches. Median k128 b5 209.812ms.
 - E180 RUNNING · Prior-art verification for arbitrary fixed depth and latest methods. Check publication versions.
 **Chốt E179** · [Tiêu chí](neuro/gates.md) và [nghiệm thu](neuro/outcome.md). GO cho tăng tốc lập kế hoạch hai lượt. NO-GO cho tuyên bố vượt SOTA hoặc giảm số nhãn nhờ thích nghi. G1, G4 và G8 còn giới hạn về độ phủ học thuật. Chưa có xác nhận sử dụng lâm sàng. Bản chính 20 trang, phụ lục 40 trang. Lần sau đọc E167–E179 trước khi mở rộng.
@@ -249,7 +249,7 @@
 | E179 | DONE | All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim. |
 | E180 | RUNNING | Prior-art verification for arbitrary fixed depth and latest methods. Check publication versions. |
 | E181 | DONE | 588 multilevel plans completed. 168 small unrestricted matches and 147 E167 matches. Median k128 b5 209.812ms. |
-| E182 | RUNNING | F5 independent direct pair counting, all reference corrections and full-tree DP. 240 tied tables, uniform and heterogeneous quarter probabilities, review imbalance, two caps, four deadlines. |
+| E182 | DONE | 3840 direct matches, 240 tied panels with 3 imbalance levels, 2 laws, 2 caps and 4 budgets. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -719,7 +719,9 @@ Prior-art verification for arbitrary fixed depth and latest methods. Check publi
 
 F2 F4 multilevel interval search and unrestricted memoization, same oracle. 5s timeout, 21 sources 7 widths 4 budgets. · results/E181
 
-### E182 · 2026-12-27T07:28:50Z · RUNNING
+### E182 · 2026-12-27T07:28:50Z · DONE
+
+3840 direct matches, 240 tied panels with 3 imbalance levels, 2 laws, 2 caps and 4 budgets.
 
 F5 independent direct pair counting, all reference corrections and full-tree DP. 240 tied tables, uniform and heterogeneous quarter probabilities, review imbalance, two caps, four deadlines. · results/E182
 
