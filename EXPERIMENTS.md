@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E243 DONE · 18 files. Solver imports verified after isolated installation completed.
 - E242 DONE · Benchmark metadata available. Pip launcher broken. Python module available.
 **E241 · [Báo cáo và công cụ hậu kiểm](budgetlab/CEILING.md).** 10 cặp đạt, 20 cặp chưa đạt trên nửa kiểm tra. Chưa nộp ESWA.
 
@@ -382,6 +383,7 @@
 | E240 | DONE | Chromium in memory verified 28 packets and rejected 28 zero-weight mutations. Mobile demo passed. |
 | E241 | DONE | CLI demo round trip 10 of 10 and invalid label rejected. |
 | E242 | DONE | Benchmark metadata available. Pip launcher broken. Python module available. |
+| E243 | DONE | 18 files. Solver imports verified after isolated installation completed. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1218,6 +1220,12 @@ Package local CLI. Test synthetic roundtrip and reject malformed labels. · resu
 Benchmark metadata available. Pip launcher broken. Python module available.
 
 Screen overlapping work and public benchmark inventory, check solver availability · results/E242
+
+### E243 · 2026-12-27T19:00:55Z · DONE
+
+18 files. Solver imports verified after isolated installation completed.
+
+Retrieve all unique classification sources numeric first, exclude reused Magic. Test isolated SCIP, CBC, CP-SAT and HiGHS. · results/E243
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
