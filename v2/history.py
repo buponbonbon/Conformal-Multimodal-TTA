@@ -69,6 +69,9 @@ def export(db):
 def restore(path,data,pinned):
     with closing(sqlite3.connect(path)) as db, db:
         initialize(db)
+        # Preserve a validated empty schema even if the following import rolls back.
+        db.commit()
+        db.execute("BEGIN IMMEDIATE")
         if export(db)['events']:
             raise ValueError('destination must be empty')
         for key,obj in data['objects'].items():

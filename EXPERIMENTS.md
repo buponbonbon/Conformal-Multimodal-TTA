@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E271d DONE · PASS 6 regression suites
 - E271c FAILED · Static review cleared both blockers. Regression E264 failed because rollback removed empty schema. Retry E271d.
 - E270c DONE · PASS 18 sources 36 subpanels n8 m5 324 budgets API SQLite restore Chromium
 - E271b DONE · PASS 12 valid, 24 extra fields rejected, 4 missing table cases blocked, explicit migration and 3 history regressions
@@ -455,6 +456,7 @@
 | E271b | DONE | PASS 12 valid, 24 extra fields rejected, 4 missing table cases blocked, explicit migration and 3 history regressions |
 | E270c | DONE | PASS 18 sources 36 subpanels n8 m5 324 budgets API SQLite restore Chromium |
 | E271c | FAILED | Static review cleared both blockers. Regression E264 failed because rollback removed empty schema. Retry E271d. |
+| E271d | DONE | PASS 6 regression suites |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -528,6 +530,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E271d · 2026-12-27T22:11:33Z · v2 · DONE
+Result DONE · PASS 6 regression suites
+
+Base c7fbd92, Python 3.12.14, python v2/E271c.py → results/E271d/. Sửa transaction khởi tạo và nhập tách riêng. Giữ nguyên 6 suite E271c, cùng dữ liệu seed, bắt buộc schema rỗng sau rollback, 0 chấp nhận sai. Không CI.
 ### E271c · 2026-12-27T22:11:02Z · v2 · FAILED
 
 Base 9f78610, Python 3.12.14, python v2/E271c.py → results/E271c/. Phản biện lại bản 9f78610 sau sửa. Đọc diff độc lập, hồi quy kiểm SQLite, web và chống sửa sai. Không chấp nhận lỗi nghiêm trọng chưa xử lý. Không CI.
