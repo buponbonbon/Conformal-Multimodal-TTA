@@ -1,9 +1,10 @@
+# RUN 287b Unchanged E287 after resolving module name collision with v1 verify.py.
 # RUN 287 Generate independent portable 20-comparison proofs on E244 panels, 66 budgets plus monotone E245 anchor.
 # RUN 288 Independent verification of stored witnesses and cuts, replay v1 at 716, compare every bound.
 # RUN 289 Timed upper extraction from the same verified cut bank, once per grid versus subset propagation separately at each of 66 budgets.
 from data import *
 from engine import solve,archive,upper
-from verify import verify
+from auditcheck import verify
 from time import perf_counter
 
 def fixed(cuts,b):
@@ -15,8 +16,8 @@ def fixed(cuts,b):
         a[:,1]|=a[:,0]
     return int(sizes[~blocked].max())
 
-k=int(sys.argv[1])
-out=Path('results/E'+str(k))
+k=int(sys.argv[1][:3])
+out=Path('results/E'+sys.argv[1])
 tot=np.zeros(2)
 sizes=np.zeros(1<<20,dtype='int8')
 for i in range(20):sizes[1<<i:2<<i]=sizes[:1<<i]+1
@@ -64,5 +65,5 @@ if k==289:
     print('PASS' if reduction>=70 else 'HOLD','upper only %.3fs vs %.3fs reduction %.2f%%'%(*tot,reduction))
 else:
     assert len(gaps)==2376
-    if k==288:assert (out/'curve.csv').read_bytes()==Path('results/E287/curve.csv').read_bytes()
+    if k==288:assert (out/'curve.csv').read_bytes()==Path('results/E287b/curve.csv').read_bytes()
     print('PASS 2376 cells m20 width',sum(gaps),'closed',gaps.count(0),'cuts',count)
