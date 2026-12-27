@@ -2,125 +2,13 @@
 
 ## Tiếp tục từ đây
 
-- E310 DONE · PASS research artifacts and local package. HOLD publication, priority, standalone lifetime and fixed-budget replacement
+**ESWA v3 · E272–310 · HOLD công bố** · [Tiêu chí](v3/GATES.md) · [Quyết định](v3/DECISION.md) · [Đối chiếu ưu tiên](v3/CLAIMS.md) · [Bản thảo](results/E310/main.pdf) · [Dashboard](results/E310/frontier.html) · [API](v3/README.md).
 
-- E308b DONE · PASS 6 raw archives and score hashes, E307 table and both five-source intervals reproduced
-
-- E273h DONE · HOLD author index only
-
-- E309c DONE · PASS local scope after signed binding. HOLD priority.
-
-- E273g DONE · HOLD no public author copy found
-
-- E305b DONE · PASS 12 browser jobs submit through rendering p50 0.978s p95 1.348s
-
-- E304b DONE · PASS 72 jobs all verified. End to end p50 628.46 ms p95 912.02 ms
-
-- E303b DONE · PASS 4100 UI states, 8 negative replay cases
-
-- E302c DONE · PASS demo and exports, history, invalid pin, two widths
-
-- E273f DONE · Full text availability requires title check
-
-- E309b DONE · PASS 8 valid, 30 swapped contexts, 2 identity changes, 1 proof change and 3 schema traps rejected
-
-- E273e DONE · Full text availability requires title check
-
-- E277c DONE · HOLD tangent LP exact 33 32
-
-- E273d FAILED · FAILED ModuleNotFoundError: No module named 'bs4'
-
-- E309 DONE · Review in results/E309/REVIEW.md. See disposition before freeze.
-
-- E273c DONE · Public repository lookup 10 responses including retrieval errors
-
-- E308 DONE · PASS clean code 4752 development bounds and 10 external ablations
-
-- E307b DONE · Original five gain 1.16212 CI 1.04394 to 1.26970
-
-- E307 DONE · PASS mean gain 1.17879 decisions bootstrap CI 1.08485 to 1.26970
-
-- E306 DONE · PASS 5 UCI sources and fitted panels hashed
-
-- E286c DONE · PASS 2376 composite bounds independently reconstructed, additional LP cuts 1801
-
-- E305 DONE · PASS 12 browser jobs submit through rendering p50 0.947s p95 1.357s
-
-- E304 DONE · PASS 72 jobs all verified. End to end p50 636.58 ms p95 891.01 ms
-
-- E303 DONE · PASS 4100 UI states, 8 negative replay cases
-
-- E302b DONE · PASS demo and exports, history, invalid pin, two widths
-
-- E302 FAILED · FAILED     at next (eval at evaluate (:311:30), <anonymous>:29:33)
-
-- E301 DONE · PASS 25 events cursor pages and verified store
-
-- E300 DONE · PASS role and project isolation and invalid submissions at both sizes
-
-- E299 DONE · PASS 1024x10 and 1024x20 API roundtrips
-
-- E298 DONE · PASS 6 corrupt snapshots rejected and project filter verified
-
-- E297 DONE · PASS 20 committed events after crash and restore, wrong checkpoint and key rejected
-
-- E296 DONE · PASS 10000 events 1 unique 4 clients 27.26s p50 10.140 p95 15.548 ms
-
-- E295 DONE · PASS valid 30 negative cases rejected 180 false accepts 0
-
-- E294 DONE · PASS valid 30 negative cases rejected 540 false accepts 0
-
-- E293 DONE · PASS valid 30 negative cases rejected 0 false accepts 0
-
-- E292 DONE · PASS replay 144 modified archives. No invariance claim
-
-- E291 DONE · PASS replay 108 modified archives. No invariance claim
-
-- E290 DONE · PASS replay 108 modified archives. No invariance claim
-
-- E289 DONE · PASS upper only 19.512s vs 2.312s reduction 88.15%
-
-- E288 DONE · PASS 2376 cells m20 width 3924 closed 1221 cuts 48600
-
-- E287b DONE · PASS 2376 cells m20 width 3924 closed 1221 cuts 48600
-
-- E287 FAILED · FAILED ImportError: cannot import name 'verify' from 'verify' (/workspace/frontier/budgetlab/verify.py)
-
-- E286b DONE · PASS width 354 exact 2039 of 2376
-
-- E286 DONE · PASS width 797 exact 1765 of 2376 reduction 0.000%
-
-- E285 DONE · PASS width 797 exact 1765 of 2376 reduction 37.096%
-
-- E284 DONE · PASS width 1267 exact 1687 of 2376 reduction 33.873%
-
-- E283 DONE · PASS width 1916 exact 1577 of 2376 reduction 0.000%
-
-- E282 DONE · PASS 800 budgets and all cut lifetimes versus direct pairwise oracle
-
-- E281 DONE · HOLD width 1916 exact 1577 of 2376 reduction 0.000%
-
-- E280 DONE · HOLD width 1916 exact 1577 of 2376 reduction 31.203%
-
-- E279 DONE · PASS width 2785 exact 1399 of 2376 reduction 25.714%
-
-- E278 DONE · PASS width 3749 exact 1216 of 2376 reduction 28.915%
-
-- E277b DONE · HOLD exact m10 m20 33 32
-
-- E277 DONE · HOLD exact m10 m20 33 32
-
-- E276 DONE · PASS 8 open panels classified by live coalition count
-
-- E275 DONE · PASS 72 verified 8 open
-
-- E274 DONE · PASS six citations. Bibliography items 46
-
-- E273b DONE · Screen only. No priority inference
-
-- E273 DONE · Available 3 of 6. Review identity manually
-
-- E272 DONE · Available 4 of 6. Review identity manually
+- E310 khóa artifacts tại c9ef01e. 47 tài liệu, đã trích cả sáu nguồn chồng chéo. Thiếu toàn văn Satoh–Uno. Chưa gửi tạp chí.
+- E309b–c đã sửa và phản biện lại ràng buộc biên nhận. Chỉ nghiệm thu dịch vụ nghiên cứu cục bộ. E304b 72/72 HTTP, E303b 4.100 trạng thái web.
+- E308 và E308b tái lập 4.752 ô phát triển từ các bộ điểm có hash và huấn luyện lại sáu nguồn UCI. E307b giảm 1,16212 quyết định về độ rộng so với đơn/đôi, giữ nguyên witness, năm nguồn ban đầu. Không dùng để xác nhận riêng bước LP.
+- E286b–c offline m10 đạt 2.039/2.376, tổng rộng 354. E288 m20 đạt 1.221/2.376 sau neo. E281 allowance động không cải thiện. E277c 33 và 32 trên 36 chưa đạt ngưỡng thay v1.
+- Lưu đủ 60 mục, kể cả lỗi và HOLD ở bảng giai đoạn và nhật ký phía dưới. Mở lại nghiên cứu từ E311 nếu có dữ liệu hoặc phương pháp mới. Giữ nguyên 3e1f947 và 6d76c46.
 
 **V2 · E249–271 và bổ sung** · [Kết luận](v2/README.md) · [Báo cáo](results/E270e/frontier.html). Giữ ESWA v1 ở 3e1f947. E269 giảm 78,58% thời gian cùng phương pháp, không thay v1. E270b đóng 1076 trên 2376 ô. E271d qua hồi quy sau phản biện. HOLD novelty. Tiếp theo khóa xác nhận trên nguồn mới.
 
