@@ -1,0 +1,100 @@
+{
+  "('crossref', 'AUROC label budget certification model selection')": [
+    {
+      "title": [
+        "Table 2: AUROC of different variation model in ablation study."
+      ],
+      "DOI": "10.7717/peerj.17396/table-2"
+    },
+    {
+      "title": [
+        "Figure 2: AUROC of the model for NAFLD risk assessment."
+      ],
+      "DOI": "10.7717/peerj.13022/fig-2"
+    },
+    {
+      "title": [
+        "Table S1: per-model metrics"
+      ],
+      "DOI": "10.1088/2632-2153/aeb9a5/data2"
+    },
+    {
+      "DOI": "10.1523/eneuro.0117-22.2022.f1-1"
+    },
+    {
+      "title": [
+        "Singular model selection for trustworthy label-free classifier evaluation"
+      ],
+      "DOI": "10.21203/rs.3.rs-10101757/v1"
+    }
+  ],
+  "('crossref', 'parametric maximum feasible subsystem conflict hypergraph')": [
+    {
+      "title": [
+        "Sparse Recovery, Classification, and Data Compression via Improved Maximum Feasible Subsystem Algorithms"
+      ],
+      "DOI": "10.22215/etd/2021-14748"
+    },
+    {
+      "title": [
+        "A Maximum Feasible Subsystem for Globally Optimal 3D Point Cloud Registration"
+      ],
+      "DOI": "10.3390/s18020544"
+    },
+    {
+      "title": [
+        "Introduction"
+      ],
+      "DOI": "10.11126/stanford/9781503603677.003.0001"
+    },
+    {
+      "title": [
+        "MAXimum Feasible Subsystem Recovery of Compressed ECG Signals"
+      ],
+      "DOI": "10.1109/memea49120.2020.9137337"
+    },
+    {
+      "title": [
+        "Biological Data Classification via Faster MAXimum Feasible Subsystem Algorithm"
+      ],
+      "DOI": "10.1109/memea52024.2021.9478696"
+    }
+  ],
+  "('crossref', 'proof logging hitting set optimality certificates')": [
+    {
+      "title": [
+        "Hitting Set"
+      ],
+      "DOI": "10.1007/springerreference_57698"
+    },
+    {
+      "title": [
+        "&lt;div&gt;\n Sufficient Disclosure as a Hitting-Set Problem:\n&lt;/div&gt;\n&lt;div&gt;\n Identification Diameter, Certificates of Impossibility, and Finite Post-processing of a Public Record\n&lt;/div&gt;"
+      ],
+      "DOI": "10.2139/ssrn.7462358"
+    },
+    {
+      "title": [
+        "Approximation of geometric set packing and hitting set problems"
+      ],
+      "DOI": "10.26481/dis.20030924sk"
+    },
+    {
+      "title": [
+        "A posteriori certificates of Pareto optimality in finite multi-objective optimisation"
+      ],
+      "DOI": "10.21203/rs.3.rs-10071871/v1"
+    },
+    {
+      "title": [
+        "When does a lower bound solve the distributed assembly flowshop? Optimality certificates, rates, a sharp threshold and 22 new optimality proofs"
+      ],
+      "DOI": "10.21203/rs.3.rs-11639999/v1"
+    }
+  ],
+  "('crossref', 'contrastive explanations hitting set duality')": "HTTP Error 429: Too Many Requests",
+  "('openalex', 'AUROC label budget certification model selection')": "HTTP Error 429: Too Many Requests",
+  "('openalex', 'parametric maximum feasible subsystem conflict hypergraph')": "HTTP Error 429: Too Many Requests",
+  "('openalex', 'proof logging hitting set optimality certificates')": "HTTP Error 429: Too Many Requests",
+  "('openalex', 'contrastive explanations hitting set duality')": "HTTP Error 429: Too Many Requests"
+}

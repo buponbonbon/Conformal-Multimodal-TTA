@@ -1,0 +1,5 @@
+('crossref', 'AUROC label budget certification model selection')
+10.7717/peerj.17396/table-2 ['Table 2: AUROC of different variation model in ablation study.']
+10.7717/peerj.13022/fig-2 ['Figure 2: AUROC of the model for NAFLD risk assessment.']
+10.1088/2632-2153/aeb9a5/data2 ['Table S1: per-model metrics']
+KeyError: 'title'
