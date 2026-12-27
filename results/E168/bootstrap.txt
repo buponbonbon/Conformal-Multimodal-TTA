@@ -1,0 +1,14 @@
+sources 20 speed 19.13503343117185 [12.610911  28.3661915] sign BinomTestResult(k=20, n=20, alternative='two-sided', statistic=1.0, pvalue=1.9073486328125e-06)
+     count  <lambda_0>
+k                     
+8        4           2
+12       4           2
+16       5           2
+24       9           2
+32      11           4
+64      17           6
+128     20           6
+          calls        ms
+method                   
+all     32513.0  375.8966
+search    345.0    5.7573

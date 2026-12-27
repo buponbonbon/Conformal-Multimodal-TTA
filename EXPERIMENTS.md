@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E169 RUNNING · G7 local planner and independent brute test on 120 random cases plus witness and 24 hidden. G3 stress 1000 random tied score panels vs brute.
+- E168 DONE · 126 comparisons matched on k8 and k12. Three general engines only. Source speed 19.135 CI 12.61 to 28.37. 20 of 20 sources positive.
 - E167 DONE · 147 matched grids including 70 open, 21 small direct checks. No timeouts. Peak process 83860 KiB.
 - E166 DONE · Both UCI recoveries valid. 21 eligible tasks. Training sizes at least 50.
 - E165 DONE · 20 valid score pairs but liver only 17 training rows excluded by gate. Two LIBSVM 404s. Five large sources.
@@ -218,6 +220,8 @@
 | E165 | DONE | 20 valid score pairs but liver only 17 training rows excluded by gate. Two LIBSVM 404s. Five large sources. |
 | E166 | DONE | Both UCI recoveries valid. 21 eligible tasks. Training sizes at least 50. |
 | E167 | DONE | 147 matched grids including 70 open, 21 small direct checks. No timeouts. Peak process 83860 KiB. |
+| E168 | DONE | 126 comparisons matched on k8 and k12. Three general engines only. Source speed 19.135 CI 12.61 to 28.37. 20 of 20 sources positive. |
+| E169 | RUNNING | G7 local planner and independent brute test on 120 random cases plus witness and 24 hidden. G3 stress 1000 random tied score panels vs brute. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -604,6 +608,16 @@ G2 retry sonar and ionosphere from UCI. Exclude liver from all comparisons. · r
 147 matched grids including 70 open, 21 small direct checks. No timeouts. Peak process 83860 KiB.
 
 G3 G5 G6 binary search per group on monotone root branch score, extreme second query. Compare full pair scan, direct enumeration k8. End to end from scores including ranks. 10 s per method. Seed 16501. · results/E167
+
+### E168 · 2026-12-27T07:09:10Z · DONE
+
+126 comparisons matched on k8 and k12. Three general engines only. Source speed 19.135 CI 12.61 to 28.37. 20 of 20 sources positive.
+
+G4 three exact backends at k8 and k12 using forbidden assignments for failure, timeout 10s per cell. Compare E167. G6 bootstrap and sign test. · results/E168
+
+### E169 · 2026-12-27T07:09:55Z · RUNNING
+
+G7 local planner and independent brute test on 120 random cases plus witness and 24 hidden. G3 stress 1000 random tied score panels vs brute. · results/E169
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
