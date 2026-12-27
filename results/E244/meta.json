@@ -1,0 +1,475 @@
+{
+ "iis": {
+  "title": [
+   "On the maximum feasible subsystem problem, IISs and IIS-hypergraphs"
+  ],
+  "author": [
+   {
+    "given": "Edoardo",
+    "family": "Amaldi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marc E.",
+    "family": "Pfetsch",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Leslie E.",
+    "family": "Trotter, Jr.",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Mathematical Programming"
+  ],
+  "DOI": "10.1007/s10107-002-0363-5",
+  "published": {
+   "date-parts": [
+    [
+     2003,
+     3,
+     1
+    ]
+   ]
+  },
+  "volume": "95",
+  "page": "533-554"
+ },
+ "proof": {
+  "title": [
+   "Certifying Parity Reasoning Efficiently Using Pseudo-Boolean Proofs"
+  ],
+  "author": [
+   {
+    "given": "Stephan",
+    "family": "Gocht",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jakob",
+    "family": "Nordstr\u00f6m",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Proceedings of the AAAI Conference on Artificial Intelligence"
+  ],
+  "DOI": "10.1609/aaai.v35i5.16494",
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     18
+    ]
+   ]
+  },
+  "volume": "35",
+  "page": "3768-3777"
+ },
+ "highs": {
+  "title": [
+   "Parallelizing the dual revised simplex method"
+  ],
+  "author": [
+   {
+    "given": "Q.",
+    "family": "Huangfu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J. A. J.",
+    "family": "Hall",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Mathematical Programming Computation"
+  ],
+  "DOI": "10.1007/s12532-017-0130-5",
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     12,
+     14
+    ]
+   ]
+  },
+  "volume": "10",
+  "page": "119-142"
+ },
+ "rf": {
+  "title": [
+   "Random Forests"
+  ],
+  "author": [
+   {
+    "given": "Leo",
+    "family": "Breiman",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Machine Learning"
+  ],
+  "DOI": "10.1023/a:1010933404324",
+  "published": {
+   "date-parts": [
+    [
+     2001,
+     10
+    ]
+   ]
+  },
+  "volume": "45",
+  "page": "5-32"
+ },
+ "extra": {
+  "title": [
+   "Extremely randomized trees"
+  ],
+  "author": [
+   {
+    "given": "Pierre",
+    "family": "Geurts",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Damien",
+    "family": "Ernst",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Louis",
+    "family": "Wehenkel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Machine Learning"
+  ],
+  "DOI": "10.1007/s10994-006-6226-1",
+  "published": {
+   "date-parts": [
+    [
+     2006,
+     3,
+     2
+    ]
+   ]
+  },
+  "volume": "63",
+  "page": "3-42"
+ },
+ "adaptive": {
+  "title": [
+   "Adaptive Submodular Ranking and Routing"
+  ],
+  "author": [
+   {
+    "given": "Fatemeh",
+    "family": "Navidi",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Industrial and Operations Engineering, University of Michigan, Ann Arbor, Michigan 48109"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Prabhanjan",
+    "family": "Kambadur",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bloomberg LP, New York, New York 10022"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9514-5581",
+    "authenticated-orcid": false,
+    "given": "Viswanath",
+    "family": "Nagarajan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Industrial and Operations Engineering, University of Michigan, Ann Arbor, Michigan 48109"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Operations Research"
+  ],
+  "DOI": "10.1287/opre.2019.1889",
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     5
+    ]
+   ]
+  },
+  "volume": "68",
+  "page": "856-877"
+ },
+ "stoch": {
+  "title": [
+   "Adaptivity Gaps for\u00a0the\u00a0Stochastic Boolean Function Evaluation Problem"
+  ],
+  "author": [
+   {
+    "given": "Lisa",
+    "family": "Hellerstein",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Devorah",
+    "family": "Kletenik",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Naifeng",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "R. Teal",
+    "family": "Witter",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Lecture Notes in Computer Science",
+   "Approximation and Online Algorithms"
+  ],
+  "DOI": "10.1007/978-3-031-18367-6_10",
+  "published": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "volume": null,
+  "page": "190-210"
+ },
+ "cert": {
+  "title": [
+   "Complexity measures and decision tree complexity: a survey"
+  ],
+  "author": [
+   {
+    "given": "Harry",
+    "family": "Buhrman",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ronald",
+    "family": "de Wolf",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Theoretical Computer Science"
+  ],
+  "DOI": "10.1016/s0304-3975(01)00144-x",
+  "published": {
+   "date-parts": [
+    [
+     2002,
+     10
+    ]
+   ]
+  },
+  "volume": "288",
+  "page": "21-43"
+ },
+ "mip": {
+  "title": [
+   "mplrs: A scalable parallel vertex/facet enumeration code"
+  ],
+  "author": [
+   {
+    "given": "David",
+    "family": "Avis",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Charles",
+    "family": "Jordan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Mathematical Programming Computation"
+  ],
+  "DOI": "10.1007/s12532-017-0129-y",
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     9
+    ]
+   ]
+  },
+  "volume": "10",
+  "page": "267-302"
+ },
+ "scip": "HTTP Error 404: Not Found"
+}
