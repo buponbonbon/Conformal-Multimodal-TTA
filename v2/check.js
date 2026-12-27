@@ -9,7 +9,9 @@ function requireTrue(ok){if(!ok)throw Error('Chứng thư hoặc mã kiểm tra 
 const range=n=>Array.from({length:n},(_,i)=>i)
 const bits=x=>range(12).filter(i=>x>>i&1)
 const pop=x=>bits(x).length
-async function replay({archive:a,proof:p},key){
+async function replay(packet,key){
+    requireTrue(canonical(Object.keys(packet).sort())==='["archive","proof"]')
+    const {archive:a,proof:p}=packet
     const n=a.labels.length,m=a.pairs.length
     requireTrue(n>0&&n<=12&&m>0&&m<=8&&Array.isArray(a.labels)&&Array.isArray(a.pairs))
     requireTrue(a.labels.every(v=>v===0||v===1)&&a.pairs.every(pair=>Array.isArray(pair)&&pair.length===2&&
@@ -49,6 +51,6 @@ async function replay({archive:a,proof:p},key){
             rows:witness[coalition],deletions:sub.map(h=>witness[h])})
     }
     const expected={version:2,archive:await sha(a),minimum,flips,frontier,conflicts}
-    requireTrue(canonical(expected)===canonical(p)&&await sha({archive:a,proof:p})===key)
+    requireTrue(canonical(expected)===canonical(p)&&await sha(packet)===key)
     return expected
 }

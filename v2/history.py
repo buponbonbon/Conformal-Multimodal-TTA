@@ -9,14 +9,27 @@ from replay import verify
 ROOT='0'*64
 
 
-def initialize(db):
-    migrate=not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='events'").fetchone()
+def initialize(db, *, allow_legacy=False):
+    version=db.execute('PRAGMA user_version').fetchone()[0]
+    tables={row[0] for row in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    required={'audits','events'}
+    if version not in (0,2) or (version==2 and not required<=tables):
+        raise ValueError('missing tables or unsupported version')
+    migrate='audits' in tables and 'events' not in tables
+    if migrate and not allow_legacy:
+        raise ValueError('unversioned archive needs explicit legacy migration')
+    if 'events' in tables and 'audits' not in tables:
+        raise ValueError('missing audits')
+    if not db.in_transaction:
+        db.execute('BEGIN IMMEDIATE')
     db.execute('CREATE TABLE IF NOT EXISTS audits(id TEXT PRIMARY KEY, body BLOB NOT NULL)')
     db.execute('CREATE TABLE IF NOT EXISTS events(seq INTEGER PRIMARY KEY, audit TEXT NOT NULL, kind TEXT NOT NULL, head TEXT NOT NULL)')
     if migrate:
         for key, in db.execute('SELECT id FROM audits ORDER BY rowid'):
             read(db,key)
             append(db,key,'legacy')
+    export(db)
+    db.execute('PRAGMA user_version=2')
 
 
 def read(db,key):

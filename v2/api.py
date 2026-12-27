@@ -92,14 +92,14 @@ class Handler(BaseHTTPRequestHandler):
         self.reply(200,obj['proof']['conflicts'] if match[2] else obj)
 
 
-def server(path,port=0):
+def server(path,port=0,*,allow_legacy=False):
     with closing(sqlite3.connect(path)) as db, db:
-        initialize(db)
+        initialize(db,allow_legacy=allow_legacy)
     http = HTTPServer(('127.0.0.1',port),Handler)
     http.path = path
     return http
 
 
 if __name__=='__main__':
-    with server(sys.argv[1],8080) as http:
+    with server(sys.argv[1],8080,allow_legacy=sys.argv[2:]==["--migrate-legacy"]) as http:
         http.serve_forever()

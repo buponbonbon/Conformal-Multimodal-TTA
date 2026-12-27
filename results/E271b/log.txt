@@ -1,0 +1,4 @@
+PASS events 16 objects 8 restart and restore equal
+PASS events 16 objects 8 restart and restore equal
+PASS events 17 objects 8 restart and restore equal
+PASS 12 valid, 24 extra fields rejected, 4 missing table cases blocked, explicit migration and 3 history regressions

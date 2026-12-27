@@ -13,8 +13,8 @@ from frontier import digest
 
 
 @contextmanager
-def running(path):
-    with server(path) as http:
+def running(path,*,allow_legacy=False):
+    with server(path,allow_legacy=allow_legacy) as http:
         t=Thread(target=http.serve_forever)
         t.start()
         def call(path='/history',data=None,expected=(200,201)):
@@ -42,7 +42,7 @@ def check(k):
                 db.execute('CREATE TABLE audits(id TEXT PRIMARY KEY, body BLOB NOT NULL)')
                 obj=requests[-1]
                 db.execute('INSERT INTO audits VALUES (?,?)',(digest(obj),encode(obj)))
-        with running(path) as call:
+        with running(path,allow_legacy=k==261) as call:
             def send(data):
                 return call('/audits',data)
             with ThreadPoolExecutor(4 if k==260 else 1) as pool:
