@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E203 DONE · 100 exhaustive panels all bounds valid including ties and constants.
+- E202 DONE · Kuboyama Thm 3 establishes sorted prelabel gains. Scope shifted to simultaneous unknown verdicts with coupled answer choices. Crossref search inconclusive on priority.
 **ESWA NO-GO E201** · [Báo cáo và cận dưới](eswa/DECISION.md). Giữ audit-v1.0 cho Applied Intelligence. Thử nghiệm này không thay đổi bản thảo đã khóa.
 
 - E201 DONE · Verified all seven dual certificates without LP via sorted counts and integer arithmetic. 12870 exceeds target 12543.
@@ -292,6 +294,8 @@
 | E199 | DONE | LP argument list negation TypeError before results. Retry with NumPy conversion. |
 | E200 | DONE | 100 exhaustive tests passed. Lower bound 12870 total, hence 7.656 percent maximum saving vs 13937 in this setting. |
 | E201 | DONE | Verified all seven dual certificates without LP via sorted counts and integer arithmetic. 12870 exceeds target 12543. |
+| E202 | DONE | Kuboyama Thm 3 establishes sorted prelabel gains. Scope shifted to simultaneous unknown verdicts with coupled answer choices. Crossref search inconclusive on priority. |
+| E203 | DONE | 100 exhaustive panels all bounds valid including ties and constants. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -882,6 +886,18 @@ E199 retry with array RHS, same brute and real instances. · results/E200
 Verified all seven dual certificates without LP via sorted counts and integer arithmetic. 12870 exceeds target 12543.
 
 Export dual weights and check independently via rank order statistics and integer arithmetic without LP. Reconcile every primary count. · results/E201
+
+### E202 · 2026-12-27T16:47:08Z · DONE
+
+Kuboyama Thm 3 establishes sorted prelabel gains. Scope shifted to simultaneous unknown verdicts with coupled answer choices. Crossref search inconclusive on priority.
+
+Prelabel prior art. Review Kuboyama theorem 3, score-dependent certificates, simultaneous unknown outcomes and label-free budget tests. · results/E202
+
+### E203 · 2026-12-27T16:47:42Z · DONE
+
+100 exhaustive panels all bounds valid including ties and constants.
+
+Construct rational dual proof for every polarity, test 100 tied eight-row panels and 2–4 contrasts plus constant cases. Exhaustive all partial assignments. · results/E203
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

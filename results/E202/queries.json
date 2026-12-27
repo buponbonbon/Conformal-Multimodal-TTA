@@ -1,0 +1,480 @@
+{
+ "certificates budgets selective prediction how many labels does model choice need": [
+  {
+   "title": [
+    "How many labels does a trustworthy LLM judge need in a new domain? A large-scale audit of risk-controlled judging under task shift"
+   ],
+   "DOI": "10.21203/rs.3.rs-12004326/v1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      22
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Review for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v1/review1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Review for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v2/review2",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      28
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Review for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v1/review2",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Review for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v2/review1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      17
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Decision letter for \"How many labels do you need? A decision framework for cross-habitat marine biodiversity monitoring\""
+   ],
+   "DOI": "10.1002/2688-8319.70348/v2/decision1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      6
+     ]
+    ]
+   }
+  }
+ ],
+ "joint label acquisition lower bound active model comparison": [
+  {
+   "title": [
+    "Figure 9: Comparison between the optimized model with perturbation lower bound\n                      <i>\u025b</i>\n                      =5 and the baseline model with\n                      <i>\u025b</i>\n                      =1\u20138."
+   ],
+   "DOI": "10.7717/peerjcs.2904/fig-9"
+  },
+  {
+   "title": [
+    "On the lower bound for minimum comparison selection"
+   ],
+   "DOI": "10.21136/am.1978.103726",
+   "published": {
+    "date-parts": [
+     [
+      1978
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Model-Independent Lower Bound on Variance Swaps"
+   ],
+   "DOI": "10.2139/ssrn.1493722",
+   "published": {
+    "date-parts": [
+     [
+      2009
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Constructive Model-Free Lower Bound for Bermudan Options"
+   ],
+   "DOI": "10.2139/ssrn.7751942",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Cramer-Rao Lower Bound for Passive and Active Imaging Systems"
+   ],
+   "DOI": "10.1364/isa.2011.iwb4",
+   "published": {
+    "date-parts": [
+     [
+      2011
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Multisensor Target Acquisition Model Comparison"
+   ],
+   "DOI": "10.21236/ada053048",
+   "published": {
+    "date-parts": [
+     [
+      1977,
+      11,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "minimum certificate complexity partial assignments multi output Boolean functions": [
+  {
+   "title": [
+    "An entropy measure for the complexity of multi-output Boolean functions"
+   ],
+   "DOI": "10.1109/dac.1990.114870"
+  },
+  {
+   "title": [
+    "Certificate complexity of elementary symmetric Boolean functions"
+   ],
+   "DOI": "10.1016/j.tcs.2022.09.034",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "An entropy measure for the complexity of multi-output Boolean functions"
+   ],
+   "DOI": "10.1145/123186.123282",
+   "published": {
+    "date-parts": [
+     [
+      1990
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Partial Boolean Functions With Exact Quantum Query Complexity One"
+   ],
+   "DOI": "10.3390/e23020189",
+   "published": {
+    "date-parts": [
+     [
+      2021,
+      2,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "The Complexity of Boolean Functions"
+   ],
+   "DOI": "10.1007/3-540-27477-4_16"
+  },
+  {
+   "title": [
+    "Boolean functions with a simple certificate for CNF complexity"
+   ],
+   "DOI": "10.1016/j.dam.2011.05.013",
+   "published": {
+    "date-parts": [
+     [
+      2012,
+      3
+     ]
+    ]
+   }
+  }
+ ],
+ "cost efficient evaluation multiple classifiers active testing reuse labels": [
+  {
+   "title": [
+    "Figure 2: Classification accuracy for the classifiers on species (9 labels) and genus (5 labels)."
+   ],
+   "DOI": "10.7717/peerj.6101/fig-2"
+  },
+  {
+   "title": [
+    "Imperfect labels and imperfect classifiers"
+   ],
+   "DOI": "10.54337/aau812590654"
+  },
+  {
+   "title": [
+    "Stacking Model\u2010Based Classifiers for Dealing With Multiple Sets of Noisy Labels"
+   ],
+   "DOI": "10.1002/bimj.70042",
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      3,
+      12
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Developing an Active Learning algorithm for learning Bayesian classifiers under the Multiple Instance Learning scenario"
+   ],
+   "DOI": "10.2172/1821545",
+   "published": {
+    "date-parts": [
+     [
+      2020,
+      10,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Test standards reuse for structured and cost-efficient dependability management of system-on-chips"
+   ],
+   "DOI": "10.3990/1.9789036545273"
+  },
+  {
+   "title": [
+    "Consumer-Friendly Labels"
+   ],
+   "DOI": "10.1520/jte11273j",
+   "published": {
+    "date-parts": [
+     [
+      1988,
+      11,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "AUC comparison verification bias selective missing labels confidence bounds": [
+  {
+   "title": [
+    "AUC confidence bounds for performance evaluation of Brain-Computer Interface"
+   ],
+   "DOI": "10.1109/bmei.2010.5639671",
+   "published": {
+    "date-parts": [
+     [
+      2010,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Frequentist versus Bayesian approaches for AUC Confidence Intervals bounds"
+   ],
+   "DOI": "10.1109/isspa.2010.5605530",
+   "published": {
+    "date-parts": [
+     [
+      2010,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Improved Tail Bounds for Missing Mass and Confidence Intervals for Good-Turing Estimator"
+   ],
+   "DOI": "10.1109/ncc.2019.8732184",
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Conflict aware abstention does not improve selective accuracy over confidence ranking in FEVER claim verification"
+   ],
+   "DOI": "10.21203/rs.3.rs-11110025/v1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "On the Coverage Probability of Bias-Corrected Confidence Bounds"
+   ],
+   "DOI": "10.1109/aparm49247.2020.9209464",
+   "published": {
+    "date-parts": [
+     [
+      2020,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Confidence-based Weighted Loss for Multi-label Classification with Missing Labels"
+   ],
+   "DOI": "10.1145/3372278.3390728",
+   "published": {
+    "date-parts": [
+     [
+      2020,
+      6,
+      8
+     ]
+    ]
+   }
+  }
+ ],
+ "prelabel budget lower bounds model auditing certificates": [
+  {
+   "title": [
+    "Observation Interfaces and Geometric Certificates for Computational Lower Bounds"
+   ],
+   "DOI": "10.21203/rs.3.rs-11590600/v1",
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Tight Lower Bounds for the Multi-Secretary Problem via Bellman Certificates"
+   ],
+   "DOI": "10.2139/ssrn.6772762",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Regret lower bounds for budget-constrained sequential method selection"
+   ],
+   "DOI": "10.2139/ssrn.7274314",
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Model Theory and Lower Bounds"
+   ],
+   "DOI": "10.1017/9781108242066.022",
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      3,
+      28
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Cram\u00e9r-Rao Lower Bounds of Model-Based Electrocardiogram Parameter Estimation"
+   ],
+   "DOI": "10.36227/techrxiv.15176139.v4",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      8,
+      25
+     ]
+    ]
+   }
+  },
+  {
+   "title": [
+    "Cram\u00e9r-Rao Lower Bounds of Model-Based Electrocardiogram Parameter Estimation"
+   ],
+   "DOI": "10.36227/techrxiv.15176139",
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      8,
+      25
+     ]
+    ]
+   }
+  }
+ ]
+}
