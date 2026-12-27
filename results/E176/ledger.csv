@@ -1,0 +1,124 @@
+key,doi,source,title
+mann,10.1214/aoms/1177730491,E161,On a test of whether one of two random variables is stochastically larger than the other
+hanley,10.1148/radiology.143.1.7063747,E161,The meaning and use of the area under a receiver operating characteristic (ROC) curve
+delong,10.2307/2531595,E161,Comparing the areas under two or more correlated receiver operating characteristic curves: A nonparametric approach
+fawcett,10.1016/j.patrec.2005.10.010,E162 archived,An introduction to ROC analysis
+proc,10.1186/1471-2105-12-77,E161,pROC: An open-source package for R and S+ to analyze and compare ROC curves
+hand,10.1007/s10994-009-5119-5,E161,Measuring classifier performance: A coherent alternative to the area under the ROC curve
+davis,10.1145/1143844.1143874,E161,The relationship between Precision-Recall and ROC curves
+saito,10.1371/journal.pone.0118432,E161,The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets
+van,10.1186/s12916-019-1466-7,E161,Calibration: The Achilles heel of predictive analytics
+vickers,10.1177/0272989x06295361,E161,Decision curve analysis: A novel method for evaluating prediction models
+krenn,10.1038/s41592-023-02151-z,E161,Metrics reloaded: Recommendations for image analysis validation
+pit,10.1038/s41592-023-02150-0,E161,Understanding metric-related pitfalls in image analysis validation
+kermany,10.1016/j.cell.2018.02.010,E162 archived,Identifying medical diagnoses and treatable diseases by image-based deep learning
+maj,10.1148/radiol.2019191293,E162 archived,Chest radiograph interpretation with deep learning models: Assessment with radiologist-adjudicated reference standards and population-adjusted evaluation
+nab,10.1038/s41598-021-93967-2,E161,Deep learning for distinguishing normal versus abnormal chest radiographs and generalization to two unseen diseases tuberculosis and COVID-19
+shih,10.1148/ryai.2019180041,E161,Augmenting the National Institutes of Health chest radiograph dataset with expert annotations of possible pneumonia
+wang,10.1109/cvpr.2017.369,E162 archived,ChestX-ray8: Hospital-scale chest X-ray database and benchmarks on weakly-supervised classification and localization of common thorax diseases
+he,10.1109/cvpr.2016.90,E161,Deep residual learning for image recognition
+huang,10.1109/cvpr.2017.243,E162 archived,Densely connected convolutional networks
+irvin,10.1609/aaai.v33i01.3301590,E161,CheXpert: A large chest radiograph dataset with uncertainty labels and expert comparison
+mimic,10.1038/s41597-019-0322-0,E162 archived,"MIMIC-CXR, a de-identified publicly available database of chest radiographs with free-text reports"
+pad,10.1016/j.media.2020.101797,E161,PadChest: A large chest X-ray image dataset with multi-label annotated reports
+vin,10.1038/s41597-022-01498-w,E161,VinDr-CXR: An open dataset of chest X-rays with radiologist's annotations
+zech,10.1371/journal.pmed.1002683,E161,Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: A cross-sectional study
+under,10.1038/s41591-021-01595-0,E161,Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations
+gichoya,10.1016/s2589-7500(22)00063-2,E162 archived,AI recognition of patient race in medical imaging: A modelling study
+shortcut2,10.1038/s42256-020-00257-z,E162 archived,Shortcut learning in deep neural networks
+litjens,10.1016/j.media.2017.07.005,E162 archived,A survey on deep learning in medical image analysis
+liu,10.1016/s2589-7500(19)30123-2,E161,A comparison of deep learning performance against health-care professionals in detecting diseases from medical imaging: A systematic review and meta-analysis
+nagendran,10.1136/bmj.m689,E162 archived,"Artificial intelligence versus clinicians: Systematic review of design, reporting standards, and claims of deep learning studies"
+kelly,10.1186/s12916-019-1426-2,E162 archived,Key challenges for delivering clinical impact with artificial intelligence
+confident,10.1613/jair.1.12125,E162 archived,Confident learning: Estimating uncertainty in dataset labels
+noise,10.1109/tnnls.2013.2292894,E162 archived,Classification in the presence of label noise: A survey
+stard,10.1136/bmj.h5527,E161,STARD 2015: An updated list of essential items for reporting diagnostic accuracy studies
+tripod,10.1136/bmj-2023-078378,E162 archived,TRIPOD+AI statement: Updated guidance for reporting clinical prediction models that use regression or machine learning methods
+claim,10.1148/ryai.2020200029,E162 archived,Checklist for Artificial Intelligence in Medical Imaging (CLAIM): A guide for authors and reviewers
+claim24,10.1148/ryai.240300,E162 archived,Checklist for Artificial Intelligence in Medical Imaging (CLAIM): 2024 update
+decide,10.1038/s41591-022-01772-9,E162 archived,Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI
+consort,10.1038/s41591-020-1034-x,E162 archived,Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: The CONSORT-AI extension
+bias,10.7326/m18-1376,E161,PROBAST: A tool to assess the risk of bias and applicability of prediction model studies
+ben,10.1287/opre.1030.0065,E161,The price of robustness
+k,10.1007/978-1-4684-2001-2_9,E162 archived,Reducibility among combinatorial problems
+chvatal,10.1287/moor.4.3.233,E162 archived,A greedy heuristic for the set-covering problem
+efron,10.1214/aos/1176344552,E161,Bootstrap methods: Another look at the jackknife
+scipy,10.1038/s41592-019-0686-2,E162 archived,SciPy 1.0: Fundamental algorithms for scientific computing in Python
+numpy,10.1038/s41586-020-2649-2,E162 archived,Array programming with NumPy
+highs,10.1007/s12532-017-0130-5,E162 archived,Parallelizing the dual revised simplex method
+kossen21a,,E162 page,Active testing: Sample-efficient model evaluation
+tan19a,,E162 page,EfficientNet: Rethinking model scaling for convolutional neural networks
+recht19a,,E162 page,Do ImageNet classifiers generalize to ImageNet?
+lipton18a,,E162 page,Detecting and correcting for label shift with black box predictors
+jiang18c,,E162 page,MentorNet: Learning data-driven curriculum for very deep neural networks on corrupted labels
+pervasive,,E162 page,Pervasive label errors in test sets destabilize machine learning benchmarks
+gorji,10.1609/aaai.v36i5.20507,E162 archived,Sufficient reasons for classifier decisions in the presence of domain constraints
+yang,10.1145/3580305.3599356,E162 archived,Fragility index: A new approach for binary classification
+pan,,E162 page,Chest X-Ray Pneumonia Detection: DenseNet-121 vs. Baseline Models
+labels,,E170 pinned mirror,Four Findings and All Findings expert annotation tables
+sunroc,10.1002/sim.70327,E162 archived,Likelihood-Based Non-Parametric Receiver Operating Characteristic Curve Analysis in the Presence of Imperfect Reference Standard
+zou,10.1002/sim.70377,E162 archived,Validation of a Risk-Prediction Model in the Presence of Outcome Misclassification
+wu,10.1002/sim.10109,E162 archived,Sample size calculation for comparing two screening tests when the gold standard is missing at random
+wanglabel,10.1109/jbhi.2023.3237033,E162 archived,Meta-Probability Weighting for Improving Reliability of DNNs to Label Noise
+wangret,10.2196/52506,E162 archived,Impact of Gold-Standard Label Errors on Evaluating Performance of Deep Learning Models in Diabetic Retinopathy Screening: Nationwide Real-World Validation Study
+gender,10.1016/j.jbi.2024.104692,E162 archived,Evaluating gender bias in ML-based clinical risk prediction models: A study on multiple use cases at different hospitals
+kub,10.48550/arxiv.2609.18622,E161,How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction
+goyal,10.5281/zenodo.23812960,E161,Certified Model Ranking under Limited Label Errors
+li,10.48550/arxiv.2612.01729,E161,Certifying Remaining AUC with Selective Verification
+rerank,10.48550/arxiv.2610.24347,E161,Exact Risk Certificates for Pairwise-Judged Reranking
+minami,10.15807/jorsj.62.109,E161,Separable convex resource allocation problem with L1-distance constraint
+ando,10.15807/jorsj.38.362,E161,A greedy algorithm for minimizing a separable convex function over a finite jump system
+murota,10.1137/040618710,E161,M-Convex Functions on Jump Systems: A General Framework for Minsquare Graph Factor Problem
+shioura,10.1137/060656899,E161,Polynomial-Time Algorithms for Linear and Convex Optimization on Jump Systems
+archer,10.48550/arxiv.2612.01868,E161,Adaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation
+poss,10.1007/s10288-012-0217-9,E161,Robust combinatorial optimization with variable budgeted uncertainty
+pfeiffer,10.1002/bimj.201800240,E161,Estimating the decision curve and its precision from three study designs
+humphrey,10.1093/mnrasl/slac120,E161,Machine-learning classification of astronomical sources: estimating F1-score in the absence of ground truth
+cheung,10.1007/978-3-319-59250-3_13,E161,Verifying Integer Programming Results
+fulkerson,10.2140/pjm.1965.15.835,E161,Incidence matrices and interval graphs
+waegeman,,E162 page,On the Bayes-Optimality of F-Measure Maximizers
+apperf,,E162 page,AP-Perf: Incorporating Generic Performance Metrics in Differentiable Learning
+garrido,10.1016/j.eswa.2017.09.045,E161,A Robust profit measure for binary classification model evaluation
+nicholson,10.1016/j.eswa.2016.09.003,E161,Label noise correction and application in crowdsourcing
+sbfe,10.1137/1.9781611973402.107,E161,Approximation Algorithms for Stochastic Boolean Function Evaluation and Stochastic Submodular Set Cover
+gapCE,10.1007/978-3-031-18367-6_10,E161,Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem
+simpleCE,10.1137/22m1523492,E161,Simple Algorithms for Stochastic Score Classification with Small Approximation Ratios
+nonadCE,10.1287/opre.2023.0431,E161,Nonadaptive Stochastic Score Classification and Explainable Half-Space Evaluation
+symCE,10.1016/j.dam.2021.12.001,E161,The Stochastic Boolean Function Evaluation problem for symmetric Boolean functions
+consensusCE,10.1109/iccv51701.2025.00437,E161,Consensus-Driven Active Model Selection
+metaCE,10.1007/978-3-031-73229-4_19,E161,MetaAT: Active Testing for Label-Efficient Evaluation of Dense Recognition Tasks
+contextCE,10.52202/079017-1581,E161,Contextual Active Model Selection
+surrogateCE,10.52202/068431-1783,E161,Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation
+duringCE,10.52202/075280-1364,E161,Actively Testing Your Model While It Learns: Realizing Label-Efficient Learning in Practice
+realisticCE,10.1016/j.neucom.2026.133587,E161,Evaluating automatic label noise detection in 3D segmentation with realistic label noise
+remoteCE,10.1016/j.neucom.2026.134891,E162 archived,Data-centric benchmark for label noise estimation and ranking in remote sensing Binary building segmentation
+multiclassCE,10.1016/j.neucom.2024.127520,E161,Comparing multi-class classifier performance by multi-class ROC analysis: A nonparametric approach
+explainCE,10.1016/j.neucom.2026.132651,E161,Meta-evaluation of robustness metrics: An in-depth analysis
+ucrtCE,10.1007/s10489-025-07051-7,E161,UCRT: a two-stage noisy label learning framework with uniform consistency selection and robust training
+curiousCE,10.1038/s42256-024-00817-7,E162 archived,The curious case of the test set AUROC
+reinforceCE,10.1145/1089827.1089829,E162 archived,Reinforcement learning for active model selection
+digitalCE,10.1007/3-540-46084-5_215,E162 archived,Adaptive Model Selection for Digital Linear Classifiers
+sixCE,10.48550/arxiv.2212.02370,E161,Two 6-approximation Algorithms for the Stochastic Score Classification Problem
+adaStopCE,10.1109/smc63593.2026.11788414,E161,AdaStop: Cost-Aware Early Stopping for DNN Test Selection
+instanceCE,10.46298/dmtcs.15917,E162 archived,Instance complexity of Boolean functions
+goalCE,10.1016/j.dam.2017.10.022,E161,Submodular goal value of Boolean functions
+slicesCE,10.1016/j.disc.2024.113954,E164,Query complexity of Boolean functions on slices
+adaptiveCE,10.48550/arxiv.1003.3967,E161,Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization
+bracketCE,,E174 publisher,Budget Learning via Bracketing
+extraCE,10.5281/zenodo.25139963,E161,One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions
+gamesGap,10.1007/s11238-017-9606-z,E161,On the characterization of weighted simple games
+influenceGap,10.48550/arxiv.0809.0519,E161,Complexity of comparison of influence of players in simple games
+corrGap,10.48550/arxiv.2604.02611,E161,Stochastic Function Certification with Correlations
+subGap,10.1145/2876506,E161,Approximation Algorithms for Stochastic Submodular Set Cover with Applications to Boolean Function Evaluation and Min-Knapsack
+projGap,10.3390/math14234479,E161,Exact Budget Thresholds for Positive Projections of Signed Scenario Certificates
+cutBench,,E162 page,Near-optimal Bayesian active learning with noisy observations
+asrBench,10.1287/opre.2019.1889,E161,Adaptive submodular ranking and routing
+igBench,10.1007/bf00116251,E161,Induction of decision trees
+stBench,,E162 page,Necessary and sufficient conditions for optimal decision trees using dynamic programming
+goBench,,E163 publisher,Generalized and scalable optimal sparse decision trees
+dlBench,10.1609/aaai.v34i04.5711,E170,Learning optimal decision trees using caching branch-and-bound search
+desire85,10.1016/0165-4896(85)90032-0,E164,The desirability relation of simple games
+bdd86,10.1109/tc.1986.1676819,E164,Graph-based algorithms for Boolean function manipulation
+dd24,10.1287/educ.2024.0276,E164,An introduction to decision diagrams for optimization
+sym25,10.1109/vlsid64188.2025.00077,E164,Symmetry-based synthesis for interpretable Boolean evaluation
+sat25,10.24963/ijcai.2025/285,E164,Learning optimal oblique decision trees with (Max)SAT

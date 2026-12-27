@@ -34,17 +34,32 @@ def check(row):
     return f"REVIEW {record['DOI']} {title}"
 
 
+def entries():
+    """Read the brace-delimited fields used in the current project BibTeX."""
+    for entry in re.split(r"(?m)^@",Path(__file__).with_name("references.bib").read_text())[1:]:
+        def field(name):
+            m=re.search(r"\b"+name+r"\s*=\s*\{",entry,re.I)
+            if not m:return ""
+            level=1
+            for i in range(m.end(),len(entry)):
+                level+=(entry[i]=="{")-(entry[i]=="}")
+                if not level:
+                    return entry[m.end():i].replace("{","").replace("}","").replace(r"\&","&")
+            raise ValueError(name)
+        yield dict(key=entry.split(",",1)[0].split("{")[1],title=field("title"),DOI=field("doi"))
+
+
 if __name__ == "__main__":
-    failures = 0
-    with Path(__file__).with_name("doi-audit.csv").open(encoding="utf8") as source:
-        for row in csv.DictReader(source):
-            if not row["DOI"]:
-                continue
-            try:
-                result = check(row)
-            except (OSError, ValueError, KeyError, IndexError) as exc:
-                result = f"UNRESOLVED {exc}"
-            print(row["key"], row["DOI"], result, flush=True)
-            failures += result != "MATCH"
-            time.sleep(1)
-    raise SystemExit(int(failures > 0))
+    failures=0
+    for row in entries():
+        if not row["DOI"]:
+            print(row["key"], "NO DOI LISTED")
+            continue
+        try:
+            result=check(row)
+        except (OSError, ValueError, KeyError, IndexError) as exc:
+            result=f"UNRESOLVED {exc}"
+        print(row["key"],row["DOI"],result,flush=True)
+        failures+=result!="MATCH"
+        time.sleep(1)
+    raise SystemExit(int(failures>0))

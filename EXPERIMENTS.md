@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E176 DONE · 123 records. 109 DOI and title pairs linked to evidence, 14 source pages or archives. Full-text priority and retraction audit incomplete.
 - E175 DONE · 662200 partial-state and cap combinations including 70382 open cases. Endpoint and root monotonicity assertions passed. Caps 3 to 6 terminal only.
 - E174 DONE · PMLR v108 acar20a pp4109-4119 identified. Official author order differs from arXiv.
 - E173 DONE · Confirmed v5 changes, GOSDT and IJCAI 2025 oblique split objective. AISTATS guessed slug returned 404.
@@ -234,6 +235,7 @@
 | E173 | DONE | Confirmed v5 changes, GOSDT and IJCAI 2025 oblique split objective. AISTATS guessed slug returned 404. |
 | E174 | DONE | PMLR v108 acar20a pp4109-4119 identified. Official author order differs from arXiv. |
 | E175 | DONE | 662200 partial-state and cap combinations including 70382 open cases. Endpoint and root monotonicity assertions passed. Caps 3 to 6 terminal only. |
+| E176 | DONE | 123 records. 109 DOI and title pairs linked to evidence, 14 source pages or archives. Full-text priority and retraction audit incomplete. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -668,6 +670,12 @@ Locate Budget Learning via Bracketing using AISTATS proceedings index and check 
 662200 partial-state and cap combinations including 70382 open cases. Endpoint and root monotonicity assertions passed. Caps 3 to 6 terminal only.
 
 Independent finite check for general fixed-cap theorem on tied tables. 200 six-case panels all 7 caps every partial state with >=2 unknowns. No disagreement required. · results/E175
+
+### E176 · 2026-12-27T07:15:11Z · DONE
+
+123 records. 109 DOI and title pairs linked to evidence, 14 source pages or archives. Full-text priority and retraction audit incomplete.
+
+Current BibTeX ledger versus archived DOI and source page evidence · results/E176
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
