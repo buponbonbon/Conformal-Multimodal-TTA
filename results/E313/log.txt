@@ -1,0 +1,8 @@
+lp 0 714.51928 20
+lp 1 714.50712 22
+lp 2 714.50713 22
+mip 1
+lp 0 714.51928 20
+lp 1 714.52619 22
+mip 1
+HOLD no witness from tangent MILP

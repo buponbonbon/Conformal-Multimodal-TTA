@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E313 DONE · HOLD no witness from tangent MILP
+
 - E312 DONE · Proposed exact 36 35 pending independent check
 
 - E311 DONE · E277b rechecked. Diagnostic only, r=308
@@ -537,6 +539,7 @@
 | E310 | DONE | PASS research artifacts and local package. HOLD publication, priority, standalone lifetime and fixed-budget replacement |
 | E311 | DONE | E277b rechecked. Diagnostic only, r=308 |
 | E312 | DONE | Proposed exact 36 35 pending independent check |
+| E313 | DONE | HOLD no witness from tangent MILP |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -610,6 +613,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E313 · 2026-12-27T22:45:46Z · v4 · DONE
+
+Base 78b26fa, Python 3.12.14, python v4/house.py 313 → results/E313/. Last open panel. Constrained MILP search using fixed PASS tangent and iterative FAIL cuts. Accept only via direct v1 scan. Theo v4/GATES.md.
+
+HOLD no witness from tangent MILP
+
 
 ### E312 · 2026-12-27T22:45:19Z · v4 · DONE
 
