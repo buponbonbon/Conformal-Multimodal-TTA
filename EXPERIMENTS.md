@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E264 DONE · PASS invalid rejected 27 false accepts 0
 - E263 DONE · PASS invalid rejected 108 false accepts 0
 - E262 DONE · PASS invalid rejected 600 false accepts 0
 - E261 DONE · PASS events 17 objects 8 restart and restore equal
@@ -427,6 +428,7 @@
 | E261 | DONE | PASS events 17 objects 8 restart and restore equal |
 | E262 | DONE | PASS invalid rejected 600 false accepts 0 |
 | E263 | DONE | PASS invalid rejected 108 false accepts 0 |
+| E264 | DONE | PASS invalid rejected 27 false accepts 0 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -500,6 +502,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E264 · 2026-12-27T20:48:49Z · v2 · DONE
+Result DONE · PASS invalid rejected 27 false accepts 0
+
+Base 5bd22af, Python 3.12.14, python v2/robust.py 264 → results/E264/. Seed 264. Six archives n=6 m=4. E262 mutate all proof rows, E263 invalid schema and types, E264 checkpoint rollback, event mutations and corrupt DB. Zero false accepts, no CI.
 ### E263 · 2026-12-27T20:48:47Z · v2 · DONE
 Result DONE · PASS invalid rejected 108 false accepts 0
 
