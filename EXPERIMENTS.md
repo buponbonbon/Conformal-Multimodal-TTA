@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E226 DONE · All five score arrays matched. Early runner stopped at file count while download ongoing. No decisions.
 - E225 DONE · All 85 exact by solver status after refinement. Gap totals 36 and 67. Development only.
 - E224 DONE · Small checks passed but worker pool stalled after parent HiGHS calls. Interrupted partial run.
 - E223 DONE · Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails.
@@ -344,6 +345,7 @@
 | E223 | DONE | Transfer 26 of 35 vs 25 plain and 18 initial. Directional correction alone fails. |
 | E224 | DONE | Small checks passed but worker pool stalled after parent HiGHS calls. Interrupted partial run. |
 | E225 | DONE | All 85 exact by solver status after refinement. Gap totals 36 and 67. Development only. |
+| E226 | DONE | All five score arrays matched. Early runner stopped at file count while download ongoing. No decisions. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1078,6 +1080,12 @@ Sparse separation with FAIL tangents and PASS grid breakpoint slack. Same gates 
 All 85 exact by solver status after refinement. Gap totals 36 and 67. Development only.
 
 Retry identical sparse separation using clean spawned workers · results/E225
+
+### E226 · 2026-12-27T17:32:18Z · DONE
+
+All five score arrays matched. Early runner stopped at file count while download ongoing. No decisions.
+
+Freeze five E205 and E208 parity tasks unused for portfolio, first 256 same five budgets. >=23 tight, >=3 extra vs plain, gap >=0.25. Report equal-time caveat. · results/E226
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
