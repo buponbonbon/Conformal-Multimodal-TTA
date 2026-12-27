@@ -2,7 +2,7 @@
 
 ## Tiếp tục từ đây
 
-- E188 RUNNING · F7 check current Crossref update and DataCite relation fields for all existing DOIs. Publisher instructions and availability.
+- E188 DONE · 88 DOI title matches, 21 rate limits. Five correction or erratum families. Applied Intelligence instructions returned 503.
 - E187 DONE · 280 matched values for exact AO-star. Four adaptations from three papers, greedy ties under fair law. Score differences small. Same E154 warning.
 - E186 DONE · Read SPLIT and LicketySPLIT Algorithms 2 and 3, Branches Algorithm 1 and Jia et al Algorithm 2. Compare adaptations, not native paper scores.
 - E185 DONE · JMLR text extracted. PMLR old PDF routes 404.
@@ -261,7 +261,7 @@
 | E185 | DONE | JMLR text extracted. PMLR old PDF routes 404. |
 | E186 | DONE | Read SPLIT and LicketySPLIT Algorithms 2 and 3, Branches Algorithm 1 and Jia et al Algorithm 2. Compare adaptations, not native paper scores. |
 | E187 | DONE | 280 matched values for exact AO-star. Four adaptations from three papers, greedy ties under fair law. Score differences small. Same E154 warning. |
-| E188 | RUNNING | F7 check current Crossref update and DataCite relation fields for all existing DOIs. Publisher instructions and availability. |
+| E188 | DONE | 88 DOI title matches, 21 rate limits. Five correction or erratum families. Applied Intelligence instructions returned 503. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -769,7 +769,9 @@ Follow exact ICML 2025 PDF links from publisher landing pages and review assumpt
 
 F3 matched decision values on all 140 E154 panels b5 both laws. SPLIT one lookahead no postprocess, recursive LicketySPLIT, Branches AO-star exact and noisy ASR specialized to deterministic labels. Zero penalty. Require AO equality and ASR reproduction. · results/E187
 
-### E188 · 2026-12-27T07:31:44Z · RUNNING
+### E188 · 2026-12-27T07:31:44Z · DONE
+
+88 DOI title matches, 21 rate limits. Five correction or erratum families. Applied Intelligence instructions returned 503.
 
 F7 check current Crossref update and DataCite relation fields for all existing DOIs. Publisher instructions and availability. · results/E188
 
