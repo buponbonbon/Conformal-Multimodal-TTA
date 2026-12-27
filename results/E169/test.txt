@@ -1,0 +1,1 @@
+1000 random tied panels plus k24 matched. JSON witness and tamper rejection passed.

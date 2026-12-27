@@ -27,6 +27,11 @@ Số lỗi cho phép trên bảng cuối <input id="cap" type="number" min="0" m
 <button id="run">Kiểm tra</button></section>
 <section id="result" aria-live="polite"><small id="status"></small><p id="reason"></p><p id="plan"></p><details><summary>Xem các cách điền minh họa</summary><pre id="proof"></pre></details></section>
 <p>STOP chỉ có nghĩa là không thể đạt bảo đảm đã đặt. Dãy minh họa là nhãn giả định theo thứ tự dòng. Không dùng làm nhãn thực hoặc quyết định lâm sàng. Không gửi dữ liệu ra ngoài.</p>
+<section id="twoStep" hidden><small>ĐỒNG XÁC SUẤT · HAI LƯỢT · r = 0</small>
+<h2>Kế hoạch phát hiện STOP</h2>
+<p id="estimate"></p><p id="route"></p><p id="work"></p>
+<button id="download">Tải chứng thư JSON</button>
+<p>Chỉ so sánh số phép kiểm tra. Mỗi nhãn có xác suất ½ và giá bằng nhau. Đọc nhãn thứ hai nếu vẫn chưa quyết định. Kiểm tra lại bằng verify_plan.py.</p></section>
 <script>
 function solve(rows,r){
  const n=rows.length, B=rows.map(t=>t[0]),A=rows.map(t=>t[1]),s=rows.map(t=>t.at(-1));
@@ -202,7 +207,63 @@ function deadline(T,cost,budget){
  const [v,next]=dp(0,0);
  return {v,next,best}
 }
+function twoPlan(rows){
+ const ids=rows.flatMap((v,i)=>v[2]<0?[i]:[]),cache=new Map(),groups=[[],[],[],[]];
+ const rank=(i,c)=>rows.reduce((n,x)=>n+(x[c]<rows[i][c]?2:+(x[c]===rows[i][c])),0);
+ const d=rows.map((_,i)=>rank(i,0)-rank(i,1));
+ for(const i of ids)groups[2*(rows[i][0]>=.5)+(rows[i][1]>=.5)].push(i);
+ groups.forEach(g=>g.sort((i,j)=>d[i]-d[j]));
+ function leaf(i,x,j,y){
+  if(i>j)return leaf(j,y,i,x);
+  const key=[i,x,j,y].join('/');
+  if(!cache.has(key)){
+   const copy=rows.map(t=>t.slice());copy[i][2]=x;copy[j][2]=y;
+   cache.set(key,+( !(solve(copy,0).bits&4) ));
+  }
+  return cache.get(key)
+ }
+ function branch(i,x){
+  let best={hits:-1};
+  for(const g of groups){
+   const rest=g.filter(j=>j!==i);
+   if(!rest.length)continue;
+   for(const j of [rest[0],rest.at(-1)]){
+    const stop=[leaf(i,x,j,0),leaf(i,x,j,1)],hits=stop[0]+stop[1];
+    if(hits>best.hits)best={hits,line:j+1,stop};
+   }
+  }
+  return best;
+ }
+ const roots=new Set();
+ for(const g of groups)if(g.length){
+  roots.add(g[0]);
+  for(const level of [1,2]){
+   let l=0,h=g.length;
+   while(l<h){let m=(l+h)>>1;if(branch(g[m],0).hits>=level)h=m;else l=m+1}
+   if(l<g.length)roots.add(g[l]);
+  }
+ }
+ let plan={quarters:-1};
+ for(const i of roots){
+  const branches=[branch(i,0),branch(i,1)],quarters=branches[0].hits+branches[1].hits;
+  if(quarters>plan.quarters)plan={quarters,first:i+1,branches}
+ }
+ return {...plan,rows,calls:cache.size,full:2*ids.length*(ids.length-1),law:'independent fair',cap:0};
+}
+function showPlan(rows){
+ const cert=twoPlan(rows);
+ el('twoStep').hidden=false;
+ el('estimate').textContent='Xác suất tối đa phát hiện STOP trong hai lượt: '+25*cert.quarters+'%.';
+ el('route').textContent='Đọc dòng '+cert.first+'. '+cert.branches.map((b,x)=>'Nếu '+x+' → dòng '+b.line+' ('+b.hits+'/2 nhánh STOP).').join(' ');
+ el('work').textContent=cert.calls+' phép kiểm tra nhánh thay vì '+cert.full+' khi duyệt mọi cặp.';
+ el('download').onclick=()=>{
+  const a=document.createElement('a');a.download='plan.json';
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(cert)],{type:'application/json'}));
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+ }
+}
 function update(){
+ el('twoStep').hidden=true;
  const multi=el('mode').value==='many',r=el('cap').valueAsNumber;
  el('plan').textContent='';
  el('proof').textContent='';
@@ -217,6 +278,7 @@ function update(){
   const count=rows.filter(t=>t.at(-1)<0).length;
   const ans=multi||count<=8||r>1?late(rows,r,multi):solve(rows,r);
   const {bits,w,P,line,T,pair}=ans;
+  if(!multi&&r===0&&count>=2&&count<=24&&(bits&4)&&!(bits&8))showPlan(rows);
   if(P&&P.next>=0)el('plan').textContent='Đề xuất mở dòng '+line+' để giảm số lượt kỳ vọng. Nếu mọi cách điền đồng xác suất, cây thích nghi cần '+P.expected.toFixed(3)+' lượt, thứ tự cố định tối ưu cần '+P.fixed.toFixed(3)+'. Chính sách tối ưu riêng cho tình huống xấu nhất cần '+P.worst+' lượt. Không tính nhãn đã mở.';
   if(!multi&&P&&P.next>=0){
    const cost=el('cost').value.trim()?el('cost').value.trim().split(/\s+/).map(Number):Array(count).fill(1);
@@ -240,6 +302,6 @@ function update(){
  }catch(e){el('status').textContent='Dữ liệu không hợp lệ';el('reason').textContent=e.message}
 }
 el('run').onclick=update;el('mode').onchange=update;
-el('cost').oninput=el('budget').oninput=el('table').oninput=el('cap').oninput=()=>{el('plan').textContent='';el('status').textContent='Chưa kiểm tra';el('reason').textContent=el('proof').textContent=''};
+el('cost').oninput=el('budget').oninput=el('table').oninput=el('cap').oninput=()=>{el('twoStep').hidden=true;el('plan').textContent='';el('status').textContent='Chưa kiểm tra';el('reason').textContent=el('proof').textContent=''};
 update();
 </script></html>
