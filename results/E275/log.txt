@@ -1,0 +1,9 @@
+MiniBooNE_0_10 6 8 10
+MiniBooNE_1_10 5 7 44
+pol_1_10 6 7 38
+MiniBooNE_0_20 15 17 25
+MiniBooNE_1_20 15 16 52
+default-of-credit-card-clients_0_20 11 13 178
+house_16H_1_20 19 20 0
+road-safety_1_20 13 14 126
+PASS 72 verified 8 open
