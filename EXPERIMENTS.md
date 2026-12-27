@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E218 RUNNING · Fixed budget portfolio vs five controls. Exact verdicts across all completions.
 - E217 DONE · All ten raw hashes and scores verified. Ranking and cover overlap requires narrower claim.
 **E216 · NO-GO ESWA.** [Kết quả nhãn gốc](budgetlab/NATURAL_RESULTS.md). Chỉ 1 cảnh báo mới so với 3 yêu cầu. Dừng nhánh ứng dụng, giữ audit-v1.0.
 
@@ -328,6 +329,7 @@
 | E215 | DONE | Titanic complete. Signed 85 vs 75. |
 | E216 | DONE | NO-GO ESWA. Ten signed replays pass. Mean 5.195 pp but one new rejection vs three required. Ten pairs 12.818s. Metadata only. |
 | E217 | DONE | All ten raw hashes and scores verified. Ranking and cover overlap requires narrower claim. |
+| E218 | RUNNING | Fixed budget portfolio vs five controls. Exact verdicts across all completions. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1014,6 +1016,10 @@ Replay signed witnesses and bootstrap across ten sources. Separate a9a scaling p
 All ten raw hashes and scores verified. Ranking and cover overlap requires narrower claim.
 
 Portfolio prior art and recover heldout labels via original split with score hashes · results/E217
+
+### E218 · 2026-12-27T17:26:21Z · RUNNING
+
+Fixed budget portfolio vs five controls. Exact verdicts across all completions. · results/E218
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
