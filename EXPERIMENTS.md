@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E213 RUNNING · Natural binary panels against integer and prevalence controls per NATURAL.md
 - E212 DONE · PMLB inventory retrieved. Exclude previously used credit diabetes adult and synthetic labels.
 **E211 · Dừng giả thuyết chính, tiếp tục kiểm định năm cặp độc lập về mô hình, chưa nộp ESWA.** [Báo cáo](budgetlab/DECISION.md)
 
@@ -316,6 +317,7 @@
 | E210 | DONE | 116 verified. Star fails. Matching passes both screens. Manual cube witness missing rank scaling failed n32. |
 | E211 | DONE | Corrected witnesses pass n32 n160 n2400. Certified 1630 vs 1188 on sign cube. |
 | E212 | DONE | PMLB inventory retrieved. Exclude previously used credit diabetes adult and synthetic labels. |
+| E213 | RUNNING | Natural binary panels against integer and prevalence controls per NATURAL.md |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -972,6 +974,10 @@ Scale manual weights by reciprocal doubled rank gap n · results/E211
 PMLB inventory retrieved. Exclude previously used credit diabetes adult and synthetic labels.
 
 Inventory PMLB binary tasks for leakage and size before selecting panels · results/E212
+
+### E213 · 2026-12-27T17:20:37Z · RUNNING
+
+Natural binary panels against integer and prevalence controls per NATURAL.md · results/E213
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
