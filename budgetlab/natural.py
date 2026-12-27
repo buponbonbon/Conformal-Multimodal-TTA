@@ -16,6 +16,10 @@ def panel(key):
     def split(x,y,n):return train_test_split(x,y,test_size=n,stratify=y,random_state=21301)
     x,t,y,_=split(frame.to_numpy(),y,256)
     if len(y)>3000:_,x,_,y=split(x,y,3000)
+    if np.isnan(x).any() or np.isnan(t).any():
+        from sklearn.impute import SimpleImputer
+        imputer=SimpleImputer(strategy="median").fit(x)
+        x,t=imputer.transform(x),imputer.transform(t)
     models=[DecisionTreeClassifier(max_depth=i,random_state=21301) for i in (8,3)]
     for cls in [RandomForestClassifier,ExtraTreesClassifier]:
         models.extend(cls(n_estimators=50,max_depth=i,random_state=21301) for i in (None,3))
