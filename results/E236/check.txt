@@ -1,0 +1,14 @@
+a9a 10 recovery 9 9
+cod-rna 10 recovery 8 8
+ijcnn1.tr.bz2 10 recovery 5 5
+mushrooms 10 recovery 7 7
+phishing 10 recovery 8 9
+svmguide1 10 recovery 8 8
+w8a 10 recovery 7 7
+a9a 20 recovery 11 11
+cod-rna 20 recovery 14 14
+ijcnn1.tr.bz2 20 recovery 8 8
+mushrooms 20 recovery 7 7
+phishing 20 recovery 13 14
+svmguide1 20 recovery 8 10
+w8a 20 recovery 14 14

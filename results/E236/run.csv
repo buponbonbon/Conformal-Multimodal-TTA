@@ -1,0 +1,15 @@
+name,m,method,lo,hi,proofs,cpu
+a9a,10,recovery,9,9,1,0.0293
+cod-rna,10,recovery,8,8,10,0.1028
+ijcnn1.tr.bz2,10,recovery,5,5,49,0.3431
+mushrooms,10,recovery,7,7,27,0.3048
+phishing,10,recovery,8,9,1,0.2661
+svmguide1,10,recovery,8,8,10,0.1086
+w8a,10,recovery,7,7,3,0.0184
+a9a,20,recovery,11,11,541,0.7158
+cod-rna,20,recovery,14,14,235,0.8395
+ijcnn1.tr.bz2,20,recovery,8,8,698,0.6668
+mushrooms,20,recovery,7,7,919,1.4993
+phishing,20,recovery,13,14,365,2.0
+svmguide1,20,recovery,8,10,1510,2.0027
+w8a,20,recovery,14,14,32,0.3302
