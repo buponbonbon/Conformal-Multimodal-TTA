@@ -16,15 +16,7 @@ def unique(items):
     return data
 
 
-def read(db, key):
-    row = db.execute('SELECT body FROM audits WHERE id=?',(key,)).fetchone()
-    if row is None:
-        raise LookupError
-    obj = json.loads(row[0],object_pairs_hook=unique)
-    if digest(obj)!=key or row[0]!=encode(obj):
-        raise ValueError('integrity')
-    verify(obj['archive'],obj['proof'])
-    return obj
+from history import read, append, export, initialize
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -49,6 +41,7 @@ class Handler(BaseHTTPRequestHandler):
             obj = json.loads(self.rfile.read(length),object_pairs_hook=unique)
             if type(obj)!=dict or set(obj) not in ({'archive'},{'archive','proof'}):
                 raise ValueError
+            kind = 'import' if 'proof' in obj else 'create'
             if 'proof' not in obj:
                 obj['proof'] = solve(obj['archive'])
             verify(obj['archive'],obj['proof'])
@@ -61,11 +54,20 @@ class Handler(BaseHTTPRequestHandler):
                                  (key,encode(obj))).rowcount
                 if not new:
                     read(db,key)
+                head = append(db,key,kind)
         except (ValueError,TypeError,RecursionError,sqlite3.Error):
             return self.reply(500,{'error':'storage integrity'})
-        self.reply(201 if new else 200,{'id':key})
+        self.reply(201 if new else 200,{'id':key,'head':head})
 
     def do_GET(self):
+        if self.path=='/history':
+            try:
+                with closing(sqlite3.connect(self.server.path)) as db:
+                    db.execute('BEGIN')
+                    data=export(db)
+            except (ValueError,LookupError,TypeError,RecursionError,sqlite3.Error):
+                return self.reply(500,{'error':'history integrity'})
+            return self.reply(200,data)
         match = re.fullmatch('/audits/([a-f0-9]{64})(/conflicts)?',self.path)
         if not match:
             return self.reply(404,{})
@@ -81,7 +83,7 @@ class Handler(BaseHTTPRequestHandler):
 
 def server(path,port=0):
     with closing(sqlite3.connect(path)) as db, db:
-        db.execute('CREATE TABLE IF NOT EXISTS audits(id TEXT PRIMARY KEY, body BLOB NOT NULL)')
+        initialize(db)
     http = HTTPServer(('127.0.0.1',port),Handler)
     http.path = path
     return http
