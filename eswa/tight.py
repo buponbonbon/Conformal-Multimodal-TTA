@@ -24,7 +24,7 @@ def cover(S,y):
             goal=-p*p
         A.append(coef*(y-base))
         rhs.append(goal-int(coef@base))
-    A=np.array(A)
+    A=np.array(A);rhs=np.array(rhs)
     lp=linprog(np.ones(n),A_ub=-csr_matrix(A),b_ub=-rhs,bounds=(0,1),method='highs')
     assert lp.success
     scale=10**10
@@ -48,7 +48,7 @@ def brute_test():
         opt=Z[((Z@diff.T)>0).all(1)].sum(1).min()
         assert cover(S,y)<=opt
 brute_test()
-with open('results/E199/bounds.csv','w') as f:
+with open('results/E200/bounds.csv','w') as f:
  w=csv.writer(f,lineterminator='\n');w.writerow(['source','first','all'])
  for file in sorted(Path('/tmp/trajectories194').glob('*.npz')):
     a=np.load(file);S=a['S'];y=a['z']

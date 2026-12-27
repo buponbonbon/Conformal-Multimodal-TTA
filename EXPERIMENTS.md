@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E200 DONE · 100 exhaustive tests passed. Lower bound 12870 total, hence 7.656 percent maximum saving vs 13937 in this setting.
 - E199 DONE · LP argument list negation TypeError before results. Retry with NumPy conversion.
 - E198 DONE · Exploratory dual lower bound on total reviews from paired sign conditions. Need stronger bounds to resolve feasibility.
 - E197 DONE · NO-GO. 13946 against 13937, one win out of seven. 1043 of 1197 transfers. Complete replay equality and zero invalid certificates.
@@ -286,6 +287,7 @@
 | E197 | DONE | NO-GO. 13946 against 13937, one win out of seven. 1043 of 1197 transfers. Complete replay equality and zero invalid certificates. |
 | E198 | DONE | Exploratory dual lower bound on total reviews from paired sign conditions. Need stronger bounds to resolve feasibility. |
 | E199 | DONE | LP argument list negation TypeError before results. Retry with NumPy conversion. |
+| E200 | DONE | 100 exhaustive tests passed. Lower bound 12870 total, hence 7.656 percent maximum saving vs 13937 in this setting. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -864,6 +866,12 @@ Secondary stress: exact arithmetic lower bound on any valid policy using joint f
 LP argument list negation TypeError before results. Retry with NumPy conversion.
 
 Sharpen lower bound by tangent for failure at real prevalence and success chord over count range for adverse completion. Check against smallest observed cost and brute subsets. · results/E199
+
+### E200 · 2026-12-27T15:13:31Z · DONE
+
+100 exhaustive tests passed. Lower bound 12870 total, hence 7.656 percent maximum saving vs 13937 in this setting.
+
+E199 retry with array RHS, same brute and real instances. · results/E200
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
