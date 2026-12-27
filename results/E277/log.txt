@@ -1,0 +1,9 @@
+MiniBooNE_0_10 66 16 7 8
+MiniBooNE_1_10 51 19 5 7
+pol_1_10 12 10 6 7
+MiniBooNE_0_20 504 20 15 17
+MiniBooNE_1_20 14 13 15 16
+default-of-credit-card-clients_0_20 623 23 11 13
+house_16H_1_20 1 0 19 20
+road-safety_1_20 184 18 14 14
+HOLD exact m10 m20 33 32
