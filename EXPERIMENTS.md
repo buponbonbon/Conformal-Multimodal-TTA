@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E207 DONE · Three plain scale files misread as bzip2. No scores.
 - E206 DONE · Index HTTP 403. Construction and bootstrap postponed to separate logged runs.
 - E205 DONE · Pendigits and USPS complete. Three unscaled filenames unavailable (404).
 - E204 DONE · 56 complete. Primary star and secondary matching preserved separately.
@@ -302,6 +303,7 @@
 | E204 | DONE | 56 complete. Primary star and secondary matching preserved separately. |
 | E205 | DONE | Pendigits and USPS complete. Three unscaled filenames unavailable (404). |
 | E206 | DONE | Index HTTP 403. Construction and bootstrap postponed to separate logged runs. |
+| E207 | DONE | Three plain scale files misread as bzip2. No scores. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -922,6 +924,12 @@ Transfer replication of both graph types, five unused sources. Compare score-onl
 Index HTTP 403. Construction and bootstrap postponed to separate logged runs.
 
 Check multiclass source index for missing filenames without changing locked datasets. Validate five-disjoint-pair construction and bootstrap checker. · results/E206
+
+### E207 · 2026-12-27T17:09:47Z · DONE
+
+Three plain scale files misread as bzip2. No scores.
+
+Recover same three LIBSVM sources via scaled filenames. Preserve split, model order, and budget. Report preprocessing separately. · results/E207
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.
