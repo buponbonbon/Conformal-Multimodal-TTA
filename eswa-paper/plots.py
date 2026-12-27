@@ -62,3 +62,12 @@ with open('sources.tex','w') as out:
  for k,n,train,d,p,q,_ in info.values:
     print(str(k).replace('_',r'\_'),n,train,d,p,q,sep=' & ',end=' \\\\\n',file=out)
 
+fig,axes=plt.subplots(1,2,figsize=(9,3.0))
+for m,ax in zip([10,20],axes):
+ t=f[f.m==m].pivot(index=['source','split'],columns='method',values='width')
+ v=t.pop('recovery')
+ gain=(t.min(axis=1)-v).groupby(level=0).mean().sort_values()
+ ax.bar(range(1,19),gain,color=np.where(gain>0,P,A))
+ ax.set(title=f'{m} comparisons',xlabel='Source rank within panel size',xticks=[1,5,10,15,18],ylim=(-.3, max(1,gain.max()+.5)))
+ ax.axhline(0,lw=1,color=B)
+axes[0].set_ylabel('Width reduction (decisions)');plt.tight_layout();save('virtual')

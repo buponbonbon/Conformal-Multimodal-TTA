@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+**ESWA research freeze v1 · E242–248** · [Quyết định](eswa-paper/DECISION.md) · [Main](eswa-paper/main.pdf) · [Supplement](eswa-paper/supplementary.pdf). 18 nguồn, 36.864 dòng test, 4 bộ giải và 4 ablation. 33/36 và 31/36 tối ưu. 45 tài liệu, 36 DOI khớp tiêu đề. Chưa nộp. Giữ audit-v1.0.
+
 - E248 DONE · All 36 DOI titles normalized match after four retries. Six vector figures built.
 - E247 DONE · 288 controls verified. Best control widths 66 and 139. 32 of 36 DOI metadata queries returned.
 - E246 DONE · 72 verified. Exact 33 and 31 of 36. Mean primary advantage 5.194 CI 3.861 to 6.444. Edge identity passed all masks on 4 to 6 vertices.

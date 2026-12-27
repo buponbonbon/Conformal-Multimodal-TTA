@@ -1,0 +1,7 @@
+# Khóa bản nghiên cứu ESWA v1
+
+Kết luận nội bộ là GO cho bản thảo phương pháp. E245 có 18 nguồn, 36 panel, hai cấu hình mỗi panel. Đạt cả hai điều kiện về số nghiệm chính xác, kiểm tra gói và khoảng bootstrap trong EXTERNAL.md. Thử nghiệm trước trên 7 bộ chỉ đạt 3 trên 7 với 20 cặp, được giữ trong bài. Bốn bộ giải thực hiện cùng mô hình phủ cần thiết. Không dùng từ SOTA cho toàn lĩnh vực. Bốn cấu hình E247 là biến thể nội bộ.
+
+Khác biệt cần bảo vệ là phép giảm từ CLIQUE với một nhãn dương và đối chứng hằng, bất đẳng thức xét hướng thay đổi tỷ lệ lớp và cặp chứng thư khả thi cùng loại trừ có thể phát lại. Kuboyama đã dùng phủ chung khi biết các nhãn. Amaldi và cộng sự đã có siêu đồ thị xung đột. Gocht và Nordström đã nghiên cứu kiểm chứng chứng minh giả Boolean. Không tuyên bố phát minh các ý tưởng này. E242 và E246 là tra cứu chỉ mục có một số truy vấn bị hạn chế. Sáu PDF rà trước ở E229, chưa phải tổng quan hệ thống, không bảo đảm quyền ưu tiên. Đối chiếu tiêu đề chuẩn hóa thành công 36 DOI ở E247–248. Chín tài liệu còn lại là tài liệu không gắn DOI trong bản thảo.
+
+Không diễn giải chênh lệch độ rộng thành mức tăng số quyết định thật hoặc tiết kiệm nhãn. Chưa đánh giá trên quy trình triển khai hoặc người dùng thật. Không nộp bản này và bản audit-v1.0 như hai bài độc lập nếu chưa kiểm tra, công khai mức sử dụng lại và xử lý nguy cơ trùng công bố. Bản này dùng bố cục phản biện một cột, chưa có thông tin riêng của tác giả.

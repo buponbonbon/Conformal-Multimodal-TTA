@@ -1,0 +1,93 @@
+\input{layout}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\title{\textbf{Supplementary material}\\[.5em]\large How many AUROC decisions can one label budget certify?}
+\begin{document}
+\maketitle
+\vspace{-3em}
+\section{Sources and reproducible panels}
+We used the public classification directory of \url{https://huggingface.co/datasets/inria-soda/tabular-benchmark}. For a duplicated dataset name we used the numeric file. The three categorical-only files were albert, compas-two-years and road-safety. The earlier MagicTelescope experiment excluded it from this suite. We retained every other classification stem in the recorded inventory. File checksums are in E243. The last column was the supplied target, with the second sorted class treated as positive. These are benchmark tasks. An outcome such as a price above a specified threshold should not be interpreted as a diagnosis. Financial, justice and road-safety examples provide computational tests only.
+
+\begin{table}[htbp]\centering\small
+\caption{Rows in each file, training count, feature count and positive counts in each of the two 1,024-row panels. The test panels are disjoint within the source.}
+\begin{tabular}{lrrrrr}\toprule
+Source & Rows & Train & Features & A+ & B+\\\midrule
+Bioresponse & 3434 & 1386 & 419 & 512 & 512 \\
+Diabetes130US & 71090 & 4096 & 7 & 512 & 512 \\
+Higgs & 940160 & 4096 & 24 & 512 & 512 \\
+MiniBooNE & 72998 & 4096 & 50 & 512 & 512 \\
+albert & 58252 & 4096 & 31 & 512 & 512 \\
+bank-marketing & 10578 & 4096 & 7 & 512 & 512 \\
+california & 20634 & 4096 & 8 & 512 & 512 \\
+compas-two-years & 4966 & 2918 & 11 & 512 & 512 \\
+covertype & 566602 & 4096 & 10 & 512 & 512 \\
+credit & 16714 & 4096 & 10 & 512 & 512 \\
+default-of-credit-card-clients & 13272 & 4096 & 20 & 512 & 512 \\
+electricity & 38474 & 4096 & 7 & 512 & 512 \\
+eye\_movements & 7608 & 4096 & 20 & 512 & 512 \\
+heloc & 10000 & 4096 & 22 & 512 & 512 \\
+house\_16H & 13488 & 4096 & 16 & 512 & 512 \\
+jannis & 57580 & 4096 & 54 & 512 & 512 \\
+pol & 10082 & 4096 & 26 & 512 & 512 \\
+road-safety & 111762 & 4096 & 32 & 512 & 512 \\
+\bottomrule\end{tabular}
+\end{table}
+
+We used stratified sampling with seed 24401 for a joint 2,048-row test set, its equal division and the training cap. Training used up to 4,096 remaining rows. Numeric nonfinite values were replaced by training medians, with zero as the final fallback. Non-numeric predictors used training category codes and $-1$ for unknown categories. The code applies categorical encoding only to non-numeric columns. No outcome from either test panel was used for model fitting. Row separation does not guarantee separation by person, location or time.
+\clearpage
+\section{Portfolio construction and evidence}
+For each family we used 32 trees per ensemble, maximum depths eight then four and seeds 24402 through 24406, in that order within each pair. Random forests precede extremely randomized trees. Index the resulting score arrays from zero. With ten comparisons the candidate indices are even and their references are the next indices. With twenty comparisons each index $i$ is tested against $(i+1)\bmod 20$. We fixed the strict margin at 0.01 and the label budget at $\lfloor0.70\times1024\rfloor=716$. The retained set can differ across portfolios. A multi-panel total counts opportunities, not unique release decisions.
+
+\chart{1}{engine}{Construction of the packet. A row choice can improve the lower bound, while nonnegative prices can eliminate whole groups of comparisons. All upper claims are rechecked against the archive.}
+
+\paragraph{Weight updates.}
+Define $B_j=\max(1,\sum_i G_{ji})$ and $D_j=\sum_iG_{ji}-H_j$. The initial lower bound uses the best prefix in increasing $D_j/B_j$ order. For each prefix we select the $b$ largest sums of normalized gains $G_{ji}/B_j$ and use the exact rank scan. For an active group start with $w_j=1$. The prices use integer weights
+\[
+ v_j=\operatorname{round}\left(10^6 (w_j/B_j)/\max_{\ell\in J}(w_\ell/B_\ell)\right).
+\]
+For selected rows $R$ define $e_j=(D_j-\sum_{i\in R}G_{ji})/B_j$. Update $w_j$ by multiplication by $\exp(\eta e_j)$ and rescale the largest weight to one. In the depth-first phase $\eta=4$ with at most 16 updates. The subsequent search uses $\eta=8$ and at most 128. A strict exclusion triggers attempts to remove individual terms in increasing $v_jB_j$ order while preserving strictness. Searches can terminate early when every relaxed demand is met. This event alone never counts as a certified verdict.
+
+\paragraph{Control flow.}
+After approximately 0.3 CPU seconds the algorithm switches from depth-first exploration to groups bucketed by cardinality. At a target size it deletes all supersets of known conflicts. If a remaining group resists separation the algorithm retains that upper bound. Remaining time is spent on a seeded permutation of unblocked groups at this size (seed 23601). The recovery update uses the original $h_j$ in place of $H_j$, step size $10/(1+t/12)$ and up to 120 iterations per group. A promising set is always checked by the exact completion scan before changing the lower endpoint. Timers are checked between batches and runs can differ near the deadline.
+
+\section{Worked certificate and checks}
+Consider five rows, one positive sentinel and four negative vertices. Give a candidate score one on vertices 1 and 2 and zero elsewhere, with a constant reference. The doubled midrank differences are $(3,3,-2,-2,-2)$. With only the sentinel positive, the integer margin $F$ is $-104$. If either endpoint is hidden, flipping that endpoint alone gives $F=44$. Both endpoints must be shown. Add a second candidate supported on vertices 2 and 3. A budget of two suffices for either verdict separately. Joint certification requires vertices 1, 2 and 3. This example illustrates the combinatorial obstruction even though both full comparisons fail.
+
+For the hardness construction we enumerated every review mask on graphs with four, five and six vertices plus a sentinel. The code checks every possible edge as a separate comparison at once, using the exact rank scan. Restriction to any subgraph simply deletes comparisons. The test covers 32, 64 and 128 review masks respectively, including cases where the sentinel is unobserved.
+
+\paragraph{Independent checking.}
+The checker recomputes midranks with SciPy instead of the search's binary searches in sorted score vectors. It verifies the cardinality and uniqueness of selected rows and recomputes the two extremal sums at every hidden class count. For each obstruction it checks weight bounds and compares the sum of the 308 smallest prices to the weighted allowance. The checker stores $2^m$ masks, initializes the listed conflicts, and propagates every mark through each bit position. If any unmarked group is larger than the reported upper bound, verification fails. This test need not reproduce a solver trace.
+
+With doubled differences bounded by 2,046, individual flip losses are at most $50(2046)+1024=103324$. Even $1024\times20\times10^6\times103324$ is less than $2^{53}$. The browser can therefore represent the bounded integer price sums exactly. The checker assumes finite binary64 input scores and binary labels. It cannot authenticate the archive. Independent replay in E246 covered all 72 external packets. Earlier Chromium tests exercised 28 development packets and rejected 28 changes that set all weights in one exclusion to zero. They tested the verifier function with the page loaded in memory. No human-performance result is implied.
+
+\chart{.96}{cost}{Observed search time versus number of stored exclusions plus one, on a logarithmic horizontal scale. Orange denotes an unresolved interval. Verification time is excluded.}
+
+\section{Controls and failure modes}
+The four general solvers used the same necessary cover. We set a two-second native solve limit, with single-worker execution. SCIP and CBC used OR-Tools linear solver interfaces, CP-SAT used its integer interface, and HiGHS used SciPy MILP. CBC used its default serial configuration. Version records include SCIP 10.0.0, CBC 2.10.12, OR-Tools 9.15.6755, SciPy 1.17.0, scikit-learn 1.8.0, pandas 2.2.3 and NumPy 2.3.5. Four tasks could run concurrently. The reported elapsed time starts before each engine's model construction and ends when the solution is returned. The common seed and final independent checker are outside these measurements. The specialized search repeats the prefix calculation internally. Allocation, native time limits and CPU scheduling prevent precise speedup claims.
+
+We rounded available dual upper bounds down after adding $10^{-5}$. If CP-SAT, CBC or SCIP returned neither a feasible nor an optimal status we used the common lower endpoint and the trivial upper bound. HiGHS could provide a bound without a feasible incumbent. For ten comparisons, CP-SAT returned unknown in eleven panels. For twenty it returned unknown twice. At twenty comparisons, HiGHS, SCIP and CBC reported optimality for their relaxations in 11, 9 and 10 cases, respectively. When a solver optimizes the necessary cover it is free to return an incumbent with fewer truly resolved verdicts. Additional incumbent search, cuts or a different exact formulation might close part of the observed gap.
+
+\begin{table}[htbp]\centering\small
+\caption{Supplementary configurations on the same 36 panels per size. Width is the mean unresolved count. The variants differ in both search and weighting.}
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{Ten comparisons}&\multicolumn{2}{c}{Twenty comparisons}\\
+Configuration & Exact & Width & Exact & Width\\\midrule
+Single comparison exclusions&5&3.61&4&6.83\\
+Uniform weights&5&2.19&4&5.81\\
+Scale-normalized weights&5&2.08&4&5.33\\
+Adaptive, loose remainder&8&1.83&5&3.86\\
+Full procedure&33&0.14&31&0.19\\\bottomrule
+\end{tabular}
+\end{table}
+
+These exploratory controls followed the main benchmark. All 288 control packets underwent the independent checks at creation. The loose version uses $(n-b)^2$ for the positive quadratic remainder and an earlier search without the final recovery phase. The supplementary controls are not four separate published competing algorithms.
+
+\section{Interpretation and reproducibility}
+\chart{.94}{virtual}{Within each panel we select the narrowest interval across four solvers and subtract the proposed width. Each bar averages two paired differences within one source. Sources are sorted independently for each portfolio size. A zero indicates a tie.}
+In development, the first seven source panels produced six exact ten-comparison and five exact twenty-comparison results after search refinement. The second halves produced six and three. They share training sources. On a longer rerun one additional twenty-comparison interval closed, while another rerun found a weaker feasible set. Keeping the intersection of verified intervals prevents such regression. These exploratory observations did not replace any endpoint in the external analysis.
+
+The external estimates use the mean within source of two width differences, followed by resampling sources with replacement, percentile endpoints 2.5 and 97.5 and random seed 24401. The best aggregate engine was selected by mean width. The virtual comparator uses minimum width across engines per panel. These are descriptive evaluations on a fixed suite. The two protocols and several earlier experiments use different data and objectives, so their panel counts should not be pooled.
+
+The accompanying release stores the design in \texttt{budgetlab/EXTERNAL.md}, file hashes in E243, score hashes in E244, solver calls and certificate packets in E245 and independent checks and bootstrap results in E246. E247 holds configuration comparisons. The release contains no raw test labels. To verify a packet one must reconstruct the matching benchmark panel. The supplied offline example is synthetic. A new user-supplied archive requires a JSON object containing a $20\times1024$ score matrix, the complete binary label vector and a comparison count of 10 or 20. Exported files contain outcomes and should never be treated as anonymized summaries.
+\end{document}

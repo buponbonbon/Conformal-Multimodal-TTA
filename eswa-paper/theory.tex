@@ -1,0 +1,55 @@
+\section{The retrospective decision problem}
+An evaluation team has already adjudicated $n$ binary outcomes $y$. A registry holds $m$ ordered comparisons of fixed score vectors on these same rows. Its reviewer asks how many decisions could have been justified using only $b$ labels. The analyst may use $y$ to choose a set $R$. The reviewer then forgets every label outside $R$, without inferring labels from the selection mechanism. The test is whether the verdict is invariant over all completions consistent with the displayed values. This is a retrospective information benchmark. It is deliberately favorable to the analyst.
+
+Let $d_{ji}$ be twice the difference between candidate and reference midranks, with the largest score ranked highest. With $p=\sum_i y_i$, the Mann--Whitney identity \cite{mann,hanley} gives a strict gain above 0.01 exactly when
+\[
+ F_j(y)=50d_j^\top y-p(n-p)>0.
+\]
+This follows by subtracting the two rank sums so the common positive-rank offset cancels. We assign FAIL to a single-class completion, consistent with the sign test since $\sum_i d_{ji}=0$. Define $C_j(R)$ to be one when every completion gives the same sign decision. Our objective is
+\[
+ K_b(y)=\max_{|R|=b}\sum_{j=1}^m C_j(R).
+\]
+Adding a true label only restricts the completion set, so the same optimum holds under a budget inequality. Both PASS and FAIL count. The analysis assumes fixed scores and error-free retained labels.
+
+\begin{lemma}[Checking an acquisition set]
+For fixed $R$, every $C_j(R)$ can be evaluated in $O(n\log n)$ time per comparison.
+\end{lemma}
+\begin{proof}
+Let $a$ count observed positives. If exactly $t$ hidden labels are positive, the prevalence term is $(a+t)(n-a-t)$. The smallest and largest possible rank sums add, respectively, the $t$ smallest and $t$ largest hidden coefficients to the observed sum. Both are attained. Sorting once and sweeping prefix sums for $t=0,\ldots,n-b$ gives PASS if the global minimum is positive and FAIL if the global maximum is nonpositive. Otherwise the verdict is open.
+\end{proof}
+
+\begin{theorem}[Shared-reference hardness]
+Deciding whether $K_b(y)\ge q$ is NP-complete even with a constant shared reference, binary candidate scores, and a single positive label.
+\end{theorem}
+\begin{proof}
+The lemma gives membership in NP. Reduce from CLIQUE \cite{k} on a simple graph with requested size $k\ge2$. Give each vertex a negative row and add an isolated positive sentinel. Pad with isolated negatives if necessary so $n\ge5$. For every edge give its candidate score one at its endpoints and zero elsewhere. Against the constant reference, twice the rank difference is $n-2$ at either endpoint and $-2$ elsewhere. The full verdict is FAIL. Fixing both endpoints forces FAIL, regardless of the other labels. If an endpoint is hidden, change just that row to positive, retaining the sentinel. This completion gives $F=50(n-4)-2(n-2)>0$. Thus precisely the induced edges of the reviewed vertices are resolved. With $b=k$, achieving $\binom{k}{2}$ decisions is equivalent to a clique. The construction has polynomial size.
+\end{proof}
+The reduction also identifies a restricted case where the objective is exactly the number of induced edges. It does not establish average-case difficulty on trained models.
+
+\section{A portable upper certificate}
+Write $s_j=1$ for a full PASS and $-1$ otherwise. Define the nonnegative integer margin $h_j=s_jF_j(y)-\mathbf1\{s_j=1\}$. Flipping a subset $T$ of the hidden rows changes prevalence by $\delta=\sum_{i\in T}(1-2y_i)$. Expanding the quadratic gives the new margin
+\[
+ h_j-\sum_{i\in T} a_{ji}+s_j\delta^2,\qquad
+ a_{ji}=s_j(50d_{ji}+2p-n)(2y_i-1).
+\]
+Set $G_{ji}=\max(0,a_{ji})$ and $r=n-b$. For each direction $t\in\{0,1\}$, sort the strictly positive $a_{ji}$ with $y_i=t$ in increasing order. Let $u_{jt}$ be the largest available prefix length $k\le r$ whose sum is at most $h_j+k^2$, allowing zero. Define
+\[
+ H_j=h_j+\mathbf1\{s_j=1\}\max_t u_{jt}^2 .
+\]
+\begin{lemma}[Directional loss]
+Every resolved comparison satisfies $\sum_{i\notin R}G_{ji}\le H_j$.
+\end{lemma}
+\begin{proof}
+Flip exactly the hidden rows of positive loss. For FAIL, the quadratic subtracts from the margin, so the sum cannot exceed $h_j$. For PASS, first consider flipping the positive-loss rows of one direction alone. If there are $k$ such rows, their sum cannot exceed $h_j+k^2$. The cheapest $k$ globally therefore satisfy the prefix condition. Applying this argument to each direction bounds the absolute difference of their counts by $\max_t u_{jt}$. Substitution for the joint flip proves the claim.
+\end{proof}
+\begin{theorem}[Exclusion of a group]
+For an index set $J$ and nonnegative integer weights $w_j$, let $c_i=\sum_{j\in J} w_jG_{ji}$. Write $c_{(i)}$ for the ascending order statistics. If
+\[
+ \sum_{i=1}^{r}c_{(i)} > \sum_{j\in J}w_jH_j ,
+\]
+then no feasible set resolves every comparison in $J$.
+\end{theorem}
+\begin{proof}
+A feasible set leaves $r$ rows hidden. Their total price is at least the left side, while the weighted sum of the necessary inequalities bounds their price by the right side.
+\end{proof}
+A packet contains a set $R$, the resulting number $L$ of resolved comparisons, a list of such exclusions and an upper value $U$. Mark each excluded set and propagate marks to its supersets. If all sets larger than $U$ are marked then $L\le K_b\le U$. Equality certifies optimality. The checker need not trust search order, floating-point optimization, or the analyst's claimed verdicts. It requires trustworthy inputs. With $P$ exclusions, direct checking costs $O(mn\log n+Pn(m+\log n)+m2^m)$ time and $O(mn+2^m)$ working storage beyond the packet. This exponential dependence on the number of comparisons limits the scope of the method.

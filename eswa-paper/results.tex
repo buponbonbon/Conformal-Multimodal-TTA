@@ -1,0 +1,32 @@
+\section{Results}
+\paragraph{Primary endpoint.}
+For twenty comparisons, 31 of 36 intervals collapsed to a single count. The proposed mean width was $7/36=0.194$ decisions. SCIP had the smallest mean width among the four engines, $194/36=5.389$. The mean paired reduction was 5.19 decisions with a source-bootstrap percentile interval of $[3.86,6.44]$. Averaging the two panels per dataset, the reduction was positive on 17 sources and zero on one. Choosing the narrowest solver interval separately in each panel still left a mean difference of 5.14 $[3.81,6.39]$. These intervals describe variation across the available sources, with no adjustment for solver selection.
+
+\begin{table}[htbp]\centering
+\caption{External comparison on 36 panels per size. Exact counts refer to coincident endpoints for the original objective. Times are means in seconds per call.}
+\begin{tabular}{lrrrrrr}\toprule
+&\multicolumn{3}{c}{Ten comparisons}&\multicolumn{3}{c}{Twenty comparisons}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & Exact & Width & Time & Exact & Width & Time\\\midrule
+HiGHS&5&2.78&1.33&4&5.50&1.57\\
+SCIP&5&2.72&1.55&4&5.39&1.76\\
+CBC&5&2.86&1.25&4&5.78&1.67\\
+CP-SAT&5&3.61&2.03&4&6.83&2.00\\
+Proposed&33&0.14&0.18&31&0.19&0.53\\\bottomrule
+\end{tabular}
+\end{table}
+
+\chart{.94}{width}{Width of the count interval, averaged over panels. A zero width certifies the optimal count. The four general solvers operate on the same relaxation.}
+
+\paragraph{Where the difference arises.}
+In the twenty-comparison setting, the average lower and upper endpoints were 15.92 and 16.11, compared with 13.17 and 18.56 for SCIP. Thus both construction of the feasible set and exclusion of larger sets contributed. The common prefix selection already resolved all comparisons in four panels. All methods closed those four. In each of the other 32 panels the proposed search improved the initial lower endpoint. At ten comparisons the corresponding figures were five trivial panels and 31 improvements. The paired width difference against SCIP was 2.58 $[1.94,3.17]$ at ten comparisons. All 72 proposed packets passed a separate implementation of the rank scan, integer inequalities and subset coverage check.
+
+\chart{.99}{pairs}{Intervals for individual datasets. Each pair of marks along the vertical axis represents the two panels. Teal points indicate equal endpoints. Orange segments show unresolved intervals.}
+
+\paragraph{Unresolved cases.}
+The two MiniBooNE panels remained open at both sizes. The ten-comparison intervals were $[6,8]$ and $[5,7]$, with $[15,17]$ and $[15,16]$ for twenty comparisons. The other open cases were pol at ten comparisons and credit-card default, house and road safety at twenty comparisons. The largest remaining width was two. An exact rate alone would obscure this distinction.
+
+\paragraph{Stress tests and ablations.}
+On an earlier seven-source test using one tree and a sequence of extremely randomized ensembles, the frozen search closed six ten-comparison and three twenty-comparison panels. A longer rerun of the five open cases closed one more. On the new suite, removing directional tightening together with several search refinements increased mean twenty-comparison width from 0.19 to 3.86. The ablations in the supplement compare complete configurations. They do not identify an isolated causal effect of the inequality.
+
+\chart{.95}{timing}{Empirical distribution of measured call times. Times exclude training and the separate proof replay. Solver initialization and differences in native timers complicate small speed comparisons.}
