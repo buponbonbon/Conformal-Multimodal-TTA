@@ -1,0 +1,9 @@
+MiniBooNE_0_10 live 66 target 7
+MiniBooNE_1_10 live 51 target 6
+pol_1_10 live 12 target 7
+MiniBooNE_0_20 live 504 target 16
+MiniBooNE_1_20 live 14 target 16
+default-of-credit-card-clients_0_20 live 623 target 12
+house_16H_1_20 live 1 target 20
+road-safety_1_20 live 184 target 14
+PASS 8 open panels classified by live coalition count
