@@ -1,0 +1,345 @@
+{
+ "('oa', 'active testing model comparison multiple classifiers label budget')": [
+  {
+   "title": "Active Testing: Sample-Efficient Model Evaluation",
+   "doi": "https://doi.org/10.48550/arxiv.2103.05331"
+  },
+  {
+   "title": "Active Classification based on Value of Classifier",
+   "doi": null
+  },
+  {
+   "title": "Active Learning on a Budget: Opposite Strategies Suit High and Low Budgets",
+   "doi": "https://doi.org/10.48550/arxiv.2202.02794"
+  },
+  {
+   "title": "Fine-tuning Vision Classifiers On A Budget",
+   "doi": "https://doi.org/10.48550/arxiv.2410.00085"
+  },
+  {
+   "title": "Online Active Model Selection for Pre-trained Classifiers",
+   "doi": "https://doi.org/10.48550/arxiv.2010.09818"
+  },
+  {
+   "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+   "doi": "https://doi.org/10.48550/arxiv.2609.18622"
+  },
+  {
+   "title": "Actively Testing Your Model While It Learns: Realizing Label-Efficient Learning in Practice",
+   "doi": "https://doi.org/10.52202/075280-1364"
+  },
+  {
+   "title": "Crowdsourcing High Quality Labels with a Tight Budget",
+   "doi": "https://doi.org/10.1145/2835776.2835797"
+  }
+ ],
+ "('oa', 'certificate complexity simultaneous Boolean functions query complexity')": [
+  {
+   "title": "Sensitivity versus Certificate Complexity of Boolean Functions",
+   "doi": "https://doi.org/10.48550/arxiv.1503.07691"
+  },
+  {
+   "title": "Diameter Versus Certificate Complexity of Boolean Functions",
+   "doi": "https://doi.org/10.4230/lipics.mfcs.2021.31"
+  },
+  {
+   "title": "Complexity measures and decision tree complexity: a survey",
+   "doi": "https://doi.org/10.1016/s0304-3975(01)00144-x"
+  },
+  {
+   "title": "Certificate Complexity of Elementary Symmetric Boolean Functions of Arbitrary Degree",
+   "doi": "https://doi.org/10.48550/arxiv.2609.15678"
+  },
+  {
+   "title": "Complexity measures of Boolean functions and their applications",
+   "doi": "https://doi.org/10.26153/tsw/12529"
+  },
+  {
+   "title": "Randomized query complexity can beat certificate complexity",
+   "doi": "https://doi.org/10.48550/arxiv.2609.15063"
+  },
+  {
+   "title": "A tighter relation between sensitivity complexity and certificate complexity",
+   "doi": "https://doi.org/10.1016/j.tcs.2018.08.025"
+  },
+  {
+   "title": "Span Programs and Quantum Query Complexity: The General Adversary Bound Is Nearly Tight for Every Boolean Function",
+   "doi": "https://doi.org/10.1109/focs.2009.55"
+  }
+ ],
+ "('oa', 'AUROC bounds missing labels partial verification')": [
+  {
+   "title": "Beyond AUROC: linking predictions to clinical workflows in deployed decision support systems",
+   "doi": "https://doi.org/10.3389/fdgth.2026.1960268"
+  },
+  {
+   "title": "Verifiers That Do Not Trust the Agent: Anytime-Valid Release Gates and Hacking Bounds for AI Agents That Move Money",
+   "doi": "https://doi.org/10.5281/zenodo.25638303"
+  },
+  {
+   "title": "Domain Bounds as a Silent-Fault Detector for AI-Ready Scientific Data",
+   "doi": "https://doi.org/10.48550/arxiv.2609.30507"
+  },
+  {
+   "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+   "doi": "https://doi.org/10.5281/zenodo.23029983"
+  },
+  {
+   "title": "Space Over Statistic, Retraining Over Ranking: Auditing Training Labels Under Label-Only Backdoors",
+   "doi": "https://doi.org/10.48550/arxiv.2610.13051"
+  },
+  {
+   "title": "Cross-Dataset Augmentation for Improved External Atrial Flutter Detection in Multi-Label ECG with Heterogeneous Label Spaces",
+   "doi": "https://doi.org/10.3390/s26247979"
+  },
+  {
+   "title": "Routing Is Least Learnable Where It Is Most Valuable: Bounds on Representation Routing for Web Agents",
+   "doi": "https://doi.org/10.48448/7gd7-wb94"
+  },
+  {
+   "title": "Knockout: A simple way to handle missing inputs",
+   "doi": "https://doi.org/10.48550/arxiv.2405.20448"
+  }
+ ],
+ "('oa', 'label efficient evaluation multiple models active model selection')": [
+  {
+   "title": "Active Testing: Sample-Efficient Model Evaluation",
+   "doi": "https://doi.org/10.48550/arxiv.2103.05331"
+  },
+  {
+   "title": "Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation",
+   "doi": "https://doi.org/10.52202/068431-1783"
+  },
+  {
+   "title": "Label-Efficient Model Selection for Text Generation",
+   "doi": "https://doi.org/10.18653/v1/2024.acl-long.456"
+  },
+  {
+   "title": "Data Efficient Lithography Modeling With Transfer Learning and Active Data Selection",
+   "doi": "https://doi.org/10.1109/tcad.2018.2864251"
+  },
+  {
+   "title": "Active Learning with Model Selection",
+   "doi": "https://doi.org/10.1609/aaai.v28i1.9014"
+  },
+  {
+   "title": "A weighted ensemble-based active learning model to label microarray data",
+   "doi": "https://doi.org/10.1007/s11517-020-02238-1"
+  },
+  {
+   "title": "LOG: Active Model Adaptation for Label-Efficient OOD Generalization",
+   "doi": "https://doi.org/10.52202/068431-0801"
+  },
+  {
+   "title": "To Label or Not to Label: PALM - a Predictive Model for Evaluating Sample Efficiency in Active Learning Models",
+   "doi": "https://doi.org/10.1109/iccv51701.2025.00385"
+  }
+ ],
+ "('oa', 'prelabel lower bounds selective prediction Kuboyama')": [
+  {
+   "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+   "doi": "https://doi.org/10.48550/arxiv.2609.18622"
+  }
+ ],
+ "('cr', 'active testing model comparison multiple classifiers label budget')": [
+  {
+   "title": [
+    "Testing Several Contrasts: The Multiple-Comparison Problem"
+   ],
+   "DOI": "10.4324/9781410609243-11"
+  },
+  {
+   "title": [
+    "Active Shape Model with Multiple Classifiers for Age Prediction"
+   ],
+   "DOI": "10.14419/ijet.v7i3.28.28426"
+  },
+  {
+   "title": [
+    "Developing an Active Learning algorithm for learning Bayesian classifiers under the Multiple Instance Learning scenario"
+   ],
+   "DOI": "10.2172/1821545"
+  },
+  {
+   "title": [
+    "CLASSIFIERS SENSITIVITY FOR BOUNDARY CASE TESTING SET IN THE FACE RECOGNITION ALGORITHM BASED ON THE ACTIVE SHAPE MODEL"
+   ],
+   "DOI": "10.5220/0001772902810287"
+  },
+  {
+   "title": [
+    "Figure 5: Comparison among multiple classification pipeline options, involving five classifiers, four feature selection and two harmonization techniques."
+   ],
+   "DOI": "10.7717/peerj.18490/fig-5"
+  },
+  {
+   "title": [
+    "Figure 6: Comparison among multiple classification pipeline options, involving five classifiers, four feature selection, and two harmonization techniques."
+   ],
+   "DOI": "10.7717/peerj.18490/fig-6"
+  },
+  {
+   "title": [
+    "Table 1: Model comparison between naive Bayes, Bayesian network classifiers (BNC), and random forest."
+   ],
+   "DOI": "10.7717/peerjcs.122/table-1"
+  },
+  {
+   "title": [
+    "Active Learning of Classifiers with Label and Seed Queries"
+   ],
+   "DOI": "10.52202/068431-2241"
+  }
+ ],
+ "('cr', 'certificate complexity simultaneous Boolean functions query complexity')": [
+  {
+   "title": [
+    "How Low Can Approximate Degree and Quantum Query Complexity Be for Total Boolean Functions?"
+   ],
+   "DOI": "10.1109/ccc.2013.26"
+  },
+  {
+   "title": [
+    "The Complexity of Boolean Functions"
+   ],
+   "DOI": "10.1007/3-540-27477-4_16"
+  },
+  {
+   "title": [
+    "Query complexity of Boolean functions on slices"
+   ],
+   "DOI": "10.1016/j.disc.2024.113954"
+  },
+  {
+   "title": [
+    "Partial Boolean Functions With Exact Quantum Query Complexity One"
+   ],
+   "DOI": "10.3390/e23020189"
+  },
+  {
+   "title": [
+    "Certificate complexity of elementary symmetric Boolean functions"
+   ],
+   "DOI": "10.1016/j.tcs.2022.09.034"
+  },
+  {
+   "title": [
+    "How Low can Approximate Degree and Quantum Query Complexity be for Total Boolean Functions?"
+   ],
+   "DOI": "10.1007/s00037-014-0083-2"
+  },
+  {
+   "title": [
+    "On Read-Once Boolean Functions"
+   ],
+   "DOI": "10.1017/cbo9780511526633.004"
+  },
+  {
+   "title": [
+    "Expected query complexity of symmetric boolean functions"
+   ],
+   "DOI": "10.1109/allerton.2011.6120145"
+  }
+ ],
+ "('cr', 'AUROC bounds missing labels partial verification')": [
+  {
+   "title": [
+    "Partial Multi-Label Learning with Missing Labels via Feature-Label Disentanglement"
+   ],
+   "DOI": "10.20944/preprints202603.1692.v1"
+  },
+  {
+   "title": [
+    "When Missing Outcomes Manufacture Disagreement: Testing Qualitative Interaction Across Studies on Partial-Identification Bounds"
+   ],
+   "DOI": "10.20944/preprints202612.1462.v1"
+  },
+  {
+   "title": [
+    "Partial Multi-Label Learning with Missing Labels via Feature-Aware Label Disentanglement"
+   ],
+   "DOI": "10.32604/cmc.2026.085488"
+  },
+  {
+   "title": [
+    "Cancer warning labels on alcohol: Mandating what\u2019s missing"
+   ],
+   "DOI": "10.21955/healthopenres.1115036.1"
+  },
+  {
+   "title": [
+    "Figure 2: Examples of partial labels for samples."
+   ],
+   "DOI": "10.7717/peerj-cs.3091/fig-2"
+  },
+  {
+   "title": [
+    "Improving bounds on prime counting functions by partial verification of the Riemann hypothesis"
+   ],
+   "DOI": "10.1007/s11139-022-00616-x"
+  },
+  {
+   "title": [
+    "Figure 2: AUROC comparison results."
+   ],
+   "DOI": "10.7717/peerj.5912/fig-2"
+  },
+  {
+   "title": [
+    "Missing labels"
+   ],
+   "DOI": "10.1016/j.lingua.2008.01.001"
+  }
+ ],
+ "('cr', 'label efficient evaluation multiple models active model selection')": [
+  {
+   "title": [
+    "Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation"
+   ],
+   "DOI": "10.52202/068431-1783"
+  },
+  {
+   "title": [
+    "Active Output Selection Strategies for Multiple Learning Regression Models"
+   ],
+   "DOI": "10.5220/0010181501500157"
+  },
+  {
+   "title": [
+    "Singular model selection for trustworthy label-free classifier evaluation"
+   ],
+   "DOI": "10.21203/rs.3.rs-10101757/v1"
+  },
+  {
+   "title": [
+    "Efficient Multi-Label Feature Selection Using Entropy-Based Label Selection"
+   ],
+   "DOI": "10.3390/e18110405"
+  },
+  {
+   "title": [
+    "Model evaluation and selection"
+   ],
+   "DOI": "10.1017/cbo9780511812156.019"
+  },
+  {
+   "title": [
+    "Model Evaluation and Selection"
+   ],
+   "DOI": "10.1017/9781009315067.013"
+  },
+  {
+   "title": [
+    "Efficient Model Evaluation"
+   ],
+   "DOI": "10.1007/978-3-540-71770-6_10"
+  },
+  {
+   "title": [
+    "Model Selection Methods and Model Evaluation"
+   ],
+   "DOI": "10.1007/0-387-22624-9_6"
+  }
+ ],
+ "('cr', 'prelabel lower bounds selective prediction Kuboyama')": "HTTP Error 429: Too Many Requests"
+}
