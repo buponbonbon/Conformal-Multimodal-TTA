@@ -17,7 +17,7 @@
 \begin{document}
 \title[Adaptive label auditing]{When does adaptive label auditing help? Joint guarantees for classifier comparisons}
 \author{Anonymous}
-\abstract{An evaluator who checks test labels one at a time faces two decisions. Can further review still establish that one classifier outperforms another, and should the next query depend on earlier answers? We derive an exact stopping rule for simultaneous gains in ranking and classification under a fixed bound on label errors. We then study the probability of detecting infeasibility before a query deadline. With two equally priced queries and independent binary answers, adaptation can improve this probability by at most 25 percentage points. A five-case classifier comparison attains the bound. We also give a sufficient condition under which one fixed order is optimal at every deadline. On three additional splits of eight benchmark datasets, the condition held in 54 of 57 unresolved comparisons. The remaining three showed an adaptive advantage at five of 513 comparison and budget combinations, with a maximum of 6.25 percentage points. These differences concern a specified probability model for missing answers. In retrospective replay, joint stopping saved 15 of 726 label requests relative to separate checks, all on one dataset. On 140 further unresolved panels with fair answers, screening for a fixed order accelerated exact planning by a median factor of 16.1, while four greedy rules matched the optimal detection probability.}
+\abstract{An evaluator who checks test labels one at a time faces two decisions. Can further review still establish that one classifier outperforms another, and should the next query depend on earlier answers? We derive an exact stopping rule for simultaneous gains in ranking and classification under a fixed bound on label errors. We then study the probability of detecting infeasibility before a query deadline. With two equally priced queries and independent binary answers, adaptation can improve this probability by at most 25 percentage points. A five-case classifier comparison attains the bound. We also give a sufficient condition under which one fixed order is optimal at every deadline. On three additional splits of eight benchmark datasets, the condition held in 54 of 57 unresolved comparisons. The remaining three showed an adaptive advantage at five of 513 comparison and budget combinations, with a maximum of 6.25 percentage points. These differences concern a specified probability model for missing answers. In retrospective replay, joint stopping saved 15 of 726 label requests relative to separate checks, all on one dataset. For two fair queries, monotone branch scores reduce planning to logarithmically many feasibility calls. Across 21 datasets, the method matched exhaustive search through 128 hidden answers. Planning was 19.1 times faster on a source-weighted geometric mean basis, yet no unresolved panel in this experiment benefited from adaptation.}
 \keywords{Classifier evaluation, Adaptivity gap, Stopping rules, Label verification, Robust optimization}
 \maketitle
 
@@ -37,7 +37,7 @@ Even when the current evidence is insufficient, the remaining questions need not
 
 We treat scores as fixed and consider two stages of an audit. Before review, a historical label table lets the team calculate a conditional minimum budget. During review, only revealed answers constrain the possible final tables. Changing a historical answer can invalidate the original plan.
 
-We show that equal prices alone cannot settle this question. We give a sharp two-query bound, exhibit a classifier comparison that attains it and derive an ordering condition that makes adaptation unnecessary at every budget. The underlying stopping rule uses a common completion of the missing labels, with a separate allowance for errors in the final answers. We evaluate the ordering condition against exact policies and distinguish probability gains from realized label savings.
+We show that equal prices alone cannot settle this question. We give a sharp two-query bound, exhibit a classifier comparison that attains it and derive an ordering condition that makes adaptation unnecessary at every budget. The underlying stopping rule uses a common completion of the missing labels, with a separate allowance for errors in the final answers. For two fair queries we search monotone branch scores even when rank differences are distinct.
 
 \section{Related Work and Scope}
 \subsection{Discrimination and imperfect labels}
@@ -164,6 +164,19 @@ Figure~\ref{fig:counts} illustrates the reduction. The number of distinct comple
 \includegraphics[width=\linewidth]{counts.pdf}
 \caption{Five unopened cases in two groups. Querying two members of group I in either answer order leads to the same state after one positive and one negative. Group II stays unchanged.}\label{fig:counts}
 \end{figure}
+\subsection{Searching two queries without enumerating pairs}
+\begin{theorem}\label{th:binary}
+For $k\ge2$ independent fair hidden answers and unit prices, the joint audit admits an optimal two-query tree using $O(\log(k+1))$ feasibility calls after sorting within the four prediction groups. The cap $r$ is fixed.
+\end{theorem}
+\begin{proof}
+Within a group order cases by increasing doubled rank difference. Fixing a higher case to zero can only reduce success possibilities relative to fixing a lower case to zero. Indeed, swapping the two labels in a successful completion either changes nothing or moves a positive upward, preserving success by the exchange argument in Section~\ref{sec:stop}. For a fixed one the implication reverses.
+
+Let $s_x(i)$ be the maximum number of second answers forcing failure after $i=x$. At any second query a forcing zero can be moved to the highest remaining case in its group, and a forcing one to the lowest. If both answers force failure then any query works. Thus at most eight second candidates suffice. Within each root group $s_0$ is nondecreasing and $s_1$ nonincreasing. To see this, transport any second query by the same transposition as the root, even if the second query is the other swapped case. The completion implication holds separately for each transported answer, hence also after maximization.
+
+The tree value is $\max_i(s_0(i)+s_1(i))/4$. On each plateau of $s_0$ its first index maximizes the sum. Check the first case and binary search the first indices reaching one and two in each group. The number of groups and the work in oracle calls per probe are bounded independently of $k$.
+\end{proof}
+The bound counts calls, not arithmetic operations. Each call can still enumerate a product of four count ranges. The proof needs no repeated signatures.
+
 \subsection{A sharp two-query bound}
 \begin{theorem}\label{th:two}
 For any Boolean predicate on at least two independent bits with arbitrary biases, $0\le G_2\le 1/4$. Both extremes occur for joint audits at equal prices.
@@ -197,7 +210,7 @@ Query $x_3$ first and follow the indicated branch. All four failing assignments 
 \end{figure}
 
 \subsection{A sufficient condition for equality at every budget}
-The next criterion uses a coordinate order related to desirability in simple games \cite{gamesGap,influenceGap}. It can be checked on a finite truth table without optimizing a query tree. Orient each bit by optionally exchanging its two values. Suppose that in the resulting coordinates (i) changing any 0 to 1 preserves success, and (ii) for an ordering of the bits, replacing 01 by 10 on any earlier and later pair preserves success with all other bits fixed.
+The next criterion uses a coordinate order related to desirability in simple games \cite{desire85,gamesGap,influenceGap}. It can be checked on a finite truth table without optimizing a query tree. Orient each bit by optionally exchanging its two values. Suppose that in the resulting coordinates (i) changing any 0 to 1 preserves success, and (ii) for an ordering of the bits, replacing 01 by 10 on any earlier and later pair preserves success with all other bits fixed.
 \begin{theorem}\label{th:order}
 Under these two conditions, the first $b$ bits in that order maximize the probability of detecting failure among all adaptive trees of depth at most $b$, for every $b$.
 \end{theorem}
@@ -221,12 +234,7 @@ Exchangeability is required here after orientation. Unrelated prices or answer p
 \begin{prop}
 With fair independent answers, edge cutting and expected posterior purity (EC$^2$ and EFFECXTIVE \cite{cutBench}), class information gain \cite{igBench} and adaptive submodular ranking (ASR \cite{asrBench}, with equivalence-class coverage) induce the same query ranking for binary $T$ at every unresolved node.
 \end{prop}
-\begin{proof}
-Write the two child counts of failures and successes as $(a,b),(e,f)$. Each child has size $m$, and $b+f$ is fixed. Edge cutting minimizes $ab+ef$, as does maximizing expected purity. Both maximize $|b-f|$. Strict concavity and symmetry of the sum of the two binary entropies about $b=f$ give the same ranking for information gain. Up to a common scale ASR scores
-$m+(af+be)(1/(b+f)+1/(a+e))$.
-Since $af+be=m(b+f)-2bf$, this also rewards the same imbalance.
-\end{proof}
-Thus four tied implementations with a common tie rule provide only one distinct greedy comparison under this law. This equivalence alone says nothing about optimality.
+Supplementary Section S35 proves the ranking equivalence. With common tie breaking the four rules give one distinct greedy comparison.
 
 \section{Evaluation}
 \subsection{Testing the ordering condition}
@@ -317,23 +325,18 @@ In a synthetic reversal with two groups, the count recursion reached 128 unopene
 \end{figure}
 
 \section{Discussion}
-The five-case example explains why two equally priced audits can behave differently. The third label switches which of the other two labels is decisive. Under the ordering condition, the same next case can be used on both branches. This supplies an explanation for 48 of the 50 earlier ties, while the two remaining ties show why a failed order check should lead to further analysis rather than an automatic recommendation to adapt.
-
-The ordering test takes a truth table as input. After computing the coordinate effects it needs only one monotonicity check per coordinate and one exchange check per adjacent pair for each assignment. It avoids searching over adaptive trees but still requires exponentially many assignments in the number of unopened labels. The offline planner therefore restricts exact policy calculations to eight unknowns. The four-group stopping test addresses the separate task of deciding whether any successful completion exists.
-
-Most of the reduction from 2,292 requests under full review to 711 under joint stopping was already available from separate checks. Only 15 requests depended on detecting incompatible completions. An auditor who already computes separate bounds should weigh the extra search over four counts against the cost of obtaining another label. Request counts alone cannot establish a reduction in staff time.
-
+In a separate two-query test we hid 8 to 128 labels in 128-case holdouts from 21 datasets ($r=0$). Of 147 settings, 70 were unresolved across 20 datasets. Theorem~\ref{th:binary} matched every exhaustive pair scan. The source-weighted geometric mean speed ratio on open panels was 19.1 (95\% source bootstrap interval 12.6--28.4). With 128 unknowns the median paired ratio against a stronger scan already restricting second queries was 6.35. Yet the best fixed pair matched adaptation on all 70 open panels. These are computational gains at a short deadline. They do not imply fewer reviews. Supplementary Section S35 reports three solver checks at 128 unknowns, including eight initial timeouts.
 
 \subsection{Limitations}
 The two-query bound assumes independent answers and unit costs. The extension to unequal prices requires alignment with the exchange order. The retrospective benchmarks use selected panels and repeated splits. The probability gains cannot be interpreted as measured staff time, and no gain was observed at the original primary unit-price deadline. The five-case example was deliberately constructed to demonstrate possibility. We do not estimate how often it occurs in practice. Supplementary Sections S29--S32 report the planning, imaging and transfer analyses, including unsuccessful cost targets.
 
 \section{Conclusion}
-Equal query prices permit a sharp 25-point advantage with two queries, yet one order suffices at every budget under the stated exchange condition. In the additional splits the condition resolved 54 of 57 nonterminal settings without a policy search. The few positive gaps arose at specific deadlines, which limits the case for routinely changing the review order.
+Equal query prices permit a sharp 25-point advantage with two queries, yet one order suffices at every budget under the stated exchange condition. In the additional splits the condition resolved 54 of 57 nonterminal settings without a policy search. At two queries, searching branch thresholds gives an exact alternative to enumerating pairs, even where changing the review order has no measurable benefit.
 \backmatter
 \section*{Supplementary information}
 The supplement contains proofs, data provenance, implementation checks and the sequential evaluation protocol.
 \section*{Data and code availability}
-The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S34 describe input revisions, proof checks and the transfer protocol. The project repository provides the Python checks, C++ solver and local browser planner. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript. The sequential implementation and aggregate results are available in the \href{https://github.com/buponbonbon/Conformal-Multimodal-TTA/tree/main/neuro}{code repository} and its results directory.
+The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S35 describe input revisions, proof checks and the transfer protocol. The project repository provides the Python checks, C++ solver and local browser planner. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript. The sequential implementation and aggregate results are available in the \href{https://github.com/buponbonbon/Conformal-Multimodal-TTA/tree/main/neuro}{code repository} and its results directory.
 \section*{Use of generative artificial intelligence}
 OpenAI Codex assisted with method development, implementation, analysis and manuscript preparation. Supplementary Sections S26--S28 describe the computational checks.
 

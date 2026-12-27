@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+**Chốt E179** · [Tiêu chí](neuro/gates.md) và [nghiệm thu](neuro/outcome.md). GO cho tăng tốc lập kế hoạch hai lượt. NO-GO cho tuyên bố vượt SOTA hoặc giảm số nhãn nhờ thích nghi. G1, G4 và G8 còn giới hạn về độ phủ học thuật. Chưa có xác nhận sử dụng lâm sàng. Bản chính 20 trang, phụ lục 40 trang. Lần sau đọc E167–E179 trước khi mở rộng.
+
 - E179 DONE · All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim.
 - E178 DONE · Six recovered by extreme filtering. HiGHS and Z3 still timed out on initial terminal w8a, root shortcut absent in solver reduction.
 - E177 DONE · k128: CP-SAT 20 of 21, HiGHS 18 and Z3 17 completed. All 55 exact and all eight timeout bounds consistent. Shared oracle, concurrent processes.
