@@ -1,0 +1,4 @@
+0 75 3573 4327
+0.01 28 3573 3758
+0.1 76 3573 4215
+PASS replay 108 modified archives. No invariance claim
