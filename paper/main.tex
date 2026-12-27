@@ -17,7 +17,8 @@
 \begin{document}
 \title[Adaptive label auditing]{When does adaptive label auditing help? Joint guarantees for classifier comparisons}
 \author{Anonymous}
-\abstract{An evaluator who checks test labels one at a time faces two decisions. Can further review still establish that one classifier outperforms another, and should the next query depend on earlier answers? We derive an exact stopping rule for simultaneous gains in ranking and classification under a fixed bound on label errors. We then study the probability of detecting infeasibility before a query deadline. With two equally priced queries and independent binary answers, adaptation can improve this probability by at most 25 percentage points. A five-case classifier comparison attains the bound. We also give a sufficient condition under which one fixed order is optimal at every deadline. On three additional splits of eight benchmark datasets, the condition held in 54 of 57 unresolved comparisons. The remaining three showed an adaptive advantage at five of 513 comparison and budget combinations, with a maximum of 6.25 percentage points. These differences concern a specified probability model for missing answers. In retrospective replay, joint stopping saved 15 of 726 label requests relative to separate checks, all on one dataset. For two fair queries, monotone branch scores reduce planning to logarithmically many feasibility calls. Across 21 datasets, the method matched exhaustive search through 128 hidden answers. Planning was 19.1 times faster on a source-weighted geometric mean basis, yet no unresolved panel in this experiment benefited from adaptation.}
+\abstract{When labels are costly to verify, an evaluator needs to know whether a classifier can still establish the required gains and which label to request next. We derive an exact stopping rule for simultaneous AUROC and classification gains under a fixed limit on label errors. For two queries of equal cost and independent binary answers, adaptation improves the probability of detecting infeasibility by at most 25 percentage points. A five-case comparison attains the bound. We then show how to optimize any fixed query budget without constructing a full truth table. A rank exchange orders the two conditional branch values in opposite directions. With independent fair answers and fixed budget $b\ge1$, the search uses $O_b((1+\log k)^{b-1})$ feasibility calls for $k$ hidden labels. The constant grows with the budget. Across 21 datasets the implementation completed all 588 settings with two to five queries and up to 128 hidden labels. For two queries, the source-weighted geometric mean speed ratio over an exhaustive pair scan was 19.1 on unresolved panels. The best fixed pair matched the adaptive value on all 70 such panels. In separate retrospective replay, joint stopping saved 15 of 726 label requests relative to separate checks, all on one dataset. The evidence supports faster planning, with limited additional benefit from adapting the review order.}
+
 \keywords{Classifier evaluation, Adaptivity gap, Stopping rules, Label verification, Robust optimization}
 \maketitle
 
@@ -37,7 +38,7 @@ Even when the current evidence is insufficient, the remaining questions need not
 
 We treat scores as fixed and consider two stages of an audit. Before review, a historical label table lets the team calculate a conditional minimum budget. During review, only revealed answers constrain the possible final tables. Changing a historical answer can invalidate the original plan.
 
-We show that equal prices alone cannot settle this question. We give a sharp two-query bound, exhibit a classifier comparison that attains it and derive an ordering condition that makes adaptation unnecessary at every budget. The underlying stopping rule uses a common completion of the missing labels, with a separate allowance for errors in the final answers. For two fair queries we search monotone branch scores even when rank differences are distinct.
+We show that equal prices alone cannot settle this question. We give a sharp two-query bound, exhibit a classifier comparison that attains it and derive an ordering condition that makes adaptation unnecessary at every budget. The underlying stopping rule uses a common completion of the missing labels, with a separate allowance for errors in the final answers. For any fixed deadline we search oppositely ordered branch values even when rank differences are distinct.
 
 \section{Related Work and Scope}
 \subsection{Discrimination and imperfect labels}
@@ -138,7 +139,7 @@ Supplementary Section S26 gives a separating example.
 
 
 \section{When does adapting the next query help?}\label{sec:gap}
-Write $T(x)=H(z)$ for the Boolean predicate on the $k$ unopened bits $x$, holding all previous answers fixed. A query reveals one bit. For this section the bits are independent and fair, each query costs one, and the objective is to detect infeasibility by a deadline of $b$ queries. An audit may report failure only when every remaining assignment has $T=0$. The law weights paths but never relaxes this logical requirement.
+Write $T(x)=H(z)$ for the Boolean predicate on the $k$ unopened bits $x$, holding all previous answers fixed. A query reveals one bit. Unless stated otherwise the bits are independent and fair, each query costs one, and the objective is to detect infeasibility by a deadline of $b$ queries. An audit may report failure only when every remaining assignment has $T=0$. The law weights paths but never relaxes this logical requirement.
 
 Let $A_b$ and $F_b$ be the largest probabilities of detecting failure with an adaptive tree and a fixed subset, respectively. Both may stop early. We study the additive gap $G_b=A_b-F_b$, defined even if $F_b=0$. With $P=\{x:T(x)=1\}$, observing a subset $S$ leaves success possible precisely when the observed pattern belongs to the projection $\pi_S(P)$. Therefore
 \[
@@ -164,18 +165,19 @@ Figure~\ref{fig:counts} illustrates the reduction. The number of distinct comple
 \includegraphics[width=\linewidth]{counts.pdf}
 \caption{Five unopened cases in two groups. Querying two members of group I in either answer order leads to the same state after one positive and one negative. Group II stays unchanged.}\label{fig:counts}
 \end{figure}
-\subsection{Searching two queries without enumerating pairs}
+\subsection{Searching a fixed query budget}
 \begin{theorem}\label{th:binary}
-For $k\ge2$ independent fair hidden answers and unit prices, the joint audit admits an optimal two-query tree using $O(\log(k+1))$ feasibility calls after sorting within the four prediction groups. The cap $r$ is fixed.
+Let $1\le b\le k$ and fix the label error cap. Suppose queries have unit cost and independent answers with known positive-class probabilities in $\{1/D,\ldots,(D-1)/D\}$ for a fixed integer $D\ge2$. After sorting within groups, an optimal tree for detecting failure by query $b$ can be found with
+$O_{b,D}((1+\log k)^{b-1})$ completion-feasibility calls.
 \end{theorem}
 \begin{proof}
-Within a group order cases by increasing doubled rank difference. Fixing a higher case to zero can only reduce success possibilities relative to fixing a lower case to zero. Indeed, swapping the two labels in a successful completion either changes nothing or moves a positive upward, preserving success by the exchange argument in Section~\ref{sec:stop}. For a fixed one the implication reverses.
+Group remaining cases by prediction pair and answer probability. There are at most $4(D-1)$ groups. Order each by increasing doubled rank difference. At a node with $h$ queries left, let $s_x(i)$ be the optimal conditional failure probability after observing $i=x$, multiplied by $D^{h-1}$. Padding terminal paths shows these are integers between zero and $D^{h-1}$.
 
-Let $s_x(i)$ be the maximum number of second answers forcing failure after $i=x$. At any second query a forcing zero can be moved to the highest remaining case in its group, and a forcing one to the lowest. If both answers force failure then any query works. Thus at most eight second candidates suffice. Within each root group $s_0$ is nondecreasing and $s_1$ nonincreasing. To see this, transport any second query by the same transposition as the root, even if the second query is the other swapped case. The completion implication holds separately for each transported answer, hence also after maximization.
+For lower case $i$ and higher case $j$ in a group, transport a continuation after $i=0$ to one after $j=0$ by transposing both indices throughout the tree. Path probabilities agree. Any successful completion on the transported path maps to one on the original path: swapping either leaves the labels unchanged or moves a positive upward, preserving success by Section~\ref{sec:stop}. Thus each original forced failure remains forced. For a one the roles reverse. Maximizing over continuations proves $s_0$ nondecreasing and $s_1$ nonincreasing, including when the other swapped index is queried later.
 
-The tree value is $\max_i(s_0(i)+s_1(i))/4$. On each plateau of $s_0$ its first index maximizes the sum. Check the first case and binary search the first indices reaching one and two in each group. The number of groups and the work in oracle calls per probe are bounded independently of $k$.
+With group probability $p$, maximize $(1-p)s_0+p s_1$ and divide by $D^{h-1}$. At $h=1$, only group extremes are needed: a forcing zero persists at the top, a forcing one at the bottom, and if both force failure the parent already fails. For $h>1$, evaluate interval endpoints $l,u$. The score is bounded above by $(1-p)s_0(u)+p s_1(l)$. Bisect only if this beats the incumbent. An interval on which $s_0$ is constant is pruned, since its left endpoint attains the bound. Thus at each bisection level at most $D^{h-1}$ intervals per group can split, each containing a distinct positive jump. With $O(1+\log k)$ levels and two child searches per probe, induction from the constant-call base gives the result.
 \end{proof}
-The bound counts calls, not arithmetic operations. Each call can still enumerate a product of four count ranges. The proof needs no repeated signatures.
+The bound is on calls. Each call can still scan four count ranges, and the hidden factor can grow as $D^{O(b^2)}$. The fair two-query case takes logarithmically many calls. The result gives no comparable bound for unbounded denominators or growing budgets.
 
 \subsection{A sharp two-query bound}
 \begin{theorem}\label{th:two}
@@ -185,7 +187,7 @@ For any Boolean predicate on at least two independent bits with arbitrary biases
 Take an optimal root with branch probabilities $a,b$ summing to one. If either branch is constant or admits no failure certificate with one further query, the other branch determines a common optimal second query. Otherwise each branch has a literal forcing failure. If their optimal variables coincide, the gap is zero. For distinct variables let $x,y$ be the probabilities of their respective forcing literals. Independence gives tree value $ax+by$. Fixed pairs attain at least $\max(ax,by,xy)$: the first two bounds use the root, and observing both literals forces failure regardless of the root. Thus the gap is at most $\min(ax,by,ax+by-xy)$. If both $ax,by>1/4$, then $x>1/(4a)\ge b$ and $y>1/(4b)\ge a$. The last expression decreases in both variables on this rectangle, so it is bounded by $1/2-1/(16ab)\le1/4$. Fixed pairs are admissible trees. A constant predicate gives equality at zero.
 \end{proof}
 
-For a sharp example take five rows with $4B=(4,1,2,2,3)$ and $4A=(4,0,1,0,2)$. The last two answers are positive. With $r=0$, strict margins 0.01, threshold 0.5 and $\beta\in[0.5,2]$, let $x_1,x_2,x_3$ be the first three answers. Direct pair counting gives an AUROC pass unless $x_2=x_3=1$. Both score endpoints pass unless $x_1=1$ and $x_3=0$. The joint predicate therefore reduces to
+For a sharp example take five rows with $4B=(4,1,2,2,3)$ and $4A=(4,0,1,0,2)$. The last two answers are positive. With $r=0$, strict margins 0.01, threshold 0.5 and $\beta\in[0.5,2]$, let $x_1,x_2,x_3$ be the first three answers. Direct pair counting gives an AUROC pass unless $x_2=x_3=1$. The endpoint conjunction fails exactly when $x_1=1$ and $x_3=0$. The joint predicate therefore reduces to
 \[
  T(x)=\begin{cases}1-x_1 & x_3=0,\\1-x_2 & x_3=1.\end{cases}
 \]
@@ -325,20 +327,22 @@ In a synthetic reversal with two groups, the count recursion reached 128 unopene
 \end{figure}
 
 \section{Discussion}
-In a separate two-query test we hid 8 to 128 labels in 128-case holdouts from 21 datasets ($r=0$). Of 147 settings, 70 were unresolved across 20 datasets. Theorem~\ref{th:binary} matched every exhaustive pair scan. The source-weighted geometric mean speed ratio on open panels was 19.1 (95\% source bootstrap interval 12.6--28.4). With 128 unknowns the median paired ratio against a stronger scan already restricting second queries was 6.35. Yet the best fixed pair matched adaptation on all 70 open panels. These are computational gains at a short deadline. They do not imply fewer reviews. Supplementary Section S35 reports three solver checks at 128 unknowns, including eight initial timeouts.
+We varied the deadline from two to five on 21 datasets, hiding 8 to 128 labels ($r=0$). All 588 searches finished within five seconds each. At 128 unknowns, median planning times were 1.52, 5.15, 35.87 and 209.81 ms. Independent projection recursion matched all 252 values checked through 16 hidden labels, where fixed subsets also tied. This does not establish equality at larger widths.
+
+A separate two-query implementation matched all 147 pair scans. On 70 unresolved panels from 20 sources the geometric mean speed ratio was 19.1 (95\% source bootstrap interval 12.6--28.4). At 128 unknowns the median paired ratio against a scan already restricting second queries was 6.35. All 70 optimal fixed pairs tied adaptation. Recent tree-search and ranking adaptations also matched the fair five-query optimum on the earlier 140 panels. Supplementary Sections S35--S36 distinguish timings, solver timeouts and policy comparisons.
 
 \subsection{Limitations}
 The two-query bound assumes independent answers and unit costs. The extension to unequal prices requires alignment with the exchange order. The retrospective benchmarks use selected panels and repeated splits. The probability gains cannot be interpreted as measured staff time, and no gain was observed at the original primary unit-price deadline. The five-case example was deliberately constructed to demonstrate possibility. We do not estimate how often it occurs in practice. Supplementary Sections S29--S32 report the planning, imaging and transfer analyses, including unsuccessful cost targets.
 
 \section{Conclusion}
-Equal query prices permit a sharp 25-point advantage with two queries, yet one order suffices at every budget under the stated exchange condition. In the additional splits the condition resolved 54 of 57 nonterminal settings without a policy search. At two queries, searching branch thresholds gives an exact alternative to enumerating pairs, even where changing the review order has no measurable benefit.
+Equal query prices permit a sharp 25-point advantage with two queries, yet one order suffices at every budget under the stated exchange condition. In the additional splits the condition resolved 54 of 57 nonterminal settings without a policy search. For fixed budgets, branch ordering permits exact search even when there are no repeated signatures. Faster search alone does not reduce the number of labels required.
 \backmatter
 \section*{Supplementary information}
 The supplement contains proofs, data provenance, implementation checks and the sequential evaluation protocol.
 \section*{Data and code availability}
-The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S35 describe input revisions, proof checks and the transfer protocol. The project repository provides the Python checks, C++ solver and local browser planner. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript. The sequential implementation and aggregate results are available in the \href{https://github.com/buponbonbon/Conformal-Multimodal-TTA/tree/main/neuro}{code repository} and its results directory.
+The analysis uses existing score and annotation tables \cite{pan,labels}. Supplementary Sections S7 and S12--S36 describe input revisions, proof checks and the transfer protocol. The project repository provides the Python checks, C++ solver and local browser planner. The implementation uses NumPy and SciPy \cite{numpy,scipy}. A separate multi-panel cost check used HiGHS \cite{highs} (Supplementary Section S6). No clinical intervention or user study was conducted. No patient-level records are distributed with this manuscript. The sequential implementation and aggregate results are available in the \href{https://github.com/buponbonbon/Conformal-Multimodal-TTA/tree/main/neuro}{code repository} and its results directory.
 \section*{Use of generative artificial intelligence}
-OpenAI Codex assisted with method development, implementation, analysis and manuscript preparation. Supplementary Sections S26--S28 describe the computational checks.
+OpenAI Codex assisted with method development, implementation, analysis and manuscript preparation. Supplementary Sections S26--S28 and S33--S36 describe computational checks.
 
 
 \bibliography{references}

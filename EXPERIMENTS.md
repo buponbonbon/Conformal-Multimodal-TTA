@@ -15,6 +15,8 @@
 - E182 DONE · 3840 direct matches, 240 tied panels with 3 imbalance levels, 2 laws, 2 caps and 4 budgets.
 - E181 DONE · 588 multilevel plans completed. 168 small unrestricted matches and 147 E167 matches. Median k128 b5 209.812ms.
 - E180 DONE · Crossref search partial due to timeouts. No firstness or absence claim.
+**KHÓA KHOA HỌC audit-v1.0 (E192)** · Main 20 trang, supplementary 41 trang. [Nghiệm thu F1–F8](neuro/release_review.md) và [hướng dẫn](neuro/reproduce.md). Không sửa phiên bản khóa. Nếu cần thay đổi, tạo phiên bản mới và ghi rõ lý do. Cận số lần gọi cho ngân sách cố định. Không khẳng định vượt SOTA, giảm nhãn phổ quát hay hiệu quả lâm sàng. Chưa gửi tạp chí.
+
 **Chốt E179** · [Tiêu chí](neuro/gates.md) và [nghiệm thu](neuro/outcome.md). GO cho tăng tốc lập kế hoạch hai lượt. NO-GO cho tuyên bố vượt SOTA hoặc giảm số nhãn nhờ thích nghi. G1, G4 và G8 còn giới hạn về độ phủ học thuật. Chưa có xác nhận sử dụng lâm sàng. Bản chính 20 trang, phụ lục 40 trang. Lần sau đọc E167–E179 trước khi mở rộng.
 
 - E179 DONE · All 63 hybrid checks exact within budget. One terminal root per engine, no extra cuts needed. Retain 8 original timeouts, no SOTA claim.
