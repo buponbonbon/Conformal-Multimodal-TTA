@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E270b DONE · widths 6524 5369 5274 closed 1009 1070 1076 PASS
 - E249c DONE · Screened 15 records, failed queries 5 no priority claim
 - E249b FAILED · KeyError title
 - E270 DONE · PASS 18 sources bootstrap CI 77.97 to 79.18 percent. exact 859 of 2376. b716 v1 33 grid 1 intersection 33 of 36
@@ -445,6 +446,7 @@
 | E270 | DONE | PASS 18 sources bootstrap CI 77.97 to 79.18 percent. exact 859 of 2376. b716 v1 33 grid 1 intersection 33 of 36 |
 | E249b | FAILED | KeyError title |
 | E249c | DONE | Screened 15 records, failed queries 5 no priority claim |
+| E270b | DONE | widths 6524 5369 5274 closed 1009 1070 1076 PASS |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -518,6 +520,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E270b · 2026-12-27T20:52:08Z · v2 · DONE
+Result DONE · widths 6524 5369 5274 closed 1009 1070 1076 PASS
+
+Base bef2582, Python 3.12.14, python v2/anchor.py → results/E270b/. Thăm dò sau E270, cùng 2376 ô. So neo đơn điệu E245 tại 716 với thêm prefix nhân chứng rồi thêm lifetime trọng số. Giữ từng bước nếu tổng độ rộng giảm nghiêm ngặt, verifier v1 đúng, kiểm hai đầu từng cut và quét lại lower. Không CI, không nhận cải thiện tốc độ.
 ### E249c · 2026-12-27T20:51:42Z · v2 · DONE
 Result DONE · Screened 15 records, failed queries 5 no priority claim
 
