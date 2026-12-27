@@ -13,7 +13,7 @@ def search(d,y,b,method):
     need=G.sum(1)-H
     scale=np.maximum(1,G.sum(1))
     order=np.argsort(need/scale)
-    lo=-1;hi=m;proof=[];cache=set()
+    rows=[];lo=-1;hi=m;proof=[];cache=set()
     def test(idx):
         nonlocal lo,rows
         z=np.full(n,-1);z[idx]=y[idx]
@@ -57,10 +57,10 @@ def worker(task):
     for method in ['individual','uniform','normalized','loose','adaptive']:
         result=search(d,y,716,method)
         out.append([path.stem,m,method,result['lo'],result['hi'],len(result['proof']),round(result['cpu'],4)])
-        Path('results/E230/'+path.stem+'_'+str(m)+'_'+method+'.json').write_text(json.dumps(result)+'\n')
+        Path('results/E231/'+path.stem+'_'+str(m)+'_'+method+'.json').write_text(json.dumps(result)+'\n')
     return out
 if __name__=='__main__':
-    with Pool(3) as pool,open('results/E230/run.csv','w') as f:
+    with Pool(3) as pool,open('results/E231/run.csv','w') as f:
         w=csv.writer(f,lineterminator='\n');w.writerow('name m method lo hi proofs cpu'.split())
         for part in pool.imap(worker,[(p,m) for m in (10,20) for p in sorted(Path('/tmp/trajectories194').glob('*.npz'))]):
             w.writerows(part);f.flush()
