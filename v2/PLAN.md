@@ -1,0 +1,7 @@
+# Đối chiếu lộ trình sau E252
+
+Không đổi số các lần chạy đã commit. E249 đã kiểm tra oracle và sàng lọc. E250–251 trước đây kiểm gói và API. E252 kiểm trực tiếp cận trên và dưới. Bổ sung kiểm đơn điệu cả hai cận tại từng bước ở E253–255, oracle nhỏ ở E256. E268a chuẩn bị dữ liệu sớm, không dùng kết quả để đổi thuật toán.
+
+E253 demo v1, E254 ties, E255 nhiều mức điểm. Mỗi panel 1024 hàng, 10 cặp. Hai ma trận tổng hợp dùng prevalence .01, .1, .5, .9, .99. Thứ tự hàng ngẫu nhiên chung cố định trước đo. Tính từ d,y,order, không tính I/O, tạo thứ tự hay huấn luyện. So chạy riêng từng b với tái sử dụng lifetime và tìm nhị phân prefix của E252. Đối chứng dùng partition, trực tiếp lọc mask vi phạm. 65 mức từ 0 đến 1024 bước 16. Bốn lần đổi thứ tự, cộng trung vị thời gian thực từng panel, tỷ lệ giảm 1−shared/independent phải ≥30% ở từng thực nghiệm, cận khớp, không giảm, không đảo. Đo mô tả trên máy này, không CI suy rộng. OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=1. Không diễn giải là cải thiện độ chặt so với E245.
+
+E256–258 kiểm chứng giải thích. E259–261 lưu và tái lập lịch sử. E262–264 thử sai lệch. E265–267 web. E268–270 dùng cả hai panel E244, 10 cặp, 65 ngân sách và mốc 716, kiểm hash trước khi đánh giá. Tách đối chứng recovery v1 tại 716. E271 phản biện. Chỉ giữ chức năng qua cổng nghiệm thu. Các ID hậu tố chỉ lần chạy bổ sung. Các script dùng assert phải chạy Python thông thường, không -O.

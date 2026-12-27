@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E253 DONE · 65 matched. seconds independent 0.1281 shared 0.0295 reduction 76.98% PASS
 - E268a DONE · Verified sources 18 of 18 PASS
 - E252 DONE · Đạt 1025 mức, 586 đóng, 268 siết cận trên, 10 tại 716. HOLD novelty. Xem v2 README, tiếp theo xác nhận ngoài mẫu.
 - E251 DONE · Đạt 13 gói qua restart, 13 POST lặp, 13 giải thích, loại 5 đầu vào sai và chặn 4 lượt đọc hỏng.
@@ -405,6 +406,7 @@
 | E251 | DONE | Đạt 13 gói qua restart, 13 POST lặp, 13 giải thích, loại 5 đầu vào sai và chặn 4 lượt đọc hỏng. |
 | E252 | DONE | Đạt 1025 mức, 586 đóng, 268 siết cận trên, 10 tại 716. HOLD novelty. Xem v2 README, tiếp theo xác nhận ngoài mẫu. |
 | E268a | DONE | Verified sources 18 of 18 PASS |
+| E253 | DONE | 65 matched. seconds independent 0.1281 shared 0.0295 reduction 76.98% PASS |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -478,6 +480,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E253 · 2026-12-27T20:47:03Z · v2 · DONE
+Result DONE · 65 matched. seconds independent 0.1281 shared 0.0295 reduction 76.98% PASS
+
+Base e885a3e, Python 3.12.14, python v2/grid.py 253 → results/E253/. Seed 253. Theo v2/PLAN.md, khớp và đơn điệu, giảm ít nhất 30 phần trăm. Xem times.json.
 ### E268a · 2026-12-27T20:46:04Z · v2 · DONE
 Result DONE · Verified sources 18 of 18 PASS
 
