@@ -1,0 +1,1 @@
+Page.goto ERR_BLOCKED_BY_ADMINISTRATOR for local file URI

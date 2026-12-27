@@ -1,0 +1,57 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESWA · Đường biên ngân sách</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui;background:#eef4f2;color:#153e42;margin:0}main{max-width:1060px;margin:auto;padding:3vw}header,section{background:white;border-radius:18px;padding:clamp(14px,3vw,30px);margin-bottom:16px}
+header{color:white;background:#103d42}small{color:#96e5cf;letter-spacing:2px}h1{margin:8px 0;font-size:clamp(24px,4vw,42px)}h2{font-size:20px;margin:0 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin-top:16px}
+article{background:#e9f6ef;border-radius:12px;padding:12px}strong{display:block;font-size:26px}label{display:block}input,select{font:inherit;width:100%;accent-color:#007665;padding:8px;margin:6px 0}
+svg{display:block;width:100%;touch-action:pan-y;cursor:crosshair}b{color:#006c62}em{color:#964409;font-style:normal}p{margin:8px 0}.muted{font-size:14px;color:#496267}
+</style>
+<main><header><small>ESWA · E270b / E271</small><h1>Đường biên ngân sách</h1>
+18 nguồn · 36 panel · 66 mức ngân sách · 10 so sánh mỗi panel</header>
+<section><h2>Chứng thư v1 giúp thu hẹp khoảng đến đâu?</h2>
+<p>Hai cận trùng nhau khi đã biết chính xác số phán quyết tối đa có thể chứng nhận. Khoảng càng hẹp thì càng ít kết quả chưa phân định.</p>
+<div class="cards"><article>Tổng độ rộng<strong>6.524 → 5.274</strong></article><article>Ô đóng thêm<strong>+67</strong></article><article>Ô còn mở<strong>1.300 / 2.376</strong></article></div></section>
+<section><label>Nguồn và panel<select id="source"></select></label>
+<p><em>■ Neo đơn điệu tại 716</em> &nbsp; <b>■ Thêm tập hàng và thời hạn xung đột</b></p>
+<svg id="plot" role="img" aria-label="Khoảng nghiệm từ 0 đến 10 theo ngân sách"></svg>
+<label>Ngân sách <b id="amount"></b> hàng<input type="range" min="0" max="65" id="slide"></label>
+<div class="cards"><article>Khoảng ban đầu<strong id="base"></strong></article><article>Khoảng sau kiểm<strong id="final"></strong></article><article>Panel đã đóng ở mức này<strong id="closed"></strong></article></div>
+<p class="muted">Chọn điểm trên biểu đồ hoặc kéo thanh ngân sách. Các đoạn nối chỉ dẫn mắt giữa các mức đã đo.</p></section>
+<section><h2>Cách đọc kết quả</h2><p>Đây là phân tích hậu kiểm trên các panel E244 đã dùng ở v1. Mốc 716 dùng lại chứng thư E245. Mỗi panel có 1.024 hàng. Hai panel của cùng một nguồn dùng chung mô hình.</p>
+<p>Tệp này chỉ chứa kết quả tổng hợp đã đối chiếu ở E271. Không có dữ liệu từng hàng để kiểm lại chứng thư từ đầu. Không suy ra số nhãn tiết kiệm trong triển khai.</p></section></main>
+<script>
+const data=__DATA__, $=s=>document.getElementById(s)
+const names=Object.keys(data),source=$('source'),slide=$('slide'),plot=$('plot')
+names.forEach(n=>source.add(new Option(n,n)))
+slide.value=data[names[0]].findIndex(r=>r[0]===716)
+function render(){
+ const rows=data[source.value],k=+slide.value,[b,l,h,u,v]=rows[k]
+ const interval=(x,y)=>x===y?String(x):x+' – '+y
+ $('amount').textContent=b
+ $('base').textContent=interval(l,h)
+ $('final').textContent=interval(u,v)
+ $('closed').textContent=Object.values(data).filter(r=>r[k][3]===r[k][4]).length+' / 36'
+ const W=Math.max(250,plot.clientWidth),H=W<500?230:300
+ const x=b=>24+b*(W-50)/1024,y=t=>H-30-(H-45)*t/10
+ plot.setAttribute('viewBox','0 0 '+W+' '+H)
+ let svg=''
+ for(let t=0;t<=10;t+=2)svg+='<path stroke="#dae5df" d="M24 '+y(t)+' H'+(W-26)+'"/><text font-size="12" y="'+(y(t)+4)+'" x="1">'+t+'</text>'
+ for(let t of [0,256,512,716,1024])svg+='<text text-anchor="middle" font-size="12" x="'+x(t)+'" y="'+(H-7)+'">'+t+'</text>'
+ function band(i,color){
+  const points=(r,j)=>x(r[0])+','+y(r[j])
+  svg+='<polygon fill="'+color+'" fill-opacity=".26" stroke="'+color+'" stroke-width="1.6" points="'+rows.map(r=>points(r,i)).concat([...rows].reverse().map(r=>points(r,i+1))).join(' ')+'"/>'
+ }
+ band(1,'#c57730');band(3,'#007665')
+ svg+='<path stroke="#143d43" stroke-dasharray="4 3" d="M'+x(b)+' 10 V'+(H-30)+'"/>'
+ for(const z of [u,v])svg+='<circle fill="#063f42" cx="'+x(b)+'" cy="'+y(z)+'" r="4"/>'
+ plot.innerHTML=svg
+ plot.onclick=e=>{
+  const px=e.clientX-plot.getBoundingClientRect().left
+  slide.value=rows.reduce((a,r,i)=>Math.abs(x(r[0])-px)<Math.abs(x(rows[a][0])-px)?i:a,0)
+  render()
+ }
+}
+slide.oninput=source.onchange=window.onresize=render
+render()
+</script></html>

@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E270d FAILED · Chromium blocked file URI.
 - E271d DONE · PASS 6 regression suites
 - E271c FAILED · Static review cleared both blockers. Regression E264 failed because rollback removed empty schema. Retry E271d.
 - E270c DONE · PASS 18 sources 36 subpanels n8 m5 324 budgets API SQLite restore Chromium
@@ -457,6 +458,7 @@
 | E270c | DONE | PASS 18 sources 36 subpanels n8 m5 324 budgets API SQLite restore Chromium |
 | E271c | FAILED | Static review cleared both blockers. Regression E264 failed because rollback removed empty schema. Retry E271d. |
 | E271d | DONE | PASS 6 regression suites |
+| E270d | FAILED | Chromium blocked file URI. |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -530,6 +532,10 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+### E270d · 2026-12-27T22:12:37Z · v2 · FAILED
+Result FAILED · Chromium blocked file URI.
+
+Base 0a85289, Python 3.12.14, python v2/report.py → results/E270d/. Báo cáo HTML ngoại tuyến. Đối chiếu tổng E270b, kiểm cả 2376 ô hiển thị ở 390 và 1280 px bằng Chromium. Không CI hoặc seed.
 ### E271d · 2026-12-27T22:11:33Z · v2 · DONE
 Result DONE · PASS 6 regression suites
 
@@ -1673,7 +1679,7 @@ E046–48 RSNA mất bảo đảm tại 2 lỗi trên 12916 ảnh và 286 lỗi 
 
 ### E045 · 2026-12-24 · DONE
 
-node joint/reduction.js. Kiểm phép dựng Set Cover δ=0,01. 3 tập, 3 phần tử, mọi ma trận phủ hợp lệ, r=0,1,2, mọi lựa chọn u nhận 1 hay chưa kiểm. Xác minh biên bằng assess và nhân chứng trực tiếp tính so cặp. Phải khớp mọi trường hợp. Không thay phản biện chứng minh.
+ode joint/reduction.js. Kiểm phép dựng Set Cover δ=0,01. 3 tập, 3 phần tử, mọi ma trận phủ hợp lệ, r=0,1,2, mọi lựa chọn u nhận 1 hay chưa kiểm. Xác minh biên bằng assess và nhân chứng trực tiếp tính so cặp. Phải khớp mọi trường hợp. Không thay phản biện chứng minh.
 [Kết quả](results/E045/checks.json). 168 phép kiểm hàng trực tiếp và 8232 tổ hợp logic, toàn bộ khớp. Phạm vi là hàng u chọn dương hoặc chưa kiểm. Lập luận tổng quát xử lý cả ca đệm.
 
 ### E044 · 2026-12-24 · DONE
