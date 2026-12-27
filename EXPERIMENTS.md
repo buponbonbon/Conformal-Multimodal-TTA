@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+**E241 · [Báo cáo và công cụ hậu kiểm](budgetlab/CEILING.md).** 10 cặp đạt, 20 cặp chưa đạt trên nửa kiểm tra. Chưa nộp ESWA.
+
 - E241 DONE · CLI demo round trip 10 of 10 and invalid label rejected.
 - E240 DONE · Chromium in memory verified 28 packets and rejected 28 zero-weight mutations. Mobile demo passed.
 - E239 DONE · Chrome blocks file URI navigation. No replay. Retry in memory.
