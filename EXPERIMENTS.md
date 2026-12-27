@@ -2,6 +2,7 @@
 
 ## Tiếp tục từ đây
 
+- E234 DONE · 14 verified. Reduced conflicts improve twenty to width 19 but weaken lower bounds at ten.
 - E233 DONE · All 70 independently verified. Total width 1 vs 3 and 36 vs 38.
 - E232 DONE · Adaptive closes six of seven at ten and none at twenty. Timer checked between batches.
 - E231 DONE · NumPy integer JSON serialization failed before complete output.
@@ -362,6 +363,7 @@
 | E231 | DONE | NumPy integer JSON serialization failed before complete output. |
 | E232 | DONE | Adaptive closes six of seven at ten and none at twenty. Timer checked between batches. |
 | E233 | DONE | All 70 independently verified. Total width 1 vs 3 and 36 vs 38. |
+| E234 | DONE | 14 verified. Reduced conflicts improve twenty to width 19 but weaken lower bounds at ten. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
 | E113 | DONE | Khớp toàn bộ 1038 ô và LP trên trường hợp khả thi. SciPy chuyển tùy chọn threads thẳng cho HiGHS. |
@@ -1144,6 +1146,12 @@ Repeat with native integer JSON output. · results/E232
 All 70 independently verified. Total width 1 vs 3 and 36 vs 38.
 
 Independent check of all 70 bundles including exhaustive verdict subset coverage · results/E233
+
+### E234 · 2026-12-27T17:42:21Z · DONE
+
+14 verified. Reduced conflicts improve twenty to width 19 but weaken lower bounds at ten.
+
+Exploratory maximal unblocked subset search with greedy obstruction reduction, same cap. · results/E234
 
 ### E115 · 2026-12-25 UTC · DONE
 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận.

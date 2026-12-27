@@ -1,0 +1,14 @@
+a9a 10 reduced 7 9
+cod-rna 10 reduced 7 8
+ijcnn1.tr.bz2 10 reduced 4 5
+mushrooms 10 reduced 6 7
+phishing 10 reduced 7 9
+svmguide1 10 reduced 8 8
+w8a 10 reduced 6 7
+a9a 20 reduced 9 12
+cod-rna 20 reduced 13 14
+ijcnn1.tr.bz2 20 reduced 6 9
+mushrooms 20 reduced 5 8
+phishing 20 reduced 12 14
+svmguide1 20 reduced 6 12
+w8a 20 reduced 13 14
