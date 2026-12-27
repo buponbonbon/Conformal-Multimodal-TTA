@@ -1,0 +1,119 @@
+key,status,locator
+mann,live,10.1214/aoms/1177730491
+hanley,live,10.1148/radiology.143.1.7063747
+delong,live,10.2307/2531595
+fawcett,archive,10.1016/j.patrec.2005.10.010
+proc,live,10.1186/1471-2105-12-77
+hand,live,10.1007/s10994-009-5119-5
+davis,live,10.1145/1143844.1143874
+saito,live,10.1371/journal.pone.0118432
+van,live,10.1186/s12916-019-1466-7
+vickers,live,10.1177/0272989X06295361
+krenn,live,10.1038/s41592-023-02151-z
+pit,live,10.1038/s41592-023-02150-0
+kermany,archive,10.1016/j.cell.2018.02.010
+maj,archive,10.1148/radiol.2019191293
+nab,live,10.1038/s41598-021-93967-2
+shih,live,10.1148/ryai.2019180041
+wang,archive,10.1109/CVPR.2017.369
+he,live,10.1109/CVPR.2016.90
+huang,archive,10.1109/CVPR.2017.243
+irvin,live,10.1609/aaai.v33i01.3301590
+mimic,archive,10.1038/s41597-019-0322-0
+pad,live,10.1016/j.media.2020.101797
+vin,live,10.1038/s41597-022-01498-w
+zech,live,10.1371/journal.pmed.1002683
+under,live,10.1038/s41591-021-01595-0
+gichoya,archive,10.1016/S2589-7500(22)00063-2
+shortcut2,archive,10.1038/s42256-020-00257-z
+litjens,archive,10.1016/j.media.2017.07.005
+liu,live,10.1016/S2589-7500(19)30123-2
+nagendran,archive,10.1136/bmj.m689
+kelly,archive,10.1186/s12916-019-1426-2
+confident,archive,10.1613/jair.1.12125
+noise,archive,10.1109/TNNLS.2013.2292894
+stard,live,10.1136/bmj.h5527
+tripod,archive,10.1136/bmj-2023-078378
+claim,archive,10.1148/ryai.2020200029
+claim24,archive,10.1148/ryai.240300
+decide,archive,10.1038/s41591-022-01772-9
+consort,archive,10.1038/s41591-020-1034-x
+bias,live,10.7326/M18-1376
+ben,live,10.1287/opre.1030.0065
+k,archive,10.1007/978-1-4684-2001-2_9
+chvatal,archive,10.1287/moor.4.3.233
+efron,live,10.1214/aos/1176344552
+scipy,archive,10.1038/s41592-019-0686-2
+numpy,archive,10.1038/s41586-020-2649-2
+highs,archive,10.1007/s12532-017-0130-5
+kossen21a,title on page,https://proceedings.mlr.press/v139/kossen21a.html
+tan19a,title on page,https://proceedings.mlr.press/v97/tan19a.html
+recht19a,title on page,https://proceedings.mlr.press/v97/recht19a.html
+lipton18a,title on page,https://proceedings.mlr.press/v80/lipton18a.html
+jiang18c,title on page,https://proceedings.mlr.press/v80/jiang18c.html
+pervasive,title on page,https://github.com/cleanlab/label-errors
+gorji,archive,10.1609/aaai.v36i5.20507
+yang,archive,10.1145/3580305.3599356
+pan,title on page,https://github.com/xulinpan/cxr-densenet121
+labels,page only,https://github.com/iachas/nih-chest-xray-labels
+sunroc,archive,10.1002/sim.70327
+zou,archive,10.1002/sim.70377
+wu,archive,10.1002/sim.10109
+wanglabel,archive,10.1109/jbhi.2023.3237033
+wangret,archive,10.2196/52506
+gender,archive,10.1016/j.jbi.2024.104692
+kub,live,10.48550/arXiv.2609.18622
+goyal,live,10.5281/zenodo.23812960
+li,live,10.48550/arXiv.2612.01729
+rerank,live,10.48550/arXiv.2610.24347
+minami,live,10.15807/jorsj.62.109
+ando,live,10.15807/jorsj.38.362
+murota,live,10.1137/040618710
+shioura,live,10.1137/060656899
+archer,live,10.48550/arXiv.2612.01868
+poss,live,10.1007/s10288-012-0217-9
+pfeiffer,live,10.1002/bimj.201800240
+humphrey,live,10.1093/mnrasl/slac120
+cheung,live,10.1007/978-3-319-59250-3_13
+fulkerson,live,10.2140/pjm.1965.15.835
+waegeman,title on page,https://www.jmlr.org/papers/v15/waegeman14a.html
+apperf,title on page,https://proceedings.mlr.press/v108/fathony20a.html
+garrido,live,10.1016/j.eswa.2017.09.045
+nicholson,live,10.1016/j.eswa.2016.09.003
+sbfe,live,10.1137/1.9781611973402.107
+gapCE,live,10.1007/978-3-031-18367-6_10
+simpleCE,live,10.1137/22m1523492
+nonadCE,live,10.1287/opre.2023.0431
+symCE,live,10.1016/j.dam.2021.12.001
+consensusCE,live,10.1109/iccv51701.2025.00437
+metaCE,live,10.1007/978-3-031-73229-4_19
+contextCE,live,10.52202/079017-1581
+surrogateCE,live,10.52202/068431-1783
+duringCE,live,10.52202/075280-1364
+realisticCE,live,10.1016/j.neucom.2026.133587
+remoteCE,archive,10.1016/j.neucom.2026.134891
+multiclassCE,live,10.1016/j.neucom.2024.127520
+explainCE,live,10.1016/j.neucom.2026.132651
+ucrtCE,live,10.1007/s10489-025-07051-7
+curiousCE,archive,10.1038/s42256-024-00817-7
+reinforceCE,archive,10.1145/1089827.1089829
+digitalCE,archive,10.1007/3-540-46084-5_215
+sixCE,live,10.48550/arxiv.2212.02370
+adaStopCE,live,10.1109/smc63593.2026.11788414
+instanceCE,archive,10.46298/dmtcs.15917
+goalCE,live,10.1016/j.dam.2017.10.022
+slicesCE,live,10.1016/j.disc.2024.113954
+adaptiveCE,live,10.48550/arxiv.1003.3967
+bracketCE,live,10.48550/arxiv.2004.06298
+extraCE,live,10.5281/zenodo.25139963
+gamesGap,live,10.1007/s11238-017-9606-z
+influenceGap,live,10.48550/arxiv.0809.0519
+corrGap,live,10.48550/arxiv.2604.02611
+subGap,live,10.1145/2876506
+projGap,live,10.3390/math14234479
+cutBench,title on page,https://arxiv.org/abs/1010.3091
+asrBench,live,10.1287/opre.2019.1889
+igBench,live,10.1007/BF00116251
+stBench,title on page,https://arxiv.org/abs/2305.19706
+goBench,review,https://api.crossref.org/works?query.title=Generalized%20and%20scalable%20optimal%20sparse%20decision%20trees&rows=3
+dlBench,found DOI,10.1609/aaai.v34i04.5711
