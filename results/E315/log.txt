@@ -1,0 +1,1 @@
+PASS 320 cells integer exclusions 192 same count of invalid proofs rejected

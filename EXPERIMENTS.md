@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E315 DONE · PASS 320 cells integer exclusions 192 same count of invalid proofs rejected
+
 - E314 DONE · PASS m10 m20 36 35 integer exclusions 11
 
 - E313 DONE · HOLD no witness from tangent MILP
@@ -543,6 +545,7 @@
 | E312 | DONE | Proposed exact 36 35 pending independent check |
 | E313 | DONE | HOLD no witness from tangent MILP |
 | E314 | DONE | PASS m10 m20 36 35 integer exclusions 11 |
+| E315 | DONE | PASS 320 cells integer exclusions 192 same count of invalid proofs rejected |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -616,6 +619,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E315 · 2026-12-27T22:46:41Z · v4 · DONE
+
+Base dacacb7, Python 3.12.14, python v4/certificates.py 315 → results/E315/. Random tiny panels seed 315, all budgets, brute completion oracle, forged last multipliers rejected. Theo v4/GATES.md.
+
+PASS 320 cells integer exclusions 192 same count of invalid proofs rejected
+
 
 ### E314 · 2026-12-27T22:46:35Z · v4 · DONE
 
