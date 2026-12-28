@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E348 DONE · PASS retained [767, 730, 646, 506] from [508, 425, 329, 244]
+
 - E347 DONE · PASS exact 4717 width 39
 
 - E346 DONE · PASS replay {'rows': 87, 'cut': 621, 'batch cuts': 325713}
@@ -657,6 +659,7 @@
 | E345b | DONE | PASS fixed-witness retained decisions at 0/1/2/5/10 867 508 425 329 244 |
 | E346 | DONE | PASS replay {'rows': 87, 'cut': 621, 'batch cuts': 325713} |
 | E347 | DONE | PASS exact 4717 width 39 |
+| E348 | DONE | PASS retained [767, 730, 646, 506] from [508, 425, 329, 244] |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -730,6 +733,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E348 · 2026-12-28T06:39:15Z · v6 · DONE
+
+Base 3af38f4, Python 3.12.14, python v6/redesign.py 348 → results/E348/. Re-select rows for e=1,2,5,10 at budget 716. Paired development comparison. Accept per error level only with >=10% aggregate gain, no regression and exact rescan. Theo v6/GATES.md.
+
+PASS retained [767, 730, 646, 506] from [508, 425, 329, 244]
+
 
 ### E347 · 2026-12-28T06:38:39Z · v6 · DONE
 
