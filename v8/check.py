@@ -1,3 +1,4 @@
+# RUN 389 Complete replay after typesetting repair. Invert unseen bits at every decision batch on the replay panel.
 # RUN 387b Resume PDF after successful numerical and browser replay. Inline table before compiling and retain full TeX diagnosis.
 # RUN 387 Clean export replay, V7 regression and supplement. Require identical tables, seven references and no overflow.
 import tempfile,sys,subprocess as sp,shutil
@@ -7,7 +8,7 @@ import matplotlib.pyplot as plt
 out=Path('results/E'+sys.argv[1])
 with tempfile.TemporaryDirectory() as tmp:
     d=Path(tmp)
-    resume=sys.argv[1]!='387'
+    resume=sys.argv[1]=='387b'
     extra=['results/E384','results/E386b'] if resume else []
     snap=sp.check_output(['git','archive','HEAD','v8','v7','v6/paper','v3','budgetlab','eswa-paper/layout.tex','results/E244','results/E245','results/E368','results/E383','results/E386',*extra])
     sp.run(['tar','xf','-'],cwd=d,input=snap,check=True)
@@ -19,6 +20,9 @@ with tempfile.TemporaryDirectory() as tmp:
             (d/folder).mkdir()
             run(['v8/'+script+'.py',i])
             for f in files:assert (folder/f).read_bytes()==(d/folder/f).read_bytes()
+        source=d/'v8/blind.py'
+        assert source.read_text().count('if not order:')==1
+        source.write_text(source.read_text().replace('if not order:', 'if True:'))
         run(['-c',"""import sys
 sys.path.insert(0,'v8')
 import blind as b,pandas as pd

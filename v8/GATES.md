@@ -22,3 +22,5 @@ Cận cần theo từng cặp cho mọi kế hoạch bằng tổn thất trên h
 ### E386c · cận nhóm thăm dò
 
 Với cùng dữ liệu, kiểm tất cả nhóm lớn hơn nghiệm đạt được. Dùng tổn thất gộp trên hàng ẩn và lỗi không tránh được trên r hàng đã thấy. Kiểm từng nhóm bằng ngân sách mua phân số, kết hợp loại trừ từng cặp E386b. Không sai trên E382, không loại phương án khả thi E383, không giảm cận khi tăng ngân sách. Chỉ giữ nếu khép thêm ít nhất 50 ô ngân sách dương. Không tính 648 ô ngân sách bằng 0 vào tỷ lệ khép chính.
+
+E389 kiểm tích hợp sau sửa bảng LaTeX. Xuất Git sạch. Kiểm E382, E384, E386b trùng byte, một panel 1.008 ô trùng từng giá trị kể cả khi kiểm đảo nhãn ẩn ở mọi batch, Chromium và E380, PDF 7 trích dẫn không tràn. Không chạy lại 18 nguồn hoặc tải lại E385.
