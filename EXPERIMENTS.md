@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E375 DONE · PASS Chromium desktop/mobile, export, replay, backup, checkpoint, access control, tamper rejection
+
 - E374b DONE · PASS 120 complete frontiers 26004 cells and 120 rejected mutations
 
 - E374 FAILED · FAILED NameError: name 'json' is not defined. Did you forget to import 'json'?
@@ -744,6 +746,7 @@
 | E373 | DONE | PASS matched controls aligned, overlap candidates recorded |
 | E374 | FAILED | FAILED NameError: name 'json' is not defined. Did you forget to import 'json'? |
 | E374b | DONE | PASS 120 complete frontiers 26004 cells and 120 rejected mutations |
+| E375 | DONE | PASS Chromium desktop/mobile, export, replay, backup, checkpoint, access control, tamper rejection |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -817,6 +820,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E375 · 2026-12-28T12:13:40Z · v7 · DONE
+
+Base a914e18, Python 3.12.14, python v7/testapp.py 375 → results/E375/. Real Chromium desktop and mobile. Full local solve, change costs and error budget, export, authenticated save, encrypted backup, pinned restore, reject altered and unauthorized records. Theo v7/GATES.md.
+
+PASS Chromium desktop/mobile, export, replay, backup, checkpoint, access control, tamper rejection
+
 
 ### E374b · 2026-12-28T12:12:05Z · v7 · DONE
 

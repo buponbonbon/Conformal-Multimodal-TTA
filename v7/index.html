@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESWA · Ngân sách xác nhận</title><link rel="stylesheet" href="/style.css">
+<header><div class="bar"><b>ESWA <span>/ 07</span></b><small>KIỂM TOÁN AUROC</small></div></header>
+<main>
+<p class="eyebrow" id="source">ĐANG TẢI</p>
+<h1>Mua thêm hay kiểm lại?</h1>
+<p class="lead">So sánh các cách dùng cùng một ngân sách để bảo đảm nhiều phán quyết AUROC nhất.</p>
+<div class="grid"><section>
+<label for="budget">Ngân sách thêm <output id="money"></output></label><input id="budget" type="range" min="0">
+<label for="errors">Số lỗi cho phép <output id="radius"></output></label><input id="errors" type="range" min="0">
+<h2>Chi phí từng hàng</h2><div id="prices"></div>
+<p class="note">Giá nguyên từ 1 đến 20 đơn vị. Nhãn mua mới vẫn có thể sai. Nhãn kiểm lại được coi là đúng theo giá trị đã ghi. Nếu giá trị đổi, cần chạy lại.</p>
+</section>
+<section><div class="numbers">
+<div><small>Cho phép phối hợp</small><strong id="joint"></strong></div>
+<div><small>Chỉ mua</small><strong id="buy"></strong></div>
+<div><small>Chỉ kiểm lại</small><strong id="review"></strong></div></div>
+<h2>Số phán quyết được bảo đảm</h2>
+<svg id="chart" viewBox="0 0 520 235" role="img" aria-label="So sánh ba đường ngân sách"></svg>
+<div class="legend"><b>Phối hợp</b><b>Chỉ mua</b><b>Chỉ kiểm lại</b></div>
+<div class="plan"><h2 id="spent"></h2><p id="actions"></p><p id="threshold"></p></div>
+<p class="note">Vét cạn mọi phương án trên bảng nhỏ. Ưu tiên nhiều phán quyết, rồi chi phí thấp nhất, rồi mã tập nhỏ nhất. Kết quả hồi cứu không dự báo nhãn chưa biết.</p>
+<button id="download">Xuất báo cáo JSON</button>
+</section></div>
+<details><summary>Đổi dữ liệu</summary><p>Chọn tệp JSON đầu vào hoặc báo cáo đã xuất. Tối đa 12 hàng và 10 cặp điểm nguyên. Dữ liệu được tính ngay trên trình duyệt.</p>
+<input type="file" id="file" accept=".json"><button id="reset">Dùng lại ví dụ</button></details>
+<details><summary>Kiểm tra và lưu vào SQLite cục bộ</summary>
+<p>Máy chủ kiểm lại mọi mức trước khi lưu. Hãy giữ checkpoint mới nhất bên ngoài cơ sở dữ liệu.</p>
+<input type="password" id="token" autocomplete="off" placeholder="Mã truy cập" aria-label="Mã truy cập">
+<button id="save">Kiểm tra và lưu</button><button id="history">Lịch sử</button><button id="more" hidden>Trang sau</button>
+<ol id="events"></ol><output id="pin"></output></details>
+<p id="status" role="status"></p>
+</main><script src="/check.js"></script><script src="/ui.js"></script></html>
