@@ -1,0 +1,4 @@
+Higgs_0_10 568 571 1
+eye_movements_1_10 702 703 1
+jannis_1_10 376 376 0
+DONE inspect threshold widths
