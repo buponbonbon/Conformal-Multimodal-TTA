@@ -1,0 +1,8 @@
+1 joint/pure 1557 1546 wins/ties/losses 10 242 0 mixed 91
+5 joint/pure 743 726 wins/ties/losses 16 236 0 mixed 71
+10 joint/pure 452 438 wins/ties/losses 13 239 0 mixed 52
+1 joint/pure 1557 1556 wins/ties/losses 9 234 9 mixed 91
+5 joint/pure 743 748 wins/ties/losses 13 224 15 mixed 71
+10 joint/pure 452 444 wins/ties/losses 10 239 3 mixed 52
+case totals {'joint': {'German': 28, 'Steel': 28, 'Wisconsin': 28}, 'matched_pure': {'German': 26, 'Steel': 23, 'Wisconsin': 28}}
+PASS matched controls aligned, overlap candidates recorded

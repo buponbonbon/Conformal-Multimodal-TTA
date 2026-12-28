@@ -1,0 +1,90 @@
+[
+  [
+    "lab",
+    "https://arxiv.org/pdf/2301.11856",
+    "7d6c254bc949f2366d99b1bdc40b6838463eda1f5d648667fa0acb370029bce4",
+    "ActiveLab: Active Learning with Re-Labeling by Multiple Annotators Hui Wen Goh 1 Jonas Mueller 1 arXiv:2301.11856v1 [cs.LG] 27 Jan 2023 Abstract In real-world data labeling applications, annotators of"
+  ],
+  [
+    "epmc",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Active%20label%20cleaning%22&format=json",
+    "The read operation timed out"
+  ],
+  [
+    "nature",
+    "https://api.crossref.org/works/10.1038/s41467-022-28818-3",
+    "fb11c77d5553f18f45bbc50f8e313e04b6a63118b1da70891821502f5e7d9266",
+    [
+      "Active label cleaning for improved dataset quality under resource constraints"
+    ]
+  ],
+  [
+    "cross0",
+    "https://api.crossref.org/works?rows=3&query.bibliographic=repeated%20labelling%20noisy%20labels%20active%20learning",
+    "8d88774a0a877e8ae2ca759675c40e338ac635caeedf4c8bfd189649046719c2",
+    [
+      [
+        "Noisy Labels Learning for Medical Image Classification Using Hard Sample Aware and Anticurriculum Pseudo-Labelling"
+      ],
+      "10.2139/ssrn.5039701"
+    ],
+    [
+      [
+        "Noisy Labels Learning for Medical Image Classification Using Hard Sample Aware and Anti-Curriculum Pseudo-Labelling"
+      ],
+      "10.2139/ssrn.4896371"
+    ],
+    [
+      [
+        "Noisy-label learning techniques"
+      ],
+      "10.1016/b978-0-44-315441-6.00013-7"
+    ]
+  ],
+  [
+    "cross1",
+    "https://api.crossref.org/works?rows=3&query.bibliographic=buy%20labels%20relabel%20active%20learning%20oracle%20cost",
+    "e47be54d5368c72f1fa7c400c2bb7c471f2d7a39dffa04451d39067505854382",
+    [
+      [
+        "Deep Active Learning with Noisy Oracle in Object Detection"
+      ],
+      "10.5220/0012315800003660"
+    ],
+    [
+      [
+        "How to Purchase Labels? A Cost-Effective Approach Using Active Learning Markets"
+      ],
+      "10.1287/ijds.2025.0093"
+    ],
+    [
+      [
+        "LearnM8: A Simple and Modular Molecular Active Learning Framework for any Oracle"
+      ],
+      "10.26434/chemrxiv.15011895/v1"
+    ]
+  ],
+  [
+    "cross2",
+    "https://api.crossref.org/works?rows=3&query.bibliographic=active%20label%20cleaning%20resource%20constraints",
+    "7cdb687dca59c6616eb59b46a3ad87cfc7885633f526db590db299c10284fa13",
+    [
+      [
+        "Active label cleaning for improved dataset quality under resource constraints"
+      ],
+      "10.1038/s41467-022-28818-3"
+    ],
+    [
+      [
+        "Active cleaning of label noise"
+      ],
+      "10.1016/j.patcog.2015.09.020"
+    ],
+    [
+      [
+        "A two-stage active cleaning strategy for long-tail label noise"
+      ],
+      "10.1016/j.neunet.2026.108585"
+    ]
+  ]
+]
