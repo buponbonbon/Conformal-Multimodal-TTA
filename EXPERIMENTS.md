@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E383 DONE · PASS 36288 blind cells, feasibility and independent extrema
+
 - E382 DONE · PASS 49152 plans 3930 budgets, adaptive strict gains 2
 
 - E381 DONE · Screened 12 requests, PDF extracts 4 HOLD priority
@@ -768,6 +770,7 @@
 | E380 | DONE | PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen |
 | E381 | DONE | Screened 12 requests, PDF extracts 4 HOLD priority |
 | E382 | DONE | PASS 49152 plans 3930 budgets, adaptive strict gains 2 |
+| E383 | DONE | PASS 36288 blind cells, feasibility and independent extrema |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -841,6 +844,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E383 · 2026-12-28T12:52:49Z · v8 · DONE
+
+Base 98e3e84, Python 3.12.14, python v8/blind.py 383 → results/E383/. Locked blind benchmark, eight policies, three seeds, six uncertainty sets. Independent shift replay and noninterference. Theo v8/GATES.md.
+
+PASS 36288 blind cells, feasibility and independent extrema
+
 
 ### E382 · 2026-12-28T12:52:02Z · v8 · DONE
 
