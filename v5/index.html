@@ -1,9 +1,17 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ESWA · Kiểm chứng nhóm</title>
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ESWA · Kiểm chứng nhóm</title><link rel="stylesheet" href="/style.css">
 <h1>Kiểm chứng nhóm xung đột</h1>
 <p>Gói chứng minh cả nhóm không thể cùng được xác nhận ở ngân sách đã chọn và mọi mức thấp hơn. Kết quả chỉ áp dụng cho dữ liệu trong gói.</p>
 <label>Mã truy cập <input id="token" type="password" autocomplete="off"></label>
 <p><label>Chứng thư JSON<br><textarea id="packet" cols="45" rows="10"></textarea></label></p>
-<button id="save">Kiểm tra và lưu</button>
+<button id="local">Kiểm tại chỗ</button> <button id="save">Kiểm tra và lưu</button>
 <p><label>Mã gói <input id="key" size="32"></label> <button id="load">Đọc và kiểm lại</button></p>
 <output id="status" aria-live="polite"></output>
+
+<section id="analysis" hidden><h2>Chứng cứ loại nhóm</h2>
+<p id="summary"></p>
+<label>Ngân sách cần xét <input type="range" id="budget" min="0"></label>
+<p id="result"></p></section>
+<h2>Lịch sử cục bộ</h2>
+<button id="events">Tải lịch sử</button> <button hidden id="next">Trang sau</button>
+<ol id="list"></ol>
 <script src="/check.js"></script><script src="/ui.js"></script></html>

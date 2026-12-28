@@ -22,6 +22,8 @@ def create(db,token):
         return response
     @app.get('/')
     def home():return FileResponse(HERE/'index.html')
+    @app.get("/style.css")
+    def css():return FileResponse(HERE/"style.css")
     @app.get('/{script}.js')
     def js(script:str):
         if script not in ('check','ui'):raise HTTPException(404)

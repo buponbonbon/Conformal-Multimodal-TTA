@@ -1,6 +1,6 @@
 'use strict';
 // Double midranks, integer-only inequalities. The verifier receives parsed JSON.
-function verify(p) {
+function verify(p, report) {
   const check = ok => { if (!ok) throw Error('invalid certificate') }
   const list = (a,max,min=0) => check(Array.isArray(a)&&a.length>=min&&a.length<=max)
   const num = (x,max=Number.MAX_SAFE_INTEGER) => check(Number.isSafeInteger(x)&&x>=0&&x<=max)
@@ -69,7 +69,9 @@ function verify(p) {
     }
     for(const [a,h] of next){A.push(a);R.push(h)}
   }
-  check(min(proof[1])>0n)
+  const gap=min(proof[1])
+  check(gap>0n)
+  if(report)report({gap:String(gap),rows:n,comparisons:m,cuts:A.length-m,rounds:proof[0].length})
   return true
 }
 if(typeof module!=='undefined') module.exports=verify
