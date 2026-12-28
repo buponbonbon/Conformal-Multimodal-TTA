@@ -1,3 +1,5 @@
+# RUN 374b Import json explicitly, same seed and complete curves.
+import json
 # RUN 374 Python vs JavaScript across 120 synthetic panels, every budget, costs and tie-breaking. Reject tampered frontiers.
 from planner import *
 import subprocess
