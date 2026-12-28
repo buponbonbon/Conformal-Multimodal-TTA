@@ -1,0 +1,9 @@
+lower gains 1595 upper gains 147 upper alone closures 30
+by budget [489, 143, 65, 242, 516, 634]
+PASS 289 new exact 2089 of 3888
+verified 1595 improved witnesses
+PASS 120 complete frontiers 34618 cells and 120 rejected mutations
+PASS Chromium desktop/mobile, export, replay, backup, checkpoint, access control, tamper rejection
+PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen
+Integer verification 18 of 24 positive. HOLD overall.
+PASS clean replay, 1595 witnesses, E395 statistics and V9 web + storage

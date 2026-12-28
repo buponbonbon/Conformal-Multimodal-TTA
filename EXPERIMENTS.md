@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E396 DONE · PASS clean replay, 1595 witnesses, E395 statistics and V9 web + storage
+
 - E395 DONE · Integer verification 18 of 24 positive. HOLD overall.
 
 - E394 DONE · PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen
@@ -822,6 +824,7 @@
 | E393 | DONE | PASS 120 complete frontiers 34618 cells and 120 rejected mutations |
 | E394 | DONE | PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen |
 | E395 | DONE | Integer verification 18 of 24 positive. HOLD overall. |
+| E396 | DONE | PASS clean replay, 1595 witnesses, E395 statistics and V9 web + storage |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -895,6 +898,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E396 · 2026-12-28T17:35:55Z · v9 · DONE
+
+Base 44a4236, Python 3.12.14, python v9/replay.py 396 → results/E396/. Git archive replay, verify every improved witness and bracket plus full web, signed history and bootstrap tests. Theo v9/GATES.md.
+
+PASS clean replay, 1595 witnesses, E395 statistics and V9 web + storage
+
 
 ### E395 · 2026-12-28T17:35:25Z · v9 · DONE
 
