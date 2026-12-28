@@ -1,0 +1,71 @@
+[
+  [
+    "https://www.jmlr.org/papers/volume1/argamon-engelson00a/argamon-engelson00a.pdf",
+    "HTTP Error 404: Not Found"
+  ],
+  [
+    "https://arxiv.org/pdf/cs/9811025",
+    "cc8d3f51e2069bd98f9cab554ffc121a3fcfce0a45f46f52310eebad286ad190",
+    "A Structured Language Model arXiv:cs/9811025v2 [cs.CL] 25 Jan 2000 Ciprian Chelba The Johns Hopkins University CLSP, Barton Hall 320 3400 N. Charles S",
+    {
+      "vote entropy": [],
+      "test loss": [],
+      "query by committee": []
+    }
+  ],
+  [
+    "https://arxiv.org/pdf/2103.05331",
+    "5d9773266089a3f476852c9c566b46867e708689931e26f48f32218d4c095f60",
+    "Active Testing: Sample\u2013Efficient Model Evaluation Jannik Kossen * 1 Sebastian Farquhar * 1 Yarin Gal 1 Tom Rainforth 2 \u00d710\u22122 We introduce a new framew",
+    {
+      "vote entropy": [],
+      "test loss": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9
+      ],
+      "query by committee": []
+    }
+  ],
+  [
+    "https://www.nature.com/articles/s41598-024-58633-3.pdf",
+    "HTTP Error 503: Service Unavailable"
+  ],
+  [
+    "https://zenodo.org/api/records/23812960",
+    "HTTP Error 403: Forbidden"
+  ],
+  [
+    "https://link.springer.com/content/pdf/10.1007/11811220_30.pdf",
+    "HTTP Error 503: Service Unavailable"
+  ],
+  [
+    "https://api.crossref.org/works/10.1145/130385.130417",
+    [
+      "Query by committee"
+    ]
+  ],
+  [
+    "https://aclanthology.org/J99-2004.pdf",
+    "8d60a390c35ab260d048c15ede929464bd5e879123632d2a9231da434f71dd4b",
+    "Supertagging: An Approach to Almost Parsing Srinivas Bangalore* Aravind K. Joshi t AT&T Labs - Research University of Pennsylvania In this paper, we h",
+    {
+      "vote entropy": [],
+      "test loss": [],
+      "query by committee": []
+    }
+  ],
+  [
+    "https://aclanthology.org/J99-2005.pdf",
+    "9ae3b5533ceade0774cd4c3594de56ce65972c32a3afe5631420013c5353bc3a",
+    "Squibs and Discussions Aligning Phonetic Segments for Children's Articulation Assessment H a r o l d L. S o m e r s * UMIST In a recent paper publishe",
+    {
+      "vote entropy": [],
+      "test loss": [],
+      "query by committee": []
+    }
+  ]
+]
