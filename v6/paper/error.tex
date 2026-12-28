@@ -1,0 +1,71 @@
+\section{Which decisions survive errors in the selected labels?}
+The preceding sections treat a selected label as certain. Now fix a recorded binary vector $y$, nonnegative integer acquisition costs $c_i$, a set $S$ of inspected rows and a nonnegative integer $e$. Allow any binary completion $z$ with at most $e$ discrepancies on $S$. Hidden labels are unrestricted. We require agreement with the verdict at $y$ under every such completion. This is a deterministic sensitivity analysis. It does not estimate an error rate.
+
+\subsection{Exact search and minimal conflicts}
+Let $V_j(z)$ be verdict $j$. For a group $J$, let $C_e(J)$ be the minimum cost of a set certifying all its members, with $C_e(\varnothing)=0$ and an infeasible minimum equal to infinity. Each completion disagreeing with some member defines a set $D(z)=\{i:z_i\ne y_i\}$.
+
+\begin{theorem}
+A set certifies $J$ exactly when $|S\cap D(z)|\ge e+1$ for every disagreeing completion. Thus the exact budget frontier at $b$ is $\max\{|J|:C_e(J)\le b\}$. A nonempty group is inclusion-minimal among infeasible groups precisely for integer budgets in
+\[
+ \left[\max_{j\in J} C_e(J\setminus\{j\}),\ C_e(J)\right).
+\]
+\end{theorem}
+\begin{proof}
+A wrong completion is admissible exactly when its difference set hits at most $e$ selected positions. Taking the negation proves the covering condition. Minimizing the selection cost and then maximizing the group size gives the frontier. Feasibility is hereditary in the group. Testing each single deletion therefore suffices for inclusion minimality. The interval can be empty or unbounded.
+\end{proof}
+
+This gives a finite hierarchy for binary selection variables. Start with any necessary inequalities valid for the chosen error model. Minimize cost over the current relaxation. A failed check supplies a disagreeing completion and hence a valid multicover inequality violated by the incumbent. Each such addition strictly shrinks the candidate family, although its minimum cost may stay unchanged. After at most $2^n$ failed selections, an accepted minimum or an empty master proves the exact answer. The earlier zero-error covers remain necessary under errors, since all zero-error completions remain admissible. This argument bounds termination, not practical running time. A proof for small instances consists of the disagreement sets, an exhaustive lower check on the resulting finite master, and an attaining selection when one exists.
+
+Cost-based counterexample hitting is established in robust explanation research \cite{lamalfa6}. Single deletions are also used to test prime implicants \cite{audemard6}, and universal agreement on several decisions occurs in planning \cite{selvey6}. Here deletion removes a comparison rather than a feature, and the interval concerns the acquisition cost for a common set of rows. We make no priority claim for hitting sets or minimality.
+
+\subsection{An exact oracle with an attaining completion}
+For one doubled midrank difference $d$, write $F(z)=50d^Tz-|z|(n-|z|)$ with $|z|$ the positive count. Compute the minimum of $sF$ for $s\in\{1,-1\}$. Let $p$ be the number of selected recorded positives. Form increasing prefix sums, including the zero prefix, of $50sd$ on selected zeros, $-50sd$ on selected ones, and $50sd$ on hidden rows. Call them $A,C,H$, respectively. Put $u=|S|-p$.
+
+\begin{theorem}
+The two extrema and corresponding completions can be computed in $O(n\log n)$ time and $O(n)$ space per comparison, with linear work after sorting, uniformly in $0\le e\le n$.
+\end{theorem}
+\begin{proof}
+For a net change $q$ in selected positives, let $j$ be removals, $j+q$ additions, $t$ hidden positives and $b'=p+q$. The admissible shifts are $-\min(e,p)\le q\le\min(e,u)$. At fixed counts, exchange of a more expensive row for a cheaper one gives the prefix optimum. The minimum at this shift is
+\begin{align*}
+ -C_p &+ \min_{\max(0,-q)\le j\le\min(p,u-q,\lfloor(e-q)/2\rfloor)}
+              (A_{j+q}+C_j) - s b'(n-b')\\
+ &+\min_{0\le t\le n-|S|}\{H_t+s t(t-n)+2st b'\}.
+\end{align*}
+The first minimization is discrete convex. Its forward difference $\Delta_q(j)$ is the sum of two ordered marginal costs. On common domains,
+$\Delta_q(j)\le\Delta_{q+1}(j)\le\Delta_q(j+1)$.
+Both endpoints stay fixed or decrease by one. The leftmost minimum therefore stays fixed or moves left by one, starting at a singleton interval. One comparison suffices per shift.
+
+In the second minimum each $t$ defines a line in $b'$. Insert lines in decreasing slope order, dropping a middle line whenever its two successive intersections are out of order. Cross multiplication suffices. With $b'$ increasing, the minimizing pointer only advances. Each line enters and leaves at most once, as in lower-envelope distance transforms \cite[Theorem~2.1]{distance6}. Save the winning counts and recover the completion from the three sorted lists. Sorting dominates the total work.
+\end{proof}
+
+A positive minimum of $F$ certifies PASS. A nonpositive maximum certifies FAIL. Otherwise the two attaining completions disagree. Since increasing $e$ only enlarges the completion set, binary search finds the first error count permitting reversal. Searching at full visibility distinguishes fragility intrinsic to the archive from the effect of hiding rows.
+
+\section{Additional checks and limits of transfer}
+\paragraph{Exact small instances.}
+Forty generated panels with seven rows, four pairs, ties, row costs from one to four and radii zero through two produced 15,360 selection tests, 1,920 group minima and 2,160 budget cells. Direct positive--negative pair counting over all completions agreed throughout. There were 4,055 strict reductions of candidate families and 708 nonempty minimal-conflict intervals. A separate all-radius check verified 184,320 attained extrema on these panels and 3,600 extrema on the original 36 ten-pair panels.
+
+\paragraph{Larger instances without label errors.}
+We added supporting inequalities for negative verdicts, reused exclusions across budgets, and searched for better sets by exchanges near the LP solution. For a change $q$ in positive count up to sign, $q^2\ge tq-\lfloor t^2/4\rfloor$ for every integer $t$. This gives a necessary linear test for FAIL. For PASS we may search the integer slopes between $-2r$ and $2r$, where $r$ rows are hidden. Indeed the maximum rank loss at fixed net flip count is discretely concave: it is a constant plus the sum of the largest coefficients at the resulting hidden positive count. At a maximizer of this loss minus $q^2$, the integer supporting-slope interval of the loss intersects $[2q-1,2q+1]$. At an endpoint use the one-sided condition, clipping the slope to $[-2r,2r]$ when the feasible count range reaches $\pm r$ and the outward marginal would otherwise exceed that range. An integer slope in the intersection gives equality at the maximum. Thus the PASS test is existential in the slope.
+
+For the two remaining pair thresholds we screened all PASS slopes by integer prices. At fixed slope, a weighted inequality assigns one price per row. Start with the $r$ cheapest. Any other candidate exchanges a subset of these for equally many outside rows. Enumerate outgoing indices in descending order and incoming indices in ascending order. Each exchange has nonnegative cost. Prune when cumulative cost exceeds the residual allowance and scan remaining candidates directly. The two searches visited 1,037,199 and 1,782 nodes. For the first two comparisons in each ten-pair panel we verified all 36 minimal intervals, spanning 25 to 249 integer budgets each. This does not establish minimality for arbitrary reported conflicts.
+
+Across the original grid, exact counts increased from 4,543 to 4,717 out of 4,752. Total widths were 6 and 33 for ten and twenty comparisons. The remaining 35 cells are open. This is cumulative development work with additional time.
+
+\paragraph{Sensitivity of row choice.}
+At budget 716 the archived sets certified 867 of 1,080 decisions at zero errors. We tested a proposal that subtracts the sum of the $e$ largest row losses from each linear slack before ranking comparisons and solving for a row ordering. Every accepted set is checked with the exact oracle. The adjustment is a heuristic. The table reports certified counts, not optimal counts under errors.
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Allowed errors & 1 & 2 & 5 & 10\\
+\midrule
+Archived rows & 508 & 425 & 329 & 244\\
+Nominal LP search & 704 & 621 & 466 & 288\\
+Adjusted LP search & 766 & 729 & 644 & 505\\
+Full visibility & 1,036 & 987 & 895 & 655\\
+\bottomrule
+\end{tabular}
+\end{center}
+The LP arms use the same number of proposals per panel and keep the archive as a fallback. The nominal bank is reused across radii. Full visibility uses 1,024 labels and gives an upper ceiling. On the ten previously used small tables, four orderings per arm without an archive anchor gave aggregate gains of 142, 76 and 25 decisions over 33 even budgets at radii 1, 2 and 4. The paired table bootstrap intervals for mean summed gains were $[8,20.303]$, $[1.8,15.9]$ and $[0,6.2]$. Only two tables improved at radius four. The criterion of a positive lower endpoint at every radius was not met.
+
+\paragraph{Implementation costs.}
+With 716 fixed rows, the compiled oracle took median times of 1.13, 1.08, 1.11, 1.15 and 1.21 ms per ten-pair panel at radii 0, 1, 10, 100 and 716. A vectorized scan repeating the hidden minimization for every shift took 0.78, 0.85, 1.84, 12.52 and 55.21 ms. The compiled version also produced witnesses. Each panel contributed the median of three runs. The interpreted envelope was slower at all five radii. Language and implementation affect this comparison.

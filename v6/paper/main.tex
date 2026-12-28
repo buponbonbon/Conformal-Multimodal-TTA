@@ -1,0 +1,78 @@
+\input{layout}
+\title{\textbf{How many AUROC decisions can one label budget certify?}}
+\begin{document}
+\maketitle
+\vspace{-3em}
+\begin{abstract}
+How many paired AUROC verdicts can a shared subset of labels establish regardless of the remaining outcomes? Given a fully labelled archive, we bound this count from below by a selection and from above by independently checkable group exclusions. We prove NP-completeness and account for changes in the positive count under label completion. When selected labels can also be wrong, we derive an exact multicover formulation and an oracle that constructs worst-case completions in linear time after sorting. On 18 datasets, the initial time-limited study closed 64 of 72 audits at a budget of 716 out of 1,024 labels. Further offline work closed all 72 and established exact counts in 4,717 of 4,752 grid cells. Allowing one error reduced the number of certified decisions on the archived sets from 867 to 508. With matched proposal counts, error-adjusted selection certified 766 decisions versus 704 for nominal selection. A separate comparison on ten small tables did not establish an advantage at all error levels. These are retrospective guarantees for fixed rankings. They do not predict prospective savings.
+\end{abstract}
+\noindent\textbf{Keywords} \quad model evaluation, AUROC, verification, decision support, integer optimization
+
+\section{Introduction}
+An analyst has 1,024 adjudicated cases and twenty comparisons from a model registry. A reviewer can inspect only 716 outcomes. If the analyst chooses those rows with the entire archive in view, how many decisions can the reviewer independently establish? A selection that establishes thirteen conclusions offers no evidence that fifteen were impossible.
+
+Two features complicate this question. A row useful for one comparison may have little influence on another. When a hidden outcome changes, the denominator of the area under the receiver operating characteristic curve (AUROC) changes with it. Holding that denominator fixed can misstate which verdicts survive. Our objective is a pair of independently checkable integers bounding the optimal count.
+
+A negative finding counts as much as a positive one. This fits archive reviews in which each release question needs an answer. It does not encode clinical value or the costs of different mistakes. The distinction between ranking discrimination and threshold-specific performance \cite{fawcett,davis,saito} also precludes extrapolation to other operating criteria.
+
+We also characterize the budgets at which a group is minimally infeasible and construct adverse completions under a bound on observed errors. Our base contributions are a restricted hardness result, a bound accounting for both directions of label change, and an algorithm that generates evidence for a reviewer. We examine how often the two bounds meet within a short computational budget and how sensitive this result is to the family of comparisons.
+
+\chart{1}{pipeline}{The analyst sees all labels. The lower test forgets unselected outcomes. The upper test uses the archive to exclude groups that no selection can jointly justify.}
+
+\section{Related work and scope}
+\paragraph{Partial verification.}
+Inference about correlated AUROCs \cite{delong}, missing reference standards \cite{sunroc,wu} and misclassified outcomes \cite{zou,wangret} addresses sources of uncertainty different from our deterministic completion set. Li considers upper limits on achievable AUC under a measurement process \cite{li}. We compare fitted functions and bound the number of verdicts. Our base problem trusts the selected labels. The extension permits a bounded number of errors in them. Algorithms for finding benchmark errors \cite{confident,pervasive} could precede this audit.
+
+\paragraph{Certificate cost.}
+Input-specific complexity \cite{cert,instanceCE}, restrictions by Hamming weight \cite{slicesCE} and sufficient explanations \cite{gorji} give related notions of information sufficiency. Evaluating stochastic Boolean functions, verifying score classes and covering submodular goals involve distinct cost objectives \cite{subGap,score,goalCE,stoch}. Active testing estimates performance efficiently \cite{kossen21a}. Adaptive selection, including noisy queries, studies which observations to acquire \cite{cutBench,asrBench,noisy24}. Our analyst has more information than any prospective policy.
+
+Kuboyama already derives a covering program for minimum winner certificates with known labels \cite{kub}. Goyal's research package concerns model ranking under limited label errors and includes primal and dual certificates \cite{goyal}. Shared rows and hindsight bounds are established ideas. Our objective counts a selectable subset of verdicts under one cardinality constraint, with a quadratic prevalence term in each signed test. A reviewer must bound the best count over all subsets of comparisons.
+
+\paragraph{Conflicts and proof checking.}
+Maximum feasible subsystems and infeasible-subsystem hypergraphs already support exclusion by conflicts \cite{iis}. Satoh and Uno study minimal explanations through hitting sets \cite{satohUno2006}. Here a selected row must intersect every minimal set of label changes that reverses a verdict. Minimality of such a set concerns rows. Minimality of a budget conflict concerns a group of comparisons. The weighted exclusions below need not establish either kind of minimality. We derive them from rank differences and couple them to exact completion scans. Related foundations include set covering \cite{chvatal}, robust budgets \cite{ben,poss} and pseudo-Boolean proofs \cite{proof}. Our verifier directly enumerates comparison subsets. A decision diagram \cite{bdd86} might compress this step at larger scales.
+
+\input{theory}
+\section{From inequalities to an audit packet}
+For fixed weights, reveal the $b$ rows with the highest prices. This choice minimizes weighted loss left hidden. The exact scan can improve the lower bound even when the inequality fails to exclude a group. Conversely, when the inequality holds, removing a low-weight comparison while preserving strictness may eliminate more supersets.
+
+The search starts with normalized loss sums for prefixes of comparisons ordered by fractional demand. A depth-first phase tries to exclude large groups. A second phase scans subsets by decreasing size, skipping supersets of existing conflicts. We increase weights for comparisons whose hidden losses exceed their allowances. The last phase searches surviving groups with updates toward the unrelaxed margins. The supplement specifies the updates. The heuristics affect tightness, while the checker independently evaluates the packet.
+
+The offline browser reconstructs midranks, checks selected rows and weights, and propagates conflicts. It displays an interval if the endpoints differ. The review includes the archive and its labels. The organization handling the archive remains responsible for provenance and access control.
+
+\section{Evaluation}
+\paragraph{Design.}
+We used 18 classification files from the tabular benchmark of Grinsztajn et al.\ \cite{grinsztajn}, one representation per dataset with preference for numeric features. We excluded MagicTelescope because it had been used in development. Some endpoints result from binarization. External here means distinct benchmark files from those used to construct the search, without implying independent deployment.
+
+Each source contributed two stratified panels of 1,024 disjoint rows and a common training set disjoint from both. We fitted twenty ensembles per source, spanning random forests and extremely randomized trees \cite{igBench,rf,extra}. Five matched seeds per family produced pairs of depth-eight and depth-four models. This yielded 360 fits and 36,864 test rows. Each panel supplied ten adjacent deep-versus-shallow comparisons and twenty comparisons around a directed cycle. The cycle includes reversed depth directions and transitions between families. Size effects are confounded with topology.
+
+\paragraph{Comparators.}
+Let $x_i$ indicate row selection and $z_j$ verdict selection. Four engines received the same necessary cover
+\[
+ \max \sum_j z_j,\quad \sum_i x_i\le b,\quad
+ \sum_i G_{ji}x_i\ge \max(0,\sum_i G_{ji}-H_j)z_j,\qquad x_i,z_j\in\{0,1\}.
+\]
+We used HiGHS via SciPy \cite{highs,scipy,numpy}, SCIP, CBC and CP-SAT \cite{scip,cbc,sat}. We evaluated returned selections with the exact scan, retaining the better of their count and the same initial prefix count available to every method. We rounded each solver upper bound down with a numerical tolerance and used $m$ when no usable bound was returned. Optimality for the relaxation alone does not establish the original optimum. These comparisons assess four implementations of a single formulation.
+
+\paragraph{Endpoints.}
+The primary endpoint was $U-L$ for twenty comparisons. We averaged the two panels within each source and bootstrapped the 18 paired differences using 10,000 resamples \cite{efron}. We also considered the best solver chosen separately per panel. The internal protocol required at least five sevenths of panels to close at each size, successful packet verification and a positive lower bootstrap endpoint against the strongest aggregate solver. Nominal two-second limits apply to the search CPU timer and the engines' native solve timers. Single-worker call times include engine setup and exclude independent packet verification.
+
+\input{results}
+\input{frontier}
+\input{secant}
+\input{followup}
+\input{error}
+\section{Discussion}
+If a team resolved $c$ questions under the same rules, $[\max(0,L-c),U-c]$ bounds its distance from an omniscient selection. A gap can reflect information the team never possessed. It does not identify negligent decisions. In an earlier ten-source exploratory replay, our prospective portfolio heuristic averaged 2.54 decisions versus 2.56 for prioritizing the apparently easiest comparison. We found no basis for recommending that acquisition heuristic.
+
+The method exploits the asymmetry between finding one feasible set and excluding every larger group. Sorted scans resolve the first task. The second may require many conflicts. Even an exhaustive search for weighted conflicts may fail when the necessary cover admits a set that cannot actually be certified. More computation alone does not repair this logical gap.
+
+The primary solver comparison covers one margin, one budget and two related model families. Row-level splitting, shared training sets, potential dependence among financial sources and engineered endpoints restrict generalization. The results do not describe independent institutions. No user study establishes that managers make better decisions with the verifier. The subset table and access to complete historical outcomes also limit deployment.
+
+\section{Conclusion}
+A historical AUROC audit can provide evidence for both what a specific set of labels establishes and what any equally sized set could establish. The directional inequalities make the upper endpoint portable. On the external suite 64 of 72 portfolios closed. Further offline work closed the remaining eight cases. Exact adverse completions reveal which apparent gains disappear when selected labels may be wrong. The less favorable development results show why a reviewer should see both endpoints.
+
+\paragraph{Data and software.}
+The supplement identifies public datasets, the split procedure and verification code. The local browser includes a synthetic example. A separate grid evaluation uses a portable verifier and higher-order exclusions. Archive packets require the same controls as original outcome data.
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}
