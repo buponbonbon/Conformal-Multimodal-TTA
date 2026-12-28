@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E344 DONE · HOLD exact 4694 width 62
+
 - E343 DONE · PASS 15360 observed sets, 1920 group costs, budgets 2160 minimal intervals 708
 
 - E342 DONE · HOLD exact 4659 width 104
@@ -642,6 +644,7 @@
 | E341 | DONE | Open cells by survivor ceiling [(1, 103), (3, 26), (10, 31), (100, 10), (1000000, 39)] |
 | E342 | DONE | HOLD exact 4659 width 104 |
 | E343 | DONE | PASS 15360 observed sets, 1920 group costs, budgets 2160 minimal intervals 708 |
+| E344 | DONE | HOLD exact 4694 width 62 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -715,6 +718,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E344 · 2026-12-28T06:36:05Z · v6 · DONE
+
+Base 9eac6fa, Python 3.12.14, python v6/batch.py 344 → results/E344/. Remove 3000-mask limit. Integer checked residual screening, deeper LP and primal search. Replay all caps and witnesses against E342. Theo v6/GATES.md.
+
+HOLD exact 4694 width 62
+
 
 ### E343 · 2026-12-28T06:35:52Z · v6 · DONE
 
