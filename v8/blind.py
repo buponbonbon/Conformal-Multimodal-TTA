@@ -46,10 +46,10 @@ def path(arm,d,y,o,c,e,r,random):
         order.extend(ids);allowed[ids]=False;s[ids]+=1
         if c[order].sum()>budgets[-1]:break
     return np.asarray(order)
-def worker(task):
+def worker(task,initial=716):
     name,d,y,seed=task
     gen=np.random.default_rng(seed)
-    o=np.zeros(len(y),int);o[gen.permutation(len(y))[:716]]=1
+    o=np.zeros(len(y),int);o[gen.permutation(len(y))[:initial]]=1
     c=np.where(o,gen.integers(1,4,len(y)),gen.integers(2,6,len(y)))
     random=gen.random(len(y));rows=[]
     for e in [1,5,10]:
