@@ -1,0 +1,7 @@
+Higgs_0_10 [1, -1]
+Higgs_0_10 [(389, 389), (311, 311), (314, 570)] 389 313
+eye_movements_1_10 [1, -1]
+eye_movements_1_10 [(454, 454), (426, 426), (381, 703)] 454 380
+jannis_1_10 [1, 1]
+jannis_1_10 [(217, 376), (364, 364), (491, 491)] 376 490
+certified nonempty intervals 1 complete threshold triples 0 exact thresholds 6 of 9

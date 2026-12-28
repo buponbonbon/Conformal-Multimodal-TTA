@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E350 DONE · certified nonempty intervals 1 complete threshold triples 0 exact thresholds 6 of 9
+
 - E349 DONE · certified nonempty intervals 34 complete threshold triples 33 exact thresholds 105 of 108
 
 - E348 DONE · PASS retained [767, 730, 646, 506] from [508, 425, 329, 244]
@@ -663,6 +665,7 @@
 | E347 | DONE | PASS exact 4717 width 39 |
 | E348 | DONE | PASS retained [767, 730, 646, 506] from [508, 425, 329, 244] |
 | E349 | DONE | certified nonempty intervals 34 complete threshold triples 33 exact thresholds 105 of 108 |
+| E350 | DONE | certified nonempty intervals 1 complete threshold triples 0 exact thresholds 6 of 9 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -736,6 +739,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E350 · 2026-12-28T06:40:05Z · v6 · DONE
+
+Base aa2f907, Python 3.12.14, python v6/bracket.py 350 → results/E350/. Retry unresolved three B panels. Bracket unresolved budgets from both sides. Record full signs and residual ranges. Theo v6/GATES.md.
+
+certified nonempty intervals 1 complete threshold triples 0 exact thresholds 6 of 9
+
 
 ### E349 · 2026-12-28T06:39:34Z · v6 · DONE
 
