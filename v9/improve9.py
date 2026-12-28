@@ -1,8 +1,9 @@
+# RUN 392b Resolve Python path collision before importing v3. Same protocol.
 # RUN 392 Protected purchases and retrospective directional prefixes. No false exclusions. At least 50 additional positive-budget closures.
 import sys
 sys.path.insert(0,'v8')
-from upper import *
 from independent import bounds
+from upper import *
 scan=compile_scan()
 def solve(d,y,o,c,e,r,bs):
     n=len(y);p=int(y.sum());F=50*(d@y)-p*(n-p)

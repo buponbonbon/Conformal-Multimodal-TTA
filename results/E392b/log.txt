@@ -1,0 +1,3 @@
+lower gains 1595 upper gains 147 upper alone closures 30
+by budget [489, 143, 65, 242, 516, 634]
+PASS 289 new exact 2089 of 3888

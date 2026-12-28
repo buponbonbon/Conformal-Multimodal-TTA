@@ -9,3 +9,5 @@ Mục tiêu bản thảo trước V10. Bảo toàn phiên bản cũ. Ghi nhật 
 5. E395+ bản thảo tiếng Anh thống nhất V7–9 gồm chứng minh, đồ thị, tài liệu tham khảo, kết quả âm, giới hạn và hướng tái lập. Kiểm PDF, tham chiếu, số liệu và bản xuất Git. Chỉ đóng băng bản gửi phản biện nội bộ. Chưa đủ điều kiện nộp nếu chưa có phản biện chuyên gia ngoài, xác minh nguồn và tác giả.
 
 E391b sửa sau kiểm cột, không đổi ngưỡng. Khóa SHA 12 bảng đã dùng, bỏ reject và review ở loanapp, mostrn và các kết quả năm 1978 ở jtrain2, follow ở recid. Loại E391 khỏi kết luận. Kiểm tra thêm biến đồng nhất hoặc đảo nhị phân. Không gọi lần chạy lại này là xác nhận trên dữ liệu chưa từng thấy.
+
+E393 bổ sung kiểm hai đường minimax và tĩnh trước khi thấy nhãn khi n<=8, Python và JS cùng mọi ngân sách. Bảng 9–12 hàng chỉ tính ba đường hồi cứu. E394 thử thêm thanh r trên Chromium.
