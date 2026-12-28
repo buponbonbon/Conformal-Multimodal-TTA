@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E352 DONE · PASS nominal adjusted [[704, 766], [621, 729], [466, 644], [288, 505]]
+
 - E351 DONE · DONE inspect threshold widths
 
 - E350 DONE · certified nonempty intervals 1 complete threshold triples 0 exact thresholds 6 of 9
@@ -669,6 +671,7 @@
 | E349 | DONE | certified nonempty intervals 34 complete threshold triples 33 exact thresholds 105 of 108 |
 | E350 | DONE | certified nonempty intervals 1 complete threshold triples 0 exact thresholds 6 of 9 |
 | E351 | DONE | DONE inspect threshold widths |
+| E352 | DONE | PASS nominal adjusted [[704, 766], [621, 729], [466, 644], [288, 505]] |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -742,6 +745,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E352 · 2026-12-28T06:41:14Z · v6 · DONE
+
+Base c2e06fc, Python 3.12.14, python v6/control.py 352 → results/E352/. Matched proposal-count ablation on E348 development data. Same original anchor and one LP per target, select with exact error-aware check in both arms. Require positive paired 95% source bootstrap lower bound for each e. Theo v6/GATES.md.
+
+PASS nominal adjusted [[704, 766], [621, 729], [466, 644], [288, 505]]
+
 
 ### E351 · 2026-12-28T06:40:45Z · v6 · DONE
 
