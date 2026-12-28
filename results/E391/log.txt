@@ -1,0 +1,36 @@
+wooldridge/wage1 3c60871a79f29417895a164ef7f9ef284065357b216e6b478aa71e2bfd86f38c
+predictors ['wage', 'educ', 'exper', 'tenure', 'nonwhite', 'married', 'numdep', 'smsa', 'northcen', 'south', 'west', 'construc', 'ndurman', 'trcommpu', 'trade', 'services', 'profserv', 'profocc', 'clerocc', 'servocc', 'lwage', 'expersq', 'tenursq']
+wooldridge/bwght 5ea2599c8c7ec1152dc8d72f84069c205ac657f153b28fea6e3b98f9ab974270
+predictors ['faminc', 'cigtax', 'cigprice', 'bwght', 'fatheduc', 'motheduc', 'parity', 'white', 'cigs', 'lbwght', 'bwghtlbs', 'packs', 'lfaminc']
+wooldridge/loanapp c87fe58a5bb802f5049a4bd58933731cb24ef978768661138feb7c2ea5b0060c
+predictors ['occ', 'loanamt', 'msa', 'suffolk', 'appinc', 'typur', 'unit', 'married', 'dep', 'emp', 'yjob', 'self', 'atotinc', 'cototinc', 'hexp', 'price', 'other', 'liq', 'rep', 'gdlin', 'lines', 'mortg', 'cons', 'pubrec', 'hrat', 'obrat', 'fixadj', 'term', 'apr', 'prop', 'inss', 'inson', 'gift', 'cosign', 'unver', 'review', 'netw', 'unem', 'min30', 'bd', 'mi', 'old', 'vr', 'sch', 'black', 'hispan', 'male', 'reject', 'mortno', 'mortperf', 'mortlat1', 'mortlat2', 'chist', 'multi', 'loanprc', 'thick', 'white']
+wooldridge/smoke 683f7899c124e83f07d4e652af5c8d98054d959d14b14580d31145f48b3076ba
+predictors ['educ', 'cigpric', 'white', 'age', 'income', 'cigs', 'lincome', 'agesq', 'lcigpric']
+wooldridge/401ksubs HTTP Error 404: Not Found
+wooldridge/attend 3347ebdc1cddb3ceaaca22f8150c4cf0c53820fe185022eea97d4db97fba52c5
+predictors ['attend', 'termGPA', 'priGPA', 'ACT', 'final', 'atndrte', 'hwrte', 'missed', 'stndfnl']
+wooldridge/beauty 95fc65c3adbd239f1d95f4f96afbd17f58f4169116c5da13ad9b6e7a0dc18c51
+predictors ['wage', 'lwage', 'belavg', 'abvavg', 'exper', 'looks', 'union', 'goodhlth', 'black', 'married', 'south', 'bigcity', 'smllcity', 'service', 'expersq', 'educ']
+wooldridge/catholic 26f7523fe8fed6dd92d51a949703d8b2e606f99588806af08a44b7038d90127f
+predictors ['read12', 'math12', 'female', 'asian', 'hispan', 'black', 'motheduc', 'fatheduc', 'lfaminc', 'hsgrad', 'parcath']
+wooldridge/crime1 size or class gate
+wooldridge/engin size or class gate
+wooldridge/fertil2 14e664a0805c643272e6eb3d8b37a27e74fb1a619059a2e8fd743f9346b99e3a
+predictors ['mnthborn', 'yearborn', 'age', 'radio', 'tv', 'bicycle', 'educ', 'ceb', 'agefbrth', 'children', 'knowmeth', 'usemeth', 'monthfm', 'yearfm', 'agefm', 'idlnchld', 'heduc', 'agesq', 'urban', 'urb_educ', 'spirit', 'protest', 'catholic', 'frsthalf', 'educ0', 'evermarr']
+wooldridge/gpa2 808cf7af464281a930e647bfb3db277f8971363f2a899e0ecbcbe2363f0cae42
+predictors ['sat', 'tothrs', 'colgpa', 'athlete', 'verbmath', 'hsize', 'hsrank', 'hsperc', 'white', 'black', 'hsizesq']
+wooldridge/hprice2 ['chas']
+wooldridge/htv size or class gate
+wooldridge/injury 4a8ff14a3ff757140262aa9352d20e349fa81dac65594b5105b584224538ce90
+predictors ['durat', 'afchnge', 'highearn', 'married', 'hosp', 'indust', 'injtype', 'age', 'prewage', 'totmed', 'injdes', 'benefit', 'ky', 'mi', 'ldurat', 'afhigh', 'lprewage', 'lage', 'ltotmed', 'head', 'neck', 'upextr', 'trunk', 'lowback', 'lowextr', 'occdis', 'manuf', 'construc', 'highlpre']
+wooldridge/jtrain2 4e5416394a1ee08939ab9001dbc563c05fa0956757acf2976c857991fb845631
+predictors ['age', 'educ', 'black', 'hisp', 'married', 'nodegree', 'mosinex', 're74', 're75', 're78', 'unem74', 'unem75', 'unem78', 'lre74', 'lre75', 'lre78', 'agesq', 'mostrn']
+wooldridge/mathpnl size or class gate
+wooldridge/meap01 ['michigan']
+wooldridge/nbasal size or class gate
+wooldridge/nyse size or class gate
+wooldridge/prison size or class gate
+wooldridge/recid c1dd8fe916fb3be5d7c7e276ba3bd191d742b5383896d45dff427c6d9613ba84
+predictors ['black', 'alcohol', 'drugs', 'super', 'married', 'felon', 'workprg', 'property', 'person', 'priors', 'educ', 'rules', 'age', 'tserved', 'follow']
+coverage 12
+HOLD 18 of 24 positive 12 tables 9072 cells
