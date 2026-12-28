@@ -1,0 +1,126 @@
+[
+  [
+    "https://arxiv.org/pdf/1003.3967",
+    "330a6317fcab216c33ab261871a4af47081bc48b077ef508e39153c0ccd6190c",
+    {
+      "adaptive submodularity": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "equivalence class": [],
+      "re-label": [],
+      "unbiased": [
+        51
+      ],
+      "test loss": [],
+      "AUROC": [],
+      "ROC curve": [],
+      "verification": [],
+      "worst.case": [
+        3,
+        5,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  [
+    "https://arxiv.org/pdf/1010.3091",
+    "4fd91c6aeb1f3f19cd5b5a7236b0dd036474a2065dabf210ea319ff0e4ac26d5",
+    {
+      "adaptive submodularity": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        12
+      ],
+      "equivalence class": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "re-label": [],
+      "unbiased": [],
+      "test loss": [],
+      "AUROC": [],
+      "ROC curve": [],
+      "verification": [],
+      "worst.case": []
+    }
+  ],
+  [
+    "https://arxiv.org/pdf/2301.11856",
+    "7d6c254bc949f2366d99b1bdc40b6838463eda1f5d648667fa0acb370029bce4",
+    {
+      "adaptive submodularity": [],
+      "equivalence class": [],
+      "re-label": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "unbiased": [],
+      "test loss": [],
+      "AUROC": [],
+      "ROC curve": [],
+      "verification": [],
+      "worst.case": []
+    }
+  ],
+  [
+    "https://arxiv.org/pdf/2103.05331",
+    "5d9773266089a3f476852c9c566b46867e708689931e26f48f32218d4c095f60",
+    {
+      "adaptive submodularity": [],
+      "equivalence class": [],
+      "re-label": [],
+      "unbiased": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "test loss": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9
+      ],
+      "AUROC": [],
+      "ROC curve": [],
+      "verification": [],
+      "worst.case": [
+        13
+      ]
+    }
+  ],
+  [
+    "https://api.crossref.org/works/10.1038/s41598-024-58633-3",
+    [
+      "Towards optimal model evaluation: enhancing active testing with actively improved estimators"
+    ],
+    [
+      "Lee",
+      "Kolla",
+      "Chen"
+    ]
+  ]
+]
