@@ -1,3 +1,4 @@
+# RUN 367 Rebuild manuscript with E365b and E366 transfer test. Require all citations, no overfull lines and transfer section present.
 # RUN 363 Compile v6 manuscript with secant proof, follow-up and separate LP validation. Require fourteen reference keys and resolved citations.
 import re,shutil,tempfile,subprocess
 from pathlib import Path
@@ -19,6 +20,8 @@ def build(out):
         for key in ['kub','iis','proof','kossen21a','asrBench','satohUno2006','vipr5','mc5','boyd5','rdata5','lamalfa6','audemard6','selvey6','distance6']:
             assert text.count('{'+key+'}')==1,key
         print('Overfull lines',log.count('Overfull'))
+        assert not log.count('Overfull')
+        assert b'Transfer to twenty further tables' in subprocess.check_output(['pdftotext','main.pdf','-'],cwd=d)
         shutil.copy(d/'main.pdf',out/'main.pdf')
         print('PASS fourteen citations. Bibliography items',text.count('\\bibitem'))
-if __name__=='__main__':build(Path('results/E363'))
+if __name__=='__main__':build(Path('results/E367'))

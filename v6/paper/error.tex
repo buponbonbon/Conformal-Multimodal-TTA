@@ -69,3 +69,22 @@ The LP arms use the same number of proposals per panel and keep the archive as a
 
 \paragraph{Implementation costs.}
 With 716 fixed rows, the compiled oracle took median times of 1.13, 1.08, 1.11, 1.15 and 1.21 ms per ten-pair panel at radii 0, 1, 10, 100 and 716. A vectorized scan repeating the hidden minimization for every shift took 0.78, 0.85, 1.84, 12.52 and 55.21 ms. The compiled version also produced witnesses. Each panel contributed the median of three runs. The interpreted envelope was slower at all five radii. Language and implementation affect this comparison.
+
+\subsection{Transfer to twenty further tables}
+We froze the source order and the two selection policies before downloading a further set of Rdatasets tables \cite{rdata5}. We took the first twenty usable binary tables. The urine table failed an eligibility check and the Smoking download returned HTTP 404. The supplement records the source hashes, outcome columns and exclusions (E365b). The test used the same stratified 64-row split procedure and four model pairs as the earlier small-panel study. Both arms used four LP orderings without an archive anchor. We compared their best certified counts at 33 even budgets per table. The compiled oracle agreed with the vectorized check on every tested selection.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+Errors & Nominal & Adjusted & Mean gain (95\% interval) & Wins & Zero ceiling\\
+\midrule
+1 & 386 & 633 & $12.35\ [8.30,16.45]$ & 15 & 5\\
+2 & 138 & 295 & $7.85\ [3.60,12.45]$ & 9 & 11\\
+4 & 23 & 64 & $2.05\ [0,4.50]$ & 3 & 17\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Counts sum over budgets and tables, so the same decision can contribute at multiple budgets. Mean gain is the paired difference in sums per table. Intervals use 10,000 bootstrap samples of tables with seed 365. Wins count tables with a positive summed difference. Every tie had a zero ceiling: even revealing all 64 labels left all four decisions open under that error allowance. Such a decision cannot be certified by any subset, because hiding labels only enlarges the set of admissible completions. At four errors only four of the 80 decisions remained certifiable with all labels visible. We retained all tables, including those with zero ceiling. The prespecified requirement of a positive lower endpoint at all three radii was not met.
+
+These are computational tests on historical tables, some with demographic outcomes and related observations. Row-level splits and possible table dependencies limit inference. We neither evaluate fitness for individual decisions nor infer a population error rate.

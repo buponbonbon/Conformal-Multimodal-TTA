@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E367 DONE · PASS fourteen citations. Bibliography items 55
+
 - E366 DONE · PASS checked 1980 paired cells, 60 table-radius records
 
 - E365b DONE · HOLD differences [247, 157, 41]
@@ -717,6 +719,7 @@
 | E365 | FAILED | FAILED SyntaxError: unterminated triple-quoted string literal (detected at line 89) |
 | E365b | DONE | HOLD differences [247, 157, 41] |
 | E366 | DONE | PASS checked 1980 paired cells, 60 table-radius records |
+| E367 | DONE | PASS fourteen citations. Bibliography items 55 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -790,6 +793,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E367 · 2026-12-28T12:02:12Z · v6 · DONE
+
+Base 94ba1cc, Python 3.12.14, python v6/paperbuild.py 367 → results/E367/. Rebuild manuscript with E365b and E366 transfer test. Require all citations, no overfull lines and transfer section present. Theo v6/GATES.md.
+
+PASS fourteen citations. Bibliography items 55
+
 
 ### E366 · 2026-12-28T12:01:36Z · v6 · DONE
 

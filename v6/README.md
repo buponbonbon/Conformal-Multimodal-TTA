@@ -1,6 +1,6 @@
 # ESWA V6 · Bốn hướng và giới hạn bằng chứng
 
-Gốc a19eb1b trên eswa/frontier-v6. [Bản thảo](../results/E363/main.pdf) · [Tiêu chí](GATES.md) · [Đối chiếu công trình](OVERLAP.md) · [Nhật ký](../EXPERIMENTS.md). Giữ nguyên v1–5. Các kết quả V6 là nghiên cứu ngoại tuyến, chưa đưa vào Web/API.
+Gốc a19eb1b trên eswa/frontier-v6. [Bản thảo](../results/E367/main.pdf) · [Tiêu chí](GATES.md) · [Đối chiếu công trình](OVERLAP.md) · [Nhật ký](../EXPERIMENTS.md). Giữ nguyên v1–5. Các kết quả V6 là nghiên cứu ngoại tuyến, chưa đưa vào Web/API.
 
 ## A · Frontier có chứng cứ
 
@@ -52,3 +52,17 @@ Dùng Python 3.12 với v3/requirements.txt và g++ C++17. Đặt OPENBLAS_NUM_T
 - python v6/snapshot.py xuất mã Git và bằng chứng vào thư mục tạm. Chạy lại E346 và E356, đối chiếu từng byte nhóm còn lại và khoảng xung đột. Không huấn luyện lại E244.
 - python v6/timing.py 360 đo lại E360. Chỉ chạy trên bản sao vì mã ghi timing.csv. Bản thảo biên dịch bằng python v6/paperbuild.py với latexmk và các lớp nguồn v3–6.
 - Các bước xây dựng và chạy thí nghiệm có ID riêng trong EXPERIMENTS.md. E345 lỗi trùng tên mô-đun và E345b đã khắc phục. E352 và E353 có thời gian chồng nhau, bản ghi hoàn thành E352 đã được đồng bộ lại từ commit f0a2345.
+
+## Xác nhận trên 20 bảng bổ sung
+
+[E365b](../results/E365b/tables.csv) và [E366](../results/E366/paired.csv) kiểm riêng 20 bảng chưa dùng trong E331. Danh sách, biến đích và cột bỏ nằm trong [fresh.py](fresh.py), hash ở [log](../results/E365b/log.txt). E365 lỗi cú pháp trước tải, đã sửa và khóa lại trước E365b. Bỏ boot/urine vì không qua bước kiểm điều kiện và Ecdat/Smoking vì HTTP 404. Không bỏ bảng có hiệu ứng 0. Mỗi nhánh dùng 4 đề xuất LP, cùng 33 ngân sách chẵn. Hai trình kiểm khớp trên 15.840 tập được đánh giá.
+
+| Lỗi | Tổng danh nghĩa → điều chỉnh | Tăng trung bình mỗi bảng [CI 95%] | Bảng tăng / hòa / giảm | Có thể chứng nhận với đủ nhãn |
+|---|---|---|---|---|
+| 1 | 386 → 633 | 12,35 [8,30; 16,45] | 15 / 5 / 0 | 33/80 |
+| 2 | 138 → 295 | 7,85 [3,60; 12,45] | 9 / 11 / 0 | 17/80 |
+| 4 | 23 → 64 | 2,05 [0; 4,50] | 3 / 17 / 0 | 4/80 |
+
+Tổng cộng dồn theo ngân sách, một phán quyết có thể được đếm nhiều lần. Khoảng bootstrap 10.000 mẫu theo bảng, seed 365. Mỗi bảng hòa đều có trần bằng 0. Không có phương pháp chọn tập con nào có thể bảo đảm nhiều hơn tập đầy đủ trong mô hình lỗi này. Vẫn HOLD tuyên bố vượt ở cả ba mức. Mẫu có thể phụ thuộc, không khuyến nghị sử dụng biến nhân khẩu cho quyết định cá nhân.
+
+E364 khớp từng byte hai tệp tái kiểm trên bản xuất Git 4f430a0, dùng lại điểm E244. E367 bổ sung phần xác nhận mới vào bản thảo.
