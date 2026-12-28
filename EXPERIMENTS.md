@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E328 DONE · PASS strict inclusion trial 256 budget 4 all 1024 completions
+
 - E327 DONE · m20 width 957 exact 1713 overall 4009
 
 - E326 DONE · PASS 4752 grid cells reconstructed from baseline tables and verified deltas
@@ -591,6 +593,7 @@
 | E325 | DONE | PASS 100 distinct synthetic archives, 100 events, full pinned restore |
 | E326 | DONE | PASS 4752 grid cells reconstructed from baseline tables and verified deltas |
 | E327 | DONE | m20 width 957 exact 1713 overall 4009 |
+| E328 | DONE | PASS strict inclusion trial 256 budget 4 all 1024 completions |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -664,6 +667,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E328 · 2026-12-28T06:19:48Z · v5 · DONE
+
+Base b7dcdc0, Python 3.12.14, python v5/strict.py 328 → results/E328/. Strict inclusion on realizable tied ranks. Exhibit old feasible rational x, new exclusion and exhaustive completion check. Theo v5/GATES.md.
+
+PASS strict inclusion trial 256 budget 4 all 1024 completions
+
 
 ### E327 · 2026-12-28T06:16:23Z · v5 · DONE
 
