@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E335 DONE · PASS verified witnesses, chains, weighted exclusions 821 3198 129017
+
 - E334 DONE · PASS width 223 exact 4543
 
 - E333 DONE · HOLD priority pending full text and assessment
@@ -612,6 +614,7 @@
 | E332 | DONE | m20 width 388 exact 2062 overall 4358 |
 | E333 | DONE | HOLD priority pending full text and assessment |
 | E334 | DONE | PASS width 223 exact 4543 |
+| E335 | DONE | PASS verified witnesses, chains, weighted exclusions 821 3198 129017 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -685,6 +688,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E335 · 2026-12-28T06:25:30Z · v5 · DONE
+
+Base 3289daa, Python 3.12.14, python v5/reconstruct.py 335 → results/E335/. Rebuild v5 from E321/E322. Every witness scanned by sorted completions and each exclusion recalculated from rank losses. Verify all 4752 cells. Theo v5/GATES.md.
+
+PASS verified witnesses, chains, weighted exclusions 821 3198 129017
+
 
 ### E334 · 2026-12-28T06:24:14Z · v5 · DONE
 
