@@ -1,0 +1,2 @@
+closed by budget [648, 446, 59, 45, 163, 453, 634]
+PASS 1147 new closures, total 2448 of 4536
