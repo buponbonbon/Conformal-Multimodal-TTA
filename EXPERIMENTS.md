@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E333 DONE · HOLD priority pending full text and assessment
+
 - E332 DONE · m20 width 388 exact 2062 overall 4358
 
 - E331 DONE · PASS coverage 10 sources, advantage HOLD
@@ -606,6 +608,7 @@
 | E330 | DONE | PASS Chromium, REST, pinned SQLite restart, replay, access and invalid evidence |
 | E331 | DONE | PASS coverage 10 sources, advantage HOLD |
 | E332 | DONE | m20 width 388 exact 2062 overall 4358 |
+| E333 | DONE | HOLD priority pending full text and assessment |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -679,6 +682,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E333 · 2026-12-28T06:24:06Z · v5 · DONE
+
+Base 8b38125, Python 3.12.14, python v5/literature.py 333 → results/E333/. Targeted primary-source check for certification, convexification and explanations. Record hashes and availability. Hold priority on missing full text. Theo v5/GATES.md.
+
+HOLD priority pending full text and assessment
+
 
 ### E332 · 2026-12-28T06:21:31Z · v5 · DONE
 

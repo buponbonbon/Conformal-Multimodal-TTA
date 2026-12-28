@@ -1,0 +1,11 @@
+vipr https://arxiv.org/pdf/1611.08832 cf8a312d1cb31da661286b243708100c45e9cee7d70d8202b4516b543c526870
+arXiv:1611.08832v2 [math.OC] 1 Jan 2019 Zuse Institute Berlin Takustr. 7 14195 Berlin Germany K EVIN K. H. C HEUNG , A MBROS G LEIXNER , AND DANIEL E. S TEFFY Verifying Integer Programm
+satoh HTTPError HTTP Error 503: Service Unavailable
+satoh-index https://api.openalex.org/works/https://doi.org/10.1007/11811220_30 3d4ef267bff561a586228b093d84530901f24c3baaeabe6194db105c63fe8b81
+{'is_oa': False, 'oa_status': 'closed', 'oa_url': None, 'any_repository_has_fulltext': False}
+safe HTTPError HTTP Error 404: Not Found
+mccormick https://api.crossref.org/works/10.1007/BF01580665 39ab345b54f07258e7b505e6cb4df3890fcce2ed22bf4074643dec4fb6647f34
+['Computability of global solutions to factorable nonconvex programs: Part I — Convex underestimating problems']
+convex https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf 40d976c83c18cce1900eff8c41bd5ad408c102b813af39d05ff85678ccf8d76e
+Convex Optimization Convex Optimization Stephen Boyd Department of Electrical Engineering Stanford University Lieven Vandenberghe Electrical Engineering Department University of Califor
+HOLD priority pending full text and assessment
