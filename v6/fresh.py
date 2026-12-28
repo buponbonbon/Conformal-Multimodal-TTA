@@ -1,3 +1,4 @@
+# RUN 365b Close source list literal before first download. Unchanged E365 order and thresholds.
 # RUN 365 Locked transfer to 20 further tables and cross-check native oracle. Require positive intervals at all three radii.
 import sys
 sys.path.insert(0,"v5")
@@ -38,7 +39,7 @@ palmerpenguins/penguins sex -
 survival/lung status inst
 survival/veteran status -
 survival/colon status id,study
-survival/pbc sex id
+survival/pbc sex id""".splitlines()
 def orders(G,h):
     scale=np.maximum(G.sum(1),1)
     order=np.argsort(-h/scale)
