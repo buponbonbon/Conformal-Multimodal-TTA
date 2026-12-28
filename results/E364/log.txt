@@ -1,0 +1,5 @@
+source 4f430a0f90c7c66704bab0777c4606053c8c163f
+PASS replay {'rows': 87, 'cut': 621, 'batch cuts': 325713}
+strict master reductions 4055
+PASS exact cells 4717 complete intervals 36 net shifts 15360 subsets and 288 paired records
+PASS clean export, identical residual groups and 36 conflict intervals
