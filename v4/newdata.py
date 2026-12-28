@@ -1,3 +1,4 @@
+# RUN 318c Retry exact same source order with corrected UCI filenames and EEG data marker.
 # RUN 318 First five readable UCI binary tables under GATES, preprocessing and fits E306.
 # RUN 319 Paired LP validation on locked E318 scores, bootstrap by source.
 from base import *
@@ -8,14 +9,15 @@ from refine import refine
 import time,io,zipfile,urllib.request,pandas as pd
 from scipy.io import arff
 from pathlib import Path
-sources=[(264,'eeg+eye+state','eeg eye state.arff'),(372,'htru2','htru_2.csv'),(563,'iranian+churn+dataset','churn dataset.csv'),(471,'electrical+grid+stability+simulated+data','data_for_grid_stability.csv'),(357,'occupancy+detection','datatraining.txt'),(329,'diabetic+retinopathy+debrecen','messidor_features.arff'),(254,'qsar+biodegradation','biodeg.csv')]
+sources=[(264,'eeg+eye+state','eeg eye state.arff'),(372,'htru2','htru_2.csv'),(563,'iranian+churn+dataset','customer churn.csv'),(471,'electrical+grid+stability+simulated+data','data_for_uci_named.csv'),(357,'occupancy+detection','datatraining.txt'),(329,'diabetic+retinopathy+debrecen','messidor_features.arff'),(254,'qsar+biodegradation','biodeg.csv')]
 def prepare():
     selected=[]
     for src,slug,file in sources:
         try:
             raw=urllib.request.urlopen(f'https://archive.ics.uci.edu/static/public/{src}/{slug}.zip',timeout=18).read()
             body=ext.member(raw,file)
-            if file.endswith('.arff'):
+            if src==264:df=pd.read_csv(io.BytesIO(body.lower().split(b'@data')[-1]),header=None)
+            elif file.endswith('.arff'):
                 df=pd.DataFrame(arff.loadarff(io.StringIO(body.decode()))[0])
             else:
                 df=pd.read_csv(io.BytesIO(body),header=None if src in (372,254) else 0,sep=';' if src==254 else ',')
@@ -32,11 +34,11 @@ def prepare():
             print(src,df.shape)
         except Exception as e:print(src,type(e).__name__,str(e)[:80])
         if len(selected)==5:break
-    Path('results/E318/sources.json').write_text(json.dumps(selected,indent=2))
+    Path('results/E318c/sources.json').write_text(json.dumps(selected,indent=2))
     print('PASS' if len(selected)==5 else 'HOLD',len(selected),'sources')
 def evaluate():
     diffs=[]
-    for info in json.loads(Path('results/E318/sources.json').read_text()):
+    for info in json.loads(Path('results/E318c/sources.json').read_text()):
         with np.load('/tmp/uci%d.npz'%info['id']) as f:s,y=f['S'],f['y']
         assert hashlib.sha256(s.tobytes()+y.tobytes()).hexdigest()==info['scores']
         start=time.perf_counter()
@@ -63,5 +65,5 @@ def evaluate():
     a,b=x.sum(0)
     print('PASS' if len(x)==5 and ci[0]>0 and b<=.75*a else 'HOLD','width',a,b,'CI',*ci)
 if __name__=='__main__':
-    if sys.argv[1]=='318':prepare()
+    if sys.argv[1].startswith('318'):prepare()
     else:evaluate()

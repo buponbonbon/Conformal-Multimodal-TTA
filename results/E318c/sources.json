@@ -1,0 +1,42 @@
+[
+  {
+    "id": 372,
+    "source": "htru2",
+    "train": 4096,
+    "n": 17898,
+    "raw": "ba442c076dd22a8952700f26e38499fc1806037dcf7bea0e125e6bfba393f379",
+    "scores": "7d3d02acb59a6ec817de73301cef176af316a0bed10f4dbe7af2401b9ce9943e"
+  },
+  {
+    "id": 563,
+    "source": "iranian+churn+dataset",
+    "train": 2126,
+    "n": 3150,
+    "raw": "696c3a1812267980751f30d19193a1b430ac4ad76172bb089e664c96813ead66",
+    "scores": "31d7b8375d7b3048e88595cf1527ed4450e5190eec32023adb701b3304773c62"
+  },
+  {
+    "id": 471,
+    "source": "electrical+grid+stability+simulated+data",
+    "train": 4096,
+    "n": 10000,
+    "raw": "32eeb20cf1877127aade7c9a76a6ab6f2ff1fdd05270bc591d549f26c7402cad",
+    "scores": "91977a0e1402487785be0479d8e7b1fe1f430b7a3c50984c26af2ecabc5c7975"
+  },
+  {
+    "id": 357,
+    "source": "occupancy+detection",
+    "train": 4096,
+    "n": 8143,
+    "raw": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a",
+    "scores": "91709e0d8add8a1c5076be931b391909393d9bec4b44ee0887eb74a0abb7389f"
+  },
+  {
+    "id": 329,
+    "source": "diabetic+retinopathy+debrecen",
+    "train": 127,
+    "n": 1151,
+    "raw": "64ee2dbaffc69dab77cc0fb7458fa93cb21a20f15938cafacdc195a5e2226b2c",
+    "scores": "d96a05912874777a1b69c2063c790cc1184c4e285daaddf65392dbec020e7110"
+  }
+]
