@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E371 DONE · PASS independently replayed 756 plans, sensitivity reported
+
 - E370 DONE · HOLD joint minus pure [1, -5, 8]
 
 - E369 DONE · PASS joint minus pure [11, 17, 14]
@@ -729,6 +731,7 @@
 | E368 | DONE | PASS 24576 plans, 196608 extrema, policy cells 7092 strict gains 120 |
 | E369 | DONE | PASS joint minus pure [11, 17, 14] |
 | E370 | DONE | HOLD joint minus pure [1, -5, 8] |
+| E371 | DONE | PASS independently replayed 756 plans, sensitivity reported |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -802,6 +805,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E371 · 2026-12-28T12:10:06Z · v7 · DONE
+
+Base a72706c, Python 3.12.14, python v7/sensitivity.py 371 → results/E371/. Validate all E369 witnesses independently, allow one extra review error and double either cost. Report every ablation. Theo v7/GATES.md.
+
+PASS independently replayed 756 plans, sensitivity reported
+
 
 ### E370 · 2026-12-28T12:09:39Z · v7 · DONE
 

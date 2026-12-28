@@ -1,0 +1,4 @@
+1 [1557, 1301, 1439, 1424, 1553, 1546]
+5 [743, 642, 649, 635, 735, 724]
+10 [452, 373, 404, 390, 441, 431]
+PASS independently replayed 756 plans, sensitivity reported
