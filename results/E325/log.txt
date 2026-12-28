@@ -1,0 +1,2 @@
+bytes, write s, write p95 ms, backup s, restore s 13119488 1.6621381880000285 98.99084899995216 1.687510457999963 1.5421424319999915
+PASS 100 distinct synthetic archives, 100 events, full pinned restore
