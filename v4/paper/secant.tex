@@ -1,0 +1,24 @@
+\section{Tighter certificates from hidden class counts}
+The initial cover lets each comparison use a worst-case change in class count. Once several comparisons must hold together, their common hidden set restricts that change. We can certify a narrower range without trusting floating-point optimization.
+
+Let $x$ indicate the $r=n-b$ hidden rows and let $Ax\le R$ collect necessary inequalities for a candidate group. For a positive verdict, let $g$ denote the nonnegative directional losses and $h$ the integer slack after enforcing strictness. Put $q_i=(2y_i-1)\mathbf{1}\{g_i>0\}$. Flipping exactly the hidden rows with positive loss changes the positive count by $-q^Tx$. Expanding the denominator as in the directional bound gives the necessary inequality $g^Tx\le h+(q^Tx)^2$.
+
+\paragraph{Integer certificate.}
+Write $S_r(v)$ for the sum of the $r$ smallest entries of $v$. For integer $c$, nonnegative integer multipliers $w$ and positive integer $M$, every feasible hidden set satisfies
+\[
+ c^Tx\ge\left\lceil (S_r(A^Tw+Mc)-w^TR)/M\right\rceil .
+\]
+Indeed the selected entries sum to at least $S_r$, and $w^TAx\le w^TR$. Applying this twice with $c=q,-q$ gives endpoints $l,u$ for $q^Tx$. Since $(t-l)(t-u)\le0$ on this interval, we may append
+\[
+ (g-(l+u)q)^Tx\le h-lu .
+\]
+Each round uses only earlier inequalities. A final $S_r(A^Tw)>w^TR$ rules out the group. We use $M=10^9$ and LP proposals. A failed search leaves the question open.
+
+\paragraph{Follow-up on known gaps.}
+At budget 716 the original comparison closed 64 of 72 cases. After earlier refinement, the new certificates excluded eleven of twelve outstanding candidate groups. On the remaining house\_16H panel, a swap search found a set of 716 rows establishing all twenty verdicts. Integer checks and witness scans now close all 72 cases. This retrospective analysis used additional computation and knowledge of the hard cases. It does not revise the time-limited comparison.
+
+\paragraph{Separate LP validation.}
+We tested the earlier linear refinement alone on five further UCI datasets \cite{uciV3}, using ten comparisons, one panel each and the same 66 budgets. We took the first five readable sources in a fixed order after an EEG parsing failure. Both arms started from the same portable solution without a previous anchor. Total interval widths before and after refinement were 32 and 1 on HTRU2, 23 and 18 on Iranian Churn, 14 and 10 on Electrical Grid Stability, 62 and 2 on Occupancy Detection and 46 and 13 on Debrecen. The mean decrease was 0.403 decisions per cell (source bootstrap percentile interval $[0.148,0.661]$, 10,000 draws). This small study does not test the new secants. The largest two gains account for 91 of 133 units of improvement.
+
+\paragraph{Cumulative grid results on development data.}
+Across 36 panels and 66 budgets, the ten-comparison sum of interval widths fell from 354 to 81, with 2,296 of 2,376 counts exact. We intersected prior bounds with the refined anchor, group exclusions and verified LP witnesses. For twenty comparisons the sum fell from 3,924 to 2,791 with the anchor and normalized exclusions through size five, then to 2,071 after strict-margin LP witness search. This closed 1,412 cells in total. The two configurations used different search strategies. These are cumulative improvements with extra computation, not isolated effects of a single change.

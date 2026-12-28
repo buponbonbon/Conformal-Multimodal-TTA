@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E323 DONE · PASS six citations. Bibliography items 47
+
 - E322 DONE · PASS m20 width 2071 exact 1412
 
 - E321 DONE · PASS m10 width 81 exact 2296
@@ -576,6 +578,7 @@
 | E320 | DONE | HOLD m20 width 2791 exact 1250 |
 | E321 | DONE | PASS m10 width 81 exact 2296 |
 | E322 | DONE | PASS m20 width 2071 exact 1412 |
+| E323 | DONE | PASS six citations. Bibliography items 47 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -649,6 +652,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E323 · 2026-12-28T06:11:53Z · v4 · DONE
+
+Base 13783b9, Python 3.12.14, python v4/paperbuild.py 323 → results/E323/. Compile v4 manuscript with secant proof, follow-up and separate LP validation. Require six overlap references and resolved citations. Theo v4/GATES.md.
+
+PASS six citations. Bibliography items 47
+
 
 ### E322 · 2026-12-28T06:11:36Z · v4 · DONE
 
