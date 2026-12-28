@@ -1,3 +1,4 @@
+# RUN 391b Prevent target proxies, identical hashes, arms and thresholds.
 # RUN 391 Locked independent-table transfer. Match rates, batch and budgets. Require eight usable sources and 24 positive adjusted lower bounds for superiority.
 import sys,io,hashlib,urllib.request,csv
 from pathlib import Path
@@ -10,7 +11,7 @@ import blind
 from portfolio import contrasts
 specs="""wooldridge/wage1 female -
 wooldridge/bwght male -
-wooldridge/loanapp approve action
+wooldridge/loanapp approve action,reject,review
 wooldridge/smoke restaurn -
 wooldridge/401ksubs e401k p401k
 wooldridge/attend frosh soph
@@ -23,13 +24,13 @@ wooldridge/gpa2 female -
 wooldridge/hprice2 chas -
 wooldridge/htv abil -
 wooldridge/injury male -
-wooldridge/jtrain2 train -
+wooldridge/jtrain2 train mostrn,re78,unem78,lre78
 wooldridge/mathpnl lunch -
 wooldridge/meap01 michigan -
 wooldridge/nbasal allstar -
 wooldridge/nyse return -
 wooldridge/prison year -
-wooldridge/recid cens durat,ldurat
+wooldridge/recid cens durat,ldurat,follow
 wooldridge/twoyear female -
 wooldridge/vote1 democA -
 wooldridge/volat price -
@@ -51,6 +52,9 @@ AER/NMES1988 gender -
 AER/ResumeNames call -
 AER/SmokeBan ban -
 AER/DoctorVisits gender -""".splitlines()
+hashes={t.split()[0]:t.split()[1] for t in Path('results/E391/log.txt').read_text().splitlines() if t.startswith('wooldridge/') and len(t.split()[1])==64}
+assert len(hashes)==12
+specs=[x for x in specs if x.split()[0] in hashes]
 def fetch(spec):
     name,t,drop=spec.split()
     try:
@@ -60,6 +64,10 @@ def fetch(spec):
         df=df.drop(columns=[k for k in df if k.lower() in ['id','pid','case','name','index','row','number','obsno']]).drop_duplicates()
         y=pd.factorize(df.pop(t),sort=True)[0]
         if len(y)<400 or set(y)!={0,1} or min(np.bincount(y))<25:raise ValueError('size or class gate')
+        assert hashlib.sha256(raw).hexdigest()==hashes[name]
+        for col in df:
+            codes=pd.factorize(df[col])[0]
+            assert not (np.array_equal(codes,y) or np.array_equal(codes,1-y)),col
         tr,te=train_test_split(np.arange(len(y)),test_size=256,random_state=391,stratify=y)
         for col in df.select_dtypes(exclude='number'):
             df[col]=pd.Categorical(df[col],categories=df[col].iloc[tr].dropna().unique()).codes
@@ -136,7 +144,7 @@ with ThreadPoolExecutor(5) as pool:
 print('coverage',len(names))
 df=pd.DataFrame(rows,columns='source seed e r budget arm value fee actions reviews'.split())
 df.to_csv(out/'blind.csv',index=False)
-assert len(df)==len(names)*756 and names
+assert len(names)==12 and len(df)==len(names)*756 and names
 g=df.pivot(index=['source','seed','e','r','budget'],columns='arm',values='value').groupby(level=[0,1,2,3]).sum().groupby(level=[2,3,0]).mean()
 g.to_csv(out/'sources.csv')
 stats=[];hits=0
