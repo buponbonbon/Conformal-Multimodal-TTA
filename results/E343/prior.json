@@ -1,0 +1,63 @@
+[
+  [
+    "marco",
+    "HTTP Error 503: Service Unavailable"
+  ],
+  [
+    "ml",
+    "HTTP Error 503: Service Unavailable"
+  ],
+  [
+    "marques",
+    "https://jpmarquessilva.github.io/",
+    "9c991c9d22980f3bddf60112971eaba00c5b453112aefcce347d1b90a58d5d23",
+    []
+  ],
+  [
+    "reiter",
+    "HTTP Error 404: Not Found"
+  ],
+  [
+    "knn",
+    "https://arxiv.org/pdf/2105.11768",
+    "5a41429be5d80a0befe8360bfc9210e7ca35b8bceb8e43ec25ac545529528b0b",
+    "Inconsistency of the data on the K1 (1270) \u2192 \u03c0K0\u2217(1430) decay width L. Roca,1, \u2217 W. H. Liang,2, 3, \u2020 and E. Oset4, 2, \u2021 1 2 Departamento de F\u0131\u0301sica, Universidad de Murcia"
+  ],
+  [
+    "0",
+    "The read operation timed out"
+  ],
+  [
+    "1",
+    "https://api.crossref.org/works?rows=3&query.title=robust%20explanations%20hitting%20sets",
+    "698283b6c32a8a9843a2125362e166e753fb5a0f30b8af4c8881837e880af66f",
+    [
+      [
+        [
+          "Hitting sets derandomize BPP"
+        ],
+        "10.1007/3-540-61440-0_142"
+      ],
+      [
+        [
+          "Enumerating Minimal Explanations by Minimal Hitting Set Computation"
+        ],
+        "10.1007/11811220_30"
+      ],
+      [
+        [
+          "Compact Universal k-mer Hitting Sets"
+        ],
+        "10.1007/978-3-319-43681-4_21"
+      ]
+    ]
+  ],
+  [
+    "2",
+    "The read operation timed out"
+  ],
+  [
+    "3",
+    "HTTP Error 429: Too Many Requests"
+  ]
+]

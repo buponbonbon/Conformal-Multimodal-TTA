@@ -1,0 +1,2 @@
+maximum master cuts 11
+PASS 15360 observed sets, 1920 group costs, budgets 2160 minimal intervals 708
