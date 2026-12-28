@@ -4,7 +4,7 @@ from nested import *
 from scipy.stats import rankdata
 sys.path.insert(0,'v3')
 from data import panels
-def upper(d,y,o,c,e,r,budgets,full):
+def upper(d,y,o,c,e,r,budgets,full,return_masks=False):
     n=len(y);p=int(y.sum())
     F=50*(d@y)-p*(n-p)
     sign=np.where(F>0,1,-1)
@@ -32,6 +32,7 @@ def upper(d,y,o,c,e,r,budgets,full):
         risk=t[r]+t[k+e]-t[k+r]
         for b,B in enumerate(budgets):
             allowed[b,j]=min(left[:B+1]+risk[B::-1])<=slack[j]
+    if return_masks:return allowed&full
     result=(allowed&full).sum(1)
     assert (np.diff(result)>=0).all()
     return result

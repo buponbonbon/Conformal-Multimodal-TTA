@@ -1,0 +1,2 @@
+by budget [648, 446, 59, 45, 163, 453, 634]
+HOLD 0 further closures, positive budgets 1800 of 3888

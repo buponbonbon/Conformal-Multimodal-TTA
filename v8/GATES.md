@@ -18,3 +18,7 @@ Giữ nguyên V1–7. Log, commit và push riêng từng ma trận kể cả âm
 ### E386b · bổ sung sau khi biết E383–386, phân tích thăm dò
 
 Cận cần theo từng cặp cho mọi kế hoạch bằng tổn thất trên hàng còn ẩn và lỗi còn lại sau kiểm. Dùng số nguyên để kiểm chứng. So với trần toàn hành động E386. Kiểm tất cả ngân sách E382 với nghiệm tối ưu hồi cứu, mọi giá trị thực đạt E383 và không giảm khi tăng giá ngân sách. Chỉ giữ nếu không sai cận và khép thêm ít nhất 5% trong 3.235 ô chưa khép. Không thay tiêu chí hiệu quả E384. E387 kiểm thêm tái lập E386b.
+
+### E386c · cận nhóm thăm dò
+
+Với cùng dữ liệu, kiểm tất cả nhóm lớn hơn nghiệm đạt được. Dùng tổn thất gộp trên hàng ẩn và lỗi không tránh được trên r hàng đã thấy. Kiểm từng nhóm bằng ngân sách mua phân số, kết hợp loại trừ từng cặp E386b. Không sai trên E382, không loại phương án khả thi E383, không giảm cận khi tăng ngân sách. Chỉ giữ nếu khép thêm ít nhất 50 ô ngân sách dương. Không tính 648 ô ngân sách bằng 0 vào tỷ lệ khép chính.
