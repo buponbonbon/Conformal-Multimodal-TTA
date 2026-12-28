@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E336 DONE · PASS 100000 false partial-budget certificates on 1000 feasible instances, two checkers
+
 - E335 DONE · PASS verified witnesses, chains, weighted exclusions 821 3198 129017
 
 - E334 DONE · PASS width 223 exact 4543
@@ -615,6 +617,7 @@
 | E333 | DONE | HOLD priority pending full text and assessment |
 | E334 | DONE | PASS width 223 exact 4543 |
 | E335 | DONE | PASS verified witnesses, chains, weighted exclusions 821 3198 129017 |
+| E336 | DONE | PASS 100000 false partial-budget certificates on 1000 feasible instances, two checkers |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -688,6 +691,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E336 · 2026-12-28T06:26:19Z · v5 · DONE
+
+Base 7fbf1d4, Python 3.12.14, python v5/partial.py 336 → results/E336/. False exclusions on partial panels with explicit feasible witness by exhaustive completions, nonempty secant batches. Require zero accepted. Theo v5/GATES.md.
+
+PASS 100000 false partial-budget certificates on 1000 feasible instances, two checkers
+
 
 ### E335 · 2026-12-28T06:25:30Z · v5 · DONE
 
