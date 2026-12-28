@@ -1,0 +1,7 @@
+small 184320
+0 median ms 0.91 58.555
+1 median ms 1.02 58.599
+10 median ms 2.115 55.994
+100 median ms 14.041 61.673
+716 median ms 56.625 69.152
+PASS scan equivalence 184320 3600

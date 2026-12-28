@@ -1,6 +1,6 @@
 """Witness-producing robust paired-rank oracle. Exact Python integers."""
 from itertools import accumulate
-from bisect import bisect_left
+
 def extreme(row,y,selected,e,sign):
     n=len(y)
     if not (len(row)==len(selected)==n and sign in (1,-1) and type(e)==int and 0<=e<=n):
@@ -29,15 +29,16 @@ def extreme(row,y,selected,e,sign):
             lines.pop()
         lines.append((m,q,t))
     k=0;best=None
+    j=min(e,p)
     for shift in range(-min(e,p),min(e,len(plus))+1):
         left=max(0,-shift)
         right=min((e-shift)//2,p,len(plus)-shift)
-        # Sorted marginal costs imply a discrete convex objective in removals.
-        while left<right:
-            mid=(left+right)//2
-            if a[mid+shift+1]-a[mid+shift]+c[mid+1]-c[mid]<0:left=mid+1
-            else:right=mid
-        j=left;i=j+shift;b=p+shift
+        # The leftmost minimizer stays fixed or moves one position left.
+        # At the initial shift the feasible interval is a singleton.
+        if j>right or (j>left and a[j+shift]+c[j]>=a[j-1+shift]+c[j-1]):
+            j-=1
+        assert left<=j<=right
+        i=j+shift;b=p+shift
         while k+1<len(lines) and (lines[k][0]-lines[k+1][0])*b>=lines[k+1][1]-lines[k][1]:
             k+=1
         m,q,t=lines[k]
