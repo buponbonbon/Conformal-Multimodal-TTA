@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E377 DONE · PASS 756 aligned observations and exact example
+
 - E376 DONE · PASS non-submodular objective and 3 price frontiers
 
 - E375 DONE · PASS Chromium desktop/mobile, export, replay, backup, checkpoint, access control, tamper rejection
@@ -750,6 +752,7 @@
 | E374b | DONE | PASS 120 complete frontiers 26004 cells and 120 rejected mutations |
 | E375 | DONE | PASS Chromium desktop/mobile, export, replay, backup, checkpoint, access control, tamper rejection |
 | E376 | DONE | PASS non-submodular objective and 3 price frontiers |
+| E377 | DONE | PASS 756 aligned observations and exact example |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -823,6 +826,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E377 · 2026-12-28T12:16:09Z · v7 · DONE
+
+Base 78fce6c, Python 3.12.14, python v7/figures.py 377 → results/E377/. Draw exact price frontier, graphical abstract and matched controls. Verify all source keys and displayed counts. Theo v7/GATES.md.
+
+PASS 756 aligned observations and exact example
+
 
 ### E376 · 2026-12-28T12:15:41Z · v7 · DONE
 
