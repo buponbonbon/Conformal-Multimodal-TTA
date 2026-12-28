@@ -1,0 +1,15 @@
+[
+  [
+    "https://zenodo.org/api/records/23812960",
+    "HTTP Error 403: Forbidden"
+  ],
+  [
+    "https://api.datacite.org/dois/10.5281/zenodo.23812960",
+    "182aab9ac787e2b5884412c8f5bf96f13c87a72f7fa3edacc01e3aa6cdfa3879",
+    "This research package accompanies Certified Model Ranking under Limited Label Errors. It contains the manuscript, technical supplement, active LaTeX sources, computational code, synthetic inputs, exact results, primal and dual certificates, and verification records.\n\nThe exploratory implementation check uses 20 synthetic instances with 200 examples, six models, and 12 flagged labels. It enumerates all 4096 correction subsets per instance and checks every budget from zero through 12. All 15 model pairs have equal weight. The reversal margin is zero, and the limits are 1/10 and 1/5. A separate scalar verification pass checked all 20 saved inputs without failure. These results do not establish practical benefit on real benchmarks or general software correctness.\n\nThe code uses the MIT License. The author-owned manuscript, data, results, certificates, and documentation use Creative Commons Attribution 4.0 International. Third-party files retain their own terms. See LICENSE.md for the file-specific scope. The package includes the full AI assistance disclosure."
+  ],
+  [
+    "https://zenodo.org/api/records/23812960/files",
+    "HTTP Error 403: Forbidden"
+  ]
+]

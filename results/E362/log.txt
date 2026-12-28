@@ -1,0 +1,4 @@
+interval sizes min max total 25 249 3731
+10 2376 2370 6
+20 2376 2347 33
+DONE source status HTTP Error 403: Forbidden 182aab9ac787e2b5884412c8f5bf96f13c87 HTTP Error 403: Forbidden
