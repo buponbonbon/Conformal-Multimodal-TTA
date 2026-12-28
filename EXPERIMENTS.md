@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E329 DONE · PASS both checkers 284 valid, 1420 malformed, 100000 false fully observed
+
 - E328 DONE · PASS strict inclusion trial 256 budget 4 all 1024 completions
 
 - E327 DONE · m20 width 957 exact 1713 overall 4009
@@ -594,6 +596,7 @@
 | E326 | DONE | PASS 4752 grid cells reconstructed from baseline tables and verified deltas |
 | E327 | DONE | m20 width 957 exact 1713 overall 4009 |
 | E328 | DONE | PASS strict inclusion trial 256 budget 4 all 1024 completions |
+| E329 | DONE | PASS both checkers 284 valid, 1420 malformed, 100000 false fully observed |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -667,6 +670,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E329 · 2026-12-28T06:19:53Z · v5 · DONE
+
+Base 2792d8f, Python 3.12.14, python v5/mutations.py 329 → results/E329/. Cross-implementation verification of real E317/E321 chains, 100000 false arithmetic exclusions on fully observed panels and structural negatives. Theo v5/GATES.md.
+
+PASS both checkers 284 valid, 1420 malformed, 100000 false fully observed
+
 
 ### E328 · 2026-12-28T06:19:48Z · v5 · DONE
 
