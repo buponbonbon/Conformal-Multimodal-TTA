@@ -1,0 +1,171 @@
+[
+  [
+    "https://api.crossref.org/works?rows=5&query.bibliographic=active%20testing%20model%20evaluation%20labels",
+    [
+      [
+        [
+          "Consumer-Friendly Labels"
+        ],
+        "10.1520/jte11273j"
+      ],
+      [
+        [
+          "Quantitative ultrasonic evaluation of defects in GFRP laminates based on time-frequency analysis and active contour model"
+        ],
+        "10.1080/10589759.2026.2718492"
+      ],
+      [
+        [
+          "Towards optimal model evaluation: enhancing active testing with actively improved estimators"
+        ],
+        "10.1038/s41598-024-58633-3"
+      ],
+      [
+        [
+          "Bearing fault diagnosis method based on unsupervised pseudo-labels adapted for Locality Preserving Projections"
+        ],
+        "10.1080/10589759.2025.2512572"
+      ],
+      [
+        [
+          "Error Labels"
+        ],
+        "10.1007/978-1-4842-5192-8_8"
+      ]
+    ]
+  ],
+  [
+    "https://api.crossref.org/works?rows=5&query.bibliographic=active%20label%20cleaning%20acquisition%20relabeling",
+    "HTTP Error 429: Too Many Requests"
+  ],
+  [
+    "https://api.crossref.org/works?rows=5&query.bibliographic=adaptive%20submodularity%20noisy%20tests%20decision%20regions",
+    "HTTP Error 429: Too Many Requests"
+  ],
+  [
+    "https://api.crossref.org/works?rows=5&query.bibliographic=optimal%20decision%20trees%20noisy%20test%20selection",
+    "HTTP Error 429: Too Many Requests"
+  ],
+  [
+    "https://api.crossref.org/works?rows=5&query.bibliographic=AUC%20bounds%20label%20noise%20robustness",
+    [
+      [
+        [
+          "ROBUSTNESS OF MACHINE LEARNING MODELS TO LABEL CORRUPTION: COMPARING RANDOM NOISE AND LABEL-FLIPPING ATTACKS"
+        ],
+        "10.34219/2078-8320-2026-16-3-144-153"
+      ],
+      [
+        [
+          "Figure 8: Comparison of algorithm robustness in term of AUC."
+        ],
+        "10.7717/peerj-cs.2949/fig-8"
+      ],
+      [
+        [
+          "AUCPro: AUC-Oriented Provable Robustness Learning_supp1-3545639.pdf"
+        ],
+        "10.1109/tpami.2025.3545639/mm1"
+      ],
+      [
+        [
+          "Softmax-Weighted Pseudo-Label Refinement for Enhancing Robustness Against Label Noise"
+        ],
+        "10.1109/bibe66822.2025.00035"
+      ],
+      [
+        [
+          "Analysing the Robustness of Evolutionary Algorithms to Noise: Refined Runtime Bounds and an Example Where Noise is Beneficial"
+        ],
+        "10.1007/s00453-020-00671-0"
+      ]
+    ]
+  ],
+  [
+    "https://api.crossref.org/works?rows=5&query.bibliographic=active%20model%20comparison%20area%20ROC",
+    [
+      [
+        [
+          "Figure 7: Model ROC comparison."
+        ],
+        "10.7717/peerj-cs.3088/fig-7"
+      ],
+      [
+        [
+          "Table 7: Comparison of the area under the ROC curve among the FAR, ALB and FIB."
+        ],
+        "10.7717/peerj.15826/table-7"
+      ],
+      [
+        [
+          "Figure 4: Comparison of loan behavior decision model ROC performance."
+        ],
+        "10.7717/peerj-cs.3191/fig-4"
+      ],
+      [
+        [
+          "Figure 7: AUC-ROC comparison of proposed model with baseline models."
+        ],
+        "10.7717/peerj-cs.3171/fig-7"
+      ],
+      [
+        [
+          "Figure 7: Comparison of loan behavior decision model ROC performance for high-risk populations."
+        ],
+        "10.7717/peerj-cs.3191/fig-7"
+      ]
+    ]
+  ],
+  [
+    "https://arxiv.org/pdf/1003.3967",
+    "330a6317fcab216c33ab261871a4af47081bc48b077ef508e39153c0ccd6190c",
+    "Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization Daniel Golovin ANTISPAM . GOLOVIN @ GMAIL . COM California Institute of Technology Pasadena, CA 91125, USA arXiv:1003.3967v5 [cs.LG] 6 Dec 2017 A",
+    {
+      "auroc": 0,
+      "label noise": 1,
+      "adaptive": 408,
+      "verification": 0
+    }
+  ],
+  [
+    "https://arxiv.org/pdf/1010.3091",
+    "4fd91c6aeb1f3f19cd5b5a7236b0dd036474a2065dabf210ea319ff0e4ac26d5",
+    "Near\u2013Optimal Bayesian Active Learning with Noisy Observations arXiv:1010.3091v2 [cs.LG] 16 Dec 2013 Daniel Golovin Caltech Andreas Krause Caltech Debajyoti Ray Caltech Abstract We tackle the fundamental problem of Bayesian active learning w",
+    {
+      "auroc": 0,
+      "label noise": 0,
+      "adaptive": 41,
+      "verification": 0
+    }
+  ],
+  [
+    "https://arxiv.org/pdf/2301.11856",
+    "7d6c254bc949f2366d99b1bdc40b6838463eda1f5d648667fa0acb370029bce4",
+    "ActiveLab: Active Learning with Re-Labeling by Multiple Annotators Hui Wen Goh 1 Jonas Mueller 1 arXiv:2301.11856v1 [cs.LG] 27 Jan 2023 Abstract In real-world data labeling applications, annotators often provide imperfect labels. It is thus",
+    {
+      "auroc": 0,
+      "label noise": 2,
+      "adaptive": 1,
+      "verification": 0
+    }
+  ],
+  [
+    "https://arxiv.org/pdf/2103.05331",
+    "5d9773266089a3f476852c9c566b46867e708689931e26f48f32218d4c095f60",
+    "Active Testing: Sample\u2013Efficient Model Evaluation Jannik Kossen * 1 Sebastian Farquhar * 1 Yarin Gal 1 Tom Rainforth 2 \u00d710\u22122 We introduce a new framework for sampleefficient model evaluation that we call active testing. While approaches lik",
+    {
+      "auroc": 0,
+      "label noise": 1,
+      "adaptive": 3,
+      "verification": 0
+    }
+  ],
+  [
+    "https://zenodo.org/api/records/23812960",
+    "HTTP Error 403: Forbidden"
+  ],
+  [
+    "https://link.springer.com/content/pdf/10.1007/11811220_30.pdf",
+    "HTTP Error 503: Service Unavailable"
+  ]
+]

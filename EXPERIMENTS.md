@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E381 DONE · Screened 12 requests, PDF extracts 4 HOLD priority
+
 - E380 DONE · PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen
 
 - E379 DONE · PASS nine Git-export replays, identical tables, logs and manuscript text. Cached scores.
@@ -762,6 +764,7 @@
 | E378 | DONE | PASS nine citations. Bibliography items 9 |
 | E379 | DONE | PASS nine Git-export replays, identical tables, logs and manuscript text. Cached scores. |
 | E380 | DONE | PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen |
+| E381 | DONE | Screened 12 requests, PDF extracts 4 HOLD priority |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -835,6 +838,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E381 · 2026-12-28T12:51:00Z · v8 · DONE
+
+Base 45b4178, Python 3.12.14, python v8/search.py 381 → results/E381/. Concurrent bibliographic overlap screening by theme and full text checks. Theo v8/GATES.md.
+
+Screened 12 requests, PDF extracts 4 HOLD priority
+
 
 ### E380 · 2026-12-28T12:19:08Z · v7 · DONE
 
