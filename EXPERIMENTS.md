@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E318b DONE · Archive layout only
+
 - E318 DONE · HOLD 4 sources
 
 - E317 DONE · PASS m10 m20 36 36 integer exclusions 11
@@ -558,6 +560,7 @@
 | E316b | DONE | PASS 20 of 20 verified |
 | E317 | DONE | PASS m10 m20 36 36 integer exclusions 11 |
 | E318 | DONE | HOLD 4 sources |
+| E318b | DONE | Archive layout only |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -632,6 +635,11 @@
 
 ## Nhật ký · mới nhất trước
 
+### E318b · 2026-12-28T06:07:45Z · v4 · DONE
+
+Base 0914370, Python 3.12.14, python v4/layout.py 318b → results/E318b/. Diagnose parser failures before evaluating any external outcomes. Theo v4/GATES.md.
+
+Archive layout only
 
 
 ### E318 · 2026-12-28T06:07:31Z · v4 · DONE

@@ -1,0 +1,5 @@
+264 ['EEG Eye State.arff']
+b'@RELATION EEG_DATA\r\n\r\n@ATTRIBUTE AF3 NUMERIC\r\n@ATTRIBUTE F7 NUMERIC\r\n@ATTRIBUTE '
+563 ['Customer Churn.csv']
+471 ['Data_for_UCI_named.csv']
+Archive layout only
