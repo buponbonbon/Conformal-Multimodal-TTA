@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E326 DONE · PASS 4752 grid cells reconstructed from baseline tables and verified deltas
+
 - E325 DONE · PASS 100 distinct synthetic archives, 100 events, full pinned restore
 
 - E324 DONE · PASS witnesses, chains, LP cuts 517 273 1801
@@ -585,6 +587,7 @@
 | E323 | DONE | PASS six citations. Bibliography items 47 |
 | E324 | DONE | PASS witnesses, chains, LP cuts 517 273 1801 |
 | E325 | DONE | PASS 100 distinct synthetic archives, 100 events, full pinned restore |
+| E326 | DONE | PASS 4752 grid cells reconstructed from baseline tables and verified deltas |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -658,6 +661,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E326 · 2026-12-28T06:12:52Z · v4 · DONE
+
+Base 3c70707, Python 3.12.14, python v4/gridcheck.py 326 → results/E326/. Recover every m10 grid endpoint from E286b, saved cuts, E317 and E321. Recover m20 upgrades over E320. No LP solve or refine cache. Require exact CSV equality. Theo v4/GATES.md.
+
+PASS 4752 grid cells reconstructed from baseline tables and verified deltas
+
 
 ### E325 · 2026-12-28T06:12:22Z · v4 · DONE
 
