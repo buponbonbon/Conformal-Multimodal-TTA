@@ -1,0 +1,14 @@
+Python 3.12.14
+numpy 2.3.5
+scipy 1.17.0
+scikit-learn 1.8.0
+pandas 2.2.3
+fastapi 0.141.1
+playwright 1.62.0
+cryptography 50.0.0
+uvicorn 0.52.1
+httpx 0.28.1
+v24.22.3
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+strict accepted
+FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'v5/interactive.py']' returned non-zero exi
