@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E380 DONE · PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen
+
 - E379 DONE · PASS nine Git-export replays, identical tables, logs and manuscript text. Cached scores.
 
 - E378 DONE · PASS nine citations. Bibliography items 9
@@ -759,6 +761,7 @@
 | E377 | DONE | PASS 756 aligned observations and exact example |
 | E378 | DONE | PASS nine citations. Bibliography items 9 |
 | E379 | DONE | PASS nine Git-export replays, identical tables, logs and manuscript text. Cached scores. |
+| E380 | DONE | PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -832,6 +835,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E380 · 2026-12-28T12:19:08Z · v7 · DONE
+
+Base 0c2837c, Python 3.12.14, python v7/history.py 380 → results/E380/. Live history integrity. Reject every altered event, deleted tail and altered payload before read, append or list. Replay 105 events across pages and restore. Theo v7/GATES.md.
+
+PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen
+
 
 ### E379 · 2026-12-28T12:18:19Z · v7 · DONE
 

@@ -1,4 +1,4 @@
-# RUN 378 Compile V7 paper and check eight citations, highlights and layout.
+# RUN 378 Compile V7 paper and check nine citations, highlights and layout.
 
 
 import re,shutil,tempfile,subprocess

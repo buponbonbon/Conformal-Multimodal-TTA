@@ -56,26 +56,31 @@ class Store:
         validate(obj)
         return obj
     def read(self,project,key):
-        with closing(self.db()) as db:return self.decode(db,project,key)
+        with self.lock,closing(self.db()) as db:
+            db.execute('BEGIN')
+            self.check_snapshot(db,self.head)
+            return self.decode(db,project,key)
     def inspect(self,pin=None):
         with self.lock,closing(self.db()) as db:
             db.execute('BEGIN')
-            require(db.execute('PRAGMA user_version').fetchone()==(7,))
-            require(db.execute('SELECT * FROM identity').fetchall()==[(self.pub.public_bytes_raw(),)])
-            require(db.execute('PRAGMA integrity_check').fetchall()==[('ok',)])
-            require(not db.execute('PRAGMA foreign_key_check').fetchall())
-            prev=ROOT
-            seen=set()
-            for i,row in enumerate(db.execute('SELECT * FROM events ORDER BY seq'),1):
-                seq,project,key,actor,stamp,kind,head,sig=row
-                require(seq==i and head==digest([prev,*row[:6]]))
-                self.pub.verify(sig,bytes.fromhex(head))
-                seen.add((project,key))
-                prev=head
-            require(seen==set(db.execute('SELECT project,id FROM packages')))
-            for project,key in seen:self.decode(db,project,key)
-            require(pin is None or pin==prev)
-            return prev
+            return self.check_snapshot(db,pin)
+    def check_snapshot(self,db,pin):
+        require(db.execute('PRAGMA user_version').fetchone()==(7,))
+        require(db.execute('SELECT * FROM identity').fetchall()==[(self.pub.public_bytes_raw(),)])
+        require(db.execute('PRAGMA integrity_check').fetchall()==[('ok',)])
+        require(not db.execute('PRAGMA foreign_key_check').fetchall())
+        prev=ROOT
+        seen=set()
+        for i,row in enumerate(db.execute('SELECT * FROM events ORDER BY seq'),1):
+            seq,project,key,actor,stamp,kind,head,sig=row
+            require(seq==i and head==digest([prev,*row[:6]]))
+            self.pub.verify(sig,bytes.fromhex(head))
+            seen.add((project,key))
+            prev=head
+        require(seen==set(db.execute('SELECT project,id FROM packages')))
+        for project,key in seen:self.decode(db,project,key)
+        require(pin is None or pin==prev)
+        return prev
     def write(self,project,actor,obj,kind='create'):
         validate(obj)
         require(kind in ('create','import') and type(project)==str and type(actor)==str and project and actor)
@@ -83,6 +88,7 @@ class Store:
         with self.lock,closing(self.db()) as db:
             with db:
                 db.execute('BEGIN IMMEDIATE')
+                self.check_snapshot(db,self.head)
                 last=db.execute('SELECT seq,head FROM events ORDER BY seq DESC LIMIT 1').fetchone() or (0,ROOT)
                 require(self.head==last[1])
                 if db.execute('SELECT 1 FROM packages WHERE project=? AND id=?',(project,key)).fetchone():
@@ -99,7 +105,9 @@ class Store:
             return dict(id=key,head=head,signature=sig.hex(),previous=last[1],event=meta)
     def events(self,project,start,limit):
         require(0<=start and 1<=limit<=100)
-        with closing(self.db()) as db:
+        with self.lock,closing(self.db()) as db:
+            db.execute('BEGIN')
+            self.check_snapshot(db,self.head)
             return [dict(zip(('seq','id','actor','time_us','kind','head'),row)) for row in
                     db.execute('SELECT seq,id,actor,CAST(stamp AS TEXT),kind,head FROM events WHERE project=? AND seq>? ORDER BY seq LIMIT ?',(project,start,limit))]
     def backup(self,target):
