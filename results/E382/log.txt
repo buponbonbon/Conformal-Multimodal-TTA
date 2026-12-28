@@ -1,0 +1,1 @@
+PASS 49152 plans 3930 budgets, adaptive strict gains 2
