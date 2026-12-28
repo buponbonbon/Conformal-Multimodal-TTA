@@ -1,0 +1,8 @@
+mask, review, buy, empty [(113, 1), (48, 0), (65, 0), (0, 0)]
+1 1 first ceiling [2, 21, 253] budget 21 [[0, 0, 0], [0, 0, 0], [2, 21, 253]]
+changes [(0, [0, 0, 0]), (12, [1, 12, 205]), (21, [2, 21, 253])]
+2 1 first ceiling [2, 30, 253] budget 21 [[0, 0, 0], [0, 0, 0], [1, 17, 113]]
+changes [(0, [0, 0, 0]), (17, [1, 17, 113]), (30, [2, 30, 253])]
+1 2 first ceiling [2, 33, 253] budget 21 [[0, 0, 0], [0, 0, 0], [1, 15, 205]]
+changes [(0, [0, 0, 0]), (15, [1, 15, 205]), (33, [2, 33, 253])]
+PASS non-submodular objective and 3 price frontiers
