@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E347 DONE · PASS exact 4717 width 39
+
 - E346 DONE · PASS replay {'rows': 87, 'cut': 621, 'batch cuts': 325713}
 
 - E345b DONE · PASS fixed-witness retained decisions at 0/1/2/5/10 867 508 425 329 244
@@ -654,6 +656,7 @@
 | E345 | FAILED | FAILED ImportError: cannot import name 'work' from 'overlap' (/workspace/frontier/budgetlab/overlap.py) |
 | E345b | DONE | PASS fixed-witness retained decisions at 0/1/2/5/10 867 508 425 329 244 |
 | E346 | DONE | PASS replay {'rows': 87, 'cut': 621, 'batch cuts': 325713} |
+| E347 | DONE | PASS exact 4717 width 39 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -727,6 +730,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E347 · 2026-12-28T06:38:39Z · v6 · DONE
+
+Base 8d9fc6b, Python 3.12.14, python v6/anneal.py 347 → results/E347/. Multi-start witness search on remaining groups. Accept direct integer scan only. Freeze all earlier upper endpoints. Theo v6/GATES.md.
+
+PASS exact 4717 width 39
+
 
 ### E346 · 2026-12-28T06:37:49Z · v6 · DONE
 
