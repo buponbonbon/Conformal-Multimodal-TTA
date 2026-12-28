@@ -1,0 +1,2 @@
+strict master reductions 4055
+PASS exact cells 4717 complete intervals 36 net shifts 15360 subsets and 288 paired records
