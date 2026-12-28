@@ -1,0 +1,45 @@
+AER/SwissLabor 91be037c897c52a20cb454507eb4b982bda8f962dfd0b2c5cecd10eda6fff724
+AER/SwissLabor [17, 13, 0]
+boot/urine excluded AssertionError
+MASS/quine 1f6d8accbc0df2cba87894c37e605dea4f3e72c87bfa4225ba35c2df8c65e1dd
+MASS/quine [16, 27, 0]
+carData/Mroz e7d618f518d247ce0ef29ff551b28d4c2d260faabad4955cf9164f2908fbd0b5
+carData/Mroz [10, 0, 0]
+AER/CreditCard 3eb5396fd275b2383536a3f1de39b22b9047a93d5c8cb0557bb1b90b1b13e0a9
+AER/CreditCard [17, 0, 0]
+AER/CPS1985 1b4bf681b94ecb82e534a0f97773c704205e13ccf13d273e439e44eaa9f5435c
+AER/CPS1985 [27, 0, 0]
+AER/BankWages 15d5fec92754ac3f351d6d3b65922adbc72bc5f7350a686e3f2c09df92b5d91c
+AER/BankWages [21, 0, 0]
+AER/CollegeDistance 7e41d11d682572b34de068b474c4d3b4e4c1778d5cce49ba73768cb10008abc7
+AER/CollegeDistance [19, 30, 0]
+AER/Fatalities ae265c1b14b4a023179b3af5db33b6a659ccf804987f26e8349826d4083ee149
+AER/Fatalities [0, 0, 0]
+AER/TeachingRatings a7d1d8e2a73259faed98ed6abbb3d396b2399c68e59ce6cfc6de94c736c9f1f6
+AER/TeachingRatings [0, 0, 0]
+ISLR/College 8b99c8015da8c3db26844d904b080e8807cad6c1b5c6e9d10187b312b35b89a6
+ISLR/College [0, 0, 0]
+ISLR/OJ f3229b1c5574f339bdbc95e517efcf8b5422c843597eb05649057afc095559c2
+ISLR/OJ [17, 24, 17]
+ISLR/Hitters fbbe109f430a9983858135405d0a0914758f1fa1eac6aec8b048ac3b1d12b019
+ISLR/Hitters [14, 4, 13]
+carData/Arrests c6982b28e80bf1acc1c77e6ea2614e20671e169381655d39a34e0cf788591720
+carData/Arrests [12, 14, 0]
+carData/Cowles fa670e858961f53c3465a6747158e34ab120c384666d2b6bc2671ac056c193d1
+carData/Cowles [7, 19, 11]
+carData/Davis 24cae7f06e67bf19c2a9e2868f948d7ac6d7a8b809663fe211f6537dc3e12000
+carData/Davis [34, 14, 0]
+carData/Chile 2f825754d58d18414f97ba8190c37b3bd9d2de1983d04bfa106e03327abd7e70
+carData/Chile [12, 0, 0]
+carData/Wells decba46a3dd49284fe7ced9af9af4d7f16421f926c98ccdc18150931b27ca698
+carData/Wells [0, 0, 0]
+carData/Womenlf 1ddff6603cb2d19e55c7ce419b89ef71c3bb93c86be598d644eee06516eee5ed
+carData/Womenlf [6, 12, 0]
+Ecdat/Smoking excluded HTTPError HTTP Error 404: Not Found
+Ecdat/Benefits 88889d1e80089714bcfff15c73d54ef781046f47ffd371118d2ca341a7fe9fce
+Ecdat/Benefits [18, 0, 0]
+Ecdat/Housing 8b2ae10b051d64d8f6bfc8aad588abdd9bcf18458e430ae0e515010215f65400
+Ecdat/Housing [0, 0, 0]
+coverage 20
+CI [[8.298750000000002, 3.6, 0.0], [16.45, 12.45, 4.5]]
+HOLD differences [247, 157, 41]
