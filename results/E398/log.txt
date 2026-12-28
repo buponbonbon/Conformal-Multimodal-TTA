@@ -1,0 +1,1 @@
+PASS standalone LaTeX text identical, example verified, 12 source hashes and 15 review files
