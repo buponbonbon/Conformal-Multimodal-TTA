@@ -11,7 +11,7 @@ Giữ nguyên V1–7. Log, commit và push riêng từng ma trận kể cả âm
 
 ## Khóa bổ sung trước E385–387
 
-- E385 xác nhận ngoài E244 trên các bảng Rdatasets chưa dùng ở E331/E365b theo danh sách cố định trong transfer.py. Lấy tối đa 10 bảng đầu đủ điều kiện theo thứ tự, tối thiểu 6. Báo bảng thiếu, SHA, mục tiêu. 64 hàng test phân tầng, 44 hàng thấy ban đầu, 4 cặp RF/ET như E331, 3 seed, ngân sách 0,8,16,32,48,64,96. Giữ e,r, bootstrap và điều kiện thắng E384. Bảng nhỏ và batch 16 là stress chuyển cỡ mẫu, không gộp suy diễn với E383.
+- E385 xác nhận ngoài E244 trên các bảng Rdatasets chưa dùng ở E331/E365b theo danh sách cố định trong transfer8.py. Lấy tối đa 10 bảng đầu đủ điều kiện theo thứ tự, tối thiểu 6. Báo bảng thiếu, SHA, mục tiêu. 64 hàng test phân tầng, 44 hàng thấy ban đầu, 4 cặp RF/ET như E331, 3 seed, ngân sách 0,8,16,32,48,64,96. Giữ e,r, bootstrap và điều kiện thắng E384. Bảng nhỏ và batch 16 là stress chuyển cỡ mẫu, không gộp suy diễn với E383.
 - E386 kiểm mọi nhánh của hai ví dụ thích nghi thắng bằng thuật toán độc lập, đếm cặp trực tiếp, xuất cây quyết định và xác nhận nghiệm tĩnh tốt nhất. Không suy rộng tỷ lệ thắng. Đối chiếu trần chính xác ở 18 nguồn với phương án đạt được, ghi riêng ca chưa khép được. Không tuyên bố tối ưu cho các ô chưa có chứng cứ.
 - E387 xuất Git kiểm nhanh E382, thống kê E384, một panel E383, web và lịch sử E380. PDF phụ lục không tràn dòng, kết quả và số tham chiếu khớp. Kiểm tra thủ công bố cục. Nếu nguồn ngoài không đủ, giữ HOLD.
 
