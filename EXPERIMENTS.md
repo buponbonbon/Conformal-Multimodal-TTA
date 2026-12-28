@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E359 DONE · HOLD differences [142, 76, 25]
+
 - E358 DONE · PASS scan equivalence 184320 3600
 
 - E357 DONE · PASS attained extrema 184320 3600
@@ -690,6 +692,7 @@
 | E356 | DONE | PASS exact cells 4717 complete intervals 36 net shifts 15360 subsets and 288 paired records |
 | E357 | DONE | PASS attained extrema 184320 3600 |
 | E358 | DONE | PASS scan equivalence 184320 3600 |
+| E359 | DONE | HOLD differences [142, 76, 25] |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -763,6 +766,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E359 · 2026-12-28T06:46:02Z · v6 · DONE
+
+Base e6bc2af, Python 3.12.14, python v6/transport.py 359 → results/E359/. Locked re-use of E331 tables for new error-aware policy contrast. Same four LP orderings per arm, e=1/2/4 and all 33 even budgets, nondecreasing counts, CI by source. No fresh holdout claim. Theo v6/GATES.md.
+
+HOLD differences [142, 76, 25]
+
 
 ### E358 · 2026-12-28T06:45:20Z · v6 · DONE
 
