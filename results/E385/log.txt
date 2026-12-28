@@ -1,0 +1,29 @@
+mlbench/Sonar HTTP Error 404: Not Found
+mlbench/Ionosphere HTTP Error 404: Not Found
+mlbench/HouseVotes84 HTTP Error 404: Not Found
+modeldata/cells 69d9aed0bd25f8614d622287ea49d3f18fc898e838b3bcefdf9dca52deb1e249
+modeldata/two_class_dat 757c9861b1221a90ef22944f13d11838291174efcfb3219850582c830cc2db3b
+modeldata/attrition 22db7ee590589479392aeb9f44b9e11ea8d9c2458cc0fd942e8c233d95393d4b
+DAAG/Devore7 HTTP Error 404: Not Found
+Ecdat/Males 3ba3ff675e9140290ce7aa840e4b3f335a5248906a4a8992ef57da7ba68e4494
+Ecdat/RetSchool ['work']
+Ecdat/LaborSupply size/classes
+Ecdat/Star ['read1']
+Ecdat/Unemp HTTP Error 404: Not Found
+AER/PSID1982 32d480c60599272ba6ce27515322f24674c022ce6caaaf421c9a9fae18faeb7a
+AER/CASchools 895568b58b16b78e03b344502b6ff76b27f7d22dcbe3a699e766a54dd151fee8
+AER/SchoolingReturns HTTP Error 404: Not Found
+MASS/shuttle e95c1565be61d87b092e593f87036a032c2e635084623aedb64d95d94b1e63a7
+MASS/bacteria 923b0e1969b6a391caa30a938447e60fba8ff6b839bbd49653ac7f84c244b907
+MASS/UScrime size/classes
+carData/SLID 7081ea37b8bc867992e95ff23e98e5e3cd6f7f3d1855374d4af5d27826fe4de0
+carData/TitanicSurvival "['name'] not found in axis"
+openintro/email 4e2da1ce02921037e2add0b2474b4252e693cc6fd93020b763500bf660ed80d0
+available 10
+1 0 mean {'adaptive': 5.433, 'buy': 4.567, 'cheap': 0.8, 'first': 4.967, 'pooled': 1.5, 'random': 0.867, 'review': 0.3, 'static': 5.433, 'envelope': 5.433}
+1 1 mean {'adaptive': 4.567, 'buy': 4.567, 'cheap': 0.567, 'first': 4.567, 'pooled': 0.933, 'random': 0.767, 'review': 0.233, 'static': 4.567, 'envelope': 4.567}
+5 0 mean {'adaptive': 0.167, 'buy': 0.0, 'cheap': 0.067, 'first': 0.133, 'pooled': 0.133, 'random': 0.0, 'review': 0.167, 'static': 0.2, 'envelope': 0.333}
+5 1 mean {'adaptive': 0.033, 'buy': 0.0, 'cheap': 0.0, 'first': 0.033, 'pooled': 0.0, 'random': 0.0, 'review': 0.033, 'static': 0.0, 'envelope': 0.067}
+10 0 mean {'adaptive': 0.033, 'buy': 0.0, 'cheap': 0.033, 'first': 0.0, 'pooled': 0.067, 'random': 0.0, 'review': 0.2, 'static': 0.033, 'envelope': 0.2}
+10 1 mean {'adaptive': 0.0, 'buy': 0.0, 'cheap': 0.0, 'first': 0.0, 'pooled': 0.0, 'random': 0.0, 'review': 0.067, 'static': 0.0, 'envelope': 0.067}
+HOLD 8 of 42 lower bounds positive
