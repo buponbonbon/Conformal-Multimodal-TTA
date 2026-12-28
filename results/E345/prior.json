@@ -1,0 +1,61 @@
+{
+ "('oa', 'active testing model comparison multiple classifiers label budget')": "HTTP Error 429: Too Many Requests",
+ "('oa', 'certificate complexity simultaneous Boolean functions query complexity')": "HTTP Error 429: Too Many Requests",
+ "('oa', 'AUROC bounds missing labels partial verification')": "HTTP Error 429: Too Many Requests",
+ "('oa', 'label efficient evaluation multiple models active model selection')": "HTTP Error 429: Too Many Requests",
+ "('oa', 'prelabel lower bounds selective prediction Kuboyama')": "HTTP Error 429: Too Many Requests",
+ "('cr', 'active testing model comparison multiple classifiers label budget')": "The read operation timed out",
+ "('cr', 'certificate complexity simultaneous Boolean functions query complexity')": "HTTP Error 429: Too Many Requests",
+ "('cr', 'AUROC bounds missing labels partial verification')": "The read operation timed out",
+ "('cr', 'label efficient evaluation multiple models active model selection')": [
+  {
+   "title": [
+    "Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation"
+   ],
+   "DOI": "10.52202/068431-1783"
+  },
+  {
+   "title": [
+    "Active Output Selection Strategies for Multiple Learning Regression Models"
+   ],
+   "DOI": "10.5220/0010181501500157"
+  },
+  {
+   "title": [
+    "Singular model selection for trustworthy label-free classifier evaluation"
+   ],
+   "DOI": "10.21203/rs.3.rs-10101757/v1"
+  },
+  {
+   "title": [
+    "Efficient Multi-Label Feature Selection Using Entropy-Based Label Selection"
+   ],
+   "DOI": "10.3390/e18110405"
+  },
+  {
+   "title": [
+    "Model evaluation and selection"
+   ],
+   "DOI": "10.1017/cbo9780511812156.019"
+  },
+  {
+   "title": [
+    "Model Evaluation and Selection"
+   ],
+   "DOI": "10.1017/9781009315067.013"
+  },
+  {
+   "title": [
+    "Efficient Model Evaluation"
+   ],
+   "DOI": "10.1007/978-3-540-71770-6_10"
+  },
+  {
+   "title": [
+    "Model Selection Methods and Model Evaluation"
+   ],
+   "DOI": "10.1007/0-387-22624-9_6"
+  }
+ ],
+ "('cr', 'prelabel lower bounds selective prediction Kuboyama')": "HTTP Error 429: Too Many Requests"
+}
