@@ -1,0 +1,85 @@
+\input{layout}
+\title{\textbf{When more labels are not enough\\Buying and verifying labels for robust AUROC comparisons}}
+\begin{document}
+\maketitle\vspace{-3em}
+\begin{abstract}
+An auditor can spend a limited budget on additional outcomes or on verifying existing records. Which choice preserves more model comparisons when some records may be wrong? For fixed rankings and a labelled archive, we derive an exact covering condition for paired AUROC verdicts, a stopping rule and a small-instance planner. In an eight-row example neither action alone certifies any verdict, yet their combination certifies two of four. Across 18 datasets, five budget splits improve cumulative counts over two pure strategies by 11, 17 and 14 at error allowances of one, five and ten. Against five pure proposals the differences shrink to 1, $-5$ and 8. Permitting one additional error among verified records reduces cumulative certifications from 1,557 to 1,301 at the first allowance. The evidence supports checking whether verification can change a decision before committing resources. It does not establish general superiority of mixed allocation or prospective savings.
+\end{abstract}
+\noindent\textbf{Keywords}\quad AUROC, decision support, label quality, robust optimization
+
+\section{The auditor's choice}
+Suppose a model registry records four claims of improved discrimination. With one possible error in the evidence, purchasing every missing outcome settles none of the claims. Checking every visible record also settles none. Yet a reviewer with 21 cost units can settle two. What makes the combination work, and how could the reviewer tell when to stop?
+
+We study historical audits. An analyst sees a complete archive and proposes which outcomes to disclose or verify. The reviewer needs a conclusion that holds even when undisclosed outcomes vary freely. A newly disclosed outcome can be wrong. A verified outcome is assumed to match the archive. A correction requires rebuilding the audit. The distinction matters when reposting historical model comparisons under a new evidence standard.
+
+AUROC is a pairwise ranking functional \cite{mann,hanley}. Sampling variation in correlated estimates \cite{delong} and label-efficient evaluation \cite{kossen21a} answer different questions from invariance under every allowed completion. ActiveLab already combines acquisition and re-labelling \cite{activelab7}. Active cleaning addresses scarce review resources \cite{clean7}. Minimal hitting sets and robust explanations also predate this work \cite{satohUno2006,lamalfa6,audemard6}. Our narrow contribution is the joint cost frontier for several strict AUROC verdicts with a shared error allowance and two levels of evidence. We test whether the additional choice helps after controlling proposal count.
+
+\section{A certificate for a fixed plan}
+For each pair let $d_i$ be twice the difference of ascending midranks on row $i$. For binary outcomes $z$ let $p=\sum z_i$. Subtracting the two rank sums cancels the common positive-rank offset. Thus a gain strictly above 0.01 is equivalent for $0<p<n$ to
+\[
+ F(z)=50d^\top z-p(n-p)>0.
+\]
+Ties count half in pairwise comparisons. Equality fails the threshold. For a single class we assign the predicate false by convention, without assigning AUROC a value. Either a stable pass or a stable failure earns one unit. No inference about clinical benefit follows.
+
+Let $y$ denote archived outcomes and $O$ the initially disclosed rows. Buy $B\subseteq O^c$ and verify $R\subseteq O$ in one round at additive positive integer costs. Write $N=(O\setminus R)\cup B$. A completion agrees on $R$, differs from $y$ on at most $e$ rows of $N$ and is unrestricted elsewhere. Each verdict must agree with its archived value for every such completion.
+
+\begin{theorem}
+For one comparison take the inclusion-minimal difference sets $D=\{i:z_i\ne y_i\}$ reversing its predicate. A plan certifies the comparison precisely when every such set satisfies
+\[
+ |D\cap O|+|D\cap B|+e|D\cap R|\ge e+1.
+\]
+\end{theorem}
+\begin{proof}
+A reversal touching a verified row is excluded. That row contributes one through $O$ and another $e$ through $R$. Otherwise the left side counts exactly the disagreements on $N$. The reversal is excluded precisely when this exceeds $e$. Every reversing set contains a minimal one and all coefficients are nonnegative.
+\end{proof}
+
+The first error allowance that breaks a fixed verdict is the minimum $|D\cap N|$ among reversals avoiding $R$, with empty minimum infinity. At $e=0$ verification has no marginal effect. Enlarging a plan can only remove completions. Increasing $e$ can only add them. The best count attainable within budget therefore increases weakly with budget and decreases weakly with $e$. Setting $R=O$ and $B=O^c$ yields a sharp ceiling: any surviving reversal changes only formerly hidden rows and is feasible under every smaller plan. Once a feasible plan meets that ceiling we can stop, even without solving the intermediate budgets.
+
+\chart{1}{graphical-abstract}{Synthetic example selected to demonstrate complementarity. Each curve permits both actions. Doubling either price moves the first budget reaching the ceiling from 21 to 30 or 33.}
+\paragraph{Why a plateau can mislead.}
+In Figure~\ref{fig:graphical-abstract} the first gain costs 12 and persists through 20. Rows are numbered from one. Buying rows 1 and 7 alone or verifying 5 and 6 alone yields zero. Their union yields one while the empty set yields zero, violating the submodular inequality. At 21 buying 1, 3, 7 and 8 and verifying 4, 5 and 6 attains the ceiling. The synthetic packet includes all scores, labels and prices for reproduction.
+
+\section{Computing and testing the frontier}
+For up to twelve rows and ten pairs we enumerate all difference masks, propagate subset membership one bit at a time and apply the theorem to all action masks. We retain maximum count, then minimum spend, then smallest mask at each budget. Worst-case plan versus reversal checks grow as $4^n$ per pair. An independent browser implementation directly counts ordered positive-negative pairs.
+
+For larger panels we evaluate individual plans exactly. To see how, initialize hidden outcomes to zero. For fixed numbers of additions among noisy zeros, removals among noisy ones and positives among hidden rows, $p$ is fixed. The minimum rank sum follows from the smallest corresponding entries of $d,-d,d$ in those groups. An exchange with a smaller unused entry proves optimality. The maximum uses the opposite order. Additions plus removals cannot exceed $e$. Scanning these choices with sorted prefix sums gives both extremes. Our validation scan groups by net change before sweeping hidden counts. A verdict is stable if the minimum is positive or the maximum nonpositive. A reversal supplies evidence against a plan. An unresolved plan alone says nothing about other plans at the same cost.
+
+\paragraph{Exhaustive checks.}
+We drew 32 eight-row panels with four pairs, tied scores in 0--3, costs in 1--5 and random binary outcomes and disclosure masks (seed 368). At $e=0,1,2$ direct pair counting agreed on 196,608 extrema for 24,576 plans. All 7,092 policy-budget cells passed. In 120 joint budget cells the optimum strictly exceeded both pure optima. Adjacent budgets reuse plans, so these are dependent observations.
+
+\section{Does mixing help at scale?}
+We reuse 18 historical sources, two disjoint panels of 1,024 rows per source and ten paired comparisons per panel. Each starts from a prior archive selection of at most 716 rows. Prices are simulated uniform integers of 2--5 for purchase and 1--3 for verification (seed 369). Additional budgets are 0, 8, 16, 32, 64, 128 and 256. These are retrospective lower bounds on achievable counts. Optimal selection on these panels remains open.
+
+For unresolved comparisons we pool directional loss scores divided by the larger of the single-row loss scale and the shortfall from certification. For verification we pool fourth powers of losses normalized by the single-row scale to emphasize large individual errors. Divide both scores by cost and take affordable sorted prefixes without skipping. Allocate zero, one, two, three or four quarters to purchase, rounding down and assigning the remainder to review. Keep the best plan seen up to each budget. The two endpoints alone form a nested control. A second control adds both rankings without cost division and a purchase ranking normalized by row-loss scale and price. This matches proposal counts, though duplicate plans and computational effort may differ.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$e$ & Joint & Two pure & Five pure & Paired 95\% interval & Extra error\\
+\midrule
+1&1557&1546&1556&$[-0.61,0.61]$&1301\\
+5&743&726&748&$[-1.33,0.78]$&642\\
+10&452&438&444&$[0.06,0.89]$&373\\
+\bottomrule
+\end{tabular}
+\end{center}
+Counts sum repeated decisions over 36 panels and seven budgets. Intervals measure the mean source total difference against five pure proposals, resampling 18 sources with replacement 10,000 times (percentiles, seed 369). The last column allows one extra disagreement on verified rows under unchanged joint plans. An independent scan confirmed all 756 original counts.
+
+\chart{1}{controls}{Mean counts by budget. The five-proposal curves frequently overlap. The extra error applies to verified rows in addition to the noisy allowance.}
+Against two endpoints, lower confidence limits were 0.28, 0.44 and 0.33. Inclusion guarantees weak dominance. Against five pure proposals the joint bank won, tied and lost in 9/234/9, 13/224/15 and 10/239/3 cells respectively. Our criterion required positive lower limits at all three allowances. The matched comparison fails it. Doubling purchase prices and rerunning gave joint totals of 1,439, 649 and 404. Doubling verification prices gave 1,553, 735 and 441. The sensitivity to a single additional verification error warrants checking reviewer reliability separately.
+
+\section{Three public examples}
+We held out 256 stratified rows from each of Wisconsin Diagnostic Breast Cancer, Statlog German Credit (numeric) and Steel Plates Faults (Other Faults). The first 160 holdout labels were disclosed. We paired random forests with extremely randomized trees, 32 trees each, ten seeds and depths cycling from four through eight. With split seed 372 we checked all 63 combinations of source, allowance (1, 3, 5) and budget (0, 16, 32, 64, 128, 256, 512) independently.
+
+At budget 128 with one error, the joint bank certified zero, zero and three decisions versus two, one and three for matched pure proposals. At budget 512 with five errors it certified one, two and two versus zero throughout. The joint plans then reached their respective ceilings. More spending under the same rules cannot recover the remaining verdicts. Changing the review protocol might. These simulations do not measure real costs or expertise.
+
+\section{Implications and limits}
+First calculate the ceiling. If it falls below the required decision count, reconsider which rows may be verified. Otherwise inspect feasible plans at quoted prices and stress them under review error. A plateau below the ceiling may reflect search limitations or a discrete cost threshold. The local tool rechecks small frontiers before storing them and provides a signed history with an external checkpoint. Integrity cannot establish truth of the original outcomes.
+
+The archive informs selection, so a plan is conditional on the historical answers. A prospective policy would have to choose before observing outcomes and adapt after corrections. Related sources, shared models, one threshold, synthetic prices and a small number of source clusters limit inference. The intervals are descriptive and unadjusted for multiple comparisons. No field or human study establishes usability. The practical contribution is an auditable stopping decision and a way to expose dependence on trust in verification.
+
+\paragraph{Reproducibility.}
+The accompanying repository contains the synthetic packet (E368), source-level curves and sensitivity analyses (E369--371), case results (E372), cross-language checks (E374b), browser tests (E375) and price grid (E376). The archived benchmark requires matching score caches. Raw historical outcomes are excluded.
+\bibliographystyle{unsrtnat}
+\bibliography{references,actions}
+\end{document}
