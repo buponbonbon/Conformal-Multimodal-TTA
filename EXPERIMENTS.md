@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E339 DONE · PASS ten citations. Bibliography items 51
+
 - E338 DONE · PASS events 284 distinct 284 backup bytes 16838656 total seconds 29.47
 
 - E337 DONE · PASS local explanation, budget endpoints, history, Chromium, pinned restart, invalid evidence
@@ -624,6 +626,7 @@
 | E336 | DONE | PASS 100000 false partial-budget certificates on 1000 feasible instances, two checkers |
 | E337 | DONE | PASS local explanation, budget endpoints, history, Chromium, pinned restart, invalid evidence |
 | E338 | DONE | PASS events 284 distinct 284 backup bytes 16838656 total seconds 29.47 |
+| E339 | DONE | PASS ten citations. Bibliography items 51 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -697,6 +700,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E339 · 2026-12-28T06:27:38Z · v5 · DONE
+
+Base 2fe6e7b, Python 3.12.14, python v5/paperbuild.py 339 → results/E339/. Compile v5 manuscript with secant proof, follow-up and separate LP validation. Require ten overlap references and resolved citations. Theo v5/GATES.md.
+
+PASS ten citations. Bibliography items 51
+
 
 ### E338 · 2026-12-28T06:26:58Z · v5 · DONE
 
