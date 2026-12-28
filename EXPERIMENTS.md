@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E368 DONE · PASS 24576 plans, 196608 extrema, policy cells 7092 strict gains 120
+
 - E367 DONE · PASS fourteen citations. Bibliography items 55
 
 - E366 DONE · PASS checked 1980 paired cells, 60 table-radius records
@@ -720,6 +722,7 @@
 | E365b | DONE | HOLD differences [247, 157, 41] |
 | E366 | DONE | PASS checked 1980 paired cells, 60 table-radius records |
 | E367 | DONE | PASS fourteen citations. Bibliography items 55 |
+| E368 | DONE | PASS 24576 plans, 196608 extrema, policy cells 7092 strict gains 120 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -793,6 +796,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E368 · 2026-12-28T12:08:41Z · v7 · DONE
+
+Base b9372a2, Python 3.12.14, python v7/small.py 368 → results/E368/. Exact mixed-action planner, exhaustive direct AUROC, native witnesses, cost frontier and synergy. Zero discrepancies. Theo v7/GATES.md.
+
+PASS 24576 plans, 196608 extrema, policy cells 7092 strict gains 120
+
 
 ### E367 · 2026-12-28T12:02:12Z · v6 · DONE
 

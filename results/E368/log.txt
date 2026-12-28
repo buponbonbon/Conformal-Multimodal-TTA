@@ -1,0 +1,2 @@
+example 8 21 2
+PASS 24576 plans, 196608 extrema, policy cells 7092 strict gains 120
