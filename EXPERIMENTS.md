@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E355 DONE · PASS both remaining lifetime boundaries determined
+
 - E354 DONE · DONE diagnostic
 
 - E353 DONE · PASS intervals 36 complete 34
@@ -678,6 +680,7 @@
 | E352 | DONE | PASS nominal adjusted [[704, 766], [621, 729], [466, 644], [288, 505]] |
 | E353 | DONE | PASS intervals 36 complete 34 |
 | E354 | DONE | DONE diagnostic |
+| E355 | DONE | PASS both remaining lifetime boundaries determined |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -751,6 +754,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E355 · 2026-12-28T06:43:04Z · v6 · DONE
+
+Base 59cc4f2, Python 3.12.14, python v6/split.py 355 → results/E355/. Complete remaining lifetime gaps via integral priced exchange enumeration on each PASS slope. Store re-playable nonnegative prices and verify every residual. Theo v6/GATES.md.
+
+PASS both remaining lifetime boundaries determined
+
 
 ### E354 · 2026-12-28T06:42:34Z · v6 · DONE
 
