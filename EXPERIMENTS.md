@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E327 DONE · m20 width 957 exact 1713 overall 4009
+
 - E326 DONE · PASS 4752 grid cells reconstructed from baseline tables and verified deltas
 
 - E325 DONE · PASS 100 distinct synthetic archives, 100 events, full pinned restore
@@ -588,6 +590,7 @@
 | E324 | DONE | PASS witnesses, chains, LP cuts 517 273 1801 |
 | E325 | DONE | PASS 100 distinct synthetic archives, 100 events, full pinned restore |
 | E326 | DONE | PASS 4752 grid cells reconstructed from baseline tables and verified deltas |
+| E327 | DONE | m20 width 957 exact 1713 overall 4009 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -661,6 +664,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E327 · 2026-12-28T06:16:23Z · v5 · DONE
+
+Base e359b8f, Python 3.12.14, python v5/front.py 327 → results/E327/. Adaptive group LP on open E322 cells. Certify exclusions and rescan rows. Retain only nested improvements. Theo v5/GATES.md.
+
+m20 width 957 exact 1713 overall 4009
+
 
 ### E326 · 2026-12-28T06:12:52Z · v4 · DONE
 
