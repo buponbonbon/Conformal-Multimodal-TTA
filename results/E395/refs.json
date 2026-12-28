@@ -1,0 +1,91 @@
+[
+  [
+    "https://api.crossref.org/works/10.1613/jair.612",
+    [
+      [
+        "10.1613/jair.612",
+        [
+          "Committee-Based Sample Selection for Probabilistic Classifiers"
+        ],
+        [
+          "Argamon-Engelson",
+          "Dagan"
+        ]
+      ]
+    ]
+  ],
+  [
+    "https://api.crossref.org/works?rows=3&query.title=Committee-Based%20Sample%20Selection%20for%20Probabilistic%20Classifiers",
+    [
+      [
+        "10.1613/jair.612",
+        [
+          "Committee-Based Sample Selection for Probabilistic Classifiers"
+        ],
+        [
+          "Argamon-Engelson",
+          "Dagan"
+        ]
+      ],
+      [
+        "10.1016/b978-1-55860-377-6.50027-x",
+        [
+          "Committee-Based Sampling For Training Probabilistic Classifiers"
+        ],
+        [
+          "Dagan",
+          "Engelson"
+        ]
+      ],
+      [
+        "10.1007/11565123_29",
+        [
+          "Combining Rule-Based and Sample-Based Classifiers \u2013 Probabilistic Approach"
+        ],
+        [
+          "Kurzynski"
+        ]
+      ]
+    ]
+  ],
+  [
+    "https://api.crossref.org/works/10.1145/130385.130417",
+    [
+      [
+        "10.1145/130385.130417",
+        [
+          "Query by committee"
+        ],
+        [
+          "Seung",
+          "Opper",
+          "Sompolinsky"
+        ]
+      ]
+    ]
+  ],
+  [
+    "https://arxiv.org/pdf/cs/9910001",
+    "8b1c52b074c84baa38ea319d074b4a4123ecde2e9e8ff5ba4e52af4848480053",
+    "Fixed-Parameter Tractability, Definability, and Model Checking Jo\u0308rg Flum \u2217 Martin Grohe \u2020 arXiv:cs/9910001v2 [cs.CC] 19 Feb 2001 August 21, 2018 Abst",
+    []
+  ],
+  [
+    "https://arxiv.org/pdf/cs/9907001",
+    "17b3cef306d23b60983c2c996e8591748e3828a9c972f88dd1ecaea6f0a6ba26",
+    "Setting Parameters by Example arXiv:cs/9907001v1 [cs.DS] 2 Jul 1999 David Eppstein \u2217 Abstract We introduce a class of \u201cinverse parametric optimization",
+    []
+  ],
+  [
+    "https://arxiv.org/pdf/1105.5462",
+    "a4ec98c4ee62153a719ad0278343e939ffd18803fbac7f2dd39bcb7b48456061",
+    "Journal of Arti cial Intelligence Research 10 (1999) 291-322 Submitted 10/98; published 5/99 Variational Probabilistic Inference and the QMR-DT Networ",
+    []
+  ],
+  [
+    "https://arxiv.org/pdf/cs/9907021",
+    "ee9c1d8fd9ed9bf9c13436bd92c8296b62fa9490e23844d3c1ac3d47ec8c3fbc",
+    "arXiv:cs/9907021v1 [cs.CL] 14 Jul 1999 Architectural Considerations for Conversational Systems \u2014 The Verbmobil/INTARC Experience G. Go\u0308rz1 , J. Spilke",
+    []
+  ]
+]
