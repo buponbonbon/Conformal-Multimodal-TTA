@@ -1,0 +1,7 @@
+small 184320
+0 ms 0.7768 1.1348 native wins 2
+1 ms 0.8503 1.0753 native wins 5
+10 ms 1.841 1.1123 native wins 36
+100 ms 12.5178 1.1497 native wins 36
+716 ms 55.2137 1.2129 native wins 36
+PASS native extrema 184320 3600

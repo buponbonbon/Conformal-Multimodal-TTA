@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E360 DONE · PASS native extrema 184320 3600
+
 - E359 DONE · HOLD differences [142, 76, 25]
 
 - E358 DONE · PASS scan equivalence 184320 3600
@@ -693,6 +695,7 @@
 | E357 | DONE | PASS attained extrema 184320 3600 |
 | E358 | DONE | PASS scan equivalence 184320 3600 |
 | E359 | DONE | HOLD differences [142, 76, 25] |
+| E360 | DONE | PASS native extrema 184320 3600 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -766,6 +769,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E360 · 2026-12-28T06:46:46Z · v6 · DONE
+
+Base 0e5ff92, Python 3.12.14, python v6/timing.py 360 → results/E360/. Exact compiled envelope vs direct completion oracle and E356 net reference. Median of three timings per panel, include wrapper and witness construction. Theo v6/GATES.md.
+
+PASS native extrema 184320 3600
+
 
 ### E359 · 2026-12-28T06:46:02Z · v6 · DONE
 
