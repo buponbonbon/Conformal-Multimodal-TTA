@@ -1,0 +1,2 @@
+adaptive equal 1288
+PASS two decision trees, ceiling met by at least one policy 1301 of 4536

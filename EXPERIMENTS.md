@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E386 DONE · PASS two decision trees, ceiling met by at least one policy 1301 of 4536
+
 - E385 DONE · HOLD 8 of 42 lower bounds positive
 
 - E384 DONE · HOLD 35 of 42 lower bounds positive
@@ -777,6 +779,7 @@
 | E383 | DONE | PASS 36288 blind cells, feasibility and independent extrema |
 | E384 | DONE | HOLD 35 of 42 lower bounds positive |
 | E385 | DONE | HOLD 8 of 42 lower bounds positive |
+| E386 | DONE | PASS two decision trees, ceiling met by at least one policy 1301 of 4536 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -850,6 +853,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E386 · 2026-12-28T12:54:58Z · v8 · DONE
+
+Base b229f17, Python 3.12.14, python v8/cert8.py 386 → results/E386/. Independent minimax decision trees and full-action ceilings. Verify static optimum, branch costs and panel upper bounds. Theo v8/GATES.md.
+
+PASS two decision trees, ceiling met by at least one policy 1301 of 4536
+
 
 ### E385 · 2026-12-28T12:54:38Z · v8 · DONE
 
