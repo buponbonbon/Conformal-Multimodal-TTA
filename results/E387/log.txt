@@ -1,0 +1,14 @@
+PASS 49152 plans 3930 budgets, adaptive strict gains 2
+1 0 mean {'adaptive': 31.88, 'buy': 31.704, 'cheap': 1.0, 'first': 31.824, 'pooled': 5.083, 'random': 2.935, 'review': 0.0, 'static': 31.296, 'envelope': 31.944}
+1 1 mean {'adaptive': 31.704, 'buy': 31.704, 'cheap': 0.972, 'first': 31.704, 'pooled': 4.944, 'random': 2.861, 'review': 0.0, 'static': 31.213, 'envelope': 31.806}
+5 0 mean {'adaptive': 23.907, 'buy': 23.213, 'cheap': 0.481, 'first': 23.546, 'pooled': 3.065, 'random': 1.491, 'review': 0.0, 'static': 23.509, 'envelope': 23.963}
+5 1 mean {'adaptive': 23.435, 'buy': 23.213, 'cheap': 0.435, 'first': 23.407, 'pooled': 2.843, 'random': 1.38, 'review': 0.0, 'static': 23.139, 'envelope': 23.657}
+10 0 mean {'adaptive': 16.148, 'buy': 13.935, 'cheap': 0.213, 'first': 15.417, 'pooled': 1.787, 'random': 0.639, 'review': 0.0, 'static': 15.481, 'envelope': 15.926}
+10 1 mean {'adaptive': 15.028, 'buy': 13.935, 'cheap': 0.213, 'first': 14.852, 'pooled': 1.583, 'random': 0.602, 'review': 0.0, 'static': 14.537, 'envelope': 15.019}
+HOLD 35 of 42 lower bounds positive
+closed by budget [648, 446, 59, 45, 163, 453, 634]
+PASS 1147 new closures, total 2448 of 4536
+one panel matched 1008
+PASS Chromium desktop/mobile, export, replay, backup, checkpoint, access control, tamper rejection
+PASS 105 events, two pages, four restores and 16 refusals across history, read, write and reopen
+FAILED   latexmk after you've corrected the files.

@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E387 FAILED · FAILED   latexmk after you've corrected the files.
+
 - E386c DONE · HOLD 0 further closures, positive budgets 1800 of 3888
 
 - E386b DONE · PASS 1147 new closures, total 2448 of 4536
@@ -786,6 +788,7 @@
 | E386 | DONE | PASS two decision trees, ceiling met by at least one policy 1301 of 4536 |
 | E386b | DONE | PASS 1147 new closures, total 2448 of 4536 |
 | E386c | DONE | HOLD 0 further closures, positive budgets 1800 of 3888 |
+| E387 | FAILED | FAILED   latexmk after you've corrected the files. |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -859,6 +862,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E387 · 2026-12-28T12:58:30Z · v8 · FAILED
+
+Base 5b86d4f, Python 3.12.14, python v8/check.py 387 → results/E387/. Clean export replay, V7 regression and supplement. Require identical tables, seven references and no overflow. Theo v8/GATES.md.
+
+FAILED   latexmk after you've corrected the files.
+
 
 ### E386c · 2026-12-28T12:56:44Z · v8 · DONE
 
