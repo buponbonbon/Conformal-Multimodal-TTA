@@ -1,0 +1,34 @@
+[
+  {
+    "id": 372,
+    "source": "htru2",
+    "train": 4096,
+    "n": 17898,
+    "raw": "ba442c076dd22a8952700f26e38499fc1806037dcf7bea0e125e6bfba393f379",
+    "scores": "7d3d02acb59a6ec817de73301cef176af316a0bed10f4dbe7af2401b9ce9943e"
+  },
+  {
+    "id": 357,
+    "source": "occupancy+detection",
+    "train": 4096,
+    "n": 8143,
+    "raw": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a",
+    "scores": "91709e0d8add8a1c5076be931b391909393d9bec4b44ee0887eb74a0abb7389f"
+  },
+  {
+    "id": 329,
+    "source": "diabetic+retinopathy+debrecen",
+    "train": 127,
+    "n": 1151,
+    "raw": "64ee2dbaffc69dab77cc0fb7458fa93cb21a20f15938cafacdc195a5e2226b2c",
+    "scores": "d96a05912874777a1b69c2063c790cc1184c4e285daaddf65392dbec020e7110"
+  },
+  {
+    "id": 254,
+    "source": "qsar+biodegradation",
+    "train": 31,
+    "n": 1055,
+    "raw": "b5f7cf1b05564d94d65265a9a4aeae5fffcd15b8d3bcafe4225a8827d7ae08ac",
+    "scores": "52ea73331e385a7ad5820707966fbc613d3e34fd5bcf1987028805eb44556506"
+  }
+]
