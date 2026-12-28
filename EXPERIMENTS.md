@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E361 DONE · PASS radii 1080 fixed and full [[867, 1080], [508, 1036], [425, 987], [329, 895], [244, 655]]
+
 - E360 DONE · PASS native extrema 184320 3600
 
 - E359 DONE · HOLD differences [142, 76, 25]
@@ -696,6 +698,7 @@
 | E358 | DONE | PASS scan equivalence 184320 3600 |
 | E359 | DONE | HOLD differences [142, 76, 25] |
 | E360 | DONE | PASS native extrema 184320 3600 |
+| E361 | DONE | PASS radii 1080 fixed and full [[867, 1080], [508, 1036], [425, 987], [329, 895], [244, 655]] |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -769,6 +772,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E361 · 2026-12-28T06:47:17Z · v6 · DONE
+
+Base cf3103f, Python 3.12.14, python v6/radius.py 361 → results/E361/. Exact error radius under fixed E317 rows vs full visibility, witness of first reversal per comparison. Check nestedness and E345b counts on 1080 decisions. Theo v6/GATES.md.
+
+PASS radii 1080 fixed and full [[867, 1080], [508, 1036], [425, 987], [329, 895], [244, 655]]
+
 
 ### E360 · 2026-12-28T06:46:46Z · v6 · DONE
 
