@@ -1,0 +1,28 @@
+Python 3.12.14
+numpy 2.3.5
+scipy 1.17.0
+scikit-learn 1.8.0
+pandas 2.2.3
+fastapi 0.141.1
+playwright 1.62.0
+cryptography 50.0.0
+uvicorn 0.52.1
+httpx 0.28.1
+v24.22.3
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
+strict accepted
+PASS local explanation, budget endpoints, history, Chromium, pinned restart, invalid evidence
+MASS/birthwt {'lp': 15, 'secant': 15, 'mip': 15}
+MASS/Pima.tr {'lp': 21, 'secant': 21, 'mip': 21}
+MASS/biopsy {'lp': 20, 'secant': 20, 'mip': 20}
+MASS/cats {'lp': 10, 'secant': 10, 'mip': 10}
+MASS/crabs {'lp': 21, 'secant': 21, 'mip': 22}
+MASS/survey {'lp': 23, 'secant': 23, 'mip': 23}
+ISLR/Default {'lp': 19, 'secant': 19, 'mip': 19}
+ISLR/Smarket {'lp': 23, 'secant': 23, 'mip': 23}
+ISLR/Caravan {'lp': 26, 'secant': 26, 'mip': 27}
+AER/Affairs {'lp': 22, 'secant': 23, 'mip': 23}
+CI [[0.0, -0.5], [0.3, 0.0]]
+PASS coverage 10 sources, advantage HOLD
+960 matched
+PASS fresh git snapshot, external redownload and 960 decisions, cached E244 grid replay, Chromium

@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E340b DONE · PASS fresh git snapshot, external redownload and 960 decisions, cached E244 grid replay, Chromium
+
 - E340 FAILED · FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'v5/interactive.py']' returned non-zero exi
 
 - E339 DONE · PASS ten citations. Bibliography items 51
@@ -630,6 +632,7 @@
 | E338 | DONE | PASS events 284 distinct 284 backup bytes 16838656 total seconds 29.47 |
 | E339 | DONE | PASS ten citations. Bibliography items 51 |
 | E340 | FAILED | FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'v5/interactive.py']' returned non-zero exi |
+| E340b | DONE | PASS fresh git snapshot, external redownload and 960 decisions, cached E244 grid replay, Chromium |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -703,6 +706,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E340b · 2026-12-28T06:28:20Z · v5 · DONE
+
+Base 5c096ba, Python 3.12.14, python v5/clean.py 340b → results/E340b/. Include missing results/E312/proofs.json in clean export. Same E340 criteria. Theo v5/GATES.md.
+
+PASS fresh git snapshot, external redownload and 960 decisions, cached E244 grid replay, Chromium
+
 
 ### E340 · 2026-12-28T06:28:11Z · v5 · FAILED
 
