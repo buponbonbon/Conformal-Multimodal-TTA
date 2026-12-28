@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E366 DONE · PASS checked 1980 paired cells, 60 table-radius records
+
 - E365b DONE · HOLD differences [247, 157, 41]
 
 - E365 FAILED · FAILED SyntaxError: unterminated triple-quoted string literal (detected at line 89)
@@ -714,6 +716,7 @@
 | E364 | DONE | PASS clean export, identical residual groups and 36 conflict intervals |
 | E365 | FAILED | FAILED SyntaxError: unterminated triple-quoted string literal (detected at line 89) |
 | E365b | DONE | HOLD differences [247, 157, 41] |
+| E366 | DONE | PASS checked 1980 paired cells, 60 table-radius records |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -787,6 +790,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E366 · 2026-12-28T12:01:36Z · v6 · DONE
+
+Base c5d7bcd, Python 3.12.14, python v6/ceiling6.py 366 → results/E366/. Recompute paired differences, full visibility ceilings and table-level wins using E365b record. No exclusion of null effects. Theo v6/GATES.md.
+
+PASS checked 1980 paired cells, 60 table-radius records
+
 
 ### E365b · 2026-12-28T12:00:59Z · v6 · DONE
 

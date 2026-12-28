@@ -1,0 +1,4 @@
+1 sums 386 633 diff 247 CI [8.298750000000002, 16.45] W/T/L 15 5 0 full 33 null tables 5
+2 sums 138 295 diff 157 CI [3.6, 12.45] W/T/L 9 11 0 full 17 null tables 11
+4 sums 23 64 diff 41 CI [0.0, 4.5] W/T/L 3 17 0 full 4 null tables 17
+PASS checked 1980 paired cells, 60 table-radius records
