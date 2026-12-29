@@ -5,8 +5,8 @@ ids=np.arange(256)
 Z=ids[:,None]>>np.arange(8)&1
 pop=Z.sum(1)
 bits=1<<np.arange(8)
-def panels():
-    gen=np.random.default_rng(399)
+def panels(seed=399):
+    gen=np.random.default_rng(seed)
     for i in range(24):
         scores=gen.integers(5,size=(4,2,8))
         y,o=gen.integers(2,size=(2,8));c=gen.integers(1,5,size=8)
