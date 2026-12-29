@@ -1,7 +1,7 @@
 \ifdefined\journalpreview
-\documentclass[final,5p,twocolumn,authoryear]{elsarticle}
+\documentclass[final,5p,twocolumn,nonatbib]{elsarticle}
 \else
-\documentclass[preprint,12pt,authoryear]{elsarticle}
+\documentclass[preprint,12pt,nonatbib]{elsarticle}
 \fi
 \usepackage[T1]{fontenc}
 \usepackage{mathptmx,amsmath,amssymb,amsthm,booktabs,tabularx,microtype,xcolor,url,placeins}
@@ -10,7 +10,7 @@
 \providecommand{\doi}[1]{\url{https://doi.org/#1}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{corollary}{Corollary}
-\newcommand{\chart}[3]{\begin{figure*}[t]\centering\includegraphics[width=#1\linewidth]{#2.pdf}\caption{#3}\label{fig:#2}\end{figure*}}
+\newcommand{\chart}[3]{\begin{figure*}[t]\centering\includegraphics[width=#1\linewidth]{#2.pdf}\caption{#3 OpenAI Codex assisted with the drawing code.}\label{fig:#2}\end{figure*}}
 \newcommand{\tabstart}[2]{\begin{table*}[t]\centering\caption{#2}\label{#1}\small}
 \newcommand{\tabend}{\end{table*}}
 \setlength{\emergencystretch}{3em}

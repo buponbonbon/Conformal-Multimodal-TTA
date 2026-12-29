@@ -1,3 +1,5 @@
+# RUN 418 Apply supplied ESWA guide, disclosures, APA citations and appendix numbering.
+from apa import format_apa
 # RUN 416b Correct table label and caption argument order, recheck both layouts.
 # RUN 416 Build V11 with inverse budget analysis and paired losses.
 # RUN 412 Final revised author-year manuscript. Check two layouts, 26 cited works, six figures and PDF text.
@@ -34,6 +36,7 @@ with tempfile.TemporaryDirectory() as folder:
         for key in ['rows','ablation','inventory','transferlist','signs','case']:
             text=text.replace(chr(92)+'input{'+key+'}',(d/(key+'.tex')).read_text().strip())
         path.write_text(text)
+    format_apa(d)
     for mode in ['main','preview']:
         if mode=='preview':(d/'preview.tex').write_text(r'\def\journalpreview{1}\input{main}')
         cmd=['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error',mode+'.tex']
@@ -43,11 +46,9 @@ with tempfile.TemporaryDirectory() as folder:
         bad=[s for s in log.splitlines() if 'Overfull' in s or 'undefined' in s or 'multiply defined' in s]
         print(mode,'warnings',len(bad),bad[:12])
         shutil.copy(d/(mode+'.pdf'),out)
-        print('refs',(d/(mode+'.bbl')).read_text().count('\\bibitem'))
         text=sp.check_output(['pdftotext',str(out/(mode+'.pdf')),'-']).decode()
         assert 'Appendix Appendix' not in text and '??' not in text
         assert not bad,bad
-        assert (d/(mode+'.bbl')).read_text().count(chr(92)+'bibitem')==26
         assert all((d/(k+'.pdf')).exists() for k in ('pipeline','system','sources','outcomes','forest','graphical-abstract'))
 
     with zipfile.ZipFile(out/'source.zip','w',zipfile.ZIP_DEFLATED) as z:

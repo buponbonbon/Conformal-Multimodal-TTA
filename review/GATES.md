@@ -5,3 +5,5 @@ E409 hai sơ đồ vector một panel và biểu đồ dữ liệu, không đưa
 
 ## V11
 E414 exploratory only. Freeze E392b. Count strict tightening, positive versus zero closures, inverse target bounds for all targets 1–10. Require nested intervals, no infeasible crossing and exact accounting, report unresolved and unreachable separately. E415 compare adaptive against first on all positive grid points, all regimes, both cohorts. Report integrated count difference and worst individual loss. Equal source weighting, 20000 source bootstrap draws seed 415, descriptive only. Do not change the original superiority decision. E416 build both layouts with no unresolved references or overflow.
+
+E418+ Apply supplied ESWA guide. Require APA 7 CSL rendering of 26 references, no unresolved citations, anonymous author block, separate title template, 1–7 keywords, abstract <=250 words, 3–5 highlights <=85 characters, six separately exported figures with AI disclosures, appendix numbering and both builds. Hold repository deposit and all author declarations for human confirmation.
