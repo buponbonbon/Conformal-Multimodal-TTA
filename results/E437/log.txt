@@ -1,0 +1,5 @@
+32 66 37 115 0 7
+64 66 64 674 0 26
+128 66 66 794 3 25
+192 66 61 143 0 7
+PASS 3968 dual checks and matching rerun 264 cells
