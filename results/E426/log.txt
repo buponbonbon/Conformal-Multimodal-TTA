@@ -1,0 +1,2 @@
+main warnings 0 []
+FAILED AssertionError

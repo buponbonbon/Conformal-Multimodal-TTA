@@ -1,3 +1,4 @@
+# RUN 426 Build V12 with joint theorem, external price results, 28 references and five appendices.
 # RUN 418 Apply supplied ESWA guide, disclosures, APA citations and appendix numbering.
 from apa import format_apa
 # RUN 416b Correct table label and caption argument order, recheck both layouts.
@@ -54,4 +55,4 @@ with tempfile.TemporaryDirectory() as folder:
     with zipfile.ZipFile(out/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for f in d.iterdir():
             if f.suffix in ('.tex','.cls','.bst','.bib','.pdf','.txt') and f.name not in ('main.pdf','preview.pdf'):z.write(f,f.name)
-    print('PASS two layouts, 26 references, six figures and appendix cross-references')
+    print('PASS two layouts, 28 references, six figures and appendix cross-references')

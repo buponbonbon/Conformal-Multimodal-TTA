@@ -11,7 +11,7 @@ Budget & Ceiling & Split & Reserve & Split & Reserve & Exact zero\\\midrule
 
 The ceiling alone established 1,299 positive-budget optima. Across all budgets there were 1,301 ceiling matches, of which two occurred at zero spend. All 648 zero-budget optima are trivial because the only feasible action set is empty. A trivial optimum need not attain the full-action ceiling.
 
-With the same observed plans, the split test established 1,800 optima and reserving purchases established 1,830. With offline search the corresponding counts were 2,047 and 2,089. Hence the marginal gain from the reserve was 30 or 42 depending on the feasible plans. The gain from offline search was 247 or 259 depending on the bound. These effects overlap. Assigning the entire improvement of 289 to the reserve would overstate the contribution of the inequality. A further group relaxation tightened upper endpoints without closing another case and was excluded.
+With the same observed plans, the split test established 1,800 optima and reserving purchases established 1,830. With offline search the corresponding counts were 2,047 and 2,089. Hence the marginal gain from the reserve was 30 or 42 depending on the feasible plans. The gain from offline search was 247 or 259 depending on the bound. These effects overlap. Assigning the entire improvement of 289 to the reserve would overstate the contribution of the inequality. An early group relaxation with blind plans tightened upper endpoints without closing another case.
 
 \chart{.89}{outcomes}{Decomposition of the final counts. A positive-budget optimum can be zero. Each column totals 648. Small segments are included even when their labels would overlap.}
 
@@ -44,3 +44,23 @@ Total & 147 & 30 & 0 & 42 & 12\\\bottomrule
 \end{tabular}\tabend
 
 Table~\ref{tab:local11} separates impossibility from positive certification. All 30 additional fixed-plan matches ruled out even one verdict. Upper bounds tightened on all 18 sources, but additional positive matches after offline search arose on only seven. At error caps of 1, 5 and 10, respectively, the reserve tightened 9, 57 and 81 of 1,296 cases per cap. These concentrations are descriptive and do not establish a rule for selecting a future budget.
+
+\subsection{Joint certification with the same feasible plans}
+We held all offline plans and individual survivor sets fixed. Table~\ref{tab:joint} compares the joint test with the individual reserve baseline used in Figures~\ref{fig:outcomes} and~\ref{fig:sources}. The earlier group test without reserved purchases added no matches with blind plans. Repeating aggregation with the stronger offline plans and individual masks, but setting $R_j$ empty only in the aggregate inequalities, added 33 matches. All 33 were also closed by the joint reserve test. Neither weighting scheme guarantees dominance across variants. The empty-reserve control gave a smaller upper count in one cell without closing it.
+
+\tabstart{tab:joint}{Joint tests relative to the 2,089 individual matches. Tight counts lower upper endpoints. Control and joint count newly closed cases without and with hidden reserves in aggregation. Reduction sums decreases in upper counts.}
+\begin{tabular}{rrrrr}\toprule
+Budget & Tight & Control & Joint & Reduction\\\midrule
+128 & 58 & 11 & 15 & 85\\
+256 & 272 & 22 & 45 & 638\\
+512 & 288 & 0 & 6 & 591\\
+768 & 3 & 0 & 0 & 3\\
+1,024 and above & 0 & 0 & 0 & 0\\\midrule
+Total & 621 & 33 & 66 & 1,317\\\bottomrule
+\end{tabular}\tabend
+
+Unit weights closed 60 additional cases. Adding the second test raised this to 66 across 13 sources, all with strictly positive optima. Thus 2,155 cases were solved, of which 1,612 were positive. The summed gap fell from 5,293 to 3,976. At 512 units the gap decreased by 591 but only six more cases closed. The unresolved 1,733 cases preclude a general exactness claim.
+
+The larger change concerns planning for a target. Of the same 6,480 queries, 1,316 received higher lower endpoints and 662 more minimum grid budgets were identified. This raises the total from 1,016 to 1,678. A tighter count at one budget can exclude that price for several nested targets. These gains concern retrospective grid identification, not deployed cost reductions.
+
+We checked all 621 tightened cells using 9,929 subset inequalities evaluated at dual prices. This checks the arithmetic conditional on the individual masks. No exclusion contradicted the 3,930 existing small archive optima. On 48 further eight-row instances (seed 421), we counted wins and half ties directly for all binary completions, independent of rank arithmetic. Four comparisons used integer scores from 0 through 4. Binary labels and observation flags were drawn uniformly. Purchase and review costs alternated between $(5,1)$, $(1,5)$ and independent uniform prices from 1 to 5. For $e=1,3$ and $r=0,1$, no violation occurred across 49,152 plan checks and 4,888 integer budget checks.

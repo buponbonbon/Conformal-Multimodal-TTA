@@ -75,6 +75,7 @@ The adversary may also flip the first $r$ positive-weight initial rows, even if 
 \end{proof}
 Setting $q=0$ recovers the earlier split bound. The new maximum can only strengthen it. We compute fractional recovery using sorted gain per price and prefix sums. Prices 1--5 allow exact ordering by multiplying gains by 60 divided by price. Test each comparison separately and intersect survivors with the full-action ceiling. Their count upper bounds the portfolio optimum, since jointly feasible decisions must also be individually feasible. Individual feasibility need not imply joint feasibility.
 
+\input{shared}
 \paragraph{A feasible endpoint.}
 Start with the best observed policy count at each budget. For an offline search, sort surviving comparisons by the normalized shortfall of their directional loss against the margin. For this ranking use the positive part of the linear term before the quadratic allowance. The shortfall is the hidden loss plus the largest $e$ initial losses minus $h$. Divide by the maximum of one, the shortfall and the largest row loss. Try prefixes of the ordered comparisons larger than the initial count. Pool their normalized hidden losses and the normalized excess initial losses above the $(e+1)$st initial loss. When $r=1$, remove the largest initial contribution for each comparison. Sort actions by pooled gain per price and take an affordable prefix. Retain the best feasible count across candidates and preceding budgets. Only exact evaluation determines credit.
 
@@ -188,6 +189,7 @@ The final column of Table~\ref{tab:other} counts wins, ties and losses by table.
 
 Only 18 of the 24 primary contrasts cleared the positive lower-limit requirement. Vote disagreement can overlook rows with large differences in ranks but similar predicted classes. Conversely, the advantage of switching early from acquisition to review was indistinguishable from zero against purchase-first in all three primary regimes. The data do not support replacing that simple rule universally.
 
+\input{prices}
 \subsection{RQ5. Audit implementation and operating implications}
 For a completed archive, first ask whether the required count exceeds the full-action ceiling. If so, the review protocol must change. Otherwise compare a feasible plan with the budget-specific upper bound. When they meet, additional search at that budget cannot improve the count. For a prospective guarantee use the worst-case tree on small inputs. An apparent plateau of the feasible curve alone is insufficient evidence to stop.
 

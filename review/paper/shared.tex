@@ -1,0 +1,24 @@
+\subsection{Can the same purchases support several verdicts?}
+Two comparisons can each pass the budget test by relying on incompatible purchases. For example, suppose only one of two unit-price rows can be bought. If each comparison requires a different row, testing them separately admits two verdicts although the portfolio can attain only one.
+
+We use the classical surrogate constraint principle \citep{gl65,gl75}. The application-specific step is to derive row coefficients for a common purchase vector while letting each comparison have its own adverse completion. Write $g_{ji}$ and $h_j$ for the preceding weights and slack of comparison $j$. Let $R_j$ contain its $\min(e-r,|H|)$ heaviest hidden rows, breaking ties by index. Define
+\[
+ a_{ji}=g_{ji}\mathbf{1}_{i\notin R_j},\qquad
+ t_j=\sum_{i\in H}g_{ji}+P_{j,r}-h_j,
+\]
+where $P_{j,r}$ is the observed prefix for that comparison.
+
+\begin{theorem}
+Suppose a single plan with budget $B$ certifies every member of $J$. For any $w_j\ge0$ and price $\lambda\ge0$, let $v_i=\sum_{j\in J}w_j a_{ji}$. Then
+\[
+ \sum_{j\in J}w_jt_j\le
+ \lambda B+\sum_{i\in H}\max(0,v_i-\lambda c_i).
+\]
+\end{theorem}
+\begin{proof}
+For each comparison, charge the hidden rows that remain undisclosed and all its reserved rows, counting each once. Include its top $r$ initially observed rows. Ignore zero weights. This is a permitted adverse completion by the preceding proof. With purchase indicators $x_i$, the loss is at least $\sum_H g_{ji}+P_{j,r}-\sum_H a_{ji}x_i$. Certification therefore requires $\sum_H a_{ji}x_i\ge t_j$. Each inequality applies to the same $x$ because the plan must withstand every completion. Multiply by $w_j$ and sum. Write $v_ix_i=\lambda c_ix_i+(v_i-\lambda c_i)x_i$ and use $\sum_H c_ix_i\le B$ and $0\le x_i\le1$.
+\end{proof}
+
+We test subsets of the individual survivors in decreasing cardinality. Rejecting every subset of size $k+1$ proves an upper bound of $k$. Passing the test alone gives no feasible plan. For a fixed weight vector, sorting by $v_i/c_i$ gives the fractional purchase optimum. The dual price is the density of the first row extending beyond budget, or zero if all rows fit. We evaluate the inequality in integers using a common price denominator of 60 for costs 1 through 5.
+
+We first test unit weights. For a second test, sort each comparison's $a_{ji}/c_i$ in descending order and choose the first row $s$ whose cumulative cost reaches $B$, using the last if necessary. Set $w_j=\max(1,\lfloor10^6 c_s/\max(1,a_{js})\rfloor)$. This heuristic gives more weight to comparisons with lower marginal recovery. The validity of the inequality does not depend on its quality. A reverse cumulative minimum propagates valid upper bounds to smaller budgets. With $m$ survivors and $N$ hidden rows, exhaustive subset testing costs $O(2^m N(m+\log N))$ per budget for nonempty $H$. We use it for ten comparisons. For larger portfolios a partial search can reject individual subsets, but cannot exclude a cardinality if a subset remains untested.

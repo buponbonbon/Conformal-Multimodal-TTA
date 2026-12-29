@@ -14,5 +14,5 @@ def format_apa(d):
     for f in files:
         f.write_text(re.sub(pat,lambda m:mapping[m.groups()],f.read_text()))
     entries=re.split(r'\\bibitem\[\\citeproctext\]\{ref-[^}]+\}',refs.split(r'\end{CSLReferences}')[0])[1:]
-    assert len(entries)==26
+    assert len(entries)==28
     (d/'apa-refs.tex').write_text('\\section*{References}\n\\begingroup\\small\\raggedright\\sloppy\n'+''.join('\\par\\noindent\\hangindent=1.5em '+e.strip()+'\\par\\smallskip\n' for e in entries)+'\\endgroup\n')
