@@ -1,0 +1,97 @@
+[
+  [
+    "https://arxiv.org/pdf/2612.01729",
+    "c0a65b9ccecd5717d491cf815c643f8ac6a2e80383fc25a8802c5da87f36c69e",
+    "Certifying Remaining AUC with Selective Verification Peida Li School of Basic Medical Sciences, Peking University, Beijing, China arXiv:2612.01729v2 [cs.LG] 7 Dec 2026 Abstract We give finit"
+  ],
+  [
+    "https://arxiv.org/pdf/2504.18385",
+    "0dd4369fc6189a978d2f9330f4a269f95ff83070ae3f5e02c5e90e5262253da1",
+    "arXiv:2504.18385v1 [cs.LG] 25 Apr 2025 Model Evaluation in the Dark: Robust Classifier Metrics with Missing Labels Danial Dervovic J.P. Morgan AI Research 315 Argyle Street, Glasgow, UK dani"
+  ],
+  [
+    "https://arxiv.org/pdf/2609.18622",
+    "c6826c102dca9dcde74dac2d7debd8212d31ed6a49712978b59f459d7b09647e",
+    "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction Tetsuji Kuboyama Computer Centre, Gakushuin University ori-cs.arxiv@tk.cc.gakushuin.ac.jp arXiv:2609"
+  ],
+  [
+    "https://api.crossref.org/works/10.1016/j.eswa.2023.122842",
+    [
+      "FAL-CUR: Fair Active Learning using Uncertainty and Representativeness on Fair Clustering"
+    ],
+    "122842",
+    [
+      "Fajri",
+      "Saxena",
+      "Pei",
+      "Pechenizkiy"
+    ]
+  ],
+  [
+    "https://api.crossref.org/works/10.1038/s41467-022-28818-3",
+    [
+      "Active label cleaning for improved dataset quality under resource constraints"
+    ],
+    null,
+    [
+      "Bernhardt",
+      "Castro",
+      "Tanno",
+      "Schwaighofer",
+      "Tezcan",
+      "Monteiro",
+      "Bannur",
+      "Lungren",
+      "Nori",
+      "Glocker",
+      "Alvarez-Valle",
+      "Oktay"
+    ]
+  ],
+  [
+    "https://api.crossref.org/works/10.1007/s10994-024-06603-1",
+    [
+      "Active model selection: A variance minimization approach"
+    ],
+    "8327-8345",
+    [
+      "Hara",
+      "Matsuura",
+      "Honda",
+      "Ito"
+    ]
+  ],
+  [
+    "https://api.crossref.org/works/10.1007/11811220_30",
+    [
+      "Enumerating Minimal Explanations by Minimal Hitting Set Computation"
+    ],
+    "354-365",
+    [
+      "Satoh",
+      "Uno"
+    ]
+  ],
+  [
+    "https://api.datacite.org/dois/10.5281/zenodo.23812960",
+    [
+      {
+        "title": "Certified Model Ranking under Limited Label Errors"
+      }
+    ],
+    null,
+    []
+  ],
+  [
+    "https://zenodo.org/api/records/23812960",
+    "HTTP Error 403: Forbidden"
+  ],
+  [
+    "https://www.sciencedirect.com/journal/expert-systems-with-applications/publish/guide-for-authors",
+    "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  ],
+  [
+    "https://link.springer.com/content/pdf/10.1007/11811220_30.pdf",
+    "HTTP Error 503: Service Unavailable"
+  ]
+]
