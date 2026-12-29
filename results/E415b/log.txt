@@ -1,0 +1,1 @@
+PASS 6480 independent inverse checks with exact zero endpoint
