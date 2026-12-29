@@ -1,4 +1,4 @@
-Budget bounds show when more labels cannot settle an AUROC comparison.
 The audit separates advance guarantees from hindsight optima.
-Exact bounds meet in 2,089 of 3,888 positive-budget cases.
-Buying before reviewing remains a competitive strategy on 12 further tables.
+Joint purchase constraints certify 66 more positive optima across 13 sources.
+The minimum grid budget is identified for 1,678 of 6,480 target queries.
+Buying before reviewing remains competitive under three simulated price ratios.
