@@ -1,0 +1,24 @@
+fivethirtyeight/bechdel 5dde01fb7db72d4adc0e6f6ade54b422c37a0795b07079b183bcd9dc04bbb2c7
+predictors ['year', 'budget', 'domgross', 'intgross', 'budget_2013', 'domgross_2013', 'intgross_2013']
+pscl/bioChemists cbb563e1191d757cfb0fca37d8f6f2d2b629a7ba1c262cd8085d7353515c9c02
+predictors ['art', 'fem', 'kid5', 'phd', 'ment']
+mlmRev/Contraception dd76de5f4f1fb57081b01ef0f81581cd928ad545d13feb8bf7d337d71e690034
+predictors ['district', 'livch', 'age', 'urban']
+Stat2Data/MathPlacement 856fd5fa2afcfde2ae3ab4dd7277aa0f0350057d4c3d219bcb23ffc79cdafe70
+predictors ['Gender', 'PSATM', 'SATM', 'ACTM', 'Rank', 'Size', 'GPAadj', 'PlcmtScore', 'Recommends', 'Course']
+modeldata/credit_data acd2b41f7923a4b7e2264e6b9ae2eff8f3e8f9ba3080fb6967df1cfec9568cac
+predictors ['Seniority', 'Home', 'Time', 'Age', 'Marital', 'Records', 'Job', 'Expenses', 'Income', 'Assets', 'Debt', 'Amount', 'Price']
+AER/RecreationDemand 9b2ce45d287b70917f78f689949c0213abd208b054be73511bc81e6dd38c5572
+predictors ['trips', 'quality', 'income', 'userfee', 'costC', 'costS', 'costH']
+modeldata/mlc_churn 58f21b63c526bded47dd6df9d58d03b11611d3ad628c2aa5e353f3abb8d51a9c
+predictors ['state', 'account_length', 'area_code', 'international_plan', 'voice_mail_plan', 'number_vmail_messages', 'total_day_minutes', 'total_day_calls', 'total_day_charge', 'total_eve_minutes', 'total_eve_calls', 'total_eve_charge', 'total_night_minutes', 'total_night_calls', 'total_night_charge', 'total_intl_minutes', 'total_intl_calls', 'total_intl_charge', 'number_customer_service_calls']
+modeldata/cat_adoption 666b27a79fd7a2cf4f2f8b15836d695df6cd7c92a655ed04c185ea689d26d286
+predictors ['sex', 'neutered', 'intake_condition', 'intake_type', 'latitude', 'longitude', 'black', 'brown', 'brown_tabby', 'calico', 'cream', 'gray', 'gray_tabby', 'orange', 'orange_tabby', 'tan', 'tortie', 'white']
+openintro/satgpa 785be55b4748beb70412fe60a475415a38e2efea6943afa4d5fffd65d0cbefec
+predictors ['sat_v', 'sat_m', 'sat_sum', 'hs_gpa', 'fy_gpa']
+stevedata/anes_vote84 c3506b72d976d2fda13631c78b220d19a2a16bfb546d84969f5446ad10cc23cb
+predictors ['stateabb', 'age', 'educ', 'female', 'south', 'polint', 'govrace']
+insuranceData/AutoBi ca9ccaea3f729632fb71aa92d03ade74731bcc970232e5bdb10cfd6715b9f1c2
+predictors ['CLMSEX', 'MARITAL', 'CLMINSUR', 'SEATBELT', 'CLMAGE', 'LOSS']
+carData/WVS size or class gate
+PASS 11 tables 11 meet gate 228 of 264 tightened, first 106 gain 1726
