@@ -1,8 +1,9 @@
+# RUN 431b Import project paths before portfolio and replay the same capacity checks.
 # RUN 431 Recompute all scaling bounds with independent capacity checks.
 import pandas as pd
 from pathlib import Path
-from portfolio import contrasts
 from joint12 import *
+from portfolio import contrasts
 from count13 import count13
 checks=0
 def verify(a,t,c,w,B,cost):
