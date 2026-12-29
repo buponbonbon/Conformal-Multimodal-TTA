@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E401 DONE · PASS 1908 new cells, strict gains 2 and both prior examples
+
 - E400 DONE · PASS renewals, consistent conditioning, lost verdicts, reversals [52224, 26112, 11344, 656]
 
 - E399 DONE · PASS 384 single verdict optima, relaxed false positives 259 of 7632
@@ -837,6 +839,7 @@
 | E398 | DONE | PASS standalone LaTeX text identical, example verified, 12 source hashes and 15 review files |
 | E399 | DONE | PASS 384 single verdict optima, relaxed false positives 259 of 7632 |
 | E400 | DONE | PASS renewals, consistent conditioning, lost verdicts, reversals [52224, 26112, 11344, 656] |
+| E401 | DONE | PASS 1908 new cells, strict gains 2 and both prior examples |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -910,6 +913,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E401 · 2026-12-29T11:06:20Z · v10 · DONE
+
+Base 247234d, Python 3.12.14, python v10/tree.py 401 → results/E401/. Union budget bound. Independent backwards recursion, all grid budgets plus two strict V8 trees. Theo v10/GATES.md.
+
+PASS 1908 new cells, strict gains 2 and both prior examples
+
 
 ### E400 · 2026-12-29T11:05:51Z · v10 · DONE
 
