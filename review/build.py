@@ -1,3 +1,4 @@
+# RUN 426c Clarify that figures 3 and 4 precede joint tests and recheck typography.
 # RUN 426b Fix duplicated appendix prefix, align highlights and conclusion with joint test.
 # RUN 426 Build V12 with joint theorem, external price results, 28 references and five appendices.
 # RUN 418 Apply supplied ESWA guide, disclosures, APA citations and appendix numbering.
