@@ -1,0 +1,3 @@
+raised 1316 new exact 662
+sum gap 5293 3976 exact 2155 positive 1612
+PASS 6480 queries and 3888 endpoints
