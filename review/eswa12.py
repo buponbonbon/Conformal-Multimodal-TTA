@@ -1,3 +1,4 @@
+# RUN 427b Match the replay directory prefix required by experiment scripts and validate extracted package.
 # RUN 427 Verify ESWA files and independent LaTeX rebuild, separate author template and internal material.
 import re,zipfile,sys,subprocess,tempfile
 from pathlib import Path
@@ -38,8 +39,8 @@ with tempfile.TemporaryDirectory() as folder,zipfile.ZipFile(out/'V12.zip') as z
     assert z.testzip() is None
     z.extractall(folder)
     root=Path(folder)/'internal'
-    (root/'results/replay').mkdir()
+    (root/'results/Ereplay').mkdir()
     for script in ['exact12','invert12']:
         subprocess.run([sys.executable,'review/'+script+'.py','replay'],cwd=root,check=True)
-    assert (root/'results/replay/inverse.csv').read_bytes()==(root/'results/E425/inverse.csv').read_bytes()
+    assert (root/'results/Ereplay/inverse.csv').read_bytes()==(root/'results/E425/inverse.csv').read_bytes()
 print('PASS independent builds, abstract',n,'words, keywords',k,'highlights',len(lines),'max characters',max(map(len,lines)),'six embedded-font figures')

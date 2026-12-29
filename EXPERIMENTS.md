@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E427b DONE · PASS independent builds, abstract 199 words, keywords 5 highlights 4 max characters 81 six embedded-font figures
+
 - E427 FAILED · FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/invert12.py', 'replay']' returned n
 
 - E426c DONE · PASS two layouts, 28 references, six figures and appendix cross-references
@@ -936,6 +938,7 @@
 | E426b | DONE | PASS two layouts, 28 references, six figures and appendix cross-references |
 | E426c | DONE | PASS two layouts, 28 references, six figures and appendix cross-references |
 | E427 | FAILED | FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/invert12.py', 'replay']' returned n |
+| E427b | DONE | PASS independent builds, abstract 199 words, keywords 5 highlights 4 max characters 81 six embedded-font figures |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1009,6 +1012,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E427b · 2026-12-29T15:38:02Z · review · DONE
+
+Base a7e0feb, Python 3.12.14, python review/eswa12.py 427b → results/E427b/. Match the replay directory prefix required by experiment scripts and validate extracted package. Theo review/GATES.md.
+
+PASS independent builds, abstract 199 words, keywords 5 highlights 4 max characters 81 six embedded-font figures
+
 
 ### E427 · 2026-12-29T15:37:37Z · review · FAILED
 
