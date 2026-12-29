@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E431 FAILED · FAILED ModuleNotFoundError: No module named 'portfolio'
+
 - E430 DONE · PASS hybrid new 20 positive 20
 
 - E429 DONE · PASS 190 pairs 134 of 144 median 4.048 ms
@@ -948,6 +950,7 @@
 | E428 | DONE | PASS 49152 plans 4676 budget checks and zero false exclusions |
 | E429 | DONE | PASS 190 pairs 134 of 144 median 4.048 ms |
 | E430 | DONE | PASS hybrid new 20 positive 20 |
+| E431 | FAILED | FAILED ModuleNotFoundError: No module named 'portfolio' |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1021,6 +1024,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E431 · 2026-12-29T20:36:15Z · review · FAILED
+
+Base c9e5a6e, Python 3.12.14, python review/check13.py 431 → results/E431/. Recompute all scaling bounds with independent capacity checks. Theo review/GATES.md.
+
+FAILED ModuleNotFoundError: No module named 'portfolio'
+
 
 ### E430 · 2026-12-29T20:35:44Z · review · DONE
 
