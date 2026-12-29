@@ -1,0 +1,22 @@
+DAAG/headInjury size or class gate
+DAAG/mifem 476c7a4317cdd8bbaf460d1a2eca39554f8c335e70bbfd4664cfa7cd1ef5155b
+predictors ['age', 'yronset', 'premi', 'smstat', 'diabetes', 'highbp', 'hichol', 'angina', 'stroke']
+COUNT/azpro 96fe9300283f632ab29db701e87377656f53bf2ff61be57bae4f82d6f051e303
+predictors ['los', 'sex', 'age75', 'admit', 'hospital']
+Ecdat/Computers 9cfb2d536ea8071941ee43b4765ed857585eefe0db662b1faedf41cd671e7301
+predictors ['price', 'speed', 'hd', 'ram', 'screen', 'cd', 'multi', 'ads', 'trend']
+mosaicData/HELPrct d2f10f093195196a2b6b79af5ebbec94d60b9045c2c56a4e53dc8d434e00ce61
+predictors ['age', 'anysubstatus', 'anysub', 'cesd', 'd1', 'daysanysub', 'dayslink', 'drugrisk', 'e2b', 'female', 'sex', 'g1b', 'i1', 'i2', 'indtot', 'linkstatus', 'link', 'mcs', 'pcs', 'pss_fr', 'racegrp', 'satreat', 'sexrisk', 'substance', 'treat', 'avg_drinks', 'max_drinks', 'hospitalizations']
+mosaicData/SaratogaHouses 6bbdaa99a9428b83a5638a44db3c71e0a7035ce6dee39921cbc7a2f71e71e51a
+predictors ['price', 'lotSize', 'age', 'landValue', 'livingArea', 'pctCollege', 'bedrooms', 'fireplaces', 'bathrooms', 'rooms', 'heating', 'fuel', 'sewer', 'waterfront', 'newConstruction']
+causaldata/close_college 4889237dbcde9f22bb09573ee698f2949810a602702b5f0b8284bd386ea01a5f
+predictors ['educ', 'black', 'smsa', 'south', 'married', 'exper', 'lwage']
+carData/CES11 42cab9306f829925f058cb5c19d7605583d47dc59bcc65852bce909c604d8bad
+predictors ['province', 'population', 'weight', 'gender', 'abortion', 'importance', 'education']
+carData/BEPS 50fa4b894ee0083a784617b006364df8433190d14bd18ce2b0e515e71c2fe96d
+predictors ['vote', 'age', 'economic.cond.national', 'economic.cond.household', 'Blair', 'Hague', 'Kennedy', 'Europe', 'political.knowledge']
+openintro/births14 0b4ded0985bd058badcc5c0c3afe15f47d42aff5303135f9988b18c409608636
+predictors ['fage', 'mage', 'mature', 'weeks', 'premie', 'visits', 'gained', 'weight', 'lowbirthweight', 'sex', 'marital', 'whitemom']
+openintro/acs12 e3065a8e290ca0bdf5ff0b0bc498251e15cd34b6dc1ce562e68f63460e54f82c
+predictors ['income', 'employment', 'hrs_work', 'race', 'age', 'gender', 'citizen', 'time_to_work', 'lang', 'edu', 'disability', 'birth_qrtr']
+HOLD 0 of 9 adjusted contrasts 10 tables 1680 checks
