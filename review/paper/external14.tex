@@ -1,0 +1,27 @@
+\subsection{RQ6. Does the count bound transfer to unseen tables?}
+An auditor deciding whether to fund a target needs to know whether a tighter upper bound persists away from the development tables. We froze the 16-iteration procedure and the source list before evaluating outcomes. A strict decrease from $U$ to $V$ excludes the integer targets $V+1,\ldots,U$ at that budget. We counted decreases before propagating information across budgets. This tests the informativeness of the bound, independently of which acquisition policy wins.
+
+We nominated twelve further Rdatasets tables by schema and applied the same size and binary-class screens as in the price study. Eleven qualified. We retained all eleven and did not replace WVS. Using the same forest protocol, we formed all 190 unordered pairs with the lower model index first. For each table we varied the disclosure and price seed (436, 437, 438), the error caps ($(1,0)$ and $(3,1)$) and the budget (32, 64, 128 and 192). Each seed disclosed 179 of 256 rows and assigned uniform integer review prices from 1 to 3 and purchase prices from 2 to 5. These prices are simulated.
+
+We required at least eight tables, strict decreases in at least 10\% of all cases and the same rate on at least half the tables. These are engineering acceptance criteria. Repeated budgets and seeds on one table are dependent. The comparison uses the individual reserve bound on the same masks. We also required that no upper bound fall below the count certified by a feasible prefix ordered by aggregate absolute rank differences per unit price.
+
+\tabstart{tab:external14}{Transfer at 190 pairs. Each table supplies 24 cases. First and full count decreases after one and up to 16 iterations. Targets sums newly excluded integer counts across cases.}
+\begin{tabular}{lrrr}\toprule
+Table & First & Full & Targets\\\midrule
+RecreationDemand & 12 & 21 & 209\\
+MathPlacement & 7 & 22 & 198\\
+bechdel & 15 & 21 & 179\\
+AutoBi & 0 & 24 & 117\\
+Contraception & 10 & 19 & 134\\
+cat\_adoption & 12 & 21 & 193\\
+credit\_data & 12 & 21 & 141\\
+mlc\_churn & 10 & 14 & 85\\
+satgpa & 12 & 21 & 182\\
+bioChemists & 12 & 20 & 168\\
+anes\_vote84 & 4 & 24 & 120\\\midrule
+Total & 106 & 228 & 1,726\\\bottomrule
+\end{tabular}\tabend
+
+The count bound improved 228 of 264 cases (86.4\%). The least responsive table still improved in 14 of 24 cases (Table~\ref{tab:external14}). Updating the multipliers mattered most on AutoBi, where the initial weights improved no case and subsequent iterations improved all 24. The upper count fell by 6.54 verdicts on average over all cases. The 1,726 excluded targets include repeated questions under different budgets and seeds. They do not measure cost savings, exact optima or independent observations. This study holds the model family fixed and does not establish transfer to other ranking algorithms.
+
+No bound contradicted the feasible prefix. An independent extrema implementation agreed on all 264 prefix evaluations. A second run matched the source hashes and both result tables, with 3,968 fractional recovery values checked by a separate integer price calculation. These checks reuse the same model fits and test arithmetic and reproducibility.

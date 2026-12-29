@@ -1,3 +1,4 @@
+# RUN 438 Build both V14 layouts and verify six research questions and RQ6 table.
 # RUN 434 Build V13 in both layouts with 30 citations and scaling evidence.
 # RUN 426c Clarify that figures 3 and 4 precede joint tests and recheck typography.
 # RUN 426b Fix duplicated appendix prefix, align highlights and conclusion with joint test.
@@ -51,6 +52,7 @@ with tempfile.TemporaryDirectory() as folder:
         print(mode,'warnings',len(bad),bad[:12])
         shutil.copy(d/(mode+'.pdf'),out)
         text=sp.check_output(['pdftotext',str(out/(mode+'.pdf')),'-']).decode()
+        assert "RQ6" in text and "1,726" in text and "six research questions" in " ".join(text.split())
         assert 'Appendix Appendix' not in text and '??' not in text
         assert not bad,bad
         assert all((d/(k+'.pdf')).exists() for k in ('pipeline','system','sources','outcomes','forest','graphical-abstract'))
