@@ -1,0 +1,10 @@
+https://api.crossref.org/works/10.1287/opre.23.3.434 {'title': ['Surrogate Constraint Duality in Mathematical Programming'], 'page': '434-451', 'volume': '23', 'issue': '3', 'published': {
+https://api.crossref.org/works/10.1287/opre.13.6.879 {'title': ['A Multiphase-Dual Algorithm for the Zero-One Integer Programming Problem'], 'page': '879-919', 'volume': '13', 'issue': '6'
+https://api.crossref.org/works/10.1007/11811220_30 {'title': ['Enumerating Minimal Explanations by Minimal Hitting Set Computation'], 'page': '354-365', 'published': {'date-parts': [[200
+https://link.springer.com/content/pdf/10.1007/11811220_30.pdf HTTP Error 404: Not Found
+https://zenodo.org/api/records/23812960 HTTP Error 403: Forbidden
+https://zenodo.org/records/23812960 HTTP Error 403: Forbidden
+https://api.datacite.org/dois/10.5281/zenodo.23812960 The read operation timed out
+https://api.openalex.org/works/https://doi.org/10.1007/11811220_30 {'title': 'Enumerating Minimal Explanations by Minimal Hitting Set Computation', 'open_access': {'is_oa': False, 'oa_status': 'closed',
+https://api.crossref.org/works/10.1007/s10107-020-01547-7 HTTP Error 404: Not Found
+Screened 9 URLs. No assertion of priority.

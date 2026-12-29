@@ -1,0 +1,125 @@
+{
+  "https://api.crossref.org/works/10.1287/opre.23.3.434": {
+    "title": [
+      "Surrogate Constraint Duality in Mathematical Programming"
+    ],
+    "page": "434-451",
+    "volume": "23",
+    "issue": "3",
+    "published": {
+      "date-parts": [
+        [
+          1975,
+          6
+        ]
+      ]
+    },
+    "abstract": "<jats:p> This paper presents a unified development of a surrogate duality theory that is applicable to problems in which Lagrangean duality gaps limit the usefulness of standard duality approaches. A surrogate dual is created by generating a single constraint to replace the original problem constraints, rather than by absorbing these constraints into the objective function as in the Lagrangean. We give necessary and sufficient conditions for optimality both with and without the imposition of complementary slackness, and also consider a related \u201coverestimating\u201d surrogate that may be used in a strategy to bracket the optimal value of the primal. The optimality conditions invite direct comparison with those for Lagrangean duality, demonstrating not only that the surrogate approach yields smaller duality gaps than the Lagrangean (as first observed by Greenberg and Pierskalla), but also giving a precise characterization of the manner and extent to which this occurs. Concepts of parametric and relative subgradients, paralleling (and generalizing) the concept of the subgradient of ordinary duality theory, lead to easily stated results that encompass both surrogate and Lagrangean duality, as well as their composite, in a single framework. </jats:p>",
+    "author": [
+      {
+        "given": "Fred",
+        "family": "Glover",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Colorado, Boulder, Colorado"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works/10.1287/opre.13.6.879": {
+    "title": [
+      "A Multiphase-Dual Algorithm for the Zero-One Integer Programming Problem"
+    ],
+    "page": "879-919",
+    "volume": "13",
+    "issue": "6",
+    "published": {
+      "date-parts": [
+        [
+          1965,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:p> Following a line of approach recently applied to the 0-1 integer programming problem with some success by Egon Balas, the algorithm of this paper is based upon an underlying tree-search structure upon which a series of tests is superimposed to exclude large portions of the tree of all possible 0-1 solutions from examination. In our method, the specific design of the enumeration and tests, supplemented by the use of a special type of constraint called a \u201csurrogate constraint,\u201d results in an algorithm that appears to be quite efficient in relation to other algorithms currently available for solving the 0-1 integer programming problem. Early indications of efficiency must, however, be regarded as suggestive rather than conclusive, due to the limited range and size of problems so far examined. Following the analytical development of the method, three example problems are solved in detail with the Multiphase-Dual Algorithm to illustrate various aspects of its application. An extension of the algorithm to the general integer programming problem in bounded variables is briefly sketched in a concluding section. </jats:p>",
+    "author": [
+      {
+        "given": "Fred",
+        "family": "Glover",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Carnegie Institute of Technology, Pittsburgh, Pennsylvania"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works/10.1007/11811220_30": {
+    "title": [
+      "Enumerating Minimal Explanations by Minimal Hitting Set Computation"
+    ],
+    "page": "354-365",
+    "published": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Ken",
+        "family": "Satoh",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Takeaki",
+        "family": "Uno",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  "https://link.springer.com/content/pdf/10.1007/11811220_30.pdf": "HTTP Error 404: Not Found",
+  "https://zenodo.org/api/records/23812960": "HTTP Error 403: Forbidden",
+  "https://zenodo.org/records/23812960": "HTTP Error 403: Forbidden",
+  "https://api.datacite.org/dois/10.5281/zenodo.23812960": "The read operation timed out",
+  "https://api.openalex.org/works/https://doi.org/10.1007/11811220_30": {
+    "title": "Enumerating Minimal Explanations by Minimal Hitting Set Computation",
+    "open_access": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  "https://api.crossref.org/works/10.1007/s10107-020-01547-7": "HTTP Error 404: Not Found"
+}
