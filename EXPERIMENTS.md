@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E409b DONE · PASS four vector figures. 1301 ceiling matches include two zero-budget matches, leaving 1299.
+
 - E409 DONE · PASS four vector figures. 1301 ceiling matches include two zero-budget matches, leaving 1299.
 
 - E408 DONE · PASS 3888 positive cells, 10 source deletion analyses
@@ -864,6 +866,7 @@
 | E407 | DONE | PASS independent paper rebuild, A-E totals and archive 38 files |
 | E408 | DONE | PASS 3888 positive cells, 10 source deletion analyses |
 | E409 | DONE | PASS four vector figures. 1301 ceiling matches include two zero-budget matches, leaving 1299. |
+| E409b | DONE | PASS four vector figures. 1301 ceiling matches include two zero-budget matches, leaving 1299. |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -937,6 +940,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E409b · 2026-12-29T15:02:36Z · review · DONE
+
+Base 1bb384a, Python 3.12.14, python review/figures.py 409b → results/E409b/. Improve spacing and connect the server validation path. Same empirical inputs. Theo review/GATES.md.
+
+PASS four vector figures. 1301 ceiling matches include two zero-budget matches, leaving 1299.
+
 
 ### E409 · 2026-12-29T15:02:06Z · review · DONE
 

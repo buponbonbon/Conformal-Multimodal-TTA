@@ -1,3 +1,4 @@
+# RUN 409b Improve spacing and connect the server validation path. Same empirical inputs.
 # RUN 409 Two single-panel vector diagrams and two new empirical figures. Reconcile baseline with zero-budget records.
 from pathlib import Path
 import sys,numpy as np,pandas as pd
@@ -26,7 +27,7 @@ def bar(y,s):
 def save(name):
     fig.savefig(out/(name+'.pdf'));fig.savefig('/tmp/'+name+'.png',dpi=82);plt.close()
 canvas()
-bar(.27,'01     Evidence available to the auditor')
+bar(.27,'Evidence available to the auditor')
 for x,t,u in [(1.56,'Paired ranks','ties get midranks'),(4.52,'Visible labels','initial set O'),(7.48,'Action prices','buy or review'),(10.44,'Error limits','total e, reviewed r')]:
     box(x,1.08,2.78,.77,t,u,style=0)
     link((x,1.465),(x,1.73),(6,1.73),arrow=False)
@@ -59,15 +60,16 @@ box(1.83,2.54,3.32,.74,'History or plan','GET by cursor or ID')
 link((3.49,2.54),(3.83,2.54));link((1.83,2.17),(1.83,1.52),c=teal)
 box(10.17,2.54,3.32,.74,'Reject request','invalid access or data',sand,rust)
 link((8.17,2.54),(8.51,2.54),c=rust)
-bar(3.35,'02     Independent server computation     /     rank sums')
+link((6,2.91),(6,3.34),(1.83,3.34),(1.83,3.74))
+txt(8.97,3.34,'02    Server verification by rank sums',11,ink,True)
 for x,t,u in [(1.83,'Rank differences','integer margin F'),(6,'Reversal masks','minimal difference sets'),(10.17,'Rebuild curves','all budgets and ties')]:
     box(x,4.13,3.32,.78,t,u)
 link((3.49,4.13),(4.34,4.13));link((7.66,4.13),(8.51,4.13))
 link((10.17,4.52),(10.17,4.99),(7.6,4.99))
-ax.add_patch(Polygon([(4.4,4.99),(6,4.4),(7.6,4.99),(6,5.58)],fc='white',ec=ink,lw=1.4,zorder=4))
+ax.add_patch(Polygon([(4.4,4.99),(6,4.59),(7.6,4.99),(6,5.45)],fc='white',ec=ink,lw=1.4,zorder=4))
 txt(6,4.99,'Exact match?',12,ink,True)
 link((4.4,4.99),(3.48,4.99),c=rust);box(1.83,4.99,3.3,.59,'Mismatch • no write',fill=sand,edge=rust)
-link((6,5.58),(6,5.91),c=teal)
+link((6,5.45),(6,5.91),c=teal)
 box(6,6.27,3.4,.72,'Atomic write','packet and signed event',pale,teal)
 for y in [6.02,6.53]:ax.add_patch(Ellipse((1.83,y),3.15,.38,ec=ink,fc=sky))
 ax.add_patch(Rectangle((.255,6.02),3.15,.51,fc=sky,ec=ink))
