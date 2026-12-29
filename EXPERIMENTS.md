@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E427 FAILED · FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/invert12.py', 'replay']' returned n
+
 - E426c DONE · PASS two layouts, 28 references, six figures and appendix cross-references
 
 - E426b DONE · PASS two layouts, 28 references, six figures and appendix cross-references
@@ -933,6 +935,7 @@
 | E426 | FAILED | FAILED AssertionError |
 | E426b | DONE | PASS two layouts, 28 references, six figures and appendix cross-references |
 | E426c | DONE | PASS two layouts, 28 references, six figures and appendix cross-references |
+| E427 | FAILED | FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/invert12.py', 'replay']' returned n |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1006,6 +1009,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E427 · 2026-12-29T15:37:37Z · review · FAILED
+
+Base 6e87d88, Python 3.12.14, python review/eswa12.py 427 → results/E427/. Verify ESWA files and independent LaTeX rebuild, separate author template and internal material. Theo review/GATES.md.
+
+FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/invert12.py', 'replay']' returned n
+
 
 ### E426c · 2026-12-29T15:36:47Z · review · DONE
 

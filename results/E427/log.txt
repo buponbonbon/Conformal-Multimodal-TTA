@@ -1,0 +1,2 @@
+PASS 49152 plans 4888 budget checks and zero false exclusions
+FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/invert12.py', 'replay']' returned n

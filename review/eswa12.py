@@ -1,0 +1,45 @@
+# RUN 427 Verify ESWA files and independent LaTeX rebuild, separate author template and internal material.
+import re,zipfile,sys,subprocess,tempfile
+from pathlib import Path
+d=Path('results/E426c')
+out=Path('results/E'+sys.argv[1])
+front=Path('review/paper/front.tex').read_text()
+def env(name):
+    return front.split('\\begin{'+name+'}')[1].split('\\end{'+name+'}')[0]
+n=len(env('abstract').split())
+k=len(env('keyword').split('\\sep'))
+lines=['- '+x for x in Path('review/paper/highlights.txt').read_text().splitlines()]
+assert n<=250 and 1<=k<=7 and 3<=len(lines)<=5 and max(map(len,lines))<=85
+assert '\\author{' not in front
+with tempfile.TemporaryDirectory() as folder,zipfile.ZipFile(out/'V12.zip','w',zipfile.ZIP_DEFLATED) as z:
+    with zipfile.ZipFile(d/'source.zip') as source: source.extractall(folder)
+    for mode in ['main','preview']:
+        subprocess.run(['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error',mode+'.tex'],cwd=folder,check=True,stdout=subprocess.DEVNULL)
+        def text(f):return subprocess.check_output(['pdftotext',str(f),'-'])
+        assert text(Path(folder)/(mode+'.pdf'))==text(d/(mode+'.pdf'))
+    assert text(d/'preview.pdf').count(b'OpenAI Codex')==7
+    z.write(d/'preview.pdf','anonymous/preview.pdf')
+    z.write(d/'source.zip','anonymous/source.zip')
+    z.writestr('anonymous/highlights.txt','\n'.join(lines)+'\n')
+    for i,name in zip(['1','2','3','4','5','C.1'],['pipeline','system','outcomes','sources','forest','graphical-abstract']):
+        f=Path(folder)/(name+'.pdf')
+        fonts=subprocess.check_output(['pdffonts',str(f)],text=True).splitlines()[2:]
+        assert fonts and all(row.split()[-5]=='yes' for row in fonts)
+        z.write(f,'anonymous/Figure_'+i+'.pdf')
+    z.write('review/title-page.tex','author-only/title-page.tex')
+    z.write('review/V12.md','README.md')
+    for name in ['ESWA11.md','joint12.py','bench12.py','dual12.py','exact12.py','stress12.py','invert12.py','inverse.py','paired11.py','check11.py']:
+        z.write('review/'+name,'internal/review/'+name)
+    for pat in ['E420/*.csv','E421/log.txt','E422/*.csv','E422/log.txt','E423/*.csv','E423/log.txt','E424/sources.json','E425/*.csv','E244/fit.txt','E245/*_10.json','E382/exact.csv','E414/*.csv','E415/*.csv','E383/blind.csv','E391b/blind.csv','E392b/bounds.csv','E411/sources.json']:
+        for f in Path('results').glob(pat):z.write(f,'internal/'+str(f))
+    for path in 'v8/upper.py v8/independent.py v8/nested.py v8/bounds.cpp v8/blind.py v3/data.py v10/improve9lib.py budgetlab/portfolio.py budgetlab/checkproof.py budgetlab/envelope.py budgetlab/tangent.py budgetlab/ceiling.py budgetlab/prelabel.py budgetlab/fit244.py'.split():
+        z.write(path,'internal/'+path)
+with tempfile.TemporaryDirectory() as folder,zipfile.ZipFile(out/'V12.zip') as z:
+    assert z.testzip() is None
+    z.extractall(folder)
+    root=Path(folder)/'internal'
+    (root/'results/replay').mkdir()
+    for script in ['exact12','invert12']:
+        subprocess.run([sys.executable,'review/'+script+'.py','replay'],cwd=root,check=True)
+    assert (root/'results/replay/inverse.csv').read_bytes()==(root/'results/E425/inverse.csv').read_bytes()
+print('PASS independent builds, abstract',n,'words, keywords',k,'highlights',len(lines),'max characters',max(map(len,lines)),'six embedded-font figures')
