@@ -1,0 +1,5 @@
+main warnings 0 []
+refs 26
+preview warnings 0 []
+refs 26
+PASS two layouts, 26 references, six figures and appendix cross-references

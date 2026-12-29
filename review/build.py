@@ -1,3 +1,4 @@
+# RUN 412 Final revised author-year manuscript. Check two layouts, 26 cited works, six figures and PDF text.
 # RUN 410b Expand generated table rows inline before booktabs rules.
 # RUN 410 Build ESWA author-year manuscript with four appendices and source-derived tables. Inspect both layouts.
 import sys,tempfile,shutil,subprocess as sp,re,zipfile,json
@@ -41,8 +42,13 @@ with tempfile.TemporaryDirectory() as folder:
         print(mode,'warnings',len(bad),bad[:12])
         shutil.copy(d/(mode+'.pdf'),out)
         print('refs',(d/(mode+'.bbl')).read_text().count('\\bibitem'))
-        assert not any('undefined' in w for w in bad)
+        text=sp.check_output(['pdftotext',str(out/(mode+'.pdf')),'-']).decode()
+        assert 'Appendix Appendix' not in text and '??' not in text
+        assert not bad,bad
+        assert (d/(mode+'.bbl')).read_text().count(chr(92)+'bibitem')==26
+        assert all((d/(k+'.pdf')).exists() for k in ('pipeline','system','sources','outcomes','forest','graphical-abstract'))
+
     with zipfile.ZipFile(out/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for f in d.iterdir():
             if f.suffix in ('.tex','.cls','.bst','.bib','.pdf','.txt') and f.name not in ('main.pdf','preview.pdf'):z.write(f,f.name)
-    print('Compiled two layouts, pending visual checks')
+    print('PASS two layouts, 26 references, six figures and appendix cross-references')
