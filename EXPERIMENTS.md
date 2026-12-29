@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E432 DONE · PASS 242 raised 109 new exact 1787 total
+
 - E431b DONE · PASS 6288 capacity checks, matched 432 grid cells
 
 - E431 FAILED · FAILED ModuleNotFoundError: No module named 'portfolio'
@@ -954,6 +956,7 @@
 | E430 | DONE | PASS hybrid new 20 positive 20 |
 | E431 | FAILED | FAILED ModuleNotFoundError: No module named 'portfolio' |
 | E431b | DONE | PASS 6288 capacity checks, matched 432 grid cells |
+| E432 | DONE | PASS 242 raised 109 new exact 1787 total |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1027,6 +1030,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E432 · 2026-12-29T20:36:59Z · review · DONE
+
+Base 9970813, Python 3.12.14, python review/inv13.py 432 → results/E432/. Compare inverse targets with frozen V12 values, enforce nested brackets. Theo review/GATES.md.
+
+PASS 242 raised 109 new exact 1787 total
+
 
 ### E431b · 2026-12-29T20:36:36Z · review · DONE
 
