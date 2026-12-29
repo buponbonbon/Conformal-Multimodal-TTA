@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E420 DONE · PASS joint tightened 621 new 66 positive 66
+
 - E419 DONE · PASS independent builds, abstract 188 words, keywords 5 highlights 4 max characters 78 six embedded-font figures
 
 - E418 DONE · PASS two layouts, 26 references, six figures and appendix cross-references
@@ -906,6 +908,7 @@
 | E417 | DONE | Standalone rebuild matched text of both PDFs, verified 44 files by SHA256 |
 | E418 | DONE | PASS two layouts, 26 references, six figures and appendix cross-references |
 | E419 | DONE | PASS independent builds, abstract 188 words, keywords 5 highlights 4 max characters 78 six embedded-font figures |
+| E420 | DONE | PASS joint tightened 621 new 66 positive 66 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -979,6 +982,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E420 · 2026-12-29T15:31:14Z · review · DONE
+
+Base 6ca6784, Python 3.12.14, python review/bench12.py 420 → results/E420/. Joint hidden recovery subset cuts against frozen retrospective plans and small exact archives. Theo review/GATES.md.
+
+PASS joint tightened 621 new 66 positive 66
+
 
 ### E419 · 2026-12-29T15:20:19Z · review · DONE
 
