@@ -64,3 +64,20 @@ Unit weights closed 60 additional cases. Adding the second test raised this to 6
 The larger change concerns planning for a target. Of the same 6,480 queries, 1,316 received higher lower endpoints and 662 more minimum grid budgets were identified. This raises the total from 1,016 to 1,678. A tighter count at one budget can exclude that price for several nested targets. These gains concern retrospective grid identification, not deployed cost reductions.
 
 We checked all 621 tightened cells using 9,929 subset inequalities evaluated at dual prices. This checks the arithmetic conditional on the individual masks. No exclusion contradicted the 3,930 existing small archive optima. On 48 further eight-row instances (seed 421), we counted wins and half ties directly for all binary completions, independent of rank arithmetic. Four comparisons used integer scores from 0 through 4. Binary labels and observation flags were drawn uniformly. Purchase and review costs alternated between $(5,1)$, $(1,5)$ and independent uniform prices from 1 to 5. For $e=1,3$ and $r=0,1$, no violation occurred across 49,152 plan checks and 4,888 integer budget checks.
+
+\subsection{How much tightness is lost without enumeration?}
+On the same 3,888 cases the count relaxation alone closed 2,147 cases compared with 2,155 for the subset procedure. Its upper count was smaller in 243 cases and larger in 357. Neither procedure dominates because the subset procedure tests only two choices of weights. Taking the smaller bound at each budget closed 2,175 cases, including 1,632 positive optima. The summed gap fell from 3,976 to 3,733. All 20 additional matches were positive. Repeating the inversion raised 242 lower endpoints and identified 109 more minimum grid budgets, bringing the total to 1,787 of 6,480. These are exploratory comparisons on a reused grid.
+
+For a scaling test, we used the first panel of every primary source, disclosure seed 383, $(e,r)$ equal to $(1,0)$ or $(10,1)$ and budgets 128, 256, 512 and 768. We retained the ten original pairs and appended the other unordered pairs of the twenty models in lexicographic order, with the smaller index first. The portfolios are nested. We evaluated individual masks in batches of at most twenty. The feasible check used a prefix ranked by summed absolute rank differences per price.
+
+\tabstart{tab:scale13}{Scaling of the count relaxation. Each row contains 144 cases. First and full count strict improvements over individual masks at the initial and best iterations. Times in milliseconds report median mask construction and median and 95th percentile incremental time.}
+\begin{tabular}{rrrrrr}\toprule
+Pairs & First & Full & Masks & Added & 95th\\\midrule
+10 & 30 & 48 & 1.08 & 0.93 & 1.55\\
+45 & 48 & 104 & 4.99 & 1.55 & 2.82\\
+190 & 46 & 134 & 17.75 & 4.05 & 8.04\\\bottomrule
+\end{tabular}\tabend
+
+Table~\ref{tab:scale13} includes one quarter of the shared coefficient setup time in each incremental measurement. We measured one local run, excluding model fitting and feasible plan construction. The 190-pair results demonstrate tighter upper counts relative to individual tests. We did not establish the number of exact optima at that width or time exhaustive enumeration there.
+
+A separate integer price calculation reproduced 6,288 fractional capacities in the scaling study. Repeating the direct eight-row experiment with fresh seed 428 gave no false exclusions across 49,152 plans and 4,676 budgets. These tests exercise the relaxation and its arithmetic. They cannot establish performance beyond the measured portfolio sizes.

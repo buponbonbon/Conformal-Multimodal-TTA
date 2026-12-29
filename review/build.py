@@ -1,3 +1,4 @@
+# RUN 434 Build V13 in both layouts with 30 citations and scaling evidence.
 # RUN 426c Clarify that figures 3 and 4 precede joint tests and recheck typography.
 # RUN 426b Fix duplicated appendix prefix, align highlights and conclusion with joint test.
 # RUN 426 Build V12 with joint theorem, external price results, 28 references and five appendices.
@@ -57,4 +58,4 @@ with tempfile.TemporaryDirectory() as folder:
     with zipfile.ZipFile(out/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for f in d.iterdir():
             if f.suffix in ('.tex','.cls','.bst','.bib','.pdf','.txt') and f.name not in ('main.pdf','preview.pdf'):z.write(f,f.name)
-    print('PASS two layouts, 28 references, six figures and appendix cross-references')
+    print('PASS two layouts, 30 references, six figures and appendix cross-references')
