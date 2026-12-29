@@ -1,3 +1,4 @@
+# RUN 416b Correct table label and caption argument order, recheck both layouts.
 # RUN 416 Build V11 with inverse budget analysis and paired losses.
 # RUN 412 Final revised author-year manuscript. Check two layouts, 26 cited works, six figures and PDF text.
 # RUN 410b Expand generated table rows inline before booktabs rules.
