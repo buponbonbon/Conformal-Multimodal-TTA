@@ -1,0 +1,23 @@
+\subsection{RQ1. What establishes optimality?}
+There are $36\times3\times6\times6=3,888$ positive-budget cells. Each cell combines a panel, disclosure seed, error regime and price limit. We report all six budgets separately in Table~\ref{tab:ablation}. Repeated cells share data. They measure coverage of a computational grid rather than independent success trials.
+
+\tabstart{tab:ablation}{Ablation of exact counts. Each row covers 648 cases. The first column after budget uses the full-action ceiling. Split sets $q=0$. Reserve maximizes over $q$. Offline adds archive-aware search to the best feasible policy.}
+\begin{tabular}{rrrrrrr}\toprule
+&\multicolumn{3}{c}{Best blind plan after observation}&\multicolumn{2}{c}{With offline search}&\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Budget & Ceiling & Split & Reserve & Split & Reserve & Exact zero\\\midrule
+\input{ablation}
+\bottomrule\end{tabular}\tabend
+
+The ceiling alone established 1,299 positive-budget optima. Across all budgets there were 1,301 ceiling matches, of which two occurred at zero spend. All 648 zero-budget optima are trivial because the only feasible action set is empty. A trivial optimum need not attain the full-action ceiling.
+
+With the same observed plans, the split test established 1,800 optima and reserving purchases established 1,830. With offline search the corresponding counts were 2,047 and 2,089. Hence the marginal gain from the reserve was 30 or 42 depending on the feasible plans. The gain from offline search was 247 or 259 depending on the bound. These effects overlap. Assigning the entire improvement of 289 to the reserve would overstate the contribution of the inequality. A further group relaxation tightened upper endpoints without closing another case and was excluded.
+
+\chart{.89}{outcomes}{Decomposition of the final counts. A positive-budget optimum can be zero. Each column totals 648. Small segments are included even when their labels would overlap.}
+
+Among the 2,089 exact optima, 543 were zero and 1,546 were positive. Figure~\ref{fig:outcomes} shows why this distinction matters. At 128 units, 454 of the 489 exact counts were zero. At 1,536 units only two of 634 were zero. At 512 units just 65 cases were settled. The 1,799 open cells had a mean gap of 2.94 verdicts, a median of two and a maximum of ten. In 501 of those cells the unresolved gap was one. The bound is therefore least informative where acquisition and review compete for a substantial but insufficient budget.
+
+The feasible count reached the full-action ceiling in 1,465 positive-budget cases. In 79 additional cases the current plan matched the upper bound at the next grid point without reaching the ceiling. All 79 occurred at 128 units. In these cases moving to 256 units cannot justify another decision. For the other 545 exact cases we can certify the present optimum but neither of these two stronger stopping tests succeeds.
+
+\chart{.88}{sources}{Source-level coverage out of 216 positive-budget cases per source. The difference combines the reserve and offline search. Table~\ref{tab:ablation} separates their contributions.}
+Figure~\ref{fig:sources} reports coverage by source. Each source contributes two panels, three seeds, six uncertainty regimes and six positive budgets. A source can have high exact coverage because many questions are impossible, so Appendix~\ref{app:data} provides the matching zero counts.

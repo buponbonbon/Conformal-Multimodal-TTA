@@ -1,0 +1,26 @@
+\subsection{When to stop searching and when to stop spending}
+Let $L(B)$ denote a certified feasible count, $U(B)$ the number surviving the necessary tests and $C$ the certified count with every action. Then
+\[
+ L(B)\le M(B)\le U(B)\le C .
+\]
+\begin{corollary}
+Equality $L(B)=U(B)$ establishes optimality at $B$. For any $B'\ge B$, equality $L(B)=U(B')$ rules out improvement throughout $[B,B']$. Equality $L(B)=C$ rules out improvement for any additional expenditure in the protocol.
+\end{corollary}
+\begin{proof}
+Positive prices and an upper limit on expenditure allow every plan at $B$ to be reused at a larger budget. Thus $M(B)$ is nondecreasing. For $t$ in the interval, $L(B)\le M(t)\le M(B')\le U(B')$. The full-action plan fixes the greatest possible disclosure and review sets and therefore has the smallest feasible completion set.
+\end{proof}
+For instance, in the opening example the exact count is one at budgets 12 and 20. This certifies a plateau through 20. A second verdict becomes attainable at 21. Reporting the earlier optimum as a reason to stop all spending would conceal this gain.
+
+\subsection{Implementation and verification}
+Figure~\ref{fig:system} shows the local verification service. The browser counts positive--negative pairs, whereas the server reconstructs rank differences. In each case the archived outcomes are used to produce the retrospective curves. For the minimax calculation only initially visible answers enter the first decision. The browser compares whole curves on import. The service recomputes every budget before accepting a packet.
+\chart{.96}{system}{Local verification architecture. The same packet is evaluated by two implementations. The write transaction binds the encrypted payload to the event history. The latest event head must be retained externally for rollback detection.}
+\begin{table*}[t]\centering\small
+\caption{Algorithm 1. Retrospective certification for a fixed positive price limit.}\label{alg:bound}
+\begin{tabularx}{\linewidth}{@{}rX@{}}\toprule
+& Inputs are paired scores, archived labels, initial disclosure, prices, two error limits and budget $B$.\\\midrule
+1 & Compute midrank differences. Evaluate the all-action plan to obtain the ceiling and exclude comparisons that remain unresolved.\\
+2 & For each remaining pair, orient losses by the archived predicate. Sort initial weights and construct hidden-row lists excluding the largest $q$ weights for each reserve size.\\
+3 & For every integer purchase allocation, compute fractional recovery. Take the worst reserve at that allocation, then the best allocation. Reject the comparison if its unavoidable loss exceeds its slack.\\
+4 & Count survivors to obtain $U(B)$. Evaluate feasible candidates by the exact paired scan, recording the best action mask and its count $L(B)$.\\
+5 & Return both endpoints and the ceiling. If endpoints differ, report the unresolved gap. Apply the corollary before recommending that spending stop.\\\bottomrule
+\end{tabularx}\end{table*}

@@ -1,0 +1,213 @@
+\input{front}
+\section{Introduction}
+A registry lists four claims about improved discrimination. An auditor can inspect some outcomes and buy the rest. If a purchased outcome can itself be wrong, purchasing every missing record may still leave claims unresolved. A decision support system should tell the auditor when additional spending cannot improve the result. It should also distinguish a guarantee made before acquisition from an explanation constructed after all outcomes are available.
+
+Consider the eight-row example in Appendix~\ref{app:case}. With one possible error and trustworthy review, spending 21 units on a combination of four purchases and three checks settles two verdicts. Even unrestricted spending within this protocol cannot settle a third. Yet before observing purchased values, the optimal worst-case guarantee at the same budget is zero. These are answers to different operational questions on the same data.
+
+\input{questions}
+\section{Related work}
+AUROC compares positive and negative ranks \citep{mann,hanley}. Correlated sampling uncertainty \citep{delong} differs from invariance under bounded changes to outcomes. Active testing \citep{kossen21a} estimates model performance with selective sampling. Query by committee and vote entropy measure disagreement \citep{committee9,entropy9}. ActiveLab and active cleaning already address decisions about acquiring and revisiting labels \citep{activelab7,clean7}.
+
+Adaptive submodularity and noisy test selection give principled conditions for greedy policies \citep{adaptive,noise,noisy24}. Adaptivity gaps arise even for Boolean evaluation \citep{stoch}. Our minimax recursion is a standard finite decision tree calculation. The observed complementarity of actions precludes assuming diminishing returns without proof. In the example, buying rows 1 and 7 alone or verifying rows 5 and 6 alone certifies zero, their union certifies one, and the empty set certifies zero. This violates the ordinary submodular inequality for the retrospective objective.
+
+Budgeted uncertainty \citep{ben,poss}, hitting sets and robust explanations \citep{satohUno2006,lamalfa6} motivate the two caps and the exclusion of counterexamples. Kuboyama studies certificates for selective prediction \citep{kub}. Goyal's repository record concerns certified ranking under limited label errors \citep{goyal}. We could not inspect the complete Goyal package or the full Satoh--Uno paper and make no priority claim against them. Our test combines a rank-loss bound, a purchase-specific error reserve and an explicit split of the available money between actions.
+
+\input{position}
+\section{Problem formulation}
+Let $n$ be the number of rows and $m$ the number of preselected comparisons. Each comparison uses two fixed rankings of the same rows. Let $y\in\{0,1\}^n$ denote the complete archive, $O$ the initially observed rows and $H=O^c$. Action $i$ costs a positive integer $c_i$. One may purchase $i\in H$ or verify $i\in O$ once. A plan $(A,R)$ uses sets $A\subseteq H$ and $R\subseteq O$ with $\sum_{i\in A\cup R}c_i\le B$. A purchased row cannot be verified in the same audit. The revealed vector $x$ equals $y$ on $O\cup A$ until a correction is reported.
+\paragraph{Information and errors.}
+Let $O$ be the initial rows, $A$ acquired rows outside $O$, and $R\subseteq O$ verified rows. Each row admits one action. The current record on $S=O\cup A$ is $x$. A completion $z$ may differ in at most $e$ positions of $S$ and at most $r$ positions of $R$, with $r\in\{0,1\}$ and $r\le e$. The second limit is nested. The main planning model assumes confirmation. We separately evaluate how to update a plan after a reported correction.
+
+
+For comparison $j$ let $d_j$ be twice the first ascending midrank vector minus twice the second. Write $p=\sum_i z_i$ and define the integer score and binary predicate
+\[
+ F_j(z)=50d_j^\top z-p(n-p),\qquad
+ f_j(z)=\mathbf{1}\{F_j(z)>0\}.
+\]
+For two represented classes, subtracting the rank-sum formulas cancels their positive-rank offsets \citep{mann,hanley}. The difference in AUROC is $d_j^\top z/[2p(n-p)]$, hence the strict margin is 0.01. A single-class predicate is false by convention. For the feasible completions $\mathcal{Z}(A,R)$ let $C_j(A,R)$ be one if $f_j$ is constant on this set and zero otherwise. Both stable directions earn one unit. The retrospective optimum is
+\[
+ M(B)=\max_{A,R:\,\sum_{i\in A\cup R} c_i\le B}
+ \sum_{j=1}^m C_j(A,R).
+\]
+For a given comparison suppress the index $j$. A reversing set $D$ consists of the positions where $z$ differs from $y$ with $f(z)\ne f(y)$. Minimality means inclusion minimality.
+\begin{theorem}
+For fixed archived answers $y$, a verdict is certified exactly when every minimal reversing difference set $D$ satisfies
+\[
+   |D\cap S|>e \quad\text{or}\quad |D\cap R|>r.
+\]
+If $r=e$, verification alone has zero certification value.
+\end{theorem}
+\begin{proof}
+A reversing completion is feasible exactly when both limits hold. Each violating inequality persists under supersets. Every reversal contains a minimal reversal. If $r=e$, the second limit follows from $R\subseteq S$.
+\end{proof}
+This explains why requiring strict superiority over buying in every regime is intrinsically demanding. The main benchmark retains this boundary case as originally specified. Adding evidence shrinks the feasible set for fixed answers. Performing every action gives a sharp ceiling for that archive.
+
+
+
+\section{Proposed method}
+\subsection{Exact evaluation and advance decisions}
+For each direction of optimization, sort signed rank contributions separately for unobserved positives, observed additions and observed removals. Enumerate zero or one reviewed flip respecting $r$, retaining the best entry of each sign. Subtract its cost in errors from $e$. For a fixed net change in the observed positive count, enumerate feasible numbers of ordinary removals and additions. The best sum in each group is a prefix sum by exchange. Finally sweep the number of hidden positives, updating the denominator term at the resulting prevalence. This covers every feasible allocation of errors and gives both extrema. The time per pair is $O(n\log n+e^2+en)$, with linear working memory. Independent Python code evaluates each reviewed-flip direction separately.
+Let $C(s)$ count stable predicates at state $s$ and $b$ be remaining budget. For affordable unused actions $a$, cost $c_a$, feasible recorded replies $T_a$ and successor state $s[a,t]$, set
+\[
+ V(s,b)=\max\left\{C(s),\ \max_a\min_{t\in T_a}V(s[a,t],b-c_a)\right\}.
+\]
+Buying allows both binary replies. Verification has the single recorded reply. If no action is available the value is $C(s)$. Induction on unused actions gives the minimax optimum. A static policy fixes all actions before receiving replies, so its worst-case value cannot exceed $V$. A planner with full archive access gives an upper bound for each realized path. The latter is used for evaluation only.
+\subsection{A reserve for errors on purchased rows}
+The following calculation uses archived answers for retrospective verification. Let $H=O^c$, $p=\sum_i y_i$, $\sigma=1$ for an archived pass and $-1$ otherwise. Write $h=\sigma F(y)-\mathbf{1}_{\sigma=1}$ and
+\[
+ g_i=\max\{0,\ \sigma(50d_i+2p-n)(2y_i-1)
+       -\mathbf{1}_{\sigma=1}(|H|+e)\}.
+\]
+Let $P_j$ be the sum of the $j$ largest weights on $O$, padding with zero and setting $P_0=0$. For $0\le q\le \min(e-r,|H|)$ reserve the $q$ largest weights on $H$. Define $L_q(b)$ as the sum of \emph{all} hidden weights minus the floor of the fractional knapsack maximum on the unreserved hidden rows with purchase budget $b$ and values $g_i$. The reserved rows remain vulnerable even when purchased.
+\begin{theorem}
+With integer prices at least one and integer budget $B$, a necessary condition for certification of a comparison is
+\[
+ \min_{b\in\{0,\ldots,B\}}\max_q
+ \big\{L_q(b)+P_r+P_{B-b+e-q}-P_{B-b+r}\big\}\le h .
+\]
+\end{theorem}
+\begin{proof}
+Fix a plan with purchase spend $b$. For any flip set of size $k$ changing the positive count by $t$, the signed loss is the sum of the directional terms $\sigma(50d_i+2p-n)(2y_i-1)$ minus $\sigma t^2$. Use only positive-weight flips. Since $t^2\le k(|H|+e)$, the combined weight lower bounds this loss.
+
+Flip every positive-weight hidden row still undisclosed and all positive-weight reserved rows, counting the intersection once. At most $q$ errors are charged. The recovery from purchases outside the reserve is integer and cannot exceed the floor of fractional recovery. Hence these flips cost at least $L_q(b)$ in signed margin.
+
+The adversary may also flip the first $r$ positive-weight initial rows, even if reviewed. At most $B-b$ other initial rows have been reviewed. Skipping those, the next $e-q-r$ positive weights still available contribute at least $P_{B-b+e-q}-P_{B-b+r}$, with zeros for missing entries. The combined flips obey both error caps. A loss above $h$ reverses the integer predicate. The plan must withstand every permitted $q$ for its single allocation $b$. Minimizing over that allocation proves necessity.
+\end{proof}
+Setting $q=0$ recovers the earlier split bound. The new maximum can only strengthen it. We compute fractional recovery using sorted gain per price and prefix sums. Prices 1--5 allow exact ordering by multiplying gains by 60 divided by price. Test each comparison separately and intersect survivors with the full-action ceiling. Their count upper bounds the portfolio optimum, since jointly feasible decisions must also be individually feasible. Individual feasibility need not imply joint feasibility.
+
+\paragraph{A feasible endpoint.}
+Start with the best observed policy count at each budget. For an offline search, sort surviving comparisons by the normalized shortfall of their directional loss against the margin. For this ranking use the positive part of the linear term before the quadratic allowance. The shortfall is the hidden loss plus the largest $e$ initial losses minus $h$. Divide by the maximum of one, the shortfall and the largest row loss. Try prefixes of the ordered comparisons larger than the initial count. Pool their normalized hidden losses and the normalized excess initial losses above the $(e+1)$st initial loss. When $r=1$, remove the largest initial contribution for each comparison. Sort actions by pooled gain per price and take an affordable prefix. Retain the best feasible count across candidates and preceding budgets. Only exact evaluation determines credit.
+
+This offline search uses archived labels. It is excluded from the blind policy comparison. Equality of feasible and upper endpoints proves optimality on the realized archive. Neither endpoint implies an optimal advance policy.
+\subsection{When can we optimize a comparison exactly?}
+Fix one archived comparison. Partition rows into four groups by initial disclosure and archived label. Write $\sigma=1$ for an archived pass and $-1$ otherwise. Within each group order rows by decreasing
+$w_i=\sigma d_i(2y_i-1)$.
+\begin{theorem}
+Suppose action prices are constant within each group, or nondecreasing along each indicated order. If a plan certifies this comparison, a plan of no greater cost certifies it using only prefixes of the four orders. If several comparisons admit the same orders, this reduction also preserves their joint certification.
+\end{theorem}
+\begin{proof}
+Move a selected action from a later row $j$ to an earlier unselected row $i$ in its group. For a completion feasible after the move, its difference mask is feasible before the move unless the newly relaxed row $j$ is flipped and $i$ is not. In this exceptional case replace the flip at $j$ by a flip at $i$. This restores both error counts to those of the new plan with the original mask. Both rows have the same archived label, so the positive count stays fixed. The signed loss before the move is at least as large because $w_i\ge w_j$. Thus any reversal after the move implies one before it. Repeating the exchanges proves the assertion, separately for each comparison with compatible orders.
+\end{proof}
+There are at most $\prod_{k=1}^4(n_k+1)$ candidates for group sizes $n_k$. Exact evaluation of each gives a polynomial procedure for this restricted case. The ordering uses archived outcomes and need not be shared by different comparisons. Neither arbitrary prices nor an arbitrary portfolio satisfy the hypotheses automatically.
+
+\subsection{The extra budget needed to remove feedback}
+Let $U(T)$ be the union of actions appearing anywhere in a feasible adaptive tree $T$ and $c(U)$ the sum of their distinct prices. Denote the static and adaptive worst-case optima by $S(B)$ and $V(B)$.
+\begin{theorem}
+For an optimal tree at budget $B$ with $L$ leaves and at most $k$ purchases on any path,
+\[
+ S(B)\le V(B)\le S(c(U(T)))\le S(LB)\le S(2^kB).
+\]
+In particular, if one optimal tree has union cost at most $B$, the two optima agree.
+\end{theorem}
+\begin{proof}
+A fixed plan is an adaptive tree that ignores its replies. Conversely, acquire the union in advance. Any assignment of answers selects a path through the tree. The union contains all evidence along that path and uses the same caps. Hence its feasible completions form a subset of the path's completions. Every verdict established along the path persists. Summing all root-to-leaf costs counts each action at least once, and only purchases branch into two replies.
+\end{proof}
+This simulation gives a budget comparison, not a constant approximation ratio. It assumes consistent replies and no correction.
+\subsection{What happens when a reviewer corrects a record?}
+Consider a completed review set and a reviewed row $j$ now known to disagree with the record. Treat its corrected value as authoritative. Let $a(z)$ and $b(z)$ be the old counts of disagreements on all observed and on reviewed rows respectively. For a binary correction, retain only completions with $z_j\ne x_j$. On these completions the new counts are exactly $a(z)-1$ and $b(z)-1$.
+
+If the error was charged against the original limits, the remaining caps are $e-1,r-1$. This is conditioning on a subset of the old feasible set. Every stable verdict survives whenever that subset is nonempty. For $r=0$ the discovery contradicts the premise and requires a revised audit. If a fresh allowance $e,r$ is instead granted after correction, the old counts may reach $e+1,r+1$. Previously excluded outcomes may enter. Cached counts give an exact update under either interpretation.
+
+
+\subsection{Computational complexity}
+For one pair and one reserve size, sorting by weight per unit price costs $O(n\log n)$. A cumulative price array and a single forward pointer give all integer allocations in $O(n+B)$. Repeating for at most $e-r+1$ reserves and accumulating the largest loss for each allocation costs $O((e-r+1)(n\log n+B))$ time per pair and $O(n+B)$ working memory. Dependence on the numerical price limit makes this implementation pseudo-polynomial. The offline search also requires exact scans for its candidate plans. Before observing replies a direct state enumeration has up to $2^{|O|}3^{|H|}$ observation states, multiplied by the number of budget levels. This limits exact trees to small instances.
+\input{rules}
+\section{Experimental setup}
+\subsection{Data and disclosure protocol}
+We used 18 previously studied sources, two panels of 1,024 rows per source and ten comparisons per panel. Within each source the two test panels were disjoint from training. Five seeds paired depth-eight and depth-four models within each of two tree ensemble families \citep{rf,extra,igBench}. Each seed (383--385) randomly discloses 716 positions independently of test labels. Purchase prices are 2--5 and review prices 1--3. An order is evaluated at budgets 0, 128, 256, 512, 768, 1,024 and 1,536. The prefix stops at the first unaffordable row. Orders update every 16 actions except for fixed rankings. No method selects among multiple paths using the final answers.
+
+Scores were fitted before disclosure. The same price draws and initial positions are used across sources for each seed. The unit of analysis for paired uncertainty is a source, not an action or a grid cell. Table~\ref{tab:sources} lists the primary panels. Table~\ref{tab:transferdata} records exclusions in the second transfer exercise.
+\subsection{Policies and implementation}
+For unresolved pairs the purchase score sums absolute rank differences divided by price. The review score sums positive excess directional losses above the $(e+1)$st largest ordinary loss, divided by price. With $r=1$ we ignore one largest loss per pair. The direction uses the current predicate with hidden positions set to zero. The two scores are heuristics. We compare with purchase alone, review alone, purchase then review, a pooled absolute rank score, random order, cheapest first and a fixed initial ranking. The hindsight envelope chooses the best control separately at every cell. It is unavailable to the auditor.
+
+The frozen ranking is a heuristic fixed at the initial state. It is distinct from the optimal static plan on small tables. All policies see the same disclosure history for a common prefix. The entropy control also uses predictions thresholded at 0.5, whereas the rank policy uses paired midranks. These are different summaries of the same model outputs.
+We drew 256 stratified test rows per table, disclosed 179 at random and used batches of four. The target rates of 0.5 and 1 percent gave $e=1,3$ after rounding. We used $r=0,1$ and budgets of 0, 32, 64, 128, 192, 256 and 384. A random forest and an extremely randomized forest were paired at each of ten seeds, with 32 trees per model and depths cycling from four through eight. A split seed of 391 and disclosure seeds 391--393 were fixed. We took the first twelve eligible tables from a frozen list. Inspection revealed possible outcome proxies in the first run. We excluded rejection and review fields for loan approval, training duration and post-treatment outcomes for training participation, and follow-up duration for censoring. We then reran the same twelve source hashes and retained only corrected estimates. This reuse precludes describing the corrected run as untouched validation.
+
+For a committee control, each of the twenty models votes positive when its score exceeds 0.5. Purchase order uses the binary entropy of the vote fraction divided by price. Once purchases are exhausted, reviews follow the same rule as the purchase-first control. This is a cost-adjusted adaptation of disagreement sampling \citep{committee9,entropy9}. It neither retrains the committee nor replicates the original learning objective. All nine methods use a single sequence with the same batch limit. Static methods need fewer updates. We make no equal-runtime claim.
+\subsection{Independent optimization and decision controls}
+For each minimal reversal, the two strict inequalities in Theorem 1 become integer thresholds. A binary comparison variable activates these requirements. An auxiliary bit per reversal selects which threshold to enforce. Specifically, write $u=e+1-|D\cap O|$ and skip $u\le0$. With comparison bit $v$ and selector $t$ impose $|D\cap A|\ge u(v-t)$ and $|D\cap R|\ge(r+1)t$. Maximize the sum of comparison bits within budget. This formulation can require exponentially many reversals.
+\subsection{Endpoints and uncertainty}
+We call a case exact when feasible and upper endpoints coincide. The policy endpoint sums verdict counts across seven budgets and averages within source before averaging across sources. Its maximum is 70. The same comparison can contribute at multiple budgets. We resampled sources with replacement 20,000 times, using seeds 384 and 391 for the main and corrected transfer studies. Two-sided percentile intervals used tail fractions $0.025/42$ and $0.025/24$ respectively. Superiority over the deployable controls required positive lower limits throughout each family. The hindsight envelope uses an unadjusted interval and is descriptive. Appendix~\ref{app:tests} adds source deletion and sign tests. Prices are simulated units. Time measurements are paired local measurements with a warm cache.
+\section{Results and discussion}
+\input{evidence}
+\subsection{RQ2. Corrections and recovery}
+Across every action mask and every single reviewed flip on the same panels, direct reconstruction agreed on all 52,224 renewals. All 26,112 compatible conditioning events preserved the original guarantees. Renewals left 11,344 previously stable verdicts unresolved and reversed 656. All reversals occurred when the old review cap was zero. These are counts across dependent stress cases, not estimated error rates. With one obligatory initial review, $e=1,r=0$ and no refund, reoptimizing the remaining retrospective choices produced a smaller achievable count in 548 of 1,776 budget cases and a larger one in 435. These calculations address a correction once reported. A policy anticipating its probability remains open.
+
+\subsection{RQ3. Feedback and the restricted search}
+We generated 32 eight-row tables with four paired rankings, tied scores from 0 to 3 and costs from 1 to 4 (seed 382). For $e=1,2,3$ and $r=0,1$, the extrema on 49,152 plans matched direct positive-negative pair counts. The dynamic program improved strictly over the optimal static guarantee in only two of 3,930 dependent budget cells. A separate recursion reproduced both trees. In trial 13 at budget 6, with $(e,r)=(1,0)$, the first query is row 3 (zero-based). The next query is row 0 after reply 0 and row 5 after reply 1. The worst branch certifies one verdict. No static plan guarantees any. Trial 10 at budget 10 gives the same separation for $(1,1)$. Both trees, including terminal costs, are available in the supplementary tree file.
+We enumerated 1,908 budget cells on the 24 panels with prices 1--4. A second recursion tracked action unions and matched the minimax values throughout. Two cells had a strict advantage. At budgets 2 and 11 the corresponding trees used unions costing 3 and 13. These are sufficient union costs for the selected trees and need not be the minimum possible. The two earlier examples also passed this check.
+
+
+
+We tested the reduction on 24 synthetic eight-row panels with four pairs of integer scores drawn from 0 through 4, binary labels and disclosure masks (seed 399). With $e=1,2$ and $r=0,1$ and prices 1 and 2 for hidden negatives and positives and 3 and 4 for visible negatives and positives, all 384 minimum costs, including infeasibility, matched enumeration. Of 176 archived passes, 33 could be certified. Of 208 archived failures, 61 could be certified. In a separate check with independent prices 1--4 the reserve test combined with the full-action ceiling retained 259 infeasible comparison-budget cases among 7,632 tested and excluded no feasible case. This is a necessary test with measurable slack.
+
+\subsection{RQ4. Solver comparisons and acquisition policies}
+HiGHS mixed-integer optimization and OR-Tools CP-SAT each matched exhaustive retrospective optimization in all 120 tested cases. They share the same reversal encoding. Independent checking evaluated each returned action mask directly.
+
+For the blind comparison we scored each affordable next action by immediate gain per price. We used the smaller of the two reply gains, their equal-probability mean, or the reduction in summed marginal verdict entropies. Entropies use uniform feasible completions and binary replies receive equal weight. Reviews have one reply. Ties favor lower price then row index. Each policy continued until no action was affordable and was scored on its worst branch. The mean-gain rule is a one-step value-of-information proxy. This entropy rule differs from classifier vote entropy in the transfer experiment.
+\tabstart{tab:solver}{Worst-branch totals across synthetic budget cases. The second study was exploratory.}
+\begin{tabular}{lrrrrr}
+\toprule
+Study & Cases & Minimax & Greedy & Mean gain & Entropy\\
+\midrule
+Primary & 48 & 3 & 0 & 0 & 0\\
+Exploratory & 72 & 39 & 29 & 23 & 26\\
+\bottomrule
+\end{tabular}
+\tabend
+Entries sum guaranteed verdicts across cells. The primary test used $(e,r)=(2,1)$ at one and two thirds of total price, rounded down. The low attainable counts motivated a separate exploratory test on 24 new panels (seed 404), with $(1,0)$ at half, three quarters and full price. Table~\ref{tab:solver} reports the branch totals. The two designs vary several factors together. They establish a computational reference and do not measure an isolated noise effect.
+\tabstart{tab:main}{Mean cumulative counts on the primary suite. Buy first purchases before verification. Static denotes the frozen ranking.}
+\begin{tabular}{rrrrrrr}
+\toprule
+$e$ & $r$ & Adaptive & Buy & Buy first & Static & Hindsight\\
+\midrule
+\input{rows}
+\bottomrule
+\end{tabular}
+\tabend
+\chart{1}{forest}{Adaptive minus purchase-first, in cumulative decisions per panel. Whiskers are multiplicity-adjusted percentile intervals. A zero difference at $(1,1)$ is consistent with redundant verification.}
+
+\paragraph{Main policy results.}
+Table~\ref{tab:main} and Figure~\ref{fig:forest} summarize the main comparison. Only 35 of 42 adjusted lower limits were positive. Against purchase-first, the adaptive procedure cleared this threshold in three of six regimes. At $(e,r)=(10,0)$ the mean cumulative gain over purchase-first was 0.731 decisions (adjusted interval 0.324 to 1.259). Against the hindsight envelope the gain was 0.222, with an unadjusted interval of 0.037 to 0.435. This last comparison is descriptive. At $(5,1)$ the envelope exceeded the proposed policy by 0.222. In an earlier archive-aware pilot the gain over five pure proposals even changed sign across error levels. We therefore retain the controls that make it hardest to claim an advantage.
+
+At $(10,0)$ the adaptive policy beat purchase-first in 17 sources and tied in one. At $(5,1)$ it won in four, tied in nine and lost in five. Omitting one source could change the sign in the latter regime. These paired results help distinguish a broadly shared gain from a positive mean driven by a few datasets.
+\paragraph{Transfer results.}
+The first transfer exercise reused absolute allowances of 1, 5 and 10 on 64-row panels. Only eight of 42 adjusted lower limits were positive. Ten possible errors now represented more than 15 percent of the table. We retained this result and designed a second, scale-adjusted exercise with separate tables.
+\tabstart{tab:other}{Corrected transfer study. Cumulative paired differences with adjusted percentile intervals.}
+\begin{tabular}{rrrr}
+\toprule
+$(e,r)$ & Versus vote entropy & Versus purchase-first & W/T/L vs buy first\\
+\midrule
+$(1,0)$ & 4.08 [1.78, 6.67] & 0.25 [$-0.08$, 0.64] & 4/7/1\\
+$(3,0)$ & 2.42 [0.53, 4.56] & 0.67 [0.00, 1.81] & 6/5/1\\
+$(3,1)$ & 1.75 [0.31, 3.75] & 0.00 [$-0.11$, 0.14] & 1/10/1\\
+\bottomrule
+\end{tabular}
+\tabend
+The final column of Table~\ref{tab:other} counts wins, ties and losses by table. Entries are cumulative paired differences, averaged over three seeds per table. Percentile intervals use 20,000 table resamples (seed 391) and Bonferroni adjustment over eight controls in three regimes. The redundant $(1,1)$ case was a prespecified mechanism check. Purchase-first and the adaptive policy tied on every table there.
+
+Only 18 of the 24 primary contrasts cleared the positive lower-limit requirement. Vote disagreement can overlook rows with large differences in ranks but similar predicted classes. Conversely, the advantage of switching early from acquisition to review was indistinguishable from zero against purchase-first in all three primary regimes. The data do not support replacing that simple rule universally.
+
+\subsection{RQ5. Audit implementation and operating implications}
+For a completed archive, first ask whether the required count exceeds the full-action ceiling. If so, the review protocol must change. Otherwise compare a feasible plan with the budget-specific upper bound. When they meet, additional search at that budget cannot improve the count. For a prospective guarantee use the worst-case tree on small inputs. An apparent plateau of the feasible curve alone is insufficient evidence to stop.
+
+Our local tool computes the three retrospective curves for up to twelve rows and ten comparisons. For up to eight rows it also shows static and adaptive worst-case guarantees. A separate JavaScript implementation uses direct pair counting. It agreed with Python on 34,618 budget-policy values across 120 synthetic inputs. A local API recomputes the curves before storing the encrypted packet and recording a signed event. An externally retained checkpoint is required to detect rollback. The tests rejected 120 altered frontiers and 16 history-integrity cases. These checks concern consistency and provenance. They cannot establish that an outcome is true or that a reviewer is reliable.
+
+\paragraph{System measurements.}
+For 204 paired eight-row correction events, median update time was 0.0129 ms using cached counts versus 0.0282 ms rebuilding them from visible rows. The respective 95th percentiles were 0.107 and 0.381 ms. Call order alternated. The 54 percent median reduction excludes cache construction and applies only to updating extrema. Cache space for explicit completion counts grows exponentially. On 120 six-row synthetic packets, median planning and verification times were 8.50 and 8.53 ms, with 95th percentiles of 19.51 and 19.10 ms. All 120 changes to the initial adaptive guarantee were rejected. These local single-run timings exclude network latency and human work.
+
+\paragraph{Limitations.}
+The archive is fixed, labels are binary and the margin is 0.01. The policy sees rankings and prices, and learns the historical answer on purchase. The correction study treats a single authoritative change and does not estimate a human error process. The primary tables share model families, and the second transfer exercise uses a single collection of econometric datasets. Table-level resampling cannot resolve dependence between underlying populations. With only twelve or eighteen units the tails of adjusted bootstrap intervals are uncertain. Our analyses measure neither monetary savings nor performance on real review teams. Variables describing individuals are used for methodological stress tests only. No decision about an individual follows from a certified comparison.
+
+\section{Conclusion and future work}
+The strongest support is for a budget-specific impossibility test and for reporting the gap between feasible and provable counts. The ability to react to labels helps in some instances. The evidence for consistently outperforming purchase-first is weaker. Separating the two questions lets an auditor defend a stopping decision without claiming that a particular acquisition heuristic is universally best.
+
+A prospective test would elicit actual prices, record changes to reviewed labels and randomize review protocols at the collection-unit level. It should measure the time required to reach an actionable conclusion and the fraction of certificates overturned after independent adjudication. A complementary theoretical question is how often compatible row orders occur across related rankings.
+\section*{Data availability}
+Source tables, processing choices and the release inventory are specified in the appendices. Derived aggregate tables and a synthetic example accompany the manuscript. Restricted outcomes and sensitive row-level information are excluded.
+\FloatBarrier
+\input{appendix}
+\FloatBarrier
+\bibliographystyle{elsarticle-harv}
+\bibliography{references,actions,related,extra}
+\end{document}

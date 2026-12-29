@@ -1,0 +1,14 @@
+\subsection{Where the decision differs}
+Two close comparisons help locate the contribution. \citet{dark} derive optimistic and pessimistic metric values in the presence of missing outcomes, including ROC-AUC. In our setting the two rankings share one completed label vector. Subtracting the worst individual score from the best individual score can use mutually incompatible outcomes. We optimize the paired difference directly while allowing errors among disclosed rows. \citet{hara} adaptively acquire labels to reduce uncertainty in differences of test losses. We count how many binary decisions hold for every feasible completion. These questions differ even when both procedures use the same predictions.
+
+\citet{fal} combine uncertainty with representativeness in a fairness-aware acquisition setting. That objective requires a separate evaluation. We use disagreement as an acquisition control and do not interpret the number of stable verdicts as a fairness measure. Table~\ref{tab:related} compares the decision objects.
+\tabstart{tab:related}{Relationship to prior work. Entries identify the relevant task, not an exhaustive inventory of each paper.}
+\begin{tabularx}{\linewidth}{@{}p{.27\linewidth}XX@{}}\toprule
+Study & Decision or quantity & Distinction relevant here\\\midrule
+\citet{kossen21a,hara} & Estimate test risk or select a model efficiently & A small estimation variance need not settle a strict margin under every completion.\\
+\citet{dark} & Metric uncertainty under missing labels & Acquisition prices and nested error caps enter our paired decision.\\
+\citet{activelab7,clean7} & Acquire or revisit labels & We hold rankings fixed and count conclusions that can be defended.\\
+\citet{kub} & Certify a winner in selective prediction & Our objective allows an arbitrary subset of paired AUROC decisions to survive.\\
+\citet{goyal} & Certified ranking with limited label errors & The repository description overlaps directly. Equivalence of the underlying algorithms remains unresolved.\\
+This study & Maximize a count at a shared price limit & Reserve possible purchased-row errors before bounding recovery from spending.\\
+\bottomrule\end{tabularx}\tabend

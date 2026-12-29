@@ -1,0 +1,4 @@
+Budget bounds show when more labels cannot settle an AUROC comparison.
+The audit separates advance guarantees from hindsight optima.
+Exact bounds meet in 2,089 of 3,888 positive-budget cases.
+Buying before reviewing remains a competitive strategy on 12 further tables.

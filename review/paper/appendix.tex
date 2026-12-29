@@ -1,0 +1,56 @@
+\appendix
+\section{Source construction and endpoint diagnostics}\label{app:data}
+The primary data come from the public classification directory of the INRIA tabular benchmark \citep{grinsztajn}. For duplicated names the numeric file was used. The suite excludes MagicTelescope, used during earlier development. The last column supplied the target and the second sorted class was positive. Binary tasks include engineered outcomes. The benchmark is not designed for individual clinical or financial decisions.
+
+A stratified split with seed 24401 held out 2,048 rows and split these into disjoint panels of 1,024. The training pool was capped at 4,096 by a stratified subsample. Category dictionaries and medians were derived from training data. Unknown categories were coded as $-1$ and remaining missing entries as zero. For each family and each seed 24402 through 24406 we fitted 32-tree ensembles at depths eight and four. One source therefore used 20 fitted models for both panels. The resulting 360 fits shared no test rows with training. Each panel contained 512 positives.
+\tabstart{tab:sources}{Source inventory. Raw denotes rows before splitting, $p$ denotes predictor count, exact includes exact zero, and ceiling counts plans that certify the full attainable count. Each source contributes 216 cases.}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Source&Raw&Train&$p$&Exact&Zero&Ceiling\\\midrule
+\input{inventory}
+\bottomrule\end{tabular}\tabend
+
+The second transfer exercise used the Wooldridge collection in Rdatasets. We parsed the table index separately, removed rows with a missing target, removed nominated columns and explicit identifiers, and discarded duplicate rows. Eligibility required at least 400 remaining rows and at least 25 instances in the smaller of two classes. We checked for exact binary copies and complements after correcting the original feature specification. These checks cannot exclude every indirect proxy. Target fields serve to construct fixed ranking tasks, not to endorse deployment on the people described by those records.
+
+\tabstart{tab:transferdata}{Corrected transfer inventory. Exclusions are in addition to the target and generic identifiers. The accompanying manifest supplies file hashes.}
+\begin{tabularx}{\linewidth}{@{}llX@{}}\toprule
+Table & Target & Excluded predictors\\\midrule
+\input{transferlist}
+\bottomrule\end{tabularx}\tabend
+\section{Sensitivity of the purchase-first comparison}\label{app:tests}
+For each source we sum counts over the budget grid, average the sums over panels and seeds, then subtract the purchase-first result. We omit one source at a time and recompute the unweighted mean. The sign test drops exact ties and tests equal probabilities of a win and a loss. The two-sided probabilities in Table~\ref{tab:sign} are exploratory and unadjusted. When every source ties we report one by convention. The primary paired bootstrap retains ties and magnitudes. Thus the two procedures address different hypotheses.
+
+\tabstart{tab:sign}{Adaptive minus purchase-first. The range shows the minimum and maximum mean differences after dropping one source. W, T and L count sources.}
+\begin{tabular}{@{}lrrrrrrrl@{}}\toprule
+Suite & $e$ & $r$ & W & T & L & Min & Max & Sign $p$\\\midrule
+\input{signs}
+\bottomrule\end{tabular}\tabend
+
+The Bonferroni percentile endpoints are close to the 12th and 21st ordered draws from the corresponding 20,000 bootstrap samples in the two studies. Additional draws reduce simulation error but cannot supply additional independent sources. We therefore prioritize the direction, magnitude and concentration of effects over threshold counts alone.
+
+\section{A worked certificate and audit trail}
+\label{app:case}
+The archive in the introduction has labels $(0,0,0,1,0,1,0,0)$, initial rows $\{2,4,5,6\}$ and prices $(2,3,2,3,5,4,2,3)$. At $(e,r)=(1,0)$ the winning 21-unit plan discloses rows 1, 3, 7 and 8 for 9 units and verifies 4, 5 and 6 for 12. All eight outcomes are now visible. The remaining uncertainty consists of the unchanged vector and five single flips on unverified rows. Enumerating these six vectors yields the extrema in Table~\ref{tab:case}. A positive minimum certifies a pass and a nonpositive maximum certifies a failure.
+\tabstart{tab:case}{Integer evidence for the worked plan. Each rank contrast is twice the midrank difference in original row order.}
+\begin{tabular}{@{}rlrrl@{}}\toprule
+Pair & Contrast & Minimum & Maximum & Decision\\\midrule
+\input{case}
+\bottomrule\end{tabular}\tabend
+The full-action plan additionally verifies row 2. Its count remains two. Figure~\ref{fig:graphical-abstract} illustrates the price sensitivity. This archive was selected to illustrate complementarity. It does not estimate how often such complementarity occurs.
+\chart{.98}{graphical-abstract}{Exact archive example. The first budget attaining two verdicts moves from 21 to 30 if acquisition prices double and to 33 if verification prices double.}
+
+\section{Reproduction map}
+The supplement separates recorded results from executable inputs. The study identifiers below link the manuscript to the experiment log. No raw individual outcomes from the source tables are included. The main replay requires score caches matching the manifest. It reproduces the bounds without retraining all ensembles.
+
+\tabstart{tab:map}{Evidence for numerical statements. Each identifier corresponds to an experiment directory.}
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule
+Identifiers & Scope\\\midrule
+E243--244 & Input inventory, splits, feature counts and score hashes.\\
+E368, E376 & Synthetic packet, exhaustive purchase and review paths and sensitivity to doubling prices.\\
+E382--386 & Exact small trees, main policy totals, first transfer exercise and full-action ceilings.\\
+E386b, E386c & Split inequality and excluded group relaxation.\\
+E391b, E395 & Corrected 12-table experiment and integer verification of paired contrasts.\\
+E392b, E396 & Improved action lists, upper bounds and independent verification of 1,595 improved counts.\\
+E393--394 & Cross-language comparisons, browser, access control and restoration checks.\\
+E399--405 & Exchange, correction, feedback, exact solvers, timing and replanning.\\
+E408--409b & Budget decomposition, source deletion, sign tests and vector figures.\\
+\bottomrule\end{tabularx}\tabend

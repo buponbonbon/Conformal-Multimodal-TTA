@@ -1,0 +1,26 @@
+\ifdefined\journalpreview
+\documentclass[final,5p,twocolumn,authoryear]{elsarticle}
+\else
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+\fi
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx,amsmath,amssymb,amsthm,booktabs,tabularx,microtype,xcolor,url,placeins}
+\usepackage[colorlinks,allcolors=teal]{hyperref}
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newcommand{\chart}[3]{\begin{figure*}[t]\centering\includegraphics[width=#1\linewidth]{#2.pdf}\caption{#3}\label{fig:#2}\end{figure*}}
+\newcommand{\tabstart}[2]{\begin{table*}[t]\centering\caption{#2}\label{#1}\small}
+\newcommand{\tabend}{\end{table*}}
+\setlength{\emergencystretch}{3em}
+\journal{Expert Systems with Applications}
+\begin{document}
+\begin{frontmatter}
+\title{Buying or verifying labels for robust AUROC comparisons under a shared budget}
+\begin{abstract}
+A model registry must decide which outcomes to acquire and which existing records to verify. We ask how many paired comparisons of area under the receiver operating characteristic curve (AUROC) remain valid under every permitted label completion. We derive a budget bound that reserves high-impact outcomes for possible error even after purchase. A feasible plan and an upper bound distinguish a solved budget from a ceiling on all further spending. Across 18 sources, the endpoints coincide in 2,089 of 3,888 positive-budget cases, including 543 zero optima. Full-action ceilings were attained in 1,465 cases. Holding the feasible plans fixed, reserving purchased rows closed 30 additional cases beyond a simpler cost split. Most further gains came from retrospective search. When policies could see only disclosed outcomes, an adaptive heuristic outperformed vote entropy in three prespecified error regimes on twelve additional tables. Its advantage over buying before reviewing remained inconclusive. We also show when an authoritative correction preserves earlier verdicts and give exact small-instance comparisons of decisions made before and after disclosure.
+\end{abstract}
+\begin{keyword}
+model evaluation \sep AUROC \sep label verification \sep robust optimization \sep decision support
+\end{keyword}
+\end{frontmatter}
