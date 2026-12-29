@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E429 DONE · PASS 190 pairs 134 of 144 median 4.048 ms
+
 - E428 DONE · PASS 49152 plans 4676 budget checks and zero false exclusions
 
 - E427b DONE · PASS independent builds, abstract 199 words, keywords 5 highlights 4 max characters 81 six embedded-font figures
@@ -942,6 +944,7 @@
 | E427 | FAILED | FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/invert12.py', 'replay']' returned n |
 | E427b | DONE | PASS independent builds, abstract 199 words, keywords 5 highlights 4 max characters 81 six embedded-font figures |
 | E428 | DONE | PASS 49152 plans 4676 budget checks and zero false exclusions |
+| E429 | DONE | PASS 190 pairs 134 of 144 median 4.048 ms |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1015,6 +1018,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E429 · 2026-12-29T20:35:17Z · review · DONE
+
+Base 9a4571a, Python 3.12.14, python review/scale13.py 429 → results/E429/. Fixed scalability matrix 18 sources, three widths, two error regimes and four budgets. Theo review/GATES.md.
+
+PASS 190 pairs 134 of 144 median 4.048 ms
+
 
 ### E428 · 2026-12-29T20:34:52Z · review · DONE
 
