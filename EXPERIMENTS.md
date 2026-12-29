@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E406 DONE · PASS clean paper build 22 references, checked primary totals
+
 - E405 DONE · PASS 1776 remaining budgets, decrease 548 increase 435
 
 - E404 DONE · PASS 72 matched optima. Blind totals [39.0, 29.0, 23.0, 26.0]
@@ -852,6 +854,7 @@
 | E403 | DONE | PASS 204 updates, reduction 0.5413 120 corruptions rejected |
 | E404 | DONE | PASS 72 matched optima. Blind totals [39.0, 29.0, 23.0, 26.0] |
 | E405 | DONE | PASS 1776 remaining budgets, decrease 548 increase 435 |
+| E406 | DONE | PASS clean paper build 22 references, checked primary totals |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -925,6 +928,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E406 · 2026-12-29T11:09:00Z · v10 · DONE
+
+Base b99abb3, Python 3.12.14, python v10/build.py 406 → results/E406/. Compile integrated manuscript from Git and check new totals and references. Theo v10/GATES.md.
+
+PASS clean paper build 22 references, checked primary totals
+
 
 ### E405 · 2026-12-29T11:07:57Z · v10 · DONE
 
