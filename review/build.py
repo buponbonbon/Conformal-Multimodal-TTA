@@ -1,3 +1,4 @@
+# RUN 410b Expand generated table rows inline before booktabs rules.
 # RUN 410 Build ESWA author-year manuscript with four appendices and source-derived tables. Inspect both layouts.
 import sys,tempfile,shutil,subprocess as sp,re,zipfile,json
 from pathlib import Path
@@ -24,6 +25,12 @@ with tempfile.TemporaryDirectory() as folder:
     F=50*D@z.T-k*(8-k)
     table('case',[[i+1,'$'+','.join(map(str,row))+'$',v.min(),v.max(),'Pass' if v.min()>0 else 'Fail' if v.max()<=0 else 'Open'] for i,(row,v) in enumerate(zip(D,F))])
     assert sum((F.min(1)>0)|(F.max(1)<=0))==2
+    for src in ['main','appendix','evidence']:
+        path=d/(src+'.tex')
+        text=path.read_text()
+        for key in ['rows','ablation','inventory','transferlist','signs','case']:
+            text=text.replace(chr(92)+'input{'+key+'}',(d/(key+'.tex')).read_text().strip())
+        path.write_text(text)
     for mode in ['main','preview']:
         if mode=='preview':(d/'preview.tex').write_text(r'\def\journalpreview{1}\input{main}')
         cmd=['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error',mode+'.tex']
