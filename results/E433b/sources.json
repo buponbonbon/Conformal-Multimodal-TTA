@@ -1,0 +1,37 @@
+{
+  "https://doi.org/10.5281/zenodo.23812960": "HTTP Error 403: Forbidden",
+  "https://zenodo.org/doi/10.5281/zenodo.23812960": "HTTP Error 403: Forbidden",
+  "https://zenodo.org/records/23812960": "HTTP Error 403: Forbidden",
+  "https://api.datacite.org/dois/10.5281/zenodo.23812960": [
+    [
+      {
+        "name": "Goyal, Dev D.",
+        "nameType": "Personal",
+        "givenName": "Dev D.",
+        "familyName": "Goyal",
+        "affiliation": [
+          "Independent researcher"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0009-9132-744X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.23812959",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    null
+  ],
+  "https://link.springer.com/content/pdf/10.1007/11811220_30.pdf": [
+    "1dc241b16a06664042973d91d98babce2b496e9547a598fd670ed5255eb1ace4",
+    12,
+    true
+  ]
+}

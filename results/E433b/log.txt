@@ -1,0 +1,1 @@
+DOI and chapter access checked ['1dc241b16a06664042973d91d98babce2b496e9547a598fd670ed5255eb1ace4', 12, True]
