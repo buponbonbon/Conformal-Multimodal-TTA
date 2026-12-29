@@ -1,0 +1,12 @@
+\subsection{When can we optimize a comparison exactly?}
+Fix one archived comparison. Partition rows into four groups by initial disclosure and archived label. Write $\sigma=1$ for an archived pass and $-1$ otherwise. Within each group order rows by decreasing
+$w_i=\sigma d_i(2y_i-1)$.
+\begin{theorem}
+Suppose action prices are constant within each group, or nondecreasing along each indicated order. If a plan certifies this comparison, a plan of no greater cost certifies it using only prefixes of the four orders. If several comparisons admit the same orders, this reduction also preserves their joint certification.
+\end{theorem}
+\begin{proof}
+Move a selected action from a later row $j$ to an earlier unselected row $i$ in its group. For a completion feasible after the move, its difference mask is feasible before the move unless the newly relaxed row $j$ is flipped and $i$ is not. In this exceptional case replace the flip at $j$ by a flip at $i$. This restores both error counts to those of the new plan with the original mask. Both rows have the same archived label, so the positive count stays fixed. The signed loss before the move is at least as large because $w_i\ge w_j$. Thus any reversal after the move implies one before it. Repeating the exchanges proves the assertion, separately for each comparison with compatible orders.
+\end{proof}
+There are at most $\prod_{k=1}^4(n_k+1)$ candidates for group sizes $n_k$. Exact evaluation of each gives a polynomial procedure for this restricted case. The ordering uses archived outcomes and need not be shared by different comparisons. Neither arbitrary prices nor an arbitrary portfolio satisfy the hypotheses automatically.
+
+We tested the reduction on 24 synthetic eight-row panels with four pairs of integer scores drawn from 0 through 4, binary labels and disclosure masks (seed 399). With $e=1,2$ and $r=0,1$ and prices 1 and 2 for hidden negatives and positives and 3 and 4 for visible negatives and positives, all 384 minimum costs, including infeasibility, matched enumeration. Of 176 archived passes, 33 could be certified. Of 208 archived failures, 61 could be certified. In a separate check with independent prices 1--4 the reserve test combined with the full-action ceiling retained 259 infeasible comparison-budget cases among 7,632 tested and excluded no feasible case. This is a necessary test with measurable slack.

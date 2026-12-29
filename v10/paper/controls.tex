@@ -1,0 +1,15 @@
+\subsection{Independent optimization and decision controls}
+For each minimal reversal, the two strict inequalities in Theorem 1 become integer thresholds. A binary comparison variable activates these requirements. An auxiliary bit per reversal selects which threshold to enforce. Specifically, write $u=e+1-|D\cap O|$ and skip $u\le0$. With comparison bit $v$ and selector $t$ impose $|D\cap A|\ge u(v-t)$ and $|D\cap R|\ge(r+1)t$. Maximize the sum of comparison bits within budget. This formulation can require exponentially many reversals. HiGHS mixed-integer optimization and OR-Tools CP-SAT each matched exhaustive retrospective optimization in all 120 tested cases. They share the same reversal encoding. Independent checking evaluated each returned action mask directly.
+
+For the blind comparison we scored each affordable next action by immediate gain per price. We used the smaller of the two reply gains, their equal-probability mean, or the reduction in summed marginal verdict entropies. Entropies use uniform feasible completions and binary replies receive equal weight. Reviews have one reply. Ties favor lower price then row index. Each policy continued until no action was affordable and was scored on its worst branch. The mean-gain rule is a one-step value-of-information proxy. This entropy rule differs from classifier vote entropy in the transfer experiment.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Study & Cases & Minimax & Greedy & Mean gain & Entropy\\
+\midrule
+Primary & 48 & 3 & 0 & 0 & 0\\
+Exploratory & 72 & 39 & 29 & 23 & 26\\
+\bottomrule
+\end{tabular}
+\end{center}
+Entries sum guaranteed verdicts across cells. The primary test used $(e,r)=(2,1)$ at one and two thirds of total price, rounded down. The low attainable counts motivated a separate exploratory test on 24 new panels (seed 404), with $(1,0)$ at half, three quarters and full price. The two designs vary several factors together. They establish a computational reference and do not measure an isolated noise effect.

@@ -1,0 +1,20 @@
+\subsection{The extra budget needed to remove feedback}
+Let $U(T)$ be the union of actions appearing anywhere in a feasible adaptive tree $T$ and $c(U)$ the sum of their distinct prices. Denote the static and adaptive worst-case optima by $S(B)$ and $V(B)$.
+\begin{theorem}
+For an optimal tree at budget $B$ with $L$ leaves and at most $k$ purchases on any path,
+\[
+ S(B)\le V(B)\le S(c(U(T)))\le S(LB)\le S(2^kB).
+\]
+In particular, if one optimal tree has union cost at most $B$, the two optima agree.
+\end{theorem}
+\begin{proof}
+A fixed plan is an adaptive tree that ignores its replies. Conversely, acquire the union in advance. Any assignment of answers selects a path through the tree. The union contains all evidence along that path and uses the same caps. Hence its feasible completions form a subset of the path's completions. Every verdict established along the path persists. Summing all root-to-leaf costs counts each action at least once, and only purchases branch into two replies.
+\end{proof}
+This simulation gives a budget comparison, not a constant approximation ratio. It assumes consistent replies and no correction. We enumerated 1,908 budget cells on the 24 panels with prices 1--4. A second recursion tracked action unions and matched the minimax values throughout. Two cells had a strict advantage. At budgets 2 and 11 the corresponding trees used unions costing 3 and 13. These are sufficient union costs for the selected trees and need not be the minimum possible. The two earlier examples also passed this check.
+
+\subsection{What happens when a reviewer corrects a record?}
+Consider a completed review set and a reviewed row $j$ now known to disagree with the record. Treat its corrected value as authoritative. Let $a(z)$ and $b(z)$ be the old counts of disagreements on all observed and on reviewed rows respectively. For a binary correction, retain only completions with $z_j\ne x_j$. On these completions the new counts are exactly $a(z)-1$ and $b(z)-1$.
+
+If the error was charged against the original limits, the remaining caps are $e-1,r-1$. This is conditioning on a subset of the old feasible set. Every stable verdict survives whenever that subset is nonempty. For $r=0$ the discovery contradicts the premise and requires a revised audit. If a fresh allowance $e,r$ is instead granted after correction, the old counts may reach $e+1,r+1$. Previously excluded outcomes may enter. Cached counts give an exact update under either interpretation.
+
+Across every action mask and every single reviewed flip on the same panels, direct reconstruction agreed on all 52,224 renewals. All 26,112 compatible conditioning events preserved the original guarantees. Renewals left 11,344 previously stable verdicts unresolved and reversed 656. All reversals occurred when the old review cap was zero. These are counts across dependent stress cases, not estimated error rates. With one obligatory initial review, $e=1,r=0$ and no refund, reoptimizing the remaining retrospective choices produced a smaller achievable count in 548 of 1,776 budget cases and a larger one in 435. These calculations address a correction once reported. A policy anticipating its probability remains open.
