@@ -1,0 +1,81 @@
+{
+  "adaptive%20stochastic%20boolean%20function%20evaluation": "HTTP Error 429: Too Many Requests",
+  "optimal%20decision%20tree%20noisy%20outcomes": [
+    [
+      [
+        "Optimal Decision Tree with Noisy Outcomes"
+      ],
+      "10.2139/ssrn.4599611"
+    ],
+    [
+      [
+        "Figure 4: Optimal ethical decision tree."
+      ],
+      "10.7717/peerj-cs.2812/fig-4"
+    ],
+    [
+      [
+        "Optimal instance selection for improved decision tree"
+      ],
+      "10.31274/rtd-180813-17095"
+    ],
+    [
+      [
+        "A Primer on Modeling and Measurement of Signaling Outcomes Affecting Decision Making in Cells: Methods for Determining Optimal and Incorrect Outcomes in Noisy Biochemical Dynamics"
+      ],
+      "10.1101/2019.12.21.885491"
+    ]
+  ],
+  "AUC%20label%20noise%20bounds": [
+    [
+      [
+        "Figure 8: Maximum AUC calculated from both trained and threshold attack for heavy noise (A) and moderate noise (B)."
+      ],
+      "10.7717/peerj-cs.1616/fig-8"
+    ],
+    [
+      [
+        "Figure 12: Maximum AUC calculated from both trained and threshold attack for heavy noise (A) and moderate noise (B)."
+      ],
+      "10.7717/peerj-cs.1616/fig-12"
+    ],
+    [
+      [
+        "Figure 16: Maximum AUC calculated from both trained and threshold attack for heavy noise (A) and moderate noise (B)."
+      ],
+      "10.7717/peerj-cs.1616/fig-16"
+    ],
+    [
+      [
+        "The Quality of the Covariance Selection through Detection Problem and AUC Bounds"
+      ],
+      "10.20944/preprints201711.0095.v1"
+    ]
+  ],
+  "robust%20optimization%20budgeted%20uncertainty": [
+    [
+      [
+        "Robust Combinatorial Optimization with Locally Budgeted Uncertainty"
+      ],
+      "10.5802/ojmo.5"
+    ],
+    [
+      [
+        "Robust combinatorial optimization under budgeted\u2013ellipsoidal uncertainty"
+      ],
+      "10.1007/s13675-018-0097-7"
+    ],
+    [
+      [
+        "Robust deterministic policies for Markov decision processes under budgeted uncertainty"
+      ],
+      "10.1016/j.disopt.2026.100973"
+    ],
+    [
+      [
+        "Robust combinatorial optimization problems under budgeted interdiction uncertainty"
+      ],
+      "10.1007/s00291-024-00772-0"
+    ]
+  ]
+}
