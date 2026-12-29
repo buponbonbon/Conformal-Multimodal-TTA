@@ -1,0 +1,19 @@
+tight        147
+gain         173
+valueNew      30
+valuePos       0
+lower9New     42
+lower9Pos     12
+dtype: int64     tight  gain  valueNew  valuePos  lower9New  lower9Pos
+e
+1       9    10         0         0          0          0
+5      57    65         9         0         17          8
+10     81    98        21         0         25          4 tight        18
+gain         18
+valueNew     10
+valuePos      0
+lower9New    11
+lower9Pos     7
+dtype: int64
+impossible exact open censored improved newExact ruledOutGrid 1396 1016 4054 14 173 66 0
+PASS 6480 target brackets

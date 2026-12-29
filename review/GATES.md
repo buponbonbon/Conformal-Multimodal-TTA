@@ -2,3 +2,6 @@
 
 E408 phân tích bổ sung thăm dò trên toàn bộ 3.888 ô dương, phân rã cận, khoảng cách và quyền dừng chi. Kiểm 0<=L<=U<=trần, không giảm theo ngân sách. Tách ảnh hưởng cận dự trữ và tìm kiếm. So mua trước bằng kiểm định dấu hai phía bỏ hòa và bỏ từng nguồn, tổng số ô khớp. Không thay ngưỡng cũ hoặc dùng kết quả để chọn cấu hình.
 E409 hai sơ đồ vector một panel và biểu đồ dữ liệu, không đưa số ngoài bảng; kiểm trực quan. E410+ dựng lại bài, phụ lục, kiểm trích dẫn, nguồn, phản biện và gói LaTeX độc lập. Không nộp bài.
+
+## V11
+E414 exploratory only. Freeze E392b. Count strict tightening, positive versus zero closures, inverse target bounds for all targets 1–10. Require nested intervals, no infeasible crossing and exact accounting, report unresolved and unreachable separately. E415 compare adaptive against first on all positive grid points, all regimes, both cohorts. Report integrated count difference and worst individual loss. Equal source weighting, 20000 source bootstrap draws seed 415, descriptive only. Do not change the original superiority decision. E416 build both layouts with no unresolved references or overflow.
