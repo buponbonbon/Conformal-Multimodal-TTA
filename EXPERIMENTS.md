@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E435 DONE · PASS independent builds, abstract 208 words, keywords 5 highlights 5 max characters 81 six embedded-font figures
+
 - E434 DONE · PASS two layouts, 30 references, six figures and appendix cross-references
 
 - E433b DONE · DOI and chapter access checked ['1dc241b16a06664042973d91d98babce2b496e9547a598fd670ed5255eb1ace4', 12, True]
@@ -966,6 +968,7 @@
 | E433 | DONE | Checked five records. No priority claim. |
 | E433b | DONE | DOI and chapter access checked ['1dc241b16a06664042973d91d98babce2b496e9547a598fd670ed5255eb1ace4', 12, True] |
 | E434 | DONE | PASS two layouts, 30 references, six figures and appendix cross-references |
+| E435 | DONE | PASS independent builds, abstract 208 words, keywords 5 highlights 5 max characters 81 six embedded-font figures |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1039,6 +1042,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E435 · 2026-12-29T20:38:59Z · review · DONE
+
+Base 53ef89c, Python 3.12.14, python review/eswa13.py 435 → results/E435/. Rebuild both V13 PDFs, rerun exhaustive and inverse checks from the release archive. Theo review/GATES.md.
+
+PASS independent builds, abstract 208 words, keywords 5 highlights 5 max characters 81 six embedded-font figures
+
 
 ### E434 · 2026-12-29T20:38:13Z · review · DONE
 
