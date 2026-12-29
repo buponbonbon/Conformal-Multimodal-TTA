@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E416 FAILED · FAILED AssertionError
+
 - E415b DONE · PASS 6480 independent inverse checks with exact zero endpoint
 
 - E415 DONE · PASS 12 paired summaries
@@ -891,6 +893,7 @@
 | E414 | DONE | PASS 6480 target brackets |
 | E415 | DONE | PASS 12 paired summaries |
 | E415b | DONE | PASS 6480 independent inverse checks with exact zero endpoint |
+| E416 | FAILED | FAILED AssertionError |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -964,6 +967,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E416 · 2026-12-29T15:16:55Z · review · FAILED
+
+Base 6c7b063, Python 3.12.14, python review/build.py 416 → results/E416/. Build V11 with inverse budget analysis and paired losses. Theo review/GATES.md.
+
+FAILED AssertionError
+
 
 ### E415b · 2026-12-29T15:16:28Z · review · DONE
 

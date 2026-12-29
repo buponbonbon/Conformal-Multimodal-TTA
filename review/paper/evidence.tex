@@ -21,3 +21,26 @@ The feasible count reached the full-action ceiling in 1,465 positive-budget case
 
 \chart{.88}{sources}{Source-level coverage out of 216 positive-budget cases per source. The difference combines the reserve and offline search. Table~\ref{tab:ablation} separates their contributions.}
 Figure~\ref{fig:sources} reports coverage by source. Each source contributes two panels, three seeds, six uncertainty regimes and six positive budgets. A source can have high exact coverage because many questions are impossible, so \ref{app:data} provides the matching zero counts.
+
+\subsection{What budget is needed for a target number of verdicts?}
+A registry may specify a target before asking for funds. Let $G$ be the ordered budget grid including zero and let $L(B)\le C^*(B)\le U(B)$ bracket the retrospective optimum. For any count curve $f$, define
+\[
+ b_f(t)=\min\{B\in G:f(B)\ge t\},
+ \qquad \min\varnothing=+\infty .
+\]
+Then $b_U(t)\le b_{C^*}(t)\le b_L(t)$ by inclusion of the three threshold sets. A finite equality determines the cheapest grid point. For example, if the upper count at 128 is zero and a plan at 256 certifies one comparison, the first affordable grid point for one verdict is 256. An intermediate price may still suffice. An infinite feasible endpoint alone does not prove impossibility.
+
+We inverted both archived upper bounds against the same offline plans for all ten targets on each of 648 curves. This exploratory analysis reuses the same comparisons. Targets are nested and supply no independent replications. Of 6,480 queries, 1,396 exceeded the full-action ceiling. Of the remaining 5,084, the minimum grid budget was identified for 1,016, bracketed between distinct finite points for 4,054 and left without a feasible witness on the grid for 14. Relative to the split bound, the reserve raised 173 lower endpoints and identified 66 additional minimum grid budgets. This is a change in what can be proved about an archive. It does not measure savings achieved by an online policy.
+
+\tabstart{Where the reserve changes a decision. Tight counts strict decreases of the upper bound. New counts additional matches with the indicated plans. Positive counts the subset of new matches with a nonzero optimum.}{tab:local11}
+\begin{tabular}{rrrrrr}\toprule
+& & \multicolumn{2}{c}{Fixed plans} & \multicolumn{2}{c}{Offline search}\\
+Budget & Tight & New & Positive & New & Positive\\\midrule
+128 & 20 & 8 & 0 & 9 & 1\\
+256 & 105 & 22 & 0 & 33 & 11\\
+512 & 22 & 0 & 0 & 0 & 0\\
+768 and above & 0 & 0 & 0 & 0 & 0\\\midrule
+Total & 147 & 30 & 0 & 42 & 12\\\bottomrule
+\end{tabular}\tabend
+
+Table~\ref{tab:local11} separates impossibility from positive certification. All 30 additional fixed-plan matches ruled out even one verdict. Upper bounds tightened on all 18 sources, but additional positive matches after offline search arose on only seven. At error caps of 1, 5 and 10, respectively, the reserve tightened 9, 57 and 81 of 1,296 cases per cap. These concentrations are descriptive and do not establish a rule for selecting a future budget.

@@ -1,0 +1,3 @@
+main warnings 2 ["LaTeX Warning: Reference `tab:local11' on page 17 undefined on input line 52.", 'LaTeX Warning: There were undefined references.']
+refs 26
+FAILED AssertionError
