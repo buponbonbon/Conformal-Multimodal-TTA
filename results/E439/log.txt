@@ -1,0 +1,4 @@
+PASS 49152 plans 4676 budget checks and zero false exclusions
+PASS 242 raised 109 new exact 1787 total
+PASS independent builds, abstract 223 words, keywords 5 highlights 5 max characters 81 six embedded-font figures
+PASS 6 RQs, 11 table rows, 2 independent builds and archive checks
