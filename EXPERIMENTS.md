@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E400 DONE · PASS renewals, consistent conditioning, lost verdicts, reversals [52224, 26112, 11344, 656]
+
 - E399 DONE · PASS 384 single verdict optima, relaxed false positives 259 of 7632
 
 - E398 DONE · PASS standalone LaTeX text identical, example verified, 12 source hashes and 15 review files
@@ -834,6 +836,7 @@
 | E397 | DONE | PASS clean paper build 22 references, checked primary totals |
 | E398 | DONE | PASS standalone LaTeX text identical, example verified, 12 source hashes and 15 review files |
 | E399 | DONE | PASS 384 single verdict optima, relaxed false positives 259 of 7632 |
+| E400 | DONE | PASS renewals, consistent conditioning, lost verdicts, reversals [52224, 26112, 11344, 656] |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -907,6 +910,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E400 · 2026-12-29T11:05:51Z · v10 · DONE
+
+Base 7f0f0ed, Python 3.12.14, python v10/repair.py 400 → results/E400/. Expert corrections. Check every reviewed flip under conditioning and renewal using direct reconstruction. Theo v10/GATES.md.
+
+PASS renewals, consistent conditioning, lost verdicts, reversals [52224, 26112, 11344, 656]
+
 
 ### E399 · 2026-12-29T11:05:20Z · v10 · DONE
 
