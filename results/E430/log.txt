@@ -1,0 +1,41 @@
+Bioresponse_0_10
+Bioresponse_1_10
+Diabetes130US_0_10
+Diabetes130US_1_10
+Higgs_0_10
+Higgs_1_10
+MiniBooNE_0_10
+MiniBooNE_1_10
+albert_0_10
+albert_1_10
+bank-marketing_0_10
+bank-marketing_1_10
+california_0_10
+california_1_10
+compas-two-years_0_10
+compas-two-years_1_10
+covertype_0_10
+covertype_1_10
+credit_0_10
+credit_1_10
+default-of-credit-card-clients_0_10
+default-of-credit-card-clients_1_10
+electricity_0_10
+electricity_1_10
+eye_movements_0_10
+eye_movements_1_10
+heloc_0_10
+heloc_1_10
+house_16H_0_10
+house_16H_1_10
+jannis_0_10
+jannis_1_10
+pol_0_10
+pol_1_10
+road-safety_0_10
+road-safety_1_10
+joint exact 2155 gap 3976
+count13 exact 2147 gap 4315
+hybrid exact 2175 gap 3733
+tighter 243 weaker 357
+PASS hybrid new 20 positive 20
