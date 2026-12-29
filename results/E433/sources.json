@@ -1,0 +1,108 @@
+{
+  "https://api.crossref.org/works/10.1007/s10107-002-0363-5": {
+    "title": [
+      "On the maximum feasible subsystem problem, IISs and IIS-hypergraphs"
+    ],
+    "page": "533-554",
+    "volume": "95",
+    "issue": "3",
+    "author": [
+      {
+        "given": "Edoardo",
+        "family": "Amaldi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marc E.",
+        "family": "Pfetsch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leslie E.",
+        "family": "Trotter, Jr.",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2003,
+          3,
+          1
+        ]
+      ]
+    }
+  },
+  "https://api.crossref.org/works/10.1287/mnsc.27.1.1": {
+    "title": [
+      "The Lagrangian Relaxation Method for Solving Integer Programming Problems"
+    ],
+    "page": "1-18",
+    "volume": "27",
+    "issue": "1",
+    "author": [
+      {
+        "given": "Marshall L.",
+        "family": "Fisher",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Pennsylvania"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1981,
+          1
+        ]
+      ]
+    }
+  },
+  "https://zenodo.org/api/records/23812960": "HTTP Error 403: Forbidden",
+  "https://link.springer.com/content/pdf/10.1007/11811220_30.pdf": 409228,
+  "https://api.datacite.org/dois/10.5281/zenodo.23812960": {
+    "titles": [
+      {
+        "title": "Certified Model Ranking under Limited Label Errors"
+      }
+    ],
+    "published": "2026",
+    "descriptions": [
+      {
+        "description": "This research package accompanies Certified Model Ranking under Limited Label Errors. It contains the manuscript, technical supplement, active LaTeX sources, computational code, synthetic inputs, exact results, primal and dual certificates, and verification records.\n\nThe exploratory implementation check uses 20 synthetic instances with 200 examples, six models, and 12 flagged labels. It enumerates all 4096 correction subsets per instance and checks every budget from zero through 12. All 15 model pairs have equal weight. The reversal margin is zero, and the limits are 1/10 and 1/5. A separate scalar verification pass checked all 20 saved inputs without failure. These results do not establish practical benefit on real benchmarks or general software correctness.\n\nThe code uses the MIT License. The author-owned manuscript, data, results, certificates, and documentation use Creative Commons Attribution 4.0 International. Third-party files retain their own terms. See LICENSE.md for the file-specific scope. The package includes the full AI assistance disclosure.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "url": "https://zenodo.org/doi/10.5281/zenodo.23812960"
+  }
+}

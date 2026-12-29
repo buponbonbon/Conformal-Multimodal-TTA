@@ -1,0 +1,6 @@
+https://api.crossref.org/works/10.1007/s10107-002-0363-5 {'title': ['On the maximum feasible subsystem problem, IISs and IIS-hypergraphs'], 'page': '533-554', 'volume': '95
+https://api.crossref.org/works/10.1287/mnsc.27.1.1 {'title': ['The Lagrangian Relaxation Method for Solving Integer Programming Problems'], 'page': '1-18', 'volume':
+https://zenodo.org/api/records/23812960 HTTP Error 403: Forbidden
+https://link.springer.com/content/pdf/10.1007/11811220_30.pdf 409228
+https://api.datacite.org/dois/10.5281/zenodo.23812960 {'titles': [{'title': 'Certified Model Ranking under Limited Label Errors'}], 'published': '2026', 'descriptions':
+Checked five records. No priority claim.
