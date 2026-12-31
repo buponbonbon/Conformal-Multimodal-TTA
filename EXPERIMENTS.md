@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E505b DONE · Reviewed 14 follow-up records
+
 - E505 DONE · Screened 41 entries and two access checks
 
 - E504 DONE · PASS two clean builds, 160 abstract words, 41 references, 10 embedded-font figures and offline replay
@@ -1209,6 +1211,7 @@
 | E503b | DONE | PASS offline 390/1280, exact 7 and 9, relaxed 3 and 3 |
 | E504 | DONE | PASS two clean builds, 160 abstract words, 41 references, 10 embedded-font figures and offline replay |
 | E505 | DONE | Screened 41 entries and two access checks |
+| E505b | DONE | Reviewed 14 follow-up records |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1282,6 +1285,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E505b · 2026-12-31T15:10:12Z · review · DONE
+
+Base b21e118, Python 3.12.14, python review/retry24.py 505b → results/E505b/. Retry unresolved works via alternate metadata and check publication versions. Theo review/GATES.md.
+
+Reviewed 14 follow-up records
+
 
 ### E505 · 2026-12-31T15:09:56Z · review · DONE
 

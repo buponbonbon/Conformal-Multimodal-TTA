@@ -1,0 +1,15 @@
+5 {'title': 'Rollout Algorithms for Combinatorial Optimization', 'biblio': {'volume': '3', 'issue': '3', 'first_page': '245', 'las
+13 {'title': 'The Lagrangian Relaxation Method for Solving Integer Programming Problems', 'biblio': {'volume': '27', 'issue': '1',
+18 [1003.3967] Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization
+20 [{'title': 'Certified Model Ranking under Limited Label Errors'}]
+22 {'title': 'The meaning and use of the area under a receiver operating characteristic (ROC) curve.', 'biblio': {'volume': '143',
+24 {'title': 'Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem', 'biblio': {'volume': None, 'issue': None, 'f
+29 {'title': 'On Guaranteed Optimal Robust Explanations for NLP Models', 'biblio': {'volume': None, 'issue': None, 'first_page': '2
+32 {'title': 'Instance complexity of Boolean functions', 'biblio': {'volume': 'vol. 28:2', 'issue': 'Discrete Algorithms', 'first_p
+33 {'title': 'On a Test of Whether one of Two Random Variables is Stochastically Larger than the Other', 'biblio': {'volume': '18',
+34 {'title': 'Auditing conformal prediction under distribution shift: a detectability boundary, exact label-budget design, and repa
+37 {'title': 'Robust combinatorial optimization with variable budgeted uncertainty', 'biblio': {'volume': '11', 'issue': '1', 'firs
+39 {'title': 'Enumerating Minimal Explanations by Minimal Hitting Set Computation', 'biblio': {'volume': None, 'issue': None, 'firs
+41 {'title': 'Query by committee', 'biblio': {'volume': None, 'issue': None, 'first_page': '287', 'last_page': '294'}, 'publication
+42 <urlopen error Tunnel connection failed: 403 Forbidden>
+Reviewed 14 follow-up records

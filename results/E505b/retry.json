@@ -1,0 +1,152 @@
+{
+  "5": {
+    "title": "Rollout Algorithms for Combinatorial Optimization",
+    "biblio": {
+      "volume": "3",
+      "issue": "3",
+      "first_page": "245",
+      "last_page": "262"
+    },
+    "publication_year": 1997,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "13": {
+    "title": "The Lagrangian Relaxation Method for Solving Integer Programming Problems",
+    "biblio": {
+      "volume": "27",
+      "issue": "1",
+      "first_page": "1",
+      "last_page": "18"
+    },
+    "publication_year": 1981,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "18": "[1003.3967] Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization",
+  "20": [
+    {
+      "title": "Certified Model Ranking under Limited Label Errors"
+    }
+  ],
+  "22": {
+    "title": "The meaning and use of the area under a receiver operating characteristic (ROC) curve.",
+    "biblio": {
+      "volume": "143",
+      "issue": "1",
+      "first_page": "29",
+      "last_page": "36"
+    },
+    "publication_year": 1982,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "24": {
+    "title": "Adaptivity Gaps for the Stochastic Boolean Function Evaluation Problem",
+    "biblio": {
+      "volume": null,
+      "issue": null,
+      "first_page": "190",
+      "last_page": "210"
+    },
+    "publication_year": 2022,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "29": {
+    "title": "On Guaranteed Optimal Robust Explanations for NLP Models",
+    "biblio": {
+      "volume": null,
+      "issue": null,
+      "first_page": "2658",
+      "last_page": "2665"
+    },
+    "publication_year": 2021,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "32": {
+    "title": "Instance complexity of Boolean functions",
+    "biblio": {
+      "volume": "vol. 28:2",
+      "issue": "Discrete Algorithms",
+      "first_page": null,
+      "last_page": null
+    },
+    "publication_year": 2026,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "33": {
+    "title": "On a Test of Whether one of Two Random Variables is Stochastically Larger than the Other",
+    "biblio": {
+      "volume": "18",
+      "issue": "1",
+      "first_page": "50",
+      "last_page": "60"
+    },
+    "publication_year": 1947,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "34": {
+    "title": "Auditing conformal prediction under distribution shift: a detectability boundary, exact label-budget design, and repair",
+    "biblio": {
+      "volume": "23",
+      "issue": "1",
+      "first_page": "8",
+      "last_page": null
+    },
+    "publication_year": 2026,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "37": {
+    "title": "Robust combinatorial optimization with variable budgeted uncertainty",
+    "biblio": {
+      "volume": "11",
+      "issue": "1",
+      "first_page": "75",
+      "last_page": "92"
+    },
+    "publication_year": 2012,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "39": {
+    "title": "Enumerating Minimal Explanations by Minimal Hitting Set Computation",
+    "biblio": {
+      "volume": null,
+      "issue": null,
+      "first_page": "354",
+      "last_page": "365"
+    },
+    "publication_year": 2006,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "41": {
+    "title": "Query by committee",
+    "biblio": {
+      "volume": null,
+      "issue": null,
+      "first_page": "287",
+      "last_page": "294"
+    },
+    "publication_year": 1992,
+    "volume": null,
+    "page": null,
+    "abstract": null
+  },
+  "42": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+}
