@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E512b DONE · PASS eligible 468 wins 132 gain 240 unsafe ordinary switches 1
+
 - E513b DONE · PASS exact gaps 600 additional accepts 7 unsafe confirmation 232
 
 - E513 FAILED · FAILED TypeError: unhashable type: 'set'
@@ -1251,6 +1253,7 @@
 | E512 | DONE | PASS eligible 468 wins 129 gain 236 unsafe ordinary switches 1 |
 | E513 | FAILED | FAILED TypeError: unhashable type: 'set' |
 | E513b | DONE | PASS exact gaps 600 additional accepts 7 unsafe confirmation 232 |
+| E512b | DONE | PASS eligible 468 wins 132 gain 240 unsafe ordinary switches 1 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1324,6 +1327,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E512b · 2026-12-31T19:27:29Z · review · DONE
+
+Base ead7775, Python 3.12.14, python review/guard26.py 512b → results/E512b/. Isolate recursive reference from Guard dispatch. Supersede E512. Theo review/GATES.md.
+
+PASS eligible 468 wins 132 gain 240 unsafe ordinary switches 1
+
 
 ### E513b · 2026-12-31T19:27:27Z · review · DONE
 

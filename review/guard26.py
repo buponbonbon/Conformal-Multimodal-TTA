@@ -1,3 +1,4 @@
+# RUN 512b Isolate recursive reference from Guard dispatch. Supersede E512.
 # RUN 512 Frozen review plans under shared repeat answers and realized task durations.
 from joint12 import scan
 from independent import bounds
@@ -15,7 +16,7 @@ class Guard(Strong):
     tested=blocked=leaves=0
     def oracle_pf(self,y,s,b):
         alt,v=self.bundle(y,s,b)
-        if v<super().oracle_pf(y,s,b):return 1000
+        if v<Strong(self.d,self.o,self.c,self.e,self.r).oracle_pf(y,s,b):return 1000
         self.tested+=1
         def terminal(x,z,fee):
             i=self.pick(x,z,fee,'first')
@@ -78,6 +79,7 @@ for j in range(len(ids)//256):
                 row.extend([a.val(y,s),val,sum(x2!=y),int(ms)])
             rows.append(row+[a.tested,a.blocked,a.leaves])
 z=pd.DataFrame(rows,columns='panel e r m budget pf p pc pt bp b bc bt gp g gc gt tested blocked leaves'.split())
+assert ((z.blocked>0)|(z.g==z.b)).all()
 old=pd.read_csv('results/E509c/repeat.csv')
 assert z[old.columns[:6]].equals(old.iloc[:,:6]) and z.bp.equals(old.bp)
 z.to_csv('results/E'+sys.argv[1]+'/guard.csv',index=False)
