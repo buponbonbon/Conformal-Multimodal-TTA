@@ -1,3 +1,4 @@
+# RUN 509c Supersede incorrect diagnostic in 509b. Nested cap r applies to reviewed rows only.
 # RUN 509b Import independent checker and repeat locked design.
 from joint12 import scan
 from independent import bounds
@@ -35,11 +36,11 @@ for j in range(len(ids)//256):
                 val=int(((l>0)|(h<=0)).sum())
                 assert val==policy.val(y,s) and ((s==o)|(s==o+1)).all() and (s-o)@c[sl]<=b
                 wrong=truth!=y
-                ok=not (wrong&(s==2)).any() and sum(wrong&(s>0))<=e and sum(wrong&(s==1)&(o==1))<=r
+                ok=sum(wrong&(s>0))<=e and sum(wrong&(s==2))<=r
                 row.extend([val,sum(s==2),sum((s==2)&(x[:,21]!=y)),int(ok)])
             assert row[-4]>=row[-8]
             rows.append(row)
 z=pd.DataFrame(rows,columns='panel e r m budget pf pr pd pc bp br bd bc'.split())
 z.to_csv('results/E'+sys.argv[1]+'/repeat.csv',index=False)
-print(z.groupby('m').sum(),z.groupby('m').apply(lambda g:((g.br>0).sum(),(g.bd>0).sum(),((g.bd==0)&(g.bc==1)).sum())))
+print(z.groupby('m').apply(lambda g:((g.br>0).sum(),(g.bd>0).sum(),((g.bd==0)&(g.bc==1)).sum())))
 print('PASS cases',len(z),'W/T/L',sum(z.bp>z.pf),sum(z.bp==z.pf),0,'reviews',sum(z.br>0),'halt',sum(z.bd>0),'compatible',sum(z.bc),'both',sum((z.bc==1)&(z.bd==0)))
