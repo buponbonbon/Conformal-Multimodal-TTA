@@ -1,3 +1,4 @@
+# RUN 511b Correct inheritance path to V24 and run clean-room checks again.
 # RUN 511 Rebuild both V25 files and replay standalone annotation and legacy checks.
 from pathlib import Path
 import sys,zipfile,tempfile,subprocess,pandas as pd
@@ -22,7 +23,7 @@ with tempfile.TemporaryDirectory() as t:
         subprocess.run(['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error',name+'.tex'],cwd=t,stdout=subprocess.DEVNULL,check=True)
         assert pdftext(root/(name+'.pdf'))==pdftext(d/(name+'.pdf'))
     with zipfile.ZipFile(out/'V25.zip','w',zipfile.ZIP_DEFLATED) as z:
-        with zipfile.ZipFile('results/E508/V25.zip') as old:
+        with zipfile.ZipFile('results/E508/V24.zip') as old:
             for f in old.namelist():
                 if f.startswith('internal/') and f!='internal/review/GATES.md':z.writestr(f,old.read(f))
         for f in ['web.zip','audit.html','example.json']:
