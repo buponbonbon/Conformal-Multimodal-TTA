@@ -1,0 +1,2 @@
+{'trial': 1380, 'b': 360, 'pf': 0, 'guard': 8, 'optimum': 10, 'accepted': 315, 'unsafe': 227, 'naive': 31, 'wins': 484}
+PASS 120 cells. Exact matches 118 strict minima 8 better paths 484
