@@ -1,3 +1,4 @@
+# RUN 513b Use immutable keys for exhaustive lookup.
 # RUN 513 Independent global repeat vectors versus factored comparison.
 from itertools import combinations,product
 from pathlib import Path
@@ -16,7 +17,7 @@ for j in range(200):
         checks=[]
         for bits in product([0,1],repeat=8):
             f=frozenset(i for i,t in enumerate(bits) if t)
-            if max(len(A&f),len(B&f))<=k:checks.append(a[A&f]-b[B&f])
+            if max(len(A&f),len(B&f))<=k:checks.append(a[f&A]-b[f&B])
         assert min(checks)==v
         naive=min(t for u,t in a.items() if len(u)<=k)-max(t for u,t in b.items() if len(u)<=k)
         strict+=naive<0<=v
