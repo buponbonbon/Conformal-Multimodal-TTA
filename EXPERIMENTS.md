@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E497 DONE · PASS seed 496 768 budgets, all four costs and both archive extrema
+
 - E496 DONE · PASS 768 values, panels with positive premium 43
 
 - E495 DONE · PASS web, service, storage and independent JS regression
@@ -1170,6 +1172,7 @@
 | E494 | DONE | PASS two clean builds, 163 abstract words, 39 references, 10 embedded-font figures and offline replay |
 | E495 | DONE | PASS web, service, storage and independent JS regression |
 | E496 | DONE | PASS 768 values, panels with positive premium 43 |
+| E497 | DONE | PASS seed 496 768 budgets, all four costs and both archive extrema |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1243,6 +1246,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E497 · 2026-12-31T15:00:52Z · review · DONE
+
+Base 936d250, Python 3.12.14, python review/inverse23.py 497 → results/E497/. Independent rank-sum budget feasibility with interleaved reviews and purchases. Theo review/GATES.md.
+
+PASS seed 496 768 budgets, all four costs and both archive extrema
+
 
 ### E496 · 2026-12-31T15:00:22Z · review · DONE
 

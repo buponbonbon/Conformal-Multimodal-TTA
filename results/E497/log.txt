@@ -1,0 +1,1 @@
+PASS seed 496 768 budgets, all four costs and both archive extrema
