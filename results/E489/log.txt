@@ -1,0 +1,20 @@
+source,seed,pf,bp
+breast,2001,28,30
+breast,2002,29,31
+breast,2003,17,17
+digits,2001,38,40
+digits,2002,43,44
+digits,2003,42,44
+PASS 72 checks, wins 9 ties 63 extra 9
+PASS 2304 paths, wins safe unsafe 150 1161 881
+{'trial': 1380, 'b': 360, 'pf': 0, 'guard': 8, 'optimum': 10, 'accepted': 315, 'unsafe': 227, 'naive': 31, 'wins': 484}
+PASS 120 cells. Exact matches 118 strict minima 8 better paths 484
+PASS 120 game values via inverse costs, 444 cells and 1110 target queries
+bp WTL 25 419 0 delta 26 tasks 16 sum 880
+identity WTL 24 420 0 delta 25 tasks 15 sum 879
+anytime WTL 0 436 8 delta -8 tasks 0 sum 846
+lost 1 time ratios 1.4086926331291663 1.4219227574797804
+initial 3 neither 665 only bp 15 paired 427 strict 10 ties 417 median 0.0 mean 0.0060499609679937555
+positive exact 10 8
+PASS accounting. Efficiency True savings False anytime False
+PASS two clean builds, 163 abstract words, 38 references, 10 embedded-font figures and offline replay
