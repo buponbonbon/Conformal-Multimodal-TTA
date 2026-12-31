@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E521 DONE · PASS oracle and feasibility; gains by size [16, 11, 5, 4]
+
 - E520 DONE · PASS 1730 direct reply checks and 32768 graph/subset checks
 
 - E519 DONE · PASS two clean builds, 189 abstract words, 45 references, 11 embedded-font figures and offline replay
@@ -1287,6 +1289,7 @@
 | E518 | DONE | PASS two PDFs, main <=25 pages, 6 + 5 figures |
 | E519 | DONE | PASS two clean builds, 189 abstract words, 45 references, 11 embedded-font figures and offline replay |
 | E520 | DONE | PASS 1730 direct reply checks and 32768 graph/subset checks |
+| E521 | DONE | PASS oracle and feasibility; gains by size [16, 11, 5, 4] |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1360,6 +1363,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E521 · 2026-12-31T20:24:10Z · review · DONE
+
+Base 95ae481, Python 3.12.14, python review/scale28.py 521 → results/E521/. Independent random rankings, terminal gains and paired kernel timing. Theo review/GATES.md.
+
+PASS oracle and feasibility; gains by size [16, 11, 5, 4]
+
 
 ### E520 · 2026-12-31T20:23:52Z · review · DONE
 
