@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E505 DONE · Screened 41 entries and two access checks
+
 - E504 DONE · PASS two clean builds, 160 abstract words, 41 references, 10 embedded-font figures and offline replay
 
 - E503b DONE · PASS offline 390/1280, exact 7 and 9, relaxed 3 and 3
@@ -1206,6 +1208,7 @@
 | E503 | FAILED | FAILED   - navigating to "file:///workspace/frontier/results/E503/audit.html", waiting until "load" |
 | E503b | DONE | PASS offline 390/1280, exact 7 and 9, relaxed 3 and 3 |
 | E504 | DONE | PASS two clean builds, 160 abstract words, 41 references, 10 embedded-font figures and offline replay |
+| E505 | DONE | Screened 41 entries and two access checks |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1279,6 +1282,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E505 · 2026-12-31T15:09:56Z · review · DONE
+
+Base ec67f06, Python 3.12.14, python review/refs24.py 505 → results/E505/. Reference and journal guide metadata audit. Theo review/GATES.md.
+
+Screened 41 entries and two access checks
+
 
 ### E504 · 2026-12-31T15:05:55Z · review · DONE
 

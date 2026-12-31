@@ -1,0 +1,496 @@
+{
+  "https://doi.org/10.1007/s10107-002-0363-5": {
+    "title": [
+      "On the maximum feasible subsystem problem, IISs and IIS-hypergraphs"
+    ],
+    "volume": "95",
+    "issue": "3",
+    "page": "533-554",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2003,
+          3,
+          1
+        ]
+      ]
+    },
+    "abstract": null,
+    "authors": [
+      [
+        "Amaldi",
+        "Edoardo"
+      ],
+      [
+        "Pfetsch",
+        "Marc E."
+      ],
+      [
+        "Trotter, Jr.",
+        "Leslie E."
+      ]
+    ]
+  },
+  "https://doi.org/10.1613/jair.612": {
+    "title": [
+      "Committee-Based Sample Selection for Probabilistic Classifiers"
+    ],
+    "volume": "11",
+    "issue": null,
+    "page": "335-360",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          1999,
+          11,
+          15
+        ]
+      ]
+    },
+    "abstract": "<jats:p>In many real-world learning tasks, it is expensive to    acquire a sufficient number of labeled examples for training.  This    paper investigates methods for reducing annotation cost by `sample    selection'. In this approach, during training the learning program    examines many unlabeled examples and selects for labeling only those    that are most informative at each stage. This avoids redundantly    labeling examples that contribute little new information.       Our work follows on previous research on Query By Committee, extending    the committee-based paradigm to the context of probabilistic    classification.  We describe a family of empirical methods for    committee-based sample selection in probabilistic classification    models, which evaluate the informativeness of an example by measuring    the degree of disagreement between several model variants.  These    variants (the committee) are drawn randomly from a probability    distribution conditioned by the training set labeled so far.       The method was applied to the real-world natural language processing    task of stochastic part-of-speech tagging.  We find that all variants    of the method achieve a significant reduction in annotation cost,    although their computational efficiency differs.  In particular, the    simplest variant, a two member committee with no parameters to tune,    gives excellent results.  We also show that sample selection yields a    significant reduction in the size of the model used by the tagger.</jats:p>",
+    "authors": [
+      [
+        "Argamon-Engelson",
+        "S."
+      ],
+      [
+        "Dagan",
+        "I."
+      ]
+    ]
+  },
+  "https://arxiv.org/abs/1906.03671": "[1906.03671] Deep Batch Active Learning by Diverse, Uncertain Gradient Lower Bounds",
+  "https://doi.org/10.1038/s41467-022-28818-3": {
+    "title": [
+      "Active label cleaning for improved dataset quality under resource constraints"
+    ],
+    "volume": "13",
+    "issue": "1",
+    "page": null,
+    "article-number": "1161",
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          4
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Imperfections in data annotation, known as label noise, are detrimental to the training of machine learning models and have a confounding effect on the assessment of model performance. Nevertheless, employing experts to remove label noise by fully re-annotating large datasets is infeasible in resource-constrained settings, such as healthcare. This work advocates for a data-driven approach to prioritising samples for re-annotation\u2014which we term \u201cactive label cleaning\". We propose to rank instances according to estimated label correctness and labelling difficulty of each sample, and introduce a simulation framework to evaluate relabelling efficacy. Our experiments on natural images and on a specifically-devised medical imaging benchmark show that cleaning noisy labels mitigates their negative impact on model training, evaluation, and selection. Crucially, the proposed approach enables correcting labels up to 4\u2009\u00d7\u2009more effectively than typical random selection in realistic conditions, making better use of experts\u2019 valuable time for improving dataset quality.</jats:p>",
+    "authors": [
+      [
+        "Bernhardt",
+        "M\u00e9lanie"
+      ],
+      [
+        "Castro",
+        "Daniel C."
+      ],
+      [
+        "Tanno",
+        "Ryutaro"
+      ],
+      [
+        "Schwaighofer",
+        "Anton"
+      ],
+      [
+        "Tezcan",
+        "Kerem C."
+      ],
+      [
+        "Monteiro",
+        "Miguel"
+      ],
+      [
+        "Bannur",
+        "Shruthi"
+      ],
+      [
+        "Lungren",
+        "Matthew P."
+      ],
+      [
+        "Nori",
+        "Aditya"
+      ],
+      [
+        "Glocker",
+        "Ben"
+      ],
+      [
+        "Alvarez-Valle",
+        "Javier"
+      ],
+      [
+        "Oktay",
+        "Ozan"
+      ]
+    ]
+  },
+  "https://doi.org/10.1023/A:1009635226865": "HTTP Error 429: Too Many Requests",
+  "https://doi.org/10.1287/opre.1030.0065": {
+    "title": [
+      "The Price of Robustness"
+    ],
+    "volume": "52",
+    "issue": "1",
+    "page": "35-53",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2004,
+          2
+        ]
+      ]
+    },
+    "abstract": "<jats:p>A robust approach to solving linear optimization problems with uncertain data was proposed in the early 1970s and has recently been extensively studied and extended. Under this approach, we are willing to accept a suboptimal solution for the nominal values of the data in order to ensure that the solution remains feasible and near optimal when the data changes. A concern with such an approach is that it might be too conservative. In this paper, we propose an approach that attempts to make this trade-off more attractive; that is, we investigate ways to decrease what we call the price of robustness. In particular, we flexibly adjust the level of conservatism of the robust solutions in terms of probabilistic bounds of constraint violations. An attractive aspect of our method is that the new robust formulation is also a linear optimization problem. Thus we naturally extend our methods to discrete optimization problems in a tractable way. We report numerical results for a portfolio optimization problem, a knapsack problem, and a problem from the Net Lib library.</jats:p>",
+    "authors": [
+      [
+        "Bertsimas",
+        "Dimitris"
+      ],
+      [
+        "Sim",
+        "Melvyn"
+      ]
+    ]
+  },
+  "https://doi.org/10.1023/a:1010933404324": {
+    "title": [
+      "Random Forests"
+    ],
+    "volume": "45",
+    "issue": "1",
+    "page": "5-32",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2001,
+          10
+        ]
+      ]
+    },
+    "abstract": null,
+    "authors": [
+      [
+        "Breiman",
+        "Leo"
+      ]
+    ]
+  },
+  "https://doi.org/10.1145/1970392.1970393": {
+    "title": [
+      "On the competitive ratio of evaluating priced functions"
+    ],
+    "volume": "58",
+    "issue": "3",
+    "page": "1-40",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2011,
+          5
+        ]
+      ]
+    },
+    "abstract": "<jats:p>\n            Let\n            <jats:italic>f</jats:italic>\n            be a function on a set of variables\n            <jats:italic>V</jats:italic>\n            . For each\n            <jats:italic>x</jats:italic>\n            \u2208\n            <jats:italic>V</jats:italic>\n            , let\n            <jats:italic>c(x)</jats:italic>\n            be the cost of reading the value of\n            <jats:italic>x</jats:italic>\n            . An algorithm for evaluating\n            <jats:italic>f</jats:italic>\n            is a strategy for adaptively identifying and reading a set of variables\n            <jats:italic>U</jats:italic>\n            \u2286\n            <jats:italic>V</jats:italic>\n            whose values uniquely determine the value of\n            <jats:italic>f</jats:italic>\n            . We are interested in finding algorithms which minimize the cost incurred to evaluate\n            <jats:italic>f</jats:italic>\n            in the above sense. Competitive analysis is employed to measure the performance of the algorithms. We address two variants of the above problem. We consider the basic model in which the evaluation algorithm knows the cost\n            <jats:italic>c(x)</jats:italic>\n            , for each\n            <jats:italic>x</jats:italic>\n            \u2208\n            <jats:italic>V</jats:italic>\n            . We also study a novel model where the costs of the variables are not known in advance and some\n            <jats:italic>preemption</jats:italic>\n            is allowed in the reading operations. This model has applications, for example, when reading a variable coincides with obtaining the output of a job on a CPU and the cost is the CPU time.\n          </jats:p>\n          <jats:p>\n            For the model where the costs of the variables are known, we present a\n            <jats:italic>polynomial time</jats:italic>\n            algorithm with the best possible competitive ratio \u03b3\n            <jats:sub>\n              <jats:italic>c</jats:italic>\n            </jats:sub>\n            <jats:sup>\n              <jats:italic>f</jats:italic>\n            </jats:sup>\n            for each function\n            <jats:italic>f</jats:italic>\n            that is representable by a threshold tree and for each fixed cost function\n            <jats:italic>c</jats:italic>\n            (\u22c5). Remarkably, the best-known result for the same class of functions is a\n            <jats:italic>pseudo-polynomial</jats:italic>\n            algorithm with competitiveness 2 \u03b3\n            <jats:sub>\n              <jats:italic>c</jats:italic>\n            </jats:sub>\n            <jats:sup>\n              <jats:italic>f</jats:italic>\n            </jats:sup>\n            . Still in the same model, we introduce the Linear Programming Approach (\n            <jats:italic>LPA</jats:italic>\n            ), a framework that allows the design of efficient algorithms for evaluating functions. We show that different implementations of this approach lead in general to the best algorithms known so far\u2014and in many cases to optimal algorithms\u2014for different classes of functions considered before in the literature.\n          </jats:p>\n          <jats:p>\n            Via the\n            <jats:italic>LPA</jats:italic>\n            , we are able to determine exactly the optimal extremal competitiveness of monotone Boolean functions. Remarkably, the upper bound which leads to this result, holds for a much broader class of functions, which also includes the whole set of Boolean functions.\n          </jats:p>\n          <jats:p>\n            We also show how to extend the\n            <jats:italic>LPA</jats:italic>\n            (together with these results) to the model where the costs of the variables are not known beforehand. In particular, we show how to employ the extended\n            <jats:italic>LPA</jats:italic>\n            to design a polynomial-time optimal (with respect to competitiveness) algorithm for the class of monotone Boolean functions representable by threshold trees.\n          </jats:p>",
+    "authors": [
+      [
+        "Cicalese",
+        "Ferdinando"
+      ],
+      [
+        "Laber",
+        "Eduardo Sany"
+      ]
+    ]
+  },
+  "https://doi.org/10.2307/2531595": {
+    "title": [
+      "Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach"
+    ],
+    "volume": "44",
+    "issue": "3",
+    "page": "837",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          1988,
+          9
+        ]
+      ]
+    },
+    "abstract": null,
+    "authors": [
+      [
+        "DeLong",
+        "Elizabeth R."
+      ],
+      [
+        "DeLong",
+        "David M."
+      ],
+      [
+        "Clarke-Pearson",
+        "Daniel L."
+      ]
+    ]
+  },
+  "https://doi.org/10.48550/arXiv.2504.18385": "[2504.18385] Model Evaluation in the Dark: Robust Classifier Metrics with Missing Labels",
+  "https://doi.org/10.48550/arXiv.2612.13138": "[2612.13138] ReHedge: Replay-Enhanced Hedge for Active Learning Under Audited Annotation Budgets on Imbalanced Drifting Streams",
+  "https://doi.org/10.1016/j.eswa.2023.122842": {
+    "title": [
+      "FAL-CUR: Fair Active Learning using Uncertainty and Representativeness on Fair Clustering"
+    ],
+    "volume": "242",
+    "issue": null,
+    "page": "122842",
+    "article-number": "122842",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "abstract": null,
+    "authors": [
+      [
+        "Fajri",
+        "Ricky Maulana"
+      ],
+      [
+        "Saxena",
+        "Akrati"
+      ],
+      [
+        "Pei",
+        "Yulong"
+      ],
+      [
+        "Pechenizkiy",
+        "Mykola"
+      ]
+    ]
+  },
+  "https://doi.org/10.1287/mnsc.27.1.1": "HTTP Error 429: Too Many Requests",
+  "https://doi.org/10.1007/s10994-006-6226-1": {
+    "title": [
+      "Extremely randomized trees"
+    ],
+    "volume": "63",
+    "issue": "1",
+    "page": "3-42",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2006,
+          3,
+          2
+        ]
+      ]
+    },
+    "abstract": null,
+    "authors": [
+      [
+        "Geurts",
+        "Pierre"
+      ],
+      [
+        "Ernst",
+        "Damien"
+      ],
+      [
+        "Wehenkel",
+        "Louis"
+      ]
+    ]
+  },
+  "https://doi.org/10.1287/opre.13.6.879": {
+    "title": [
+      "A Multiphase-Dual Algorithm for the Zero-One Integer Programming Problem"
+    ],
+    "volume": "13",
+    "issue": "6",
+    "page": "879-919",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          1965,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:p> Following a line of approach recently applied to the 0-1 integer programming problem with some success by Egon Balas, the algorithm of this paper is based upon an underlying tree-search structure upon which a series of tests is superimposed to exclude large portions of the tree of all possible 0-1 solutions from examination. In our method, the specific design of the enumeration and tests, supplemented by the use of a special type of constraint called a \u201csurrogate constraint,\u201d results in an algorithm that appears to be quite efficient in relation to other algorithms currently available for solving the 0-1 integer programming problem. Early indications of efficiency must, however, be regarded as suggestive rather than conclusive, due to the limited range and size of problems so far examined. Following the analytical development of the method, three example problems are solved in detail with the Multiphase-Dual Algorithm to illustrate various aspects of its application. An extension of the algorithm to the general integer programming problem in bounded variables is briefly sketched in a concluding section. </jats:p>",
+    "authors": [
+      [
+        "Glover",
+        "Fred"
+      ]
+    ]
+  },
+  "https://doi.org/10.1287/opre.23.3.434": {
+    "title": [
+      "Surrogate Constraint Duality in Mathematical Programming"
+    ],
+    "volume": "23",
+    "issue": "3",
+    "page": "434-451",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          1975,
+          6
+        ]
+      ]
+    },
+    "abstract": "<jats:p> This paper presents a unified development of a surrogate duality theory that is applicable to problems in which Lagrangean duality gaps limit the usefulness of standard duality approaches. A surrogate dual is created by generating a single constraint to replace the original problem constraints, rather than by absorbing these constraints into the objective function as in the Lagrangean. We give necessary and sufficient conditions for optimality both with and without the imposition of complementary slackness, and also consider a related \u201coverestimating\u201d surrogate that may be used in a strategy to bracket the optimal value of the primal. The optimality conditions invite direct comparison with those for Lagrangean duality, demonstrating not only that the surrogate approach yields smaller duality gaps than the Lagrangean (as first observed by Greenberg and Pierskalla), but also giving a precise characterization of the manner and extent to which this occurs. Concepts of parametric and relative subgradients, paralleling (and generalizing) the concept of the subgradient of ordinary duality theory, lead to easily stated results that encompass both surrogate and Lagrangean duality, as well as their composite, in a single framework. </jats:p>",
+    "authors": [
+      [
+        "Glover",
+        "Fred"
+      ]
+    ]
+  },
+  "https://arxiv.org/abs/2301.11856": "[2301.11856] ActiveLab: Active Learning with Re-Labeling by Multiple Annotators",
+  "https://doi.org/10.1613/jair.3278": "HTTP Error 404: Not Found",
+  "https://arxiv.org/abs/1010.3091": "[1010.3091] Near-Optimal Bayesian Active Learning with Noisy Observations",
+  "https://doi.org/10.5281/zenodo.23812960": "HTTP Error 429: Too Many Requests",
+  "https://arxiv.org/abs/2207.08815": "[2207.08815] Why do tree-based models still outperform deep learning on tabular data?",
+  "https://doi.org/10.1148/radiology.143.1.7063747": "HTTP Error 429: Too Many Requests",
+  "https://doi.org/10.1007/s10994-024-06603-1": {
+    "title": [
+      "Active model selection: A variance minimization approach"
+    ],
+    "volume": "113",
+    "issue": "11-12",
+    "page": "8327-8345",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          21
+        ]
+      ]
+    },
+    "abstract": null,
+    "authors": [
+      [
+        "Hara",
+        "Satoshi"
+      ],
+      [
+        "Matsuura",
+        "Mitsuru"
+      ],
+      [
+        "Honda",
+        "Junya"
+      ],
+      [
+        "Ito",
+        "Shinji"
+      ]
+    ]
+  },
+  "https://doi.org/10.1007/978-3-031-18367-6_10": "HTTP Error 429: Too Many Requests",
+  "https://doi.org/10.48550/arXiv.1112.5745": "[1112.5745] Bayesian Active Learning for Classification and Preference Learning",
+  "https://www.jmlr.org/papers/v25/23-1484.html": "Optimal Decision Tree and Adaptive Submodular Ranking with Noisy Outcomes",
+  "https://proceedings.mlr.press/v139/kossen21a.html": "Active Testing: Sample-Efficient Model Evaluation",
+  "https://doi.org/10.48550/arXiv.2609.18622": "[2609.18622] How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+  "https://doi.org/10.24963/ijcai.2021/366": "HTTP Error 429: Too Many Requests",
+  "https://proceedings.mlr.press/v97/laroche19a.html": "Safe Policy Improvement with Baseline Bootstrapping",
+  "https://doi.org/10.48550/arXiv.2612.01729": "[2612.01729] Certifying Remaining AUC with Selective Verification",
+  "https://doi.org/10.46298/dmtcs.15917": "HTTP Error 429: Too Many Requests",
+  "https://doi.org/10.1214/aoms/1177730491": "HTTP Error 429: Too Many Requests",
+  "https://doi.org/10.1007/s41060-026-01363-8": "HTTP Error 429: Too Many Requests",
+  "https://doi.org/10.1186/s13040-017-0154-4": {
+    "title": [
+      "PMLB: a large benchmark suite for machine learning evaluation and comparison"
+    ],
+    "volume": "10",
+    "issue": "1",
+    "page": null,
+    "article-number": "36",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          12
+        ]
+      ]
+    },
+    "abstract": null,
+    "authors": [
+      [
+        "Olson",
+        "Randal S."
+      ],
+      [
+        "La Cava",
+        "William"
+      ],
+      [
+        "Orzechowski",
+        "Patryk"
+      ],
+      [
+        "Urbanowicz",
+        "Ryan J."
+      ],
+      [
+        "Moore",
+        "Jason H."
+      ]
+    ]
+  },
+  "https://doi.org/10.48550/arXiv.1602.08405": "[1602.08405] We don't need no bounding-boxes: Training object class detectors using only human verification",
+  "https://doi.org/10.1007/s10288-012-0217-9": "HTTP Error 429: Too Many Requests",
+  "https://doi.org/10.1007/BF00116251": {
+    "title": [
+      "Induction of decision trees"
+    ],
+    "volume": "1",
+    "issue": "1",
+    "page": "81-106",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          1986,
+          3
+        ]
+      ]
+    },
+    "abstract": null,
+    "authors": [
+      [
+        "Quinlan",
+        "J. R."
+      ]
+    ]
+  },
+  "https://doi.org/10.1007/11811220_30": "HTTP Error 429: Too Many Requests",
+  "https://arxiv.org/abs/1708.00489": "[1708.00489] Active Learning for Convolutional Neural Networks: A Core-Set Approach",
+  "https://doi.org/10.1145/130385.130417": "HTTP Error 429: Too Many Requests",
+  "https://www.sciencedirect.com/journal/expert-systems-with-applications/publish/guide-for-authors": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+  "https://api.datacite.org/dois/10.5281/zenodo.23812960": [
+    {
+      "title": "Certified Model Ranking under Limited Label Errors"
+    }
+  ]
+}

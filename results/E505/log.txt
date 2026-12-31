@@ -1,0 +1,44 @@
+1 ['On the maximum feasible subsystem problem, IISs and IIS-hypergraphs']
+2 ['Committee-Based Sample Selection for Probabilistic Classifiers']
+3 [1906.03671] Deep Batch Active Learning by Diverse, Uncertain Gradient Lower Bounds
+4 ['Active label cleaning for improved dataset quality under resource constraints']
+5 HTTP Error 429: Too Many Requests
+6 ['The Price of Robustness']
+7 ['Random Forests']
+8 ['On the competitive ratio of evaluating priced functions']
+9 ['Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonpa
+10 [2504.18385] Model Evaluation in the Dark: Robust Classifier Metrics with Missing Labels
+11 [2612.13138] ReHedge: Replay-Enhanced Hedge for Active Learning Under Audited Annotation Budgets on
+12 ['FAL-CUR: Fair Active Learning using Uncertainty and Representativeness on Fair Clustering']
+13 HTTP Error 429: Too Many Requests
+14 ['Extremely randomized trees']
+15 ['A Multiphase-Dual Algorithm for the Zero-One Integer Programming Problem']
+16 ['Surrogate Constraint Duality in Mathematical Programming']
+17 [2301.11856] ActiveLab: Active Learning with Re-Labeling by Multiple Annotators
+18 HTTP Error 404: Not Found
+19 [1010.3091] Near-Optimal Bayesian Active Learning with Noisy Observations
+20 HTTP Error 429: Too Many Requests
+21 [2207.08815] Why do tree-based models still outperform deep learning on tabular data?
+22 HTTP Error 429: Too Many Requests
+23 ['Active model selection: A variance minimization approach']
+24 HTTP Error 429: Too Many Requests
+25 [1112.5745] Bayesian Active Learning for Classification and Preference Learning
+26 Optimal Decision Tree and Adaptive Submodular Ranking with Noisy Outcomes
+27 Active Testing: Sample-Efficient Model Evaluation
+28 [2609.18622] How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Predicti
+29 HTTP Error 429: Too Many Requests
+30 Safe Policy Improvement with Baseline Bootstrapping
+31 [2612.01729] Certifying Remaining AUC with Selective Verification
+32 HTTP Error 429: Too Many Requests
+33 HTTP Error 429: Too Many Requests
+34 HTTP Error 429: Too Many Requests
+35 ['PMLB: a large benchmark suite for machine learning evaluation and comparison']
+36 [1602.08405] We don't need no bounding-boxes: Training object class detectors using only human verif
+37 HTTP Error 429: Too Many Requests
+38 ['Induction of decision trees']
+39 HTTP Error 429: Too Many Requests
+40 [1708.00489] Active Learning for Convolutional Neural Networks: A Core-Set Approach
+41 HTTP Error 429: Too Many Requests
+42 <urlopen error Tunnel connection failed: 403 Forbidden>
+43 [{'title': 'Certified Model Ranking under Limited Label Errors'}]
+Screened 41 entries and two access checks
