@@ -1,0 +1,8 @@
+10000 156 6.0
+full 2026 3 338 127
+capped 1820 0 468 0
+half 1880 55 319 94
+halfcap 1872 55 323 90
+PASS deadlines 936 truncated 348 10 loss 206
+panels 39 24 6 9 122
+panels 39 21 5 13 52
