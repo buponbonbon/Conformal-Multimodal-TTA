@@ -1,0 +1,2 @@
+allbp
+FAILED TypeError: Strings must be encoded before hashing
