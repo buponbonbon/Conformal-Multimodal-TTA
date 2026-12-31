@@ -1,0 +1,100 @@
+{
+  "https://arxiv.org/pdf/1712.06924": [
+    "ebb7aa35960e803ff09eeabd0c1a8e53a790994ccff4c0a2e441a5faadaba10f",
+    "Safe Policy Improvement with Baseline Bootstrapping Romain Laroche 1 Paul Trichelair 1 Remi Tachet des Combes 1 arXiv:1712.06924v5 [cs.LG] 7"
+  ],
+  "https://arxiv.org/pdf/2301.11856": [
+    "7d6c254bc949f2366d99b1bdc40b6838463eda1f5d648667fa0acb370029bce4",
+    "ActiveLab: Active Learning with Re-Labeling by Multiple Annotators Hui Wen Goh 1 Jonas Mueller 1 arXiv:2301.11856v1 [cs.LG] 27 Jan 2023 Abst"
+  ],
+  "https://proceedings.mlr.press/v97/laroche19a.html": 15817,
+  "https://zenodo.org/api/records/23812960": "HTTP Error 403: Forbidden",
+  "https://api.crossref.org/works/10.1023/A:1008291730081": "HTTP Error 404: Not Found",
+  "https://api.crossref.org/works?query.title=Rollout%20Algorithms%20for%20Combinatorial%20Optimization&rows=2": [
+    {
+      "title": [
+        "Rollout Algorithms for Combinatorial Optimization"
+      ],
+      "DOI": "10.1023/a:1009635226865",
+      "doi": null,
+      "volume": "3",
+      "page": "245-262",
+      "issued": {
+        "date-parts": [
+          [
+            1997,
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "title": [
+        "New Rollout Algorithms for Combinatorial Optimization Problems"
+      ],
+      "DOI": "10.1080/1055678021000049354",
+      "doi": null,
+      "volume": "17",
+      "page": "627-654",
+      "issued": {
+        "date-parts": [
+          [
+            2002,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "https://api.openalex.org/works?search=safe%20policy%20improvement%20label%20acquisition%20verification&per-page=6": [
+    {
+      "title": "Toward Safe LLM Agents: A Survey of Specification, Verification, and Enforcement",
+      "DOI": null,
+      "doi": "https://doi.org/10.48550/arxiv.2608.14590",
+      "volume": null,
+      "page": null,
+      "issued": null
+    },
+    {
+      "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
+      "DOI": null,
+      "doi": "https://doi.org/10.48550/arxiv.2606.19980",
+      "volume": null,
+      "page": null,
+      "issued": null
+    },
+    {
+      "title": "SPECIMEN LABELING IMPROVEMENT PROJECT: SLIP",
+      "DOI": null,
+      "doi": null,
+      "volume": null,
+      "page": null,
+      "issued": null
+    },
+    {
+      "title": "No Free Checker: A Survey of Verifiers for Robot Policies",
+      "DOI": null,
+      "doi": "https://doi.org/10.48550/arxiv.2609.09250",
+      "volume": null,
+      "page": null,
+      "issued": null
+    },
+    {
+      "title": "Real-Time Verification of Embodied Reasoning for Generative Skill Acquisition",
+      "DOI": null,
+      "doi": "https://doi.org/10.48550/arxiv.2505.11175",
+      "volume": null,
+      "page": null,
+      "issued": null
+    },
+    {
+      "title": "Safe Learning in Robotics: From Learning-Based Control to Safe Reinforcement Learning",
+      "DOI": null,
+      "doi": "https://doi.org/10.1146/annurev-control-042920-020211",
+      "volume": null,
+      "page": null,
+      "issued": null
+    }
+  ],
+  "https://docs.cleanlab.ai/v2.7.1/cleanlab/multiannotator.html": 98117
+}

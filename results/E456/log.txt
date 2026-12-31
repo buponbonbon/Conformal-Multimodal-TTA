@@ -1,0 +1,9 @@
+https://arxiv.org/pdf/1712.06924 ['ebb7aa35960e803ff09eeabd0c1a8e53a790994ccff4c0a2e441a5faadaba10f', 'Safe Policy Improvement with Baseline Bootstrapping Romain Laroche 1 Paul T
+https://arxiv.org/pdf/2301.11856 ['7d6c254bc949f2366d99b1bdc40b6838463eda1f5d648667fa0acb370029bce4', 'ActiveLab: Active Learning with Re-Labeling by Multiple Annotators Hui Wen
+https://proceedings.mlr.press/v97/laroche19a.html 15817
+https://zenodo.org/api/records/23812960 HTTP Error 403: Forbidden
+https://api.crossref.org/works/10.1023/A:1008291730081 HTTP Error 404: Not Found
+https://api.crossref.org/works?query.title=Rollout%20Algorithms%20for%20Combinatorial%20Optimization&rows=2 [{'title': ['Rollout Algorithms for Combinatorial Optimization'], 'DOI': '10.1023/a:1009635226865', 'doi': None, 'volume': '3', 'page': '245-262'
+https://api.openalex.org/works?search=safe%20policy%20improvement%20label%20acquisition%20verification&per-page=6 [{'title': 'Toward Safe LLM Agents: A Survey of Specification, Verification, and Enforcement', 'DOI': None, 'doi': 'https://doi.org/10.48550/arxi
+https://docs.cleanlab.ai/v2.7.1/cleanlab/multiannotator.html 98117
+Screened 8 links. No first-priority claim.
