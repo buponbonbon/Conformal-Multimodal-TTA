@@ -1,0 +1,588 @@
+{
+  "instance complexity decision trees certificate complexity Grossman": [
+    [
+      "Instance complexity of Boolean functions",
+      "https://doi.org/10.46298/dmtcs.15917",
+      2026,
+      [
+        "Alison Hsiang-Hsuan Liu",
+        "Nikhil S. Mande"
+      ]
+    ],
+    [
+      "One Extra Fact: The Query Complexity of Shortest Certificates for Boolean Functions",
+      "https://doi.org/10.5281/zenodo.25139963",
+      2026,
+      [
+        "Abraham Rubinestock"
+      ]
+    ],
+    [
+      "Ratings shopping and asset complexity: A theory of ratings inflation",
+      "https://doi.org/10.1016/j.jmoneco.2009.04.006",
+      2009,
+      [
+        "Vasiliki Skreta",
+        "Laura L. Veldkamp"
+      ]
+    ],
+    [
+      "The Complexity of Food Provisioning Decisions by M\u0101ori Caregivers to Ensure the Happiness and Health of Their Children",
+      "https://doi.org/10.3390/nu11050994",
+      2019,
+      [
+        "Marewa Glover",
+        "Sally F. Wong",
+        "Rachael Waring Taylor",
+        "Jos\u00e9 G. B. Derraik",
+        "Jacinta Fa\u2019alili\u2010Fidow",
+        "Susan M. B. Morton"
+      ]
+    ],
+    [
+      "Resource bound certification",
+      "https://doi.org/10.1145/325694.325716",
+      2000,
+      [
+        "Karl Crary",
+        "Stephanie Weirich"
+      ]
+    ],
+    [
+      "Ratings Shopping and Asset Complexity: A Theory of Ratings Inflation",
+      "https://doi.org/10.3386/w14761",
+      2009,
+      [
+        "Vasiliki Skreta",
+        "Laura L. Veldkamp"
+      ]
+    ],
+    [
+      "Trade and biodiversity loss: disentangling the complexities for effective policy action",
+      "https://doi.org/10.5751/es-16124-300301",
+      2025,
+      [
+        "Ir\u00e8ne Musselli",
+        "Gabi Sonderegger"
+      ]
+    ],
+    [
+      "Perspectives of decision makers on mixed tree plantings in a climate change context",
+      "https://doi.org/10.11606/t.11.2025.tde-03022026-113455",
+      2025,
+      [
+        "Let\u00edcia Bulascoschi"
+      ]
+    ],
+    [
+      "Semi-Streaming Algorithms for Graph Property Certification",
+      "https://doi.org/10.48550/arxiv.2503.12996",
+      2025,
+      [
+        "Avinandan Das",
+        "Pierre Fraigniaud",
+        "Ami Paz",
+        "Adi Ros\u00e9n"
+      ]
+    ],
+    [
+      "What You Earn from What You Learn: Characterization and Complexity of the Value of Information",
+      "https://doi.org/10.48550/arxiv.2610.19488",
+      2026,
+      [
+        "Ratip Emin Berker",
+        "Ioannis Anagnostides",
+        "Emanuel Tewolde",
+        "Brian Hu Zhang",
+        "Tuomas W. Sandholm",
+        "Vincent Conitzer"
+      ]
+    ],
+    [
+      "Information, randomness and the cost of ordered decisions",
+      "https://doi.org/10.5281/zenodo.25549504",
+      2026,
+      [
+        "Ryan Hou"
+      ]
+    ],
+    [
+      "Abstract Certification of Java Programs in Rewriting Logic",
+      "https://doi.org/10.4995/thesis/10251/13617",
+      2011,
+      [
+        "Mauricio Alba-Castro"
+      ]
+    ]
+  ],
+  "instance optimality decision trees Boolean functions competitive ratio": [
+    [
+      "Instance complexity of Boolean functions",
+      "https://doi.org/10.46298/dmtcs.15917",
+      2026,
+      [
+        "Alison Hsiang-Hsuan Liu",
+        "Nikhil S. Mande"
+      ]
+    ],
+    [
+      "Competitive learning of monotone Boolean functions",
+      "https://doi.org/10.48550/arxiv.1401.8135",
+      2014,
+      [
+        "Sascha Kurz"
+      ]
+    ],
+    [
+      "Instance Complexity and Unlabeled Certificates in the Decision Tree Model",
+      "https://doi.org/10.4230/lipics.itcs.2020.56",
+      2020,
+      [
+        "Tomer Grossman",
+        "Ilan Komargodski",
+        "Moni Naor"
+      ]
+    ],
+    [
+      "bsnsing: A Decision Tree Induction Method Based on Recursive Optimal Boolean Rule Composition",
+      "https://doi.org/10.1287/ijoc.2022.1225",
+      2022,
+      [
+        "Yanchao Liu"
+      ]
+    ],
+    [
+      "On the competitive ratio of evaluating priced functions",
+      "https://doi.org/10.1145/1970392.1970393",
+      2011,
+      [
+        "Ferdinando Cicalese",
+        "Eduardo Sany Laber"
+      ]
+    ],
+    [
+      "Boolean Decision Rules via Column Generation",
+      "https://doi.org/10.48550/arxiv.1805.09901",
+      2018,
+      [
+        "Sanjeeb Dash",
+        "Oktay G\u00fcnl\u00fck",
+        "Dennis Wei"
+      ]
+    ],
+    [
+      "Asymptotically Optimal Competitive Ratio for Online Allocation of Reusable Resources",
+      "https://doi.org/10.1287/opre.2021.0695",
+      2025,
+      [
+        "Vineet Goyal",
+        "Garud N. Iyengar",
+        "Rajan Udwani"
+      ]
+    ],
+    [
+      "Mining optimal decision trees from itemset lattices",
+      "https://doi.org/10.1145/1281192.1281250",
+      2007,
+      [
+        "Siegfried Nijssen",
+        "\u00c9lisa Fromont"
+      ]
+    ],
+    [
+      "Complexity measures of Boolean functions and their applications",
+      "https://doi.org/10.26153/tsw/12529",
+      2020,
+      [
+        "Siddhesh Prashant Chaubal"
+      ]
+    ],
+    [
+      "Discrimination Aware Decision Tree Learning",
+      "https://doi.org/10.1109/icdm.2010.50",
+      2010,
+      [
+        "Faisal Kamiran",
+        "Toon Calders",
+        "Mykola Pechenizkiy"
+      ]
+    ],
+    [
+      "Learning Optimal Decision Trees with MaxSAT and its Integration in AdaBoost",
+      "https://doi.org/10.24963/ijcai.2020/163",
+      2020,
+      [
+        "Hao Hu",
+        "Mohamed Siala",
+        "Emmanuel H\u00e9brard",
+        "Marie\u2010Jos\u00e9 Huguet"
+      ]
+    ],
+    [
+      "Cost-Optimal Execution of Boolean DNF Trees with Shared Streams",
+      null,
+      2014,
+      [
+        "Henri Casanova",
+        "Lipyeow Lim",
+        "Yves L. Robert",
+        "Fr\u00e9d\u00e9ric Vivien",
+        "Dounia Zaidouni"
+      ]
+    ]
+  ],
+  "adaptive query strategies competitive analysis certificate cost boolean functions": [
+    [
+      "Competitive Boolean function evaluation: Beyond monotonicity, and the symmetric case",
+      "https://doi.org/10.1016/j.dam.2010.05.016",
+      2010,
+      [
+        "Ferdinando Cicalese",
+        "Travis Gagie",
+        "Eduardo Sany Laber",
+        "Martin Milani\u010d"
+      ]
+    ],
+    [
+      "The Stochastic Boolean Function Evaluation problem for symmetric Boolean functions",
+      "https://doi.org/10.1016/j.dam.2021.12.001",
+      2021,
+      [
+        "Dimitrios Gkenosis",
+        "Nathaniel Grammel",
+        "Lisa Hellerstein",
+        "Devorah Kletenik"
+      ]
+    ],
+    [
+      "Propagation Characteristics of Boolean Functions",
+      "https://doi.org/10.1007/978-3-030-71522-9_363",
+      2025,
+      [
+        "Claude Carlet"
+      ]
+    ],
+    [
+      "Complexity measures of Boolean functions and their applications",
+      "https://doi.org/10.26153/tsw/12529",
+      2020,
+      [
+        "Siddhesh Prashant Chaubal"
+      ]
+    ],
+    [
+      "No Price Tags? No Problem: Query Strategies for Unpriced Information",
+      "https://doi.org/10.48550/arxiv.2511.06170",
+      2025,
+      [
+        "Shivam Nadimpalli",
+        "Mingda Qiao",
+        "Ronitt Rubinfeld"
+      ]
+    ],
+    [
+      "On the competitive ratio of evaluating priced functions",
+      "https://doi.org/10.1145/1970392.1970393",
+      2011,
+      [
+        "Ferdinando Cicalese",
+        "Eduardo Sany Laber"
+      ]
+    ],
+    [
+      "Adaptive Set Intersection via Trie Partition Certificates",
+      "https://doi.org/10.1145/3812648",
+      2026,
+      [
+        "Diego Arroyuelo",
+        "Juan Pablo Castillo",
+        "Jos\u00e9 M. Cazorla"
+      ]
+    ],
+    [
+      "Procurement Total Cost Analysis: A Supply Chain Strategy for the Aviation Industry",
+      null,
+      2018,
+      [
+        "Tulia S Badillo"
+      ]
+    ],
+    [
+      "Efficient Local Search for Pseudo Boolean Optimization",
+      "https://doi.org/10.1007/978-3-030-80223-3_23",
+      2021,
+      [
+        "Zhendong Lei",
+        "Shaowei Cai",
+        "Chuan Wen Luo",
+        "Holger H. Hoos"
+      ]
+    ],
+    [
+      "Exploring Strategies Required for Small Business Sustainability in Competitive Environments",
+      null,
+      2016,
+      [
+        "Christian O. Akaeze"
+      ]
+    ],
+    [
+      "Interpretable and Fair Boolean Rule Sets via Column Generation",
+      "https://doi.org/10.48550/arxiv.2111.08466",
+      2021,
+      [
+        "Connor Lawless",
+        "Sanjeeb Dash",
+        "Oktay G\u00fcnl\u00fck",
+        "Dennis Wei"
+      ]
+    ],
+    [
+      "Probabilistic Tensors and Opportunistic Boolean Matrix Multiplication",
+      "https://doi.org/10.1137/1.9781611975482.31",
+      2019,
+      [
+        "Matti Karppa",
+        "Petteri Kaski"
+      ]
+    ]
+  ],
+  "robust AUROC label acquisition certificate budget decision tree": [
+    [
+      "Instance-Adaptive Lazy Inference for Tree Ensembles via Stability Surrogates and Residual-Capacity Certificates",
+      "https://doi.org/10.3390/math14132343",
+      2026,
+      [
+        "Sooyoung Jang",
+        "Sungpil Woo",
+        "Ahyun Lee"
+      ]
+    ],
+    [
+      "Counterfactual Fragility Certificates: Exposing High-Confidence Brittleness under Structured Evidence Failure",
+      "https://doi.org/10.48550/arxiv.2609.00366",
+      2026,
+      [
+        "Filippo Cenacchi",
+        "Longbing Cao",
+        "Runze Yang"
+      ]
+    ],
+    [
+      "Evidence Acquisition and Stopping via Lattice Distillation",
+      "https://doi.org/10.48550/arxiv.2606.09433",
+      2026,
+      [
+        "Yixuan Zhang",
+        "Yang Song",
+        "Jiayi Zhang",
+        "Jingqi Sun",
+        "Hao Wang",
+        "Samir Bhatt"
+      ]
+    ],
+    [
+      "Distortion-Corrected Emotional Criticality: Observation limits, protected evidence and budgeted closed-loop recovery",
+      "https://doi.org/10.5281/zenodo.20029270",
+      2026,
+      [
+        "Bin Seol"
+      ]
+    ],
+    [
+      "Engineering Trustworthy AI for High-Stakes Systems: An Instrumented Architecture for Uncertainty, Explanation, Robustness, and Human Oversight",
+      "https://doi.org/10.15662/ijrpetm.2026.0906005",
+      2026,
+      [
+        "Vishal Chawla",
+        "Shruti Bhola"
+      ]
+    ],
+    [
+      "Adaptive Experimentation Can Hide Model Error:Detection Limits and Falsification Budget",
+      "https://doi.org/10.48550/arxiv.2611.07529",
+      2026,
+      [
+        "Ramnarayan Choudhary"
+      ]
+    ],
+    [
+      "TWS-V: Traceable Visual Evidence for Decision-Time Validation",
+      "https://doi.org/10.48550/arxiv.2611.38948",
+      2026,
+      [
+        "Zoe Li",
+        "Anze Wang"
+      ]
+    ],
+    [
+      "Toward Adaptive and Robust Machine Learning Based Network Intrusion Detection Systems",
+      "https://doi.org/10.70675/a92fd46czec04z49a9zbc64zc60b39d0d77f",
+      2026,
+      [
+        "Omar Anser"
+      ]
+    ],
+    [
+      "Risk-decomposed decision support for high-stakes industrial diagnosis: Externalized routing and report verification",
+      "https://doi.org/10.1016/j.rineng.2026.114355",
+      2026,
+      [
+        "Shifu Yang",
+        "Wuyang Yang",
+        "Wei Xinjian",
+        "Nan Ma",
+        "\u674e\u6d77\u5c71",
+        "Weisheng Wang"
+      ]
+    ],
+    [
+      "Toward robust and trustworthy artificial intelligence : methods for safety and resilience in dynamic and adversarial environments",
+      "https://doi.org/10.83008/c758-010611",
+      2026,
+      [
+        "Wissam Salhab"
+      ]
+    ],
+    [
+      "Risk, Sustainability and Decision-Making in Economic and Social Systems",
+      "https://doi.org/10.62486/979-8-955007-15-1",
+      2026,
+      [
+        "Geovanny Alexander Valero Valencia",
+        "Rolando Eslava Zapata",
+        "Amalia Ortega-Cuellar",
+        "Verenice S\u00e1nchez Castillo",
+        "Elvia Mar\u00eda Jim\u00e9nez Zapata",
+        "Gloria Elena Estrada-Cely"
+      ]
+    ],
+    [
+      "From Tool State to Scientific Action: Auditing Decision Provenance in Biomedical Research Agents",
+      "https://doi.org/10.48550/arxiv.2611.01527",
+      2026,
+      [
+        "Xingyu Yi",
+        "Xinya Zhang",
+        "Yi Zhou",
+        "Haoyu Bao"
+      ]
+    ]
+  ],
+  "instance optimality decision trees and beyond": [
+    [
+      "Learning Optimal Decision Trees with SAT",
+      "https://doi.org/10.24963/ijcai.2018/189",
+      2018,
+      [
+        "Nina Narodytska",
+        "Alexey Ignatiev",
+        "Filipe Pereira",
+        "Jo\u00e3o P. Marques-Silva"
+      ]
+    ],
+    [
+      "Decision Trees and Diagrams",
+      "https://doi.org/10.1145/356893.356898",
+      1982,
+      [
+        "Bernard M. E. Moret"
+      ]
+    ],
+    [
+      "On Explaining Decision Trees",
+      "https://doi.org/10.48550/arxiv.2010.11034",
+      2020,
+      [
+        "Yacine Izza",
+        "Alexey Ignatiev",
+        "Jo\u00e3o P. Marques-Silva"
+      ]
+    ],
+    [
+      "Optimal classification trees",
+      "https://doi.org/10.1007/s10994-017-5633-9",
+      2017,
+      [
+        "Dimitris J. Bertsimas",
+        "Jack Dunn"
+      ]
+    ],
+    [
+      "A framework for sensitivity analysis of decision trees",
+      "https://doi.org/10.1007/s10100-017-0479-6",
+      2017,
+      [
+        "Bogumi\u0142 Kami\u0144ski",
+        "Micha\u0142 Jakubczyk",
+        "Przemys\u0142aw Szufel"
+      ]
+    ],
+    [
+      "A Data-Driven Approach for Balancing Overfitting and Underfitting in Decision Tree Models",
+      "https://doi.org/10.32515/2664-262x.2025.11(42).1.14-26",
+      2025,
+      [
+        "Mykola Zlobin",
+        "Volodymyr Bazylevych"
+      ]
+    ],
+    [
+      "Discrimination Aware Decision Tree Learning",
+      "https://doi.org/10.1109/icdm.2010.50",
+      2010,
+      [
+        "Faisal Kamiran",
+        "Toon Calders",
+        "Mykola Pechenizkiy"
+      ]
+    ],
+    [
+      "1\u20132\u20133\u2013Go! Policy Synthesis for Parameterized Markov Decision Processes via Decision-Tree Learning and Generalization",
+      "https://doi.org/10.1007/978-3-031-82703-7_5",
+      2025,
+      [
+        "Muqsit Azeem",
+        "Debraj Chakraborty",
+        "Sudeep Kanav",
+        "Jan K\u0159et\u00ednsk\u00fd",
+        "Mohammadsadegh Mohagheghi",
+        "Stefanie Mohr"
+      ]
+    ],
+    [
+      "Boosted Decision Trees",
+      "https://doi.org/10.1142/9789811234033_0002",
+      2022,
+      [
+        "Yann Coadou"
+      ]
+    ],
+    [
+      "Necessary and Sufficient Conditions for Optimal Decision Trees using Dynamic Programming",
+      "https://doi.org/10.52202/075280-0404",
+      2023,
+      [
+        "Jacobus G. M. van der Linden",
+        "Mathijs M. De Weerdt",
+        "Emir Demirovi\u0107"
+      ]
+    ],
+    [
+      "Clinical Decision Analysis using Decision Tree",
+      "https://doi.org/10.4178/epih/e2014025",
+      2014,
+      [
+        "Jong\u2010Myon Bae"
+      ]
+    ],
+    [
+      "Optimal trees for prediction and prescription",
+      null,
+      2018,
+      [
+        "Jack Dunn"
+      ]
+    ]
+  ]
+}

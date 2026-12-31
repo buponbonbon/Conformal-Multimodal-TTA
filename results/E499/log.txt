@@ -1,0 +1,6 @@
+[['Instance complexity of Boolean functions', 'https://doi.org/10.46298/dmtcs.15917', 2026, ['Alison Hsiang-Hsuan Liu', 'Nikhil S. Mande']], ['One Extra Fact: The Query Comple
+[['Instance complexity of Boolean functions', 'https://doi.org/10.46298/dmtcs.15917', 2026, ['Alison Hsiang-Hsuan Liu', 'Nikhil S. Mande']], ['Competitive learning of monotone
+[['Competitive Boolean function evaluation: Beyond monotonicity, and the symmetric case', 'https://doi.org/10.1016/j.dam.2010.05.016', 2010, ['Ferdinando Cicalese', 'Travis Ga
+[['Instance-Adaptive Lazy Inference for Tree Ensembles via Stability Surrogates and Residual-Capacity Certificates', 'https://doi.org/10.3390/math14132343', 2026, ['Sooyoung J
+[['Learning Optimal Decision Trees with SAT', 'https://doi.org/10.24963/ijcai.2018/189', 2018, ['Nina Narodytska', 'Alexey Ignatiev', 'Filipe Pereira', 'João P. Marques-Silva'
+Screened 5 of five searches, no priority claim
