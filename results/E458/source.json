@@ -1,0 +1,57 @@
+{
+  "title": [
+    "Rollout Algorithms for Combinatorial Optimization"
+  ],
+  "author": [
+    {
+      "given": "Dimitri P.",
+      "family": "Bertsekas",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John N.",
+      "family": "Tsitsiklis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Cynara",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "page": "245-262",
+  "issued": {
+    "date-parts": [
+      [
+        1997,
+        12
+      ]
+    ]
+  },
+  "volume": "3",
+  "container-title": [
+    "Journal of Heuristics"
+  ],
+  "abstract": null
+}
