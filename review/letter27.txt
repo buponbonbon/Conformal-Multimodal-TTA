@@ -1,0 +1,14 @@
+Dear Editors of Expert Systems with Applications,
+
+Please consider “When to buy or verify labels for robust AUROC comparisons under a shared budget” as an Original Paper.
+
+A model registry may be able to purchase missing labels or verify existing ones, yet it must decide how to spend its budget before knowing the replies. We study which model comparisons the registry can certify when labels may be wrong. We distinguish a feasible guarantee against one workflow from the extra cost of protecting against every affordable alternative.
+
+Our policy B+ preserves the certified count of a specified purchase-first reference when verification confirms recorded labels. On 39 benchmark tasks with simulated prices it improved 31 of 468 cases and tied the remainder. We also construct an AUROC instance where matching all two-unit competitors requires buying every hidden label. The manuscript reports when the guarantee fails to extend to other comparators and how much can change if an auditor accepts one fewer certified decision.
+
+The work addresses decision support, model evaluation and the verification of audit records. A separate CIFAR-10H replay identified repeat-label disagreements in 25 of 290 B+ plans involving review. With frozen review sets and one change per plan, a shared-answer test improved 132 of 468 cases without loss against the reference. Recorded response times frequently exceeded quoted budgets. With bounded durations and up to two changes, sequential selection improved on the best fixed order with adaptive stopping in 222 of 240 small instances. We separately report the cost of interrupting unfinished work. The supplementary material details the computational checks, baseline adaptations and assumptions of the local audit prototype.
+
+[Corresponding author to insert confirmed submission declarations and contact details.]
+
+Sincerely,
+[Corresponding author]
