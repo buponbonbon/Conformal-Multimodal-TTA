@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E475 DONE · PASS 2304 paths, wins safe unsafe 150 1161 881
+
 - E474 DONE · PASS 72 checks, wins 9 ties 63 extra 9
 
 - E473 DONE · PASS two clean builds, 227 abstract words, 35 references, 10 embedded-font figures and offline replay
@@ -1098,6 +1100,7 @@
 | E472 | DONE | PASS two PDFs, main <=25 pages, 6 + 4 figures |
 | E473 | DONE | PASS two clean builds, 227 abstract words, 35 references, 10 embedded-font figures and offline replay |
 | E474 | DONE | PASS 72 checks, wins 9 ties 63 extra 9 |
+| E475 | DONE | PASS 2304 paths, wins safe unsafe 150 1161 881 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1171,6 +1174,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E475 · 2026-12-31T09:44:29Z · review · DONE
+
+Base fc964b0, Python 3.12.14, python review/oracle20.py 475 → results/E475/. Exhaustively check review switching via direct positive-negative score comparisons. Theo review/GATES.md.
+
+PASS 2304 paths, wins safe unsafe 150 1161 881
+
 
 ### E474 · 2026-12-31T09:44:06Z · review · DONE
 
