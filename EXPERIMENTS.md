@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E481 FAILED · FAILED gzip.BadGzipFile: Not a gzipped file (b've')
+
 - E480 DONE · PASS two clean builds, 163 abstract words, 35 references, 10 embedded-font figures and offline replay
 
 - E479 DONE · PASS two clean builds, 164 abstract words, 35 references, 10 embedded-font figures and offline replay
@@ -1116,6 +1118,7 @@
 | E478 | DONE | PASS two clean builds, 164 abstract words, 35 references, 10 embedded-font figures and offline replay |
 | E479 | DONE | PASS two clean builds, 164 abstract words, 35 references, 10 embedded-font figures and offline replay |
 | E480 | DONE | PASS two clean builds, 163 abstract words, 35 references, 10 embedded-font figures and offline replay |
+| E481 | FAILED | FAILED gzip.BadGzipFile: Not a gzipped file (b've') |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1189,6 +1192,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E481 · 2026-12-31T10:58:56Z · review · FAILED
+
+Base c863f0a, Python 3.12.14, python review/grid21.py 481 → results/E481/. Frozen PMLB portfolio, identity and anytime controls and paired time. Theo review/GATES.md.
+
+FAILED gzip.BadGzipFile: Not a gzipped file (b've')
+
 
 ### E480 · 2026-12-31T09:47:17Z · review · DONE
 
