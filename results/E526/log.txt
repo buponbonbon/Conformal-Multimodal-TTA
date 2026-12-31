@@ -1,0 +1,6 @@
+words 178
+main []
+main 23 114883 ['Figure 1:', 'Figure 2:', 'Figure 3:', 'Figure 4:', 'Figure 5:', 'Figure 6:']
+supplementary []
+supplementary 17 68791 ['Figure S1:', 'Figure S2:', 'Figure S3:', 'Figure S4:', 'Figure S5:']
+PASS two PDFs, main <=25 pages, 6 + 5 figures
