@@ -1,0 +1,16 @@
+\paragraph{Does changing the purchased row help?}
+We returned to the same 39 tables for two new splits, three price schedules, three error regimes and four budgets. This stress test reused tasks. It is not a third external cohort. At the first state allowing at most two further purchases, we compared B+ with review now and with a single purchase followed by review (Supplementary Section~S9). The latter can choose a different row from B+. We required zero losses, gains on at least ten tables, both splits and at least two schedules, and a mean improvement of 0.02 decisions per case with equal package weights. For deployment we also required a median paired time ratio of at most two. These thresholds express engineering preferences.
+
+The extension won 47 cases, tied 2,761 and lost none. It gained 48 decisions, including 25 on one split and 23 on the other. Gains occurred on 26 tables from 16 packages. With equal package weights the mean gain was 0.0152 (exploratory 95\% bootstrap interval 0.0100--0.0208). Omitting any single package gave means of 0.0140--0.0159. Median paired time rose by a factor of 2.31 (marginal medians 26.3 and 67.4 ms). Neither adoption threshold was met. Table~\ref{tab:change} shows how the gain varies with price. With expensive review, the challenger gained only one decision in 936 cases.
+
+\tabstart{tab:change}{Changing the purchase under a fixed budget. Each schedule contributes 936 paired cases. Gains count additional certified decisions relative to B+.}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Buy / review & Wins & Ties & Losses & Gain & Gain per case\\\midrule
+Mixed & 26 & 910 & 0 & 27 & 0.0288\\
+4 / 1 & 20 & 916 & 0 & 20 & 0.0214\\
+1 / 4 & 1 & 935 & 0 & 1 & 0.0011\\
+All & 47 & 2761 & 0 & 48 & 0.0171\\\bottomrule
+\end{tabular}\tabend
+
+\paragraph{How expensive is B+ itself?}
+A separate diagnostic revisited the original 37 tasks with a new split (seed 1903). Against enhanced purchase-first without redundant switching calculations, B+ won 62 of 1,332 cases and tied the remainder. Its 64 additional decisions occurred on 28 tasks. The mean gain with equal package weights was 0.0542 and the median paired time ratio was 1.44. The aggregate cost and gain met the same engineering thresholds on this split. However, five ties exchanged one verdict for another. An auditor requiring a specific comparison should therefore test set inclusion at compatible leaves before authorizing a switch. The count alone is insufficient.

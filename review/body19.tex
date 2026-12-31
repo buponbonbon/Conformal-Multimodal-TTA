@@ -1,0 +1,13 @@
+\subsubsection{Comparing policies that ask different questions}
+A fixed bundle cannot condition its decision on a new reply. Can we retain the same safeguard while changing which label to buy? Let each leaf of a deterministic policy specify a partial assignment to the hidden binary labels and the resulting certified count. Two leaves are compatible if they agree on every row queried by both policies. Replies are unrestricted binary records, distinct from the true outcomes over which certification ranges.
+
+\begin{theorem}
+For a common prefix and budget, a candidate preserves the reference count on every complete reply assignment if and only if its count is at least the reference count for every compatible pair of leaves.
+\end{theorem}
+\begin{proof}
+Each assignment follows one path in each tree. Those paths necessarily agree on their shared queries. Conversely, the union of the two compatible assignments is consistent. Extend it arbitrarily to every remaining row. Determinism then takes both policies to the specified leaves, so any violating pair witnesses a loss.
+\end{proof}
+
+Figure~\ref{fig:compat} illustrates why comparing only the two minima can miss a loss. Interchanging the candidate's two counts leaves its minimum unchanged but loses one on reply 11. A single candidate leaf recovers the review-only criterion. This is a direct application of consistency of partial assignments, with the contribution confined to its use in budgeted label verification.
+
+\chart{.95}{compat}{Comparing attainable paths under a common archive. The example uses abstract terminal counts. The reference asks about $x$ and possibly $y$, whereas the candidate asks only about $y$. Solid arrows carry replies. Four compatible comparisons suffice even though there are six possible leaf pairs.}

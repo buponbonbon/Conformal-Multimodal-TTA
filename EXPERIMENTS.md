@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E471 DONE · PASS two PDFs, main <=25 pages, 6 + 4 figures
+
 - E470 DONE · PASS counts 62 wins 64 extra 28 tasks 0.054193899782135076 balanced 1.4438380572889393 ratio True
 
 - E469 DONE · PASS five RQs, archived counts only. RQ3 service checks remain historical.
@@ -1086,6 +1088,7 @@
 | E468b | DONE | PASS 1000 tree pairs, 2 fixtures, 192 hidden-label flips with ties |
 | E469 | DONE | PASS five RQs, archived counts only. RQ3 service checks remain historical. |
 | E470 | DONE | PASS counts 62 wins 64 extra 28 tasks 0.054193899782135076 balanced 1.4438380572889393 ratio True |
+| E471 | DONE | PASS two PDFs, main <=25 pages, 6 + 4 figures |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1159,6 +1162,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E471 · 2026-12-31T09:29:50Z · review · DONE
+
+Base a40f867, Python 3.12.14, python review/build19.py 471 → results/E471/. Split manuscript, supplementary figures and print audit. Theo review/GATES.md.
+
+PASS two PDFs, main <=25 pages, 6 + 4 figures
+
 
 ### E470 · 2026-12-31T09:28:18Z · review · DONE
 
