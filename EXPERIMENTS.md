@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E441 DONE · First n with power >=.80 49 last below 53
+
 - E440 DONE · PASS 720 fits and 3024 cells. Superiority HOLD 10 of 12
 
 - E439 DONE · PASS 6 RQs, 11 table rows, 2 independent builds and archive checks
@@ -984,6 +986,7 @@
 | E438 | DONE | PASS two layouts, 30 references, six figures and appendix cross-references |
 | E439 | DONE | PASS 6 RQs, 11 table rows, 2 independent builds and archive checks |
 | E440 | DONE | PASS 720 fits and 3024 cells. Superiority HOLD 10 of 12 |
+| E441 | DONE | First n with power >=.80 49 last below 53 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1057,6 +1060,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E441 · 2026-12-31T08:56:27Z · review · DONE
+
+Base 887bcb7, Python 3.12.14, python review/power16.py 441 → results/E441/. Plan exact two-sided source power for 70 percent alternative before new outcomes. Theo review/GATES.md.
+
+First n with power >=.80 49 last below 53
+
 
 ### E440 · 2026-12-31T08:55:06Z · review · DONE
 

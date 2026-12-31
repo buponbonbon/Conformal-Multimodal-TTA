@@ -1,0 +1,1 @@
+First n with power >=.80 49 last below 53
