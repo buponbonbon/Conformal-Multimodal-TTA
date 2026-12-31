@@ -1,0 +1,1 @@
+PASS 64000 subsets; 143 panels with proper nontrivial blocks; 1861 proper batches containing unsafe singletons

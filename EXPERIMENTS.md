@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E525c DONE · PASS 64000 subsets; 143 panels with proper nontrivial blocks; 1861 proper batches containing unsafe singletons
+
 - E525b DONE · PASS safe paths 1232 unrestricted paths 1232 cases exposing loss 0
 
 - E525 DONE · PASS 408 cases 45 over prefix 37 over static
@@ -1320,6 +1322,7 @@
 | E524 | DONE | PASS two clean builds, 177 abstract words, 47 references, 11 embedded-font figures and offline replay |
 | E525 | DONE | PASS 408 cases 45 over prefix 37 over static |
 | E525b | DONE | PASS safe paths 1232 unrestricted paths 1232 cases exposing loss 0 |
+| E525c | DONE | PASS 64000 subsets; 143 panels with proper nontrivial blocks; 1861 proper batches containing unsafe singletons |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1393,6 +1396,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E525c · 2026-12-31T20:32:42Z · review · DONE
+
+Base 8f6510b, Python 3.12.14, python review/block28.py 525c → results/E525c/. Crossing-pair graph for batches preserving named verdicts. Theo review/GATES.md.
+
+PASS 64000 subsets; 143 panels with proper nontrivial blocks; 1861 proper batches containing unsafe singletons
+
 
 ### E525b · 2026-12-31T20:32:04Z · review · DONE
 
