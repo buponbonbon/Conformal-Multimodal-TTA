@@ -1,0 +1,24 @@
+{
+  "https://api.crossref.org/works/10.1186/s13040-017-0154-4": [
+    "ad9d4c6f5e6948b44491b352b5b8116b0d95cb82bcbd2ca22d1529b2b190bbe7",
+    16694
+  ],
+  "https://raw.githubusercontent.com/Toloka/crowd-kit/main/crowdkit/datasets/_loaders.py": [
+    "7fac93775f5e572b8524545726fb7e78e757a288cd6faf4abea8641bdef5d4f3",
+    14474
+  ],
+  "https://arxiv.org/pdf/2612.13138": [
+    "26a69e17fb4a3fd895ec9e778a567730edacee412beb8d08217d9f96c2b1741b",
+    711883
+  ],
+  "https://api.crossref.org/works/10.1007/s41060-026-01363-8": [
+    "d04fff7671fdaa505361a0896f2ec3bef81dd9210ee06339381e9202f3a5f200",
+    12939
+  ],
+  "https://zenodo.org/records/25134587": "HTTP Error 403: Forbidden",
+  "https://raw.githubusercontent.com/EpistasisLab/pmlb/master/README.md": [
+    "4426286166c6db7dfced20945e614983e2ed7e5e429c562385b60fa20e460106",
+    6628
+  ],
+  "https://raw.githubusercontent.com/cleanlab/active-learning-examples/main/README.md": "HTTP Error 404: Not Found"
+}
