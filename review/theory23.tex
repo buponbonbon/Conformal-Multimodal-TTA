@@ -1,0 +1,33 @@
+\subsection{The cost of matching every policy}
+Consider a manager who cannot commit to a single comparator. Before seeing the replies, can one plan match whichever policy would do best afterwards? Competitive evaluation of priced functions compares query costs with certificates (Cicalese \& Laber, 2011). Instance complexity also asks how much a decision procedure must pay on each input (Liu \& Mande, 2026). Here a common budget determines a different target count for each archive. We ask for one policy covering all these targets.
+
+Keep confirmation-only reviews, unrestricted binary purchase replies and fixed positive prices. Freeze the initially visible labels. For a complete reply assignment $w$, let $C(A,w)$ count certifications from action set $A$. Define
+\[
+ H_B(w)=\max_{A:c(A)\le B} C(A,w).
+\]
+For tolerance $t\ge0$, let $K_t(B)$ be the least worst-path expenditure of a deterministic policy guaranteeing at least $H_B(w)-t$ on every $w$. The auditor observes replies only after purchase. The policy is allowed to spend more than the comparator budget. A static plan has the analogous cost $K_t^{\rm fix}(B)$.
+
+\begin{theorem}
+Matching all policies feasible at $B$ within $t$ decisions is possible at budget $b$ exactly when $b\ge K_t(B)$. At a partial purchase history $s$, let $W_s$ be its compatible archives, $U_s$ its unpurchased rows, and $L_s$ the minimum additional review cost that certifies at least $\max_{w\in W_s} H_B(w)-t$ decisions, or infinity if impossible. Then $K_t(B)=F(\varnothing)$, where
+\[
+ F(s)=\min\left\{L_s,\min_{i\in U_s}
+ \left[c_i+\max_{a\in\{0,1\}}F(s\cup\{i{:}a\})\right]\right\}.
+\]
+An empty inner minimum is infinity.
+\end{theorem}
+\begin{proof}
+The realized actions of every feasible policy are among the sets defining $H_B$. Conversely, each such set is itself an admissible policy that ignores replies. Thus their pointwise maximum equals $H_B$ even though no single policy need attain that maximum everywhere. By review deferral, a policy can either finish with reviews or buy another label. A review-only finish has the same count for every compatible archive and must meet the largest remaining target. A purchase must fund its more expensive continuation. Induction on the number of hidden labels proves necessity. Choosing minimizing actions constructs a policy attaining the stated cost.
+\end{proof}
+
+\begin{theorem}
+Even with one AUROC comparison and one allowed error, no constant multiple of the comparator budget suffices uniformly. For each $k\ge2$ there is an instance with $K_0(2)=k$.
+\end{theorem}
+\begin{proof}
+Use $k$ visible negatives, one visible positive and $k$ hidden rows. Both models put the positive highest. Model one ranks the hidden block above the negatives and model two reverses these blocks, retaining both internal orders. Twice the rank differences are $2k$ on hidden rows, $-2k$ on negatives and zero on the positive. Purchases cost one, reviews $k+1$, and $(e,r)=(1,0)$.
+
+With two purchased positives, any allowed completion has $h$ positive hidden rows and $a$ initially negative rows made positive, where $h-a\ge1$ and $a\le1$. Writing $p$ for total positives, $p\le h+a+1\le4(h-a)$. Hence $100k(h-a)>p(2k+1-p)$, certifying a pass. With fewer than two purchased positives, setting all other hidden rows negative and removing a sole purchased positive if needed gives a non-pass. A pass is also possible by retaining or introducing one hidden positive. Thus $H_2$ is one exactly on archives containing at least two hidden positives.
+
+Answer the first $k-2$ purchases with zeros and the next with one. At every earlier prefix an archive with two positives remains possible. Before the final purchase it is still possible but uncertified. Any successful policy must therefore spend at least $k$. Buying all $k$ rows suffices by monotonicity.
+\end{proof}
+
+This construction embeds a threshold query in the AUROC audit. It limits simultaneous competition even when each comparator is a fixed two-row plan. It does not contradict the same-budget safeguard against one specified reference.

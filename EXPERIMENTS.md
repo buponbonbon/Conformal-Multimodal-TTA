@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E502 DONE · PASS two PDFs, main <=25 pages, 6 + 4 figures
+
 - E501c DONE · PASS 6144 RQ6 costs, desktop/mobile and packet regression
 
 - E501b FAILED · FAILED AssertionError
@@ -1194,6 +1196,7 @@
 | E501 | FAILED | FAILED ModuleNotFoundError: No module named 'web23.patch'; 'web23' is not a package |
 | E501b | FAILED | FAILED AssertionError |
 | E501c | DONE | PASS 6144 RQ6 costs, desktop/mobile and packet regression |
+| E502 | DONE | PASS two PDFs, main <=25 pages, 6 + 4 figures |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1267,6 +1270,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E502 · 2026-12-31T15:04:39Z · review · DONE
+
+Base 5b18d3d, Python 3.12.14, python review/build23.py 502 → results/E502/. V23 six questions, two policy theorems, threat model and audit controls. Theo review/GATES.md.
+
+PASS two PDFs, main <=25 pages, 6 + 4 figures
+
 
 ### E501c · 2026-12-31T15:03:26Z · review · DONE
 
