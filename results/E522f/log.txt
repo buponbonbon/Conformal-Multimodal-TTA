@@ -1,0 +1,1 @@
+PASS 803613 direct pair predicates; 512 adaptive games
