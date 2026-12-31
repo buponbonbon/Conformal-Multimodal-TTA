@@ -1,7 +1,9 @@
+# RUN 501b Resolve name collision with E495 driver, unchanged web checks.
 # RUN 501 Portable local web build, differential RQ6 display and service regression.
 from pathlib import Path
 import tempfile,sys,shutil,subprocess,json,zipfile,numpy as np,pandas as pd
-from web23.patch import patch
+sys.path.insert(0,"review/web23")
+from patch import patch
 out=Path('results/E'+sys.argv[1])
 with tempfile.TemporaryDirectory() as folder:
     d=Path(folder)/'v9';d.mkdir()
