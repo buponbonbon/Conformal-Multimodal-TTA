@@ -1,3 +1,4 @@
+# RUN 481b Resolve Git LFS pointers via GitHub media, same locked roster.
 # RUN 481 Frozen PMLB portfolio, identity and anytime controls and paired time.
 from stress19 import *
 import gzip
@@ -22,11 +23,12 @@ class Identity(Strong):
             return both
         return 1000 if (leaves(y,s,b)&~mask(y,alt)).any() else v
 def fetch(n):
-    try:return n,urllib.request.urlopen(f'https://raw.githubusercontent.com/EpistasisLab/pmlb/master/datasets/{n}/{n}.tsv.gz',timeout=25).read()
+    try:return n,urllib.request.urlopen(f'https://media.githubusercontent.com/media/EpistasisLab/pmlb/master/datasets/{n}/{n}.tsv.gz',timeout=25).read()
     except Exception as exc:return n,str(exc)
 def evaluate(item):
     n,raw=item
     if isinstance(raw,str):return [n,raw,'access',None],[]
+    if not raw.startswith(b"\x1f\x8b"):return [n,"pointer","access",None],[]
     sha=hashlib.sha256(raw).hexdigest()
     df=pd.read_csv(io.BytesIO(gzip.decompress(raw)),sep='\t').drop_duplicates()
     target=df.pop('target')
