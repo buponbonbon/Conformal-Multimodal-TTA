@@ -1,3 +1,6 @@
+# RUN 509b Import independent checker and repeat locked design.
+from joint12 import scan
+from independent import bounds
 # RUN 509 Test frozen B+ under observed repeat annotation with time proxies.
 from confirm18 import *
 p=Path('/tmp/ch.zip')
