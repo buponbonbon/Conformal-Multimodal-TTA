@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E443 DONE · Screened six documents. Manual cost compatibility check required.
+
 - E442b DONE · PASS leave-package-out rates [ 1.         -0.00515464] [1.         0.00515464]
 
 - E442 DONE · PASS 100 of 100 nominal power 0.979 sign p 1.5777218104420236e-30
@@ -993,6 +995,7 @@
 | E441 | DONE | First n with power >=.80 49 last below 53 |
 | E442 | DONE | PASS 100 of 100 nominal power 0.979 sign p 1.5777218104420236e-30 |
 | E442b | DONE | PASS leave-package-out rates [ 1.         -0.00515464] [1.         0.00515464] |
+| E443 | DONE | Screened six documents. Manual cost compatibility check required. |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1066,6 +1069,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E443 · 2026-12-31T08:58:07Z · review · DONE
+
+Base 8e5847d, Python 3.12.14, python review/prices17.py 443 → results/E443/. Inspect published human annotation effort and price sources plus comparator methods. Theo review/GATES.md.
+
+Screened six documents. Manual cost compatibility check required.
+
 
 ### E442b · 2026-12-31T08:57:53Z · review · DONE
 

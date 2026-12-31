@@ -1,0 +1,7 @@
+1508.05326 a9f7e00c278c08a9f02a3bf7aa78a6a4c73197c59c0b50fafb9ea0c96b03d516 A large annotated corpus for learning natural language inference ∗ Samuel R. Bowman∗† sbowman@stanfo
+1602.08405 798ef35274f641c914b1540620e154e25c3a5a6fc401158e0f1481ad70d5a5fb We don’t need no bounding-boxes: Training object class detectors using only human verification Dim P
+1708.00489 93562d0894759407c0ed795fbc58e9d270967e789be787e2ef85f777ee008482 Published as a conference paper at ICLR 2018 ACTIVE L EARNING FOR C ONVOLUTIONAL N EURAL N ETWORKS :
+1112.5745 a93b08eba63f483e6dc6169d575cb0ffff6c5c2465a0d0f15e9a6ee5acf808d2 arXiv:1112.5745v1 [stat.ML] 24 Dec 2011 Bayesian Active Learning for Classification and Preference L
+1504.04544 bf5ee3bc527b45fcc71e285518d433b14245b3fb79fbda433bbe6ec15063804f Creation of X-Ray Transparency of Matter by Stimulated Elastic Forward Scattering J. Stöhr1, ∗ and
+1610.08402 b73e753e3c6d394b4517e711cea9198f98a44c2ace8c32fff1caa750e65b0f99 Time-resolved measurements of surface spin-wave pulses at millikelvin temperatures A. F. van Loo,1 R
+Screened six documents. Manual cost compatibility check required.
