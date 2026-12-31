@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E491 DONE · PASS 18 paired summaries, 37 whole tasks, all seeds retained
+
 - E490b DONE · PASS 3996 order cases, matched B+, no own-reference loss
 
 - E490 FAILED · FAILED TypeError: Strings must be encoded before hashing
@@ -1152,6 +1154,7 @@
 | E489 | DONE | PASS two clean builds, 163 abstract words, 38 references, 10 embedded-font figures and offline replay |
 | E490 | FAILED | FAILED TypeError: Strings must be encoded before hashing |
 | E490b | DONE | PASS 3996 order cases, matched B+, no own-reference loss |
+| E491 | DONE | PASS 18 paired summaries, 37 whole tasks, all seeds retained |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1225,6 +1228,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E491 · 2026-12-31T14:55:00Z · review · DONE
+
+Base df5bf2a, Python 3.12.14, python review/stats22.py 491 → results/E491/. Reconstruct every paired contrast from integer rows with whole-task uncertainty. Theo review/GATES.md.
+
+PASS 18 paired summaries, 37 whole tasks, all seeds retained
+
 
 ### E490b · 2026-12-31T14:53:50Z · review · DONE
 
