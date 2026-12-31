@@ -1,5 +1,5 @@
 The audit separates advance guarantees from hindsight optima.
 Shared purchase bounds certify 86 more positive optima on the same plans.
 The minimum grid budget is identified for 1,787 of 6,480 target queries.
-A count bound avoids enumerating subsets of 190 model pairs.
+Withholding high scores reduces the average gain from joint bounds.
 Buying before reviewing remains competitive under three simulated price ratios.

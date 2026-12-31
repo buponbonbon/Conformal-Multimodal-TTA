@@ -1,0 +1,20 @@
+\subsubsection{Do the findings depend on the two tree families?}
+We returned to the 18 development sources with a different panel design. Two stratified splits per source (440 and 441) used 256 test rows and at most 768 training rows. We fitted two configurations of ten estimators per split, producing 720 fits. Each configuration paired adjacent estimators in the order in \ref{app:extended}. This design changes both the models and the split, so it cannot isolate a causal effect of model diversity.
+
+All seven policies used prefixes of four-action batches with identical prices, budgets and visibility. In addition to purchase-first we evaluated five acquisition rules. The first four divide vote entropy, entropy of the mean probability, entropy of the mean minus mean entropy, or probability variance by purchase price. The fifth uses minimum Euclidean distance to a disclosed prediction vector per unit price, updated between batches. These controls adapt committee, information and diversity criteria \citep{committee9,entropy9,houlsby17,sener17}. They use frozen models and share the purchase-first review tail. In particular the ensemble is not a posterior sample and distance is measured in prediction space. We make no claim of reproducing the original training algorithms.
+
+\tabstart{tab:zoo17}{Adaptive minus comparator, summed over six positive budgets then averaged over the two splits and 18 sources. Parentheses show source wins, ties and losses.}
+\begin{tabular}{lrr}\toprule
+Comparator & $(1,0)$ & $(3,1)$\\\midrule
+Purchase-first & 0.08 (4,13,1) & 0.00 (0,18,0)\\
+Vote entropy & 2.36 (17,1,0) & 1.58 (15,1,2)\\
+Predictive entropy & 2.25 (16,1,1) & 1.42 (15,1,2)\\
+Entropy difference & 2.61 (17,1,0) & 1.64 (16,1,1)\\
+Variance & 2.17 (16,1,1) & 1.25 (15,1,2)\\
+Distance & 3.19 (17,1,0) & 2.14 (15,3,0)\\\bottomrule
+\end{tabular}\tabend
+
+Ten of twelve two-sided exact sign tests passed the $0.05/12$ threshold after omitting tied sources (Table~\ref{tab:zoo17}). We assigned $p=1$ when every source tied. Neither comparison with purchase-first passed ($p=0.375$ and $1$). The prespecified requirement to beat every comparator therefore failed.
+
+\paragraph{What if verification takes much less time?}
+As a cross-domain sensitivity check, \citet{papa17} report 1.6 and 2.4 seconds for two verification tasks and cite 26 seconds for drawing a bounding box. We borrowed only the ratios. Across both primary panels per source at disclosure seed 383, we tested budgets equivalent to 64, 128, 192 and 256 purchases with batches of 16. At $(10,1)$ the mean cumulative advantages over purchase-first were 0.694 and 0.639 with the two ratios and 0.056 at equal prices. At $(1,0)$ they were 0, 0.139 and 0. All 1,728 policy endpoints agreed with an independent evaluator. The ratios are exploratory proxies from different tasks. We have no measured cost of buying and verifying the same binary outcome in deployment.

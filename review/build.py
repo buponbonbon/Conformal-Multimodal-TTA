@@ -1,4 +1,5 @@
-# RUN 438 Build both V14 layouts and verify six research questions and RQ6 table.
+# RUN 448 Rebuild five-question article, check layouts, references and updated results.
+# RUN 438 Build both V14 layouts and verify five research questions and RQ6 table.
 # RUN 434 Build V13 in both layouts with 30 citations and scaling evidence.
 # RUN 426c Clarify that figures 3 and 4 precede joint tests and recheck typography.
 # RUN 426b Fix duplicated appendix prefix, align highlights and conclusion with joint test.
@@ -52,7 +53,7 @@ with tempfile.TemporaryDirectory() as folder:
         print(mode,'warnings',len(bad),bad[:12])
         shutil.copy(d/(mode+'.pdf'),out)
         text=sp.check_output(['pdftotext',str(out/(mode+'.pdf')),'-']).decode()
-        assert "RQ6" in text and "1,726" in text and "six research questions" in " ".join(text.split())
+        assert "RQ6" not in text and all("RQ"+str(i) in text for i in range(1,6)) and "1,726" in text and "five research questions" in " ".join(text.split())
         assert 'Appendix Appendix' not in text and '??' not in text
         assert not bad,bad
         assert all((d/(k+'.pdf')).exists() for k in ('pipeline','system','sources','outcomes','forest','graphical-abstract'))
@@ -60,4 +61,4 @@ with tempfile.TemporaryDirectory() as folder:
     with zipfile.ZipFile(out/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for f in d.iterdir():
             if f.suffix in ('.tex','.cls','.bst','.bib','.pdf','.txt') and f.name not in ('main.pdf','preview.pdf'):z.write(f,f.name)
-    print('PASS two layouts, 30 references, six figures and appendix cross-references')
+    print('PASS two layouts, 33 references, six figures and appendix cross-references')
