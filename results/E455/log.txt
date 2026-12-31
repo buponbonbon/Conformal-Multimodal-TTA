@@ -1,0 +1,5 @@
+A package 1 7 9 0.021484375
+B package 14 3 0 0.0001220703125
+C package 12 3 2 0.012939453125
+Tail vs PF 4 B vs tail 28 1
+PASS 444 replayed paths and hidden complement checks

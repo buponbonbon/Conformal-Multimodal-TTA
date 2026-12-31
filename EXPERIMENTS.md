@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E455 DONE · PASS 444 replayed paths and hidden complement checks
+
 - E454 DONE · PASS 37 new tasks 444 cells. Superior vs PF ['B', 'C']
 
 - E453 DONE · PASS 216 training cells. A beats B 0 loses 21
@@ -1035,6 +1037,7 @@
 | E452 | DONE | PASS 170 strict 3926 ties and zero losses |
 | E453 | DONE | PASS 216 training cells. A beats B 0 loses 21 |
 | E454 | DONE | PASS 37 new tasks 444 cells. Superior vs PF ['B', 'C'] |
+| E455 | DONE | PASS 444 replayed paths and hidden complement checks |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1108,6 +1111,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E455 · 2026-12-31T09:12:05Z · review · DONE
+
+Base dcc5191, Python 3.12.14, python review/ab18.py 455 → results/E455/. Exploratory decomposition, fresh input hashes, verify score paths and package-level sign counts. Theo review/GATES.md.
+
+PASS 444 replayed paths and hidden complement checks
+
 
 ### E454 · 2026-12-31T09:11:22Z · review · DONE
 
