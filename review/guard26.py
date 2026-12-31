@@ -1,3 +1,4 @@
+# RUN 512c Mirror reference tie handling when no live comparison remains, verify every simulated terminal mask.
 # RUN 512b Isolate recursive reference from Guard dispatch. Supersede E512.
 # RUN 512 Frozen review plans under shared repeat answers and realized task durations.
 from joint12 import scan
@@ -21,6 +22,9 @@ class Guard(Strong):
         def terminal(x,z,fee):
             i=self.pick(x,z,fee,'first')
             if i<0:yield x,z
+            elif z[i] and ((z==0)&(self.c<=fee)).any():
+                q=z.copy();q[i]=2
+                yield from terminal(x,q,fee-self.c[i])
             elif z[i]:
                 h=self.tail(x,z.copy(),fee)
                 g,u=self.bundle(x,z,fee)
@@ -37,6 +41,8 @@ class Guard(Strong):
             return f
         for x,z in terminal(y,s,b):
             self.leaves+=1
+            ref=Tail(self.d,self.o,self.c,self.e,self.r)
+            assert np.array_equal(ref.run(x.clip(0),b+int((s-self.o)@self.c),"B"),z)
             if gap(set(np.flatnonzero(alt==2)),set(np.flatnonzero(z==2)),1,scorer(y,alt),scorer(x,z))<0:
                 self.blocked+=1
                 return 1000
