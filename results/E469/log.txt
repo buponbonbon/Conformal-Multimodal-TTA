@@ -1,0 +1,12 @@
+[('upper', 2047), ('ceiling', 1465), ('lower9', 3888), ('upper9', 2089), ('uniform', 2149), ('joint', 2155), ('count13', 2147), ('hybrid', 2175)]
+RQ1 2089 to 2175
+B 23 14 0 31 413 0 32
+C 18 17 2 26 414 4 16
+test 18 21 0 31 437 0 32
+PASS 912 cases, disjoint file hashes and exact confirmation tail 7.764611683972579e-09
+RQ3 204 [[0.0129195, 0.028163], [0.10732959999999998, 0.38097079999999955]]
+arm
+random       6.95625
+selective    6.14125
+Name: d, dtype: float64
+PASS five RQs, archived counts only. RQ3 service checks remain historical.
