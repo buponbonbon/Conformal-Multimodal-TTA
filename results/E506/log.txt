@@ -1,0 +1,5 @@
+k 2 trees 9
+k 3 trees 244
+k 4 trees 238145
+targets above one 298 extra 178 after 8
+PASS independent tree enumeration, key RQ6 totals and B+ counts
