@@ -1,0 +1,46 @@
+source,seed,pf,bp
+breast,2001,28,30
+breast,2002,29,31
+breast,2003,17,17
+digits,2001,38,40
+digits,2002,43,44
+digits,2003,42,44
+PASS 72 checks, wins 9 ties 63 extra 9
+PASS 2304 paths, wins safe unsafe 150 1161 881
+{'trial': 1380, 'b': 360, 'pf': 0, 'guard': 8, 'optimum': 10, 'accepted': 315, 'unsafe': 227, 'naive': 31, 'wins': 484}
+PASS 120 cells. Exact matches 118 strict minima 8 better paths 484
+PASS 120 game values via inverse costs, 444 cells and 1110 target queries
+bp WTL 25 419 0 delta 26 tasks 16 sum 880
+identity WTL 24 420 0 delta 25 tasks 15 sum 879
+anytime WTL 0 436 8 delta -8 tasks 0 sum 846
+lost 1 time ratios 1.4086926331291663 1.4219227574797804
+initial 3 neither 665 only bp 15 paired 427 strict 10 ties 417 median 0.0 mean 0.0060499609679937555
+positive exact 10 8
+PASS accounting. Efficiency True savings False anytime False
+peak zero 475 excess 129 static excess 160 strict adaptive saving 93 relaxed excess 4 max extra 6
+PASS 768 values, panels with positive premium 43
+PASS seed 496 768 budgets, all four costs and both archive extrema
+peak zero 454 excess 125 static excess 177 strict adaptive saving 118 relaxed excess 4 max extra 7
+PASS 768 values, panels with positive premium 41
+PASS seed 498 768 budgets, all four costs and both archive extrema
+PASS threshold two on 9837 partial archives, k=2..8
+k 2 trees 9
+k 3 trees 244
+k 4 trees 238145
+targets above one 298 extra 178 after 8
+PASS independent tree enumeration, key RQ6 totals and B+ counts
+10000 125 6.0
+m
+16    (64, 4, 97)
+32    (70, 4, 96)
+48    (76, 8, 93)
+64    (80, 9, 91)
+dtype: object
+PASS cases 468 W/T/L 162 306 0 reviews 290 halt 25 compatible 390 both 377
+10000 125 6.0
+{'tested': 173, 'blocked': 38, 'leaves': 555}
+p 0 468 0 0 19 0 406 1.1220833333333333
+b 160 307 1 273 25 0 403 1.1264107142857143
+g 132 336 0 240 24 0 403 1.124421875
+PASS eligible 468 wins 132 gain 240 unsafe ordinary switches 1
+PASS two clean builds, 190 abstract words, 43 references, 11 embedded-font figures and offline replay
