@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E464 DONE · PASS 5 RQs, 11 table rows, 2 independent builds and archive checks
+
 - E463 DONE · PASS two layouts, 35 references, six figures and appendix cross-references
 
 - E462 DONE · PASS 912 cases, disjoint file hashes and exact confirmation tail 7.764611683972579e-09
@@ -1062,6 +1064,7 @@
 | E461 | DONE | PASS two layouts, 35 references, six figures and appendix cross-references |
 | E462 | DONE | PASS 912 cases, disjoint file hashes and exact confirmation tail 7.764611683972579e-09 |
 | E463 | DONE | PASS two layouts, 35 references, six figures and appendix cross-references |
+| E464 | DONE | PASS 5 RQs, 11 table rows, 2 independent builds and archive checks |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1135,6 +1138,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E464 · 2026-12-31T09:17:34Z · review · DONE
+
+Base 77e452a, Python 3.12.14, python review/release18.py 464 → results/E464/. Verify V18 releases, rebuild both layouts and replay integer results in a clean directory. Theo review/GATES.md.
+
+PASS 5 RQs, 11 table rows, 2 independent builds and archive checks
+
 
 ### E463 · 2026-12-31T09:16:56Z · review · DONE
 

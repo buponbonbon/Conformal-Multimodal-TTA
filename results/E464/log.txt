@@ -1,0 +1,18 @@
+B 23 14 0 31 413 0 32
+C 18 17 2 26 414 4 16
+test 18 21 0 31 437 0 32
+PASS 912 cases, disjoint file hashes and exact confirmation tail 7.764611683972579e-09
+PASS 49152 plans 4676 budget checks and zero false exclusions
+PASS 242 raised 109 new exact 1787 total
+strict -0.0005319148936170217 -0.030320257092198585 0.027703900709219853
+gain -0.9980496453900709 -1.457628546099291 -0.5698570478723406
+full 6.257668439716313 3.9238297872340424 8.641036125886522
+PASS 12 policy contrasts and 800 matched pairs in 47 packages
+task 100 100 0.0 0.87375 0.87375 6.95625 6.14125 76.15375 81.755 20 58 22 0.877614
+package 47 47 0.0 0.876507 0.875975 7.133378 6.135328 76.78617 83.043839 15 18 14 1.0
+rare 31 31 0.0 0.705645 0.758065 4.919355 4.318548 52.254032 56.576613 11 16 4 0.118469
+other 69 69 0.0 0.949275 0.925725 7.871377 6.960145 86.891304 93.067029 9 42 18 0.122078
+PASS leave-package-out rates [ 1.         -0.00515464] [1.         0.00515464]
+PASS no matching raw hashes in three prior logs. Both, random-only, selective-only, neither 667 32 32 69
+PASS independent builds, abstract 206 words, keywords 5 highlights 5 max characters 77 six embedded-font figures
+PASS 5 RQs, 11 table rows, 2 independent builds and archive checks
