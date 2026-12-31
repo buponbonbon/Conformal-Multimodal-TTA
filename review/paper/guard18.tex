@@ -1,0 +1,14 @@
+\subsection{When can a review safely replace the next purchase?}
+Suppose verification confirms the recorded value and returns no new information. A policy can defer all its reviews until after its chosen purchases. Simulate its review choices internally, reserve their fees, and execute the recorded reviews at the end. Induction along each reply path gives the same purchases, total price and final evidence. The argument uses fixed prices and a single terminal budget. It fails if review can change a label. Deferring reviews does not require buying every affordable label.
+
+For example, let the three scores of the first model be $(3,1,2)$ and those of the second $(1,3,2)$. The first two labels are $(1,0)$, the third is hidden, and prices are $(1,1,2)$. With budget two and $(e,r)=(1,0)$, reviewing both visible labels certifies a pass for either hidden value because $d=(4,-4,0)$. Buying the third instead leaves a possible flip of the first, which reverses the verdict for either reply. The guaranteed counts are one and zero. Conversely, when $e=r$ and all purchases fit, buying everything is optimal by monotonicity and redundancy of review.
+
+Consider a deterministic purchase-first reference $P$ that skips unaffordable actions. At a state $s$ with remaining budget $b$, let $M_P(s,b)$ be the largest terminal count obtained by continuing $P$ over every possible sequence of remaining replies. Let $R$ be an affordable review-only bundle. Its terminal count $C_R$ is already computable without additional purchases.
+\begin{theorem}
+Replacing the continuation by $R$ preserves or increases the final number of certified comparisons on every reply path if and only if $C_R\ge M_P(s,b)$. Applying this test repeatedly while otherwise taking the next reference action preserves the same guarantee from the start.
+\end{theorem}
+\begin{proof}
+If the inequality fails, a reply sequence attaining the maximum witnesses a loss. Otherwise the fixed bundle covers the count of every leaf. For repeated tests, follow any realized path until the first accepted replacement. The prefix is identical to that of $P$, so the one-step argument applies. If no replacement occurs the policies coincide.
+\end{proof}
+
+The guarantee concerns the count. The identities of the certified pairs may change. In contrast to the minimax recursion, the test maximizes over reference replies because even the best reference leaf must be covered. We restrict this test to states in which the sum of the three cheapest remaining purchase prices exceeds the available budget, or fewer than three purchases are affordable. At most four reply leaves need evaluation per test. When purchases end we keep the better of the reference review sequence and the best candidate bundle. We call this guarded policy B. It needs a specified budget and need not generate a nested sequence of plans.

@@ -1,3 +1,4 @@
+# RUN 461 Build V18 guarded policy manuscript with two distinct external studies.
 # RUN 450 Align results sections 6.1 to 6.5 with five questions and clarify paired switches.
 # RUN 448 Rebuild five-question article, check layouts, references and updated results.
 # RUN 438 Build both V14 layouts and verify five research questions and RQ6 table.
@@ -62,4 +63,4 @@ with tempfile.TemporaryDirectory() as folder:
     with zipfile.ZipFile(out/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for f in d.iterdir():
             if f.suffix in ('.tex','.cls','.bst','.bib','.pdf','.txt') and f.name not in ('main.pdf','preview.pdf'):z.write(f,f.name)
-    print('PASS two layouts, 33 references, six figures and appendix cross-references')
+    print('PASS two layouts, 35 references, six figures and appendix cross-references')

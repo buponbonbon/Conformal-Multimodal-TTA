@@ -1,0 +1,24 @@
+\subsubsection{Can a guarded change improve purchase-first?}
+We ran a separate fixed-budget comparison after the earlier prefix experiments. All policies may skip unaffordable actions. The reference buys the affordable hidden row with the highest live absolute rank difference per price and recomputes after every action, then reviews by the original review rule. The reference is stronger than a prefix in its ability to spend residual funds, but the two protocols need not order the same actions. All comparisons below use the new protocol. Implementation details are in \ref{app:guard}.
+
+We froze three alternatives. A uses the adaptive ranking and may commit to a review bundle as soon as it improves the current count. B tests a bundle against the best remaining reference leaf. C chooses A or B by a ridge regression trained on 216 budget cases from the 18 development sources. Of 47 nominated additional tables, 37 from 17 packages passed screening. Each contributed three error regimes and four budgets (444 cases). We compared each alternative to the reference using a two-sided exact sign test on the twelve-case sum for each table, omitting ties and applying a Bonferroni factor of three. We required a positive mean and adjusted $p<0.05$. Policy B additionally required zero case losses and a strict gain.
+
+\tabstart{tab:guard}{Fixed-budget comparison with purchase-first. Differences are measured in certified comparisons per case. Wins, ties and losses compare table totals and individual cases respectively. The final three rows are descriptive controls.}
+\begin{tabular}{lrrr}\toprule
+Policy & Mean difference & Tables W/T/L & Cases W/T/L\\\midrule
+A: early review & $-0.095$ & 4/19/14 & 11/404/29\\
+B: guarded & $+0.072$ & 23/14/0 & 31/413/0\\
+C: learned choice & $+0.036$ & 18/17/2 & 26/414/4\\\midrule
+Original adaptive & $+0.011$ & 8/23/6 & 13/424/7\\
+ActiveLab score & $-2.092$ & 3/0/34 & 6/174/264\\
+Price-adjusted score & $-2.365$ & 0/0/37 & 0/155/289\\\bottomrule
+\end{tabular}\tabend
+
+B raised the mean from 3.079 to 3.151 out of ten (Table~\ref{tab:guard}). The adjusted sign probabilities for A, B and C were 0.093, $7.15\times10^{-7}$ and 0.00121. For B the absence of negative signs follows by construction. The sign probability is a protocol diagnostic, not independent evidence of effect size. B gained 32 verdicts in 444 cases, with 10, 6 and 16 additional verdicts under $(1,0)$, $(3,1)$ and $(5,0)$ respectively. Its median local decision time was 25.8 ms versus 17.5 ms for the reference. Allowing each package equal weight gave a mean gain of 0.078 for B and 0.044 for C. Exploratory percentile intervals from 20,000 package resamples were $[0.050,0.109]$ and $[-0.010,0.091]$. C lost up to five decisions in one case. B is preferable when losses relative to this reference are unacceptable.
+
+To isolate the terminal bundle effect, we allowed purchase-first to optimize its review tail without switching early. This alone improved four cases. B beat this enhanced reference in 28 cases and lost once. After observing that loss we changed the leaf computation to include the enhanced review tail in every branch. This exploratory variant B+ won 28 cases and tied 416 against the enhanced reference. Its result on these same tables needs fresh validation.
+
+\paragraph{Confirmation on a second roster.}
+Before acquiring any outcomes from a second roster we fixed B+ and a task-level endpoint. The question was how often at least one of twelve cases improved over the enhanced reference. We required at least 20 eligible tasks, zero case losses and a one-sided exact binomial test against a 10\% task success rate at level 0.05. This threshold describes engineering usefulness and was chosen after the first study.
+
+B+ improved at least one case on 18 of 39 eligible tasks (46.2\%, nominal exact 95\% interval 30.1--62.8\%, one-sided $p=7.76\times10^{-9}$). Thirteen of 23 packages had a positive mean. Different tables can share underlying records, so the interval and test depend on a task independence assumption. B+ gained 32 decisions across 468 cases, winning 31, tying 437 and losing none. Its mean advantage was 0.068 decisions per case. The practical gain is concentrated in a small fraction of the grid.
