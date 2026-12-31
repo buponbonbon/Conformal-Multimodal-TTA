@@ -1,3 +1,4 @@
+# RUN 510b Clarify stage denominators, emphasize disagreements and fix supplementary hierarchy.
 # RUN 510 Rebuild audit manuscript with repeat labels and comparative figures.
 from pathlib import Path
 import re,zipfile,tempfile,subprocess,sys,fitz
@@ -27,7 +28,7 @@ Li (2026) bounds''')
 Goyal (2026) &''')
     replace('position','The repository description overlaps directly. Equivalence of the underlying algorithms remains unresolved.', 'The metadata describe zero-margin reversals on synthetic data. Algorithmic equivalence remains open.')
     replace('apa-refs',r'\emph{Model evaluation in the dark: Robust classifier metrics with missing labels}. \url{https://doi.org/10.48550/arXiv.2504.18385}',r'Model evaluation in the dark: Robust classifier metrics with missing labels. \emph{Proceedings of Machine Learning Research}, 258, 1909--1917. \url{https://proceedings.mlr.press/v258/dervovic25a.html}')
-    for key,ref in [('Goh,',r'Fernández-Barrios, R., Pastor-López, I., González-Santocildes, A., \& García Bringas, P. (2026). \emph{When disagreement labels do not identify F1 rankings}. arXiv. \url{https://arxiv.org/abs/2611.01712}'),('Poss,',r'Peterson, J. C., Battleday, R. M., Griffiths, T. L., \& Russakovsky, O. (2019). Human uncertainty makes classification more robust. \emph{Proceedings of the IEEE/CVF International Conference on Computer Vision}. \url{https://arxiv.org/abs/1908.07086}')]:
+    for key,ref in [('Fisher,',r'Fernández-Barrios, R., Pastor-López, I., González-Santocildes, A., \& García Bringas, P. (2026). \emph{When disagreement labels do not identify F1 rankings}. arXiv. \url{https://arxiv.org/abs/2611.01712}'),('Poss,',r'Peterson, J. C., Battleday, R. M., Griffiths, T. L., \& Russakovsky, O. (2019). Human uncertainty makes classification more robust. \emph{Proceedings of the IEEE/CVF International Conference on Computer Vision}. \url{https://arxiv.org/abs/1908.07086}')]:
         t=r'\par\noindent\hangindent=1.5em '
         replace('apa-refs',t+key,t+ref+r'\par\smallskip'+'\n'+t+key)
     replace('evidence','Counts before the joint test. A positive-budget optimum can be zero. Each column totals 648. Small segments are included even when their labels would overlap.', 'Final status after joint testing. Each row partitions 648 cases into proven zero, proven positive and unresolved optima.')
@@ -94,6 +95,29 @@ Before allocating funds, record whether the decision concerns a count or a named
 '''+a[312]
     a[320]+='The repeat-label analysis uses publicly available CIFAR-10H responses. The evidence archive includes derived plan counts and the repeat protocol. Individual worker records are omitted to avoid redistributing worker-level histories.\n'
     a[322]=a[322].replace('S15','S17').replace('S2--S4','S2--S5').replace('price and timing sensitivity','price sensitivity, timing and cumulative policy contrasts')
+    replace('front',r'\newtheorem{theorem}{Theorem}',r'\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}')
+    for j in (99,105,156,158):
+        a[j-1]=a[j-1].replace('{theorem}','{proposition}')
+    for cmd in ('begin','end'):
+        replace('guard18',cmd+'{theorem}',cmd+'{proposition}')
+    replace('supplementary',r'\section{Policy development and alternative purchase choices}',r'''\section{Policy development and alternative purchase choices}
+\subsection{Evidence behind the fixed-budget design}''')
+    replace('appendix','exact includes exact zero','exact counts matches before joint testing (2,089 including 543 zeros)')
+    replace('evidence','provides the matching zero counts','gives the zero counts, unchanged by joint testing')
+    replace('appendix',r'E408--409b &',r'''E509c & Repeat judgments, time proxies and nested error checks (Section S17).\\
+E408--409b &''')
+    replace('supplementary','E430 compares','The archive study compares')
+    replace('supplementary','E460 compares','The confirmation study compares')
+    replace('supplementary','E466 compares','The extension compares')
+    replace('supplementary','E470 times','A new split times')
+    for k,v in [('E400 checks','The renewal test checks'),('E405 solves','Replanning solves'),('E393--394 concern','Local checks concern'),('E436 checks','The first test checks'),('E442 checks','The second checks'),('E442 and E449 pair','We pair'),('from E460','from the confirmation study'),('eligible E454 tasks','eligible development tasks'),('We followed E460','We followed the confirmation protocol'),('from E454','from the development study'),('E496 and E498 independently','We independently'),('E497 and E498b used','We used'),('E495 and E501c used','We used'),('E466 reused','We reused')]:
+        file=d/'supplementary.tex'
+        file.write_text(file.read_text().replace(k,v))
+    file.write_text(re.sub(r'\bE\d{3}[bc]? (?=[a-z]+ed\b)','We ',file.read_text()))
+    replace('supplementary','the first panel of E496','the first panel for seed 496')
+    replace('supplementary','In the first panel for seed 496','In the first panel for seed 496')
+    replace('front','Matching every affordable policy is harder.',r'In a separate replay of human annotations, repeat judgments conflicted in 25 of 290 plans involving review. Such conflicts require reassessment. Matching every affordable policy is harder.')
+    replace('front','When should an auditor buy','When should an auditor buy')
     p.write_text(''.join(a))
     with zipfile.ZipFile(o/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(d.iterdir()):z.write(p,p.name)

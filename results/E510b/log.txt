@@ -1,0 +1,8 @@
+460 468 31 32 1.0008158206914688
+470 1332 62 64 1.4438380572889393
+481b 444 25 26 1.4086926331291663
+main []
+main 20 93814 ['Figure 1:', 'Figure 2:', 'Figure 3:', 'Figure 4:', 'Figure 5:', 'Figure 6:']
+supplementary []
+supplementary 15 57074 ['Figure S1:', 'Figure S2:', 'Figure S3:', 'Figure S4:', 'Figure S5:']
+PASS two PDFs, main <=25 pages, 6 + 5 figures
