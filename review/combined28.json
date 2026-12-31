@@ -1,0 +1,18 @@
+{
+  "20news_mturk.json": "0f14cda08aedfa79e883aaf6db43adfbf91b4affd5947cd832b7ccfb2d4dafc4",
+  "20news_test_set_original_labels.npy": "079079c382f23c63d6af73102ac89d68c1141ab32f03b0d8fd6565c83c862616",
+  "20news_test_set_pyx.npy": "aa3669c77dd6d8c35a450879f168f6ef862c594dd9f443a61151a4a6ee57c5f9",
+  "cifar100_mturk.json": "b2b4fedc433e814c64fb33eff99976bbeee6355470e127b56d64bc5fb57493c0",
+  "cifar100_test_set_original_labels.npy": "522c58d76195541a49f610204c56868e718d46023272d7d0c811682fdebd6e9f",
+  "cifar100_test_set_pyx.npy": "258241554ba419dcaddf58331bc3205fadc0939bab1f785342d8a2cd776bbc90",
+  "cifar10_mturk.json": "81b2c16c9eee060d6cc2390f6bbce1e0e7be0a050574be5177c9428f3596b5b5",
+  "cifar10_test_set_original_labels.npy": "8fba587d5b11011df52b2a20eb4a272eeaf20c2d162554059f714d4b78d23aed",
+  "cifar10_test_set_pyx.npy": "c445b25cee680e3919b4bd81d230a5c7c2179ed556609d84e000ee046bb44b49",
+  "imdb_mturk.json": "80c15f04208276a4433b8f3d76405203487e38e95397709f762133fa10e82486",
+  "imdb_test_set_original_labels.npy": "f489eda3b18f3cdb66877809ca0768ac99facebbdad57114e4162b02c08169c4",
+  "imdb_test_set_pyx.npy": "0ff95c853bbe5060a8321a534d2bacadee32974f87810791df37d594765e3fa7",
+  "index.json": "f603d86279b825dc86cdbb278a25ce1cc1fb7cbc64a7f6102aff52250582cc47",
+  "mnist_mturk.json": "448bd00fc9df262c68d50d48709d7fa3d5dc966bc66580e5df20e0dcba6e5612",
+  "mnist_test_set_original_labels.npy": "9c4b8d0ef379b2ce0d312470484d79e282a47e092738fca1edff326f9b67c20e",
+  "mnist_test_set_pyx.npy": "403d0f1188c8940ceb47994a2cd9eb2aee6946810b5488d9d4501c97e09f30c2"
+}

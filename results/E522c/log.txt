@@ -1,0 +1,26 @@
+mnist 100 5 18
+mnist ref 77 3 0 133821
+mnist free 2 45 33 -33032
+mnist static 70 3 7 37193
+fixed change 0 unprotected losses 0
+20news 93 15 18
+20news ref 74 6 0 179466
+20news free 17 61 2 32523
+20news static 72 6 2 75591
+fixed change 20 unprotected losses 17
+imdb 1310 173 7
+imdb ref 36 44 0 584
+imdb free 0 80 0 0
+imdb static 28 25 27 -385
+fixed change 0 unprotected losses 0
+cifar10 275 6 6
+cifar10 ref 71 9 0 73112
+cifar10 free 0 80 0 0
+cifar10 static 71 9 0 56519
+fixed change 0 unprotected losses 0
+cifar100 2235 188 19
+cifar100 ref 23 57 0 83
+cifar100 free 0 60 20 -40
+cifar100 static 27 38 15 47
+fixed change 0 unprotected losses 0
+PASS safety, gains {'20news': 179466, 'cifar10': 73112, 'cifar100': 83, 'imdb': 584, 'mnist': 133821}

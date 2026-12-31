@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E522c DONE · PASS safety, gains {'20news': 179466, 'cifar10': 73112, 'cifar100': 83, 'imdb': 584, 'mnist': 133821}
+
 - E522b DONE · PASS 1414 next answers and both endpoints
 
 - E522 DONE · PASS safety, gains {'20news': 146, 'imdb': 0, 'mnist': 0}
@@ -1296,6 +1298,7 @@
 | E521 | DONE | PASS oracle and feasibility; gains by size [16, 11, 5, 4] |
 | E522 | DONE | PASS safety, gains {'20news': 146, 'imdb': 0, 'mnist': 0} |
 | E522b | DONE | PASS 1414 next answers and both endpoints |
+| E522c | DONE | PASS safety, gains {'20news': 179466, 'cifar10': 73112, 'cifar100': 83, 'imdb': 584, 'mnist': 133821} |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1369,6 +1372,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E522c · 2026-12-31T20:25:54Z · review · DONE
+
+Base 67b1a2d, Python 3.12.14, python review/transfer28.py 522c → results/E522c/. Paired margin and fixed threshold replay with reserved sources. Theo review/GATES.md.
+
+PASS safety, gains {'20news': 179466, 'cifar10': 73112, 'cifar100': 83, 'imdb': 584, 'mnist': 133821}
+
 
 ### E522b · 2026-12-31T20:25:40Z · review · DONE
 
