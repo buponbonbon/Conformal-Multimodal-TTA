@@ -1,3 +1,4 @@
+# RUN 477 Reflow S10 and check last pages after visual review.
 # RUN 476 Promote B+ explicitly, short abstract and independent checks in both manuscripts.
 from pathlib import Path
 import re,zipfile,tempfile,subprocess,sys,fitz
@@ -41,6 +42,12 @@ E475 generated 24 seven-row panels with four paired rankings, integer scores fro
 B+ gained on 150 paths and tied on 2,154. At each starting state we also tested every affordable subset of the four observed records for immediate verification. Direct comparison with every realized reference path identified 1,161 safe choices and 881 unsafe choices. The maximum computed by the policy matched the largest independently counted reference outcome at every root. No unsafe choice passed and no safe choice failed the count criterion. This exhaustive root check includes states where B+ would defer testing until fewer purchases remain. It checks the mathematical criterion separately from the operational depth limit.
 \FloatBarrier
 \end{document}''')
+    p=d/'supplementary.tex'
+    s=p.read_text()
+    head,tail=s.split(r'\section{Independent score')
+    head=head.rstrip().removesuffix(r'\FloatBarrier')
+    table=tail[tail.index(r'\tabstart{tab:check20}'):tail.index(r'\tabend')+7]
+    p.write_text(head+'\n'+table+'\n'+r'\raggedbottom\section{Independent score'+tail.replace(table,''))
     print('abstract',len(abstract.split()))
     with zipfile.ZipFile(o/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(d.iterdir()):z.write(p,p.name)
