@@ -1,0 +1,2 @@
+peak zero 454 excess 125 static excess 177 strict adaptive saving 118 relaxed excess 4 max extra 7
+PASS 768 values, panels with positive premium 41

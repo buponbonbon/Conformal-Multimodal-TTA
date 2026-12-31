@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E498 DONE · PASS 768 values, panels with positive premium 41
+
 - E497 DONE · PASS seed 496 768 budgets, all four costs and both archive extrema
 
 - E496 DONE · PASS 768 values, panels with positive premium 43
@@ -1173,6 +1175,7 @@
 | E495 | DONE | PASS web, service, storage and independent JS regression |
 | E496 | DONE | PASS 768 values, panels with positive premium 43 |
 | E497 | DONE | PASS seed 496 768 budgets, all four costs and both archive extrema |
+| E498 | DONE | PASS 768 values, panels with positive premium 41 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1246,6 +1249,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E498 · 2026-12-31T15:01:00Z · review · DONE
+
+Base 1971a08, Python 3.12.14, python review/price23.py 498 → results/E498/. Frozen second random batch, same specification. Theo review/GATES.md.
+
+PASS 768 values, panels with positive premium 41
+
 
 ### E497 · 2026-12-31T15:00:52Z · review · DONE
 
