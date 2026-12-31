@@ -1,3 +1,4 @@
+# RUN 514b Correct inherited S15 range and shorten abstract.
 # RUN 514 Build revised six-question manuscript and check both PDFs.
 from pathlib import Path
 import re,zipfile,tempfile,subprocess,sys,fitz
@@ -53,7 +54,7 @@ Summed recorded durations exceeded the proxy allowance in 403 of 468 cases for t
     j=a.index(r'\subsection{RQ6.')
     moved=a[i:j]
     p.write_text((a[:i]+a[j:]).replace(r'\input{external14}',moved.replace(r'\subsubsection*',r'\subsubsection')+r'\input{external14}'))
-    replace('main','S1--S17','S1--S18')
+    replace('main','S1--S15','S1--S18')
     replace('supplementary',r'\end{document}',r'''\section{Shared repeat answers and observed time}
 Keep the S17 ordering and masks. Commit to the review set before replacing answers. For each switch proposed by B+, first check the unchanged-label criterion and then compare against enhanced purchase-first with both possible replies at each remaining purchase. Stop testing a proposal on the first failing leaf. We rejected 38 of 173 proposals. The 555 evaluated leaf masks matched direct runs of the reference from the root with the corresponding replies. A separate shift calculation reproduced all three policies' terminal counts after replacement.
 
@@ -73,6 +74,8 @@ In zero-based panel 7 with $(e,r)=(5,0)$ and scale 48, both original plans certi
 For an algebra check, seed 513 generated 200 pairs of subsets of eight rows by independent fair bits. For each plan we assigned uniform integer counts from zero to ten independently to each subset of up to two changes. For $k=0,1,2$ we filtered all 256 shared answer vectors by both limits. All 600 minimum gaps matched the factorization. It accepted seven cases rejected by independent extrema. Checking unchanged answers alone admitted 232 unsafe cases. Arbitrary count tables test the algebra only and need not arise from rankings.
 \end{document}''')
     replace('front','In a separate replay of human annotations, repeat judgments conflicted in 25 of 290 plans involving review. Such conflicts require reassessment.', 'In a separate replay of human annotations, B+ lost once after label changes. A shared-answer test protected against one change per frozen plan, improving 132 of 468 cases without loss. Recorded response times exceeded the proxy budget in 403 cases.')
+    replace('front',' The results help auditors decide which guarantee they can afford before collecting labels.','')
+    replace('main','Figures S2--S4 show price and timing sensitivity.', 'Figures S2--S5 show price sensitivity, timing and cumulative policy contrasts.')
     p=d/'highlights.txt'
     lines=p.read_text().splitlines()
     lines[0]='Under confirmation, B+ preserves the certified count of a purchase-first policy.'
