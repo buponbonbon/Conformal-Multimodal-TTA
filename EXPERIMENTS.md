@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E501 FAILED · FAILED ModuleNotFoundError: No module named 'web23.patch'; 'web23' is not a package
+
 - E500 DONE · PASS threshold two on 9837 partial archives, k=2..8
 
 - E499 DONE · Screened 5 of five searches, no priority claim
@@ -1185,6 +1187,7 @@
 | E498b | DONE | PASS seed 498 768 budgets, all four costs and both archive extrema |
 | E499 | DONE | Screened 5 of five searches, no priority claim |
 | E500 | DONE | PASS threshold two on 9837 partial archives, k=2..8 |
+| E501 | FAILED | FAILED ModuleNotFoundError: No module named 'web23.patch'; 'web23' is not a package |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1258,6 +1261,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E501 · 2026-12-31T15:02:41Z · review · FAILED
+
+Base f2ec1f7, Python 3.12.14, python review/packweb23.py 501 → results/E501/. Portable local web build, differential RQ6 display and service regression. Theo review/GATES.md.
+
+FAILED ModuleNotFoundError: No module named 'web23.patch'; 'web23' is not a package
+
 
 ### E500 · 2026-12-31T15:01:51Z · review · DONE
 
