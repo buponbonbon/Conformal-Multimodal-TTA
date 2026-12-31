@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E503 FAILED · FAILED   - navigating to "file:///workspace/frontier/results/E503/audit.html", waiting until "load"
+
 - E502 DONE · PASS two PDFs, main <=25 pages, 6 + 4 figures
 
 - E501c DONE · PASS 6144 RQ6 costs, desktop/mobile and packet regression
@@ -1197,6 +1199,7 @@
 | E501b | FAILED | FAILED AssertionError |
 | E501c | DONE | PASS 6144 RQ6 costs, desktop/mobile and packet regression |
 | E502 | DONE | PASS two PDFs, main <=25 pages, 6 + 4 figures |
+| E503 | FAILED | FAILED   - navigating to "file:///workspace/frontier/results/E503/audit.html", waiting until "load" |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1270,6 +1273,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E503 · 2026-12-31T15:05:15Z · review · FAILED
+
+Base daeee8a, Python 3.12.14, python review/offline23.py 503 → results/E503/. Single file local demonstration of Section S14. Require 7/9 and 3/3 offline at budget six. Theo review/GATES.md.
+
+FAILED   - navigating to "file:///workspace/frontier/results/E503/audit.html", waiting until "load"
+
 
 ### E502 · 2026-12-31T15:04:39Z · review · DONE
 
