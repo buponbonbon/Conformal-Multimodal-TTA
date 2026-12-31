@@ -22,7 +22,7 @@ function coverCosts({N,O,Y,n,cost,values},B,loss){
       const bit=1<<i
       if(a&bit)continue
       const lo=visit(a|bit,x)
-      if(lo<best)best=bit&O?lo:Math.max(lo,visit(a|bit,x|bit))
+      if(lo<best)best=Math.min(best,bit&O?lo:Math.max(lo,visit(a|bit,x|bit)))
     }
     memo.set(key,best)
     return best

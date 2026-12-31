@@ -1,3 +1,4 @@
+# RUN 501c Keep incumbent minimum when the second purchase branch exceeds it.
 # RUN 501b Resolve name collision with E495 driver, unchanged web checks.
 # RUN 501 Portable local web build, differential RQ6 display and service regression.
 from pathlib import Path
