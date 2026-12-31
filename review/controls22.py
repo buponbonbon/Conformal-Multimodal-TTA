@@ -1,3 +1,4 @@
+# RUN 490b Retry transient download failures before hashing, same protocol.
 # RUN 490 Four external score-based adaptations on frozen 37-task roster, crossed with switching.
 from grid21 import *
 from scipy.spatial.distance import cdist
@@ -44,6 +45,9 @@ class Order(Strong):
         return super().oracle_pf(y,s,b) if self.guard else 10000
 def one(item):
     n,raw=item
+    if isinstance(raw,str):
+        import subprocess
+        raw=subprocess.check_output(["curl","-fsSL","--retry","5","--retry-all-errors",f"https://media.githubusercontent.com/media/EpistasisLab/pmlb/master/datasets/{n}/{n}.tsv.gz"])
     assert hashlib.sha256(raw).hexdigest()==manifest.loc[n,'hash']
     df=pd.read_csv(io.BytesIO(gzip.decompress(raw)),sep='\t').drop_duplicates()
     target=df.pop('target')
