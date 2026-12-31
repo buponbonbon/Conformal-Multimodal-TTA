@@ -4,7 +4,7 @@ Q=10**8
 def separate(data,M,B):
     a,t,c=data
     ids=np.flatnonzero(M&(t>0))
-    if not len(ids):return [],0
+    if not len(ids) or not len(c):return [],0
     # Continuous purchase cover. Only its suggested prices are used.
     a=np.minimum(a[ids],t[ids,None])
     b=a/t[ids,None]

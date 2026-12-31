@@ -1,0 +1,4 @@
+All tiny checks 49152 2880
+albert_1_10 5 1 2 515.8820787453234
+albert_1_10 10 1 1 513.1346666666662
+PASS 2 exact rational replays and 2880 tiny subset checks

@@ -1,3 +1,4 @@
+# RUN 445b Return a trivial lower bound for empty purchase sets, repeat unchanged grid.
 # RUN 445 Check all 15 nonempty subsets of tiny instances and replay real LP certificates with fractions.
 from cover17 import separate
 from joint12 import *
