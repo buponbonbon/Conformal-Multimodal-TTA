@@ -1,0 +1,7 @@
+bp WTL 25 419 0 delta 26 tasks 16 sum 880
+identity WTL 24 420 0 delta 25 tasks 15 sum 879
+anytime WTL 0 436 8 delta -8 tasks 0 sum 846
+lost 1 time ratios 1.4086926331291663 1.4219227574797804
+initial 3 neither 665 only bp 15 paired 427 strict 10 ties 417 median 0.0 mean 0.0060499609679937555
+positive exact 10 8
+PASS accounting. Efficiency True savings False anytime False
