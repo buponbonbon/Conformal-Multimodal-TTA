@@ -1,0 +1,12 @@
+{
+  "20news_mturk.json": "0f14cda08aedfa79e883aaf6db43adfbf91b4affd5947cd832b7ccfb2d4dafc4",
+  "20news_test_set_original_labels.npy": "079079c382f23c63d6af73102ac89d68c1141ab32f03b0d8fd6565c83c862616",
+  "20news_test_set_pyx.npy": "aa3669c77dd6d8c35a450879f168f6ef862c594dd9f443a61151a4a6ee57c5f9",
+  "imdb_mturk.json": "80c15f04208276a4433b8f3d76405203487e38e95397709f762133fa10e82486",
+  "imdb_test_set_original_labels.npy": "f489eda3b18f3cdb66877809ca0768ac99facebbdad57114e4162b02c08169c4",
+  "imdb_test_set_pyx.npy": "0ff95c853bbe5060a8321a534d2bacadee32974f87810791df37d594765e3fa7",
+  "index.json": "f603d86279b825dc86cdbb278a25ce1cc1fb7cbc64a7f6102aff52250582cc47",
+  "mnist_mturk.json": "448bd00fc9df262c68d50d48709d7fa3d5dc966bc66580e5df20e0dcba6e5612",
+  "mnist_test_set_original_labels.npy": "9c4b8d0ef379b2ce0d312470484d79e282a47e092738fca1edff326f9b67c20e",
+  "mnist_test_set_pyx.npy": "403d0f1188c8940ceb47994a2cd9eb2aee6946810b5488d9d4501c97e09f30c2"
+}

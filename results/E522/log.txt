@@ -1,0 +1,13 @@
+mnist 100 5 18
+mnist ref 1520 0 80 0 0
+mnist free 1520 0 80 0 0
+mnist static 1520 0 80 0 0
+20news 93 15 18
+20news ref 1320 74 6 0 146
+20news free 1466 0 80 0 0
+20news static 1320 74 6 0 146
+imdb 1310 173 7
+imdb ref 1520 0 80 0 0
+imdb free 1520 0 80 0 0
+imdb static 1520 0 80 0 0
+PASS safety, gains {'20news': 146, 'imdb': 0, 'mnist': 0}
