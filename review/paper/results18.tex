@@ -5,7 +5,7 @@ We froze three alternatives. A uses the adaptive ranking and may commit to a rev
 
 \tabstart{tab:guard}{Fixed-budget comparison with purchase-first. Differences are measured in certified comparisons per case. Wins, ties and losses compare table totals and individual cases respectively. The final three rows are descriptive controls.}
 \begin{tabular}{lrrr}\toprule
-Policy & Mean difference & Tables W/T/L & Cases W/T/L\\\midrule
+Policy & Difference & Tables W/T/L & Cases W/T/L\\\midrule
 A: early review & $-0.095$ & 4/19/14 & 11/404/29\\
 B: guarded & $+0.072$ & 23/14/0 & 31/413/0\\
 C: learned choice & $+0.036$ & 18/17/2 & 26/414/4\\\midrule
@@ -16,7 +16,7 @@ Price-adjusted score & $-2.365$ & 0/0/37 & 0/155/289\\\bottomrule
 
 B raised the mean from 3.079 to 3.151 out of ten (Table~\ref{tab:guard}). The adjusted sign probabilities for A, B and C were 0.093, $7.15\times10^{-7}$ and 0.00121. For B the absence of negative signs follows by construction. The sign probability is a protocol diagnostic, not independent evidence of effect size. B gained 32 verdicts in 444 cases, with 10, 6 and 16 additional verdicts under $(1,0)$, $(3,1)$ and $(5,0)$ respectively. Its median local decision time was 25.8 ms versus 17.5 ms for the reference. Allowing each package equal weight gave a mean gain of 0.078 for B and 0.044 for C. Exploratory percentile intervals from 20,000 package resamples were $[0.050,0.109]$ and $[-0.010,0.091]$. C lost up to five decisions in one case. B is preferable when losses relative to this reference are unacceptable.
 
-To isolate the terminal bundle effect, we allowed purchase-first to optimize its review tail without switching early. This alone improved four cases. B beat this enhanced reference in 28 cases and lost once. After observing that loss we changed the leaf computation to include the enhanced review tail in every branch. This exploratory variant B+ won 28 cases and tied 416 against the enhanced reference. Its result on these same tables needs fresh validation.
+To isolate the terminal bundle effect, we allowed purchase-first to search the same review bundles at the end without switching early. This alone improved four cases. B beat this enhanced reference in 28 cases and lost once. After observing that loss we changed the leaf computation to include the enhanced review tail in every branch. This exploratory variant B+ won 28 cases and tied 416 against the enhanced reference. We therefore froze B+ for a separate study.
 
 \paragraph{Confirmation on a second roster.}
 Before acquiring any outcomes from a second roster we fixed B+ and a task-level endpoint. The question was how often at least one of twelve cases improved over the enhanced reference. We required at least 20 eligible tasks, zero case losses and a one-sided exact binomial test against a 10\% task success rate at level 0.05. This threshold describes engineering usefulness and was chosen after the first study.

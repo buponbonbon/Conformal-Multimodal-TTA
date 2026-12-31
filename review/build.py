@@ -1,3 +1,4 @@
+# RUN 463 Finalize guarded method, shorten abstract and verify final article layouts.
 # RUN 461 Build V18 guarded policy manuscript with two distinct external studies.
 # RUN 450 Align results sections 6.1 to 6.5 with five questions and clarify paired switches.
 # RUN 448 Rebuild five-question article, check layouts, references and updated results.
@@ -56,6 +57,7 @@ with tempfile.TemporaryDirectory() as folder:
         shutil.copy(d/(mode+'.pdf'),out)
         text=sp.check_output(['pdftotext',str(out/(mode+'.pdf')),'-']).decode()
         assert "RQ6" not in text and all("RQ"+str(i) in text for i in range(1,6)) and "1,726" in text and "five research questions" in " ".join(text.split())
+        assert len(Path("review/paper/front.tex").read_text().split("{abstract}")[1].split())<=250 and "437" in text
         assert 'Appendix Appendix' not in text and '??' not in text
         assert not bad,bad
         assert all((d/(k+'.pdf')).exists() for k in ('pipeline','system','sources','outcomes','forest','graphical-abstract'))
