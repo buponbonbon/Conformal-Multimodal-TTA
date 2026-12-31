@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E468 FAILED · FAILED ValueError
+
 - E467 DONE · PASS arithmetic, adoption False time gate False deployment False
 
 - E466 DONE · PASS 2808 paired checks, strict vs B+ 47 vs PF+ 182
@@ -1074,6 +1076,7 @@
 | E465 | DONE | PASS 2 strict 4094 ties and zero losses |
 | E466 | DONE | PASS 2808 paired checks, strict vs B+ 47 vs PF+ 182 |
 | E467 | DONE | PASS arithmetic, adoption False time gate False deployment False |
+| E468 | FAILED | FAILED ValueError |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1147,6 +1150,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E468 · 2026-12-31T09:27:33Z · review · FAILED
+
+Base a595661, Python 3.12.14, python review/hidden19.py 468 → results/E468/. Exhaustive compatibility oracle and masked-reply invariance on tied scores. Theo review/GATES.md.
+
+FAILED ValueError
+
 
 ### E467 · 2026-12-31T09:27:20Z · review · DONE
 
