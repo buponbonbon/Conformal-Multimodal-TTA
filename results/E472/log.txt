@@ -1,0 +1,5 @@
+main []
+main 19 88968 ['Figure 1:', 'Figure 2:', 'Figure 3:', 'Figure 4:', 'Figure 5:', 'Figure 6:']
+supplementary []
+supplementary 7 23893 ['Figure S1:', 'Figure S2:', 'Figure S3:', 'Figure S4:']
+PASS two PDFs, main <=25 pages, 6 + 4 figures

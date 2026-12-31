@@ -13,3 +13,13 @@ Figures~\ref{fig:grid}--\ref{fig:timing} separate price concentration, package h
 
 \paragraph{Cost control for B+.}
 E470 revisited all 37 eligible E454 tasks with seed 1903 using the same grid, reversing execution order on alternate cases. Enhanced purchase-first executed purchases without testing any early switch and selected the better terminal review plan. We required exact action-mask agreement with the original implementation outside the timing window. B+ gained 24, 39 and 1 decisions in the mixed, cheap-review and expensive-review groups respectively (444 cases each). Each group had at least one improvement. The corresponding median paired time ratios were 1.41, 1.78 and 1.19. Across all cases 69 comparisons became certified and five ceased to be certified. The corresponding threshold checks used ten improved tasks, at least two price schedules with gains, at least 0.02 additional decisions per case with equal package weights and a median paired time ratio no higher than two. This single-split diagnostic was designed after the repeated-split comparison and reuses earlier tasks.
+
+\tabstart{tab:limits}{How to interpret the five questions. A match, a tightening and a policy gain measure different outcomes.}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+Question & Check and denominator & Boundary of the conclusion\\\midrule
+RQ1 & E430 compares the same feasible masks with two upper counts in 3,888 cases. Equality identifies the optimum. & The 1,713 open cases provide intervals. An unchanged feasible count alone cannot certify optimality.\\
+RQ2 & E460 compares B+ with enhanced purchase-first. E466 compares candidate trees with B+. E470 times B+ against a streamlined reference. & The repeated studies reuse tables. Do not pool their case counts as independent tasks. No guarantee applies to changed review labels or to early termination at another budget.\\
+RQ3 & E400 checks 52,224 renewals. E405 solves 1,776 remaining-budget cases. E393--394 concern replay and local integrity. & A valid packet records evidence, not ground truth. A retained external checkpoint is necessary for rollback detection.\\
+RQ4 & E436 checks 264 cases on eleven tables. E442 checks eight random-disclosure cases per table on 100 tasks. & A smaller upper count excludes targets. It does not establish a larger feasible count.\\
+RQ5 & E442 and E449 pair 800 cases by task, regime and budget. Sixty-four cases switch improvement status. & The mask is score-based. It cannot characterize every nonrandom missingness mechanism.\\\bottomrule
+\end{tabularx}\tabend
