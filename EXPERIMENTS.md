@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E523 DONE · PASS two PDFs, main <=25 pages, 6 + 5 figures
+
 - E522f DONE · PASS 803613 direct pair predicates; 512 adaptive games
 
 - E522e DONE · PASS 600 terminal reproductions
@@ -1308,6 +1310,7 @@
 | E522d | DONE | PASS 3330 subset endpoint checks |
 | E522e | DONE | PASS 600 terminal reproductions |
 | E522f | DONE | PASS 803613 direct pair predicates; 512 adaptive games |
+| E523 | DONE | PASS two PDFs, main <=25 pages, 6 + 5 figures |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1381,6 +1384,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E523 · 2026-12-31T20:29:18Z · review · DONE
+
+Base 0a56799, Python 3.12.14, python review/build28.py 523 → results/E523/. Compile adaptive hardness and multi-margin audit revision. Theo review/GATES.md.
+
+PASS two PDFs, main <=25 pages, 6 + 5 figures
+
 
 ### E522f · 2026-12-31T20:27:47Z · review · DONE
 
