@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E451 FAILED · FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/transitions17.py', 'replay']' retur
+
 - E450 DONE · PASS two layouts, 33 references, six figures and appendix cross-references
 
 - E449 DONE · PASS no matching raw hashes in three prior logs. Both, random-only, selective-only, neither 667 32 32 69
@@ -1020,6 +1022,7 @@
 | E448 | DONE | PASS two layouts, 33 references, six figures and appendix cross-references |
 | E449 | DONE | PASS no matching raw hashes in three prior logs. Both, random-only, selective-only, neither 667 32 32 69 |
 | E450 | DONE | PASS two layouts, 33 references, six figures and appendix cross-references |
+| E451 | FAILED | FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/transitions17.py', 'replay']' retur |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1093,6 +1096,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E451 · 2026-12-31T09:03:23Z · review · FAILED
+
+Base 0282647, Python 3.12.14, python review/release17.py 451 → results/E451/. Check five questions and revalidate both PDFs and statistical outputs from extracted V17 archive. Theo review/GATES.md.
+
+FAILED subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', 'review/transitions17.py', 'replay']' retur
+
 
 ### E450 · 2026-12-31T09:02:35Z · review · DONE
 
