@@ -1,0 +1,114 @@
+{
+  "https://raw.githubusercontent.com/Toloka/crowd-kit/main/crowdkit/datasets/load_dataset.py": [
+    "1e1fc3e79e56a7b463ec72abd39257285b3d87efe71ba36f8bb971aecc28d865",
+    1362
+  ],
+  "https://raw.githubusercontent.com/cleanlab/cleanlab/master/cleanlab/multiannotator.py": [
+    "84888db886c969a9f5872475d4b9df3a269986df8371870a753e9ecf489bea82",
+    90544
+  ],
+  "https://www.prolific.com/pricing": [
+    "daf677adc8bfc0c8c919836430b52234b88b536f293598d85e32961c1aa4173f",
+    156675
+  ],
+  "https://zenodo.org/api/records/23812960": "HTTP Error 403: Forbidden",
+  "https://arxiv.org/pdf/2301.11856": [
+    "7d6c254bc949f2366d99b1bdc40b6838463eda1f5d648667fa0acb370029bce4",
+    562764
+  ],
+  "https://proceedings.mlr.press/v97/laroche19a.html": [
+    "602a73bba2771344596d3a1bbb62224fc2a226c17c1d0df3bf884e7d1b63c828",
+    15817
+  ],
+  "https://api.crossref.org/works/10.1023/a:1009635226865": [
+    "10e94d4a5f0c1b7a2312b697c2d1bf0c0c9c945fd3381c474312891d5346f3bd",
+    4622
+  ],
+  "https://api.openalex.org/works?search=AUROC%20partially%20labelled%20data%20verification%20bias%20bounds&per_page=6": [
+    "5514c0a47c784495b5cfc6f489cdf2fd0c3ac2975a27ce66adf574eb5c6373e0",
+    [
+      [
+        "Auditing Grasp Feasibility Predictors with Planner-Verified Counterfactuals",
+        "https://doi.org/10.48550/arxiv.2611.09130"
+      ],
+      [
+        "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+        "https://doi.org/10.5281/zenodo.23029983"
+      ],
+      [
+        "Cross-Dataset Augmentation for Improved External Atrial Flutter Detection in Multi-Label ECG with Heterogeneous Label Spaces",
+        "https://doi.org/10.3390/s26247979"
+      ],
+      [
+        "Task-Oriented Learning from Positive-Unlabeled Data: Addressing Imbalance, Bias, and Uncertainty",
+        "https://doi.org/10.14711/thesis-hdl151290"
+      ],
+      [
+        "When Is Accuracy Enough? Verifiers as Replacements versus Verifiers as Tests under Correlated AI Experts",
+        "https://doi.org/10.48550/arxiv.2612.28564"
+      ],
+      [
+        "Reward Bias Substitution: Single-Axis Bias Mitigations Redirect Optimization Pressure",
+        "https://doi.org/10.48550/arxiv.2605.27996"
+      ]
+    ]
+  ],
+  "https://api.openalex.org/works?search=active%20learning%20relabeling%20costs%20annotation%20cost%20datasets&per_page=6": [
+    "a6f6f96f0d21b6531b9b426021dfd64b7b29594fdda0a2dc50230354740afc9d",
+    [
+      [
+        "Active Learning With Unreliable Annotations",
+        null
+      ],
+      [
+        "A two-stage active cleaning strategy for long-tail label noise",
+        "https://doi.org/10.1016/j.neunet.2026.108585"
+      ],
+      [
+        "Cost-Effective Active Learning from Diverse Labelers",
+        "https://doi.org/10.24963/ijcai.2017/261"
+      ],
+      [
+        "Fixing FOLIO and MALLS: Verified Annotations and an LLM-assisted Framework to Focus Human Relabeling",
+        "https://doi.org/10.18653/2026.emnlp-main.576"
+      ],
+      [
+        "Active Annotation Translation",
+        "https://doi.org/10.1109/cvpr.2014.473"
+      ],
+      [
+        "Cost-Accuracy Aware Adaptive Labeling for Active Learning",
+        "https://doi.org/10.1609/aaai.v34i03.5640"
+      ]
+    ]
+  ],
+  "https://api.openalex.org/works?search=budgeted%20label%20acquisition%20verification%20robust%20AUC&per_page=6": [
+    "54198ee80151ccd3560aa79a016eab03921d9b929b5b483a8a2ce2b6bcc77f73",
+    [
+      [
+        "Deconfounded Bellman Planning for Budgeted Active Feature Acquisition",
+        "https://doi.org/10.48550/arxiv.2611.35636"
+      ],
+      [
+        "Checking the Checkers: A Synthesis of Verifier Noise and Robustness in RLVR",
+        "https://doi.org/10.48550/arxiv.2610.17824"
+      ],
+      [
+        "Auditing conformal prediction under distribution shift: a detectability boundary, exact label-budget design, and repair",
+        "https://doi.org/10.1007/s41060-026-01363-8"
+      ],
+      [
+        "Assessing the Spectral Sufficiency of Wheat Rust Classification: Views and Band Budgets from a UAV Hyperspectral Acquisition",
+        "https://doi.org/10.3390/s26237560"
+      ],
+      [
+        "ReHedge: Replay-Enhanced Hedge for Active Learning Under Audited Annotation Budgets on Imbalanced Drifting Streams",
+        "https://doi.org/10.48550/arxiv.2612.13138"
+      ],
+      [
+        "SiteCert: Finite-Sample Label-Budget Certificates for Site-Level Calibration and Coverage in Cross-Hospital Computational Patholog",
+        "https://doi.org/10.5281/zenodo.25134587"
+      ]
+    ]
+  ]
+}
