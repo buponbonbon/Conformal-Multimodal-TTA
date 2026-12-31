@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E494 DONE · PASS two clean builds, 163 abstract words, 39 references, 10 embedded-font figures and offline replay
+
 - E493 DONE · PASS two PDFs, main <=25 pages, 6 + 4 figures
 
 - E492 DONE · PASS 360 order checks and all 18 integer comparisons
@@ -1161,6 +1163,7 @@
 | E491 | DONE | PASS 18 paired summaries, 37 whole tasks, all seeds retained |
 | E492 | DONE | PASS 360 order checks and all 18 integer comparisons |
 | E493 | DONE | PASS two PDFs, main <=25 pages, 6 + 4 figures |
+| E494 | DONE | PASS two clean builds, 163 abstract words, 39 references, 10 embedded-font figures and offline replay |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1234,6 +1237,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E494 · 2026-12-31T14:56:18Z · review · DONE
+
+Base 617fc45, Python 3.12.14, python review/release22.py 494 → results/E494/. Freeze V22 source and verify both builds, game, targets and control results. Theo review/GATES.md.
+
+PASS two clean builds, 163 abstract words, 39 references, 10 embedded-font figures and offline replay
+
 
 ### E493 · 2026-12-31T14:55:39Z · review · DONE
 
