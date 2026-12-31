@@ -1,0 +1,37 @@
+             n  total      mean  worst  best  wins
+price
+cheap      936     20  0.021368      0     1    20
+expensive  936      1  0.001068      0     1     1
+mix        936     27  0.028846      0     2    26
+         n  total      mean  worst  best  wins
+seed
+1901  1404     25  0.017806      0     2    24
+1902  1404     23  0.016382      0     1    23
+          n  total      mean  worst  best  wins
+budget
+64      702      3  0.004274      0     1     3
+128     702     16  0.022792      0     1    16
+192     702     21  0.029915      0     2    20
+256     702      8  0.011396      0     1     8
+     n  total      mean  worst  best  wins
+e
+1  936     25  0.026709      0     2    24
+3  936     11  0.011752      0     1    11
+5  936     12  0.012821      0     1    12
+                    n  total      mean  worst  best  wins
+price     budget
+cheap     64      234      1  0.004274      0     1     1
+          128     234      8  0.034188      0     1     8
+          192     234      6  0.025641      0     1     6
+          256     234      5  0.021368      0     1     5
+expensive 64      234      1  0.004274      0     1     1
+          128     234      0  0.000000      0     0     0
+          192     234      0  0.000000      0     0     0
+          256     234      0  0.000000      0     0     0
+mix       64      234      1  0.004274      0     1     1
+          128     234      8  0.034188      0     1     8
+          192     234     15  0.064103      0     2    14
+          256     234      3  0.012821      0     1     3
+cases 47 2761 0 gain 48 tasks 26 packages 16 balanced 0.015247584541062804 CI 0.00996376811594203 0.020833333333333336 LOO 0.014046717171717172 0.015940656565656568
+time 26.260765499955596 67.3899150001489 median paired ratio 2.3124677945143377 ratio of medians 2.5661824290789563
+PASS arithmetic, adoption False time gate False deployment False
