@@ -1,0 +1,35 @@
+\section{External acquisition orders under a common review rule}
+To separate the choice of a purchase from the decision to stop buying, we crossed each order with two stopping rules on the same 37 PMLB tasks as Section~S11. The first kept purchasing affordable rows and used the enhanced terminal review search. The second compared an immediate bundle with the best possible terminal count for that particular order, using the same depth limit as B+. The original B+ retained its own purchase rule throughout. All scores, disclosure masks, prices and error limits were fixed. Each method skipped unaffordable purchases. No method observed the recorded value of a hidden row before purchasing it.
+
+Let $x_i$ be the vector of 20 frozen probabilities for row $i$, $p_i$ its mean and $H$ the binary entropy in nats. We generated orders over the 77 hidden rows before observing any replies. The following adaptations use the same information available to the auditor. They do not reproduce the training or estimation objectives of the source methods.
+
+\begin{enumerate}
+\item Committee disagreement uses the BALD expression (Houlsby et al., 2011), ranking by decreasing
+$H(p_i)-\frac{1}{20}\sum_j H(x_{ij})$.
+The committee is heterogeneous rather than a posterior sample. A sensitivity control divides the score by the purchase price.
+\item Core-set selection (Sener \& Savarese, 2018) repeatedly chooses the row farthest in Euclidean distance from the nearest visible or previously selected row in score space.
+\item The BADGE adaptation (Ash et al., 2020) uses the surrogate gradient $g_i=(p_i-\mathbf{1}\{p_i\geq 0.5\})x_i$. It selects the largest norm first and then samples in proportion to squared distance from the nearest center. The omitted second class contributes the same distance factor to every candidate.
+\item Inspired by Active Testing (Kossen et al., 2021), we sample without replacement in proportion to predictive entropy. We sort independent exponential draws of mean one divided by $\max(H(p_i),10^{-12})$ in ascending order. We do not use an importance-weighted risk estimator.
+\end{enumerate}
+
+For randomized methods we fixed seed 2201 for the main comparison. Seeds 2202 and 2203 assess sensitivity on the same tasks. Deterministic ties use input order. A zero total sampling weight in the gradient procedure selects the first remaining row. These experiments isolate acquisition orders. An active cleaning method requiring new annotator judgments would change the confirmation-only response model. Price adjustment is a sensitivity analysis, not a separate algorithm family.
+
+\tabstart{tab:orders22}{External purchase orders on the same grid. Each entry reports results for original B+ against the indicated comparator. W/T/L denotes wins, ties and losses. Task comparisons sum all twelve cases first. Intervals are descriptive task bootstrap limits for the mean count difference per case. Worst is the largest number of decisions by which B+ fell short in one case.}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+Order & Switch & Comparator total & Case W/T/L & Task W/T/L & Interval & Worst\\\midrule
+Committee & Off & 755 & 113/300/31 & 27/3/7 & [0.167,0.399] & 3\\
+Committee & On & 762 & 110/302/32 & 27/2/8 & [0.153,0.383] & 3\\
+Committee / price & Off & 786 & 97/313/34 & 24/4/9 & [0.104,0.324] & 3\\
+Committee / price & On & 801 & 93/313/38 & 22/5/10 & [0.072,0.286] & 3\\
+Core-set & Off & 664 & 158/279/7 & 34/2/1 & [0.372,0.601] & 2\\
+Core-set & On & 669 & 153/284/7 & 34/2/1 & [0.363,0.588] & 2\\
+Gradient & Off & 662 & 156/279/9 & 32/3/2 & [0.372,0.613] & 2\\
+Gradient & On & 674 & 149/286/9 & 32/3/2 & [0.349,0.581] & 2\\
+Entropy & Off & 611 & 170/273/1 & 34/3/0 & [0.480,0.734] & 1\\
+Entropy & On & 622 & 164/278/2 & 34/3/0 & [0.459,0.707] & 1\\\bottomrule
+\end{tabular}\tabend
+
+E490b matched all input hashes and reproduced the 444 original B+ counts. E491 used the same 20,000 draws of 37 whole tasks with replacement for each contrast (seed 491). Table~\ref{tab:orders22} reports the 2.5th and 97.5th percentiles. Related PMLB tasks can share records. The intervals describe sensitivity to the task mix, with no multiplicity adjustment or population claim. E492 checked all integer contrasts separately and verified order generation on 40 synthetic inputs including tied predictions.
+
+With seeds 2202 and 2203, the gradient order yielded 644 and 662 decisions before switching and 652 and 678 with switching. Entropy sampling yielded 626 and 639 before switching and 636 and 646 with switching. All 3,996 paired order evaluations respected the budget and agreed with the second terminal count calculation. These evaluations reuse 444 cases. For each fixed order, enabling the switch never reduced its count. The larger differences between orders show that the choice of which record to purchase also matters.
+\FloatBarrier
