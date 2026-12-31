@@ -1,0 +1,42 @@
+causaldata/adult_services
+Ecdat/Kakadu
+asaur/ChanningHouse
+mlmRev/guPrenat
+Stat2Data/SuicideChina
+wooldridge/fringe
+openintro/epa2012
+stevedata/mm_nhis
+medicaldata/covid_testing
+ggplot2/midwest
+fivethirtyeight/house_national_forecast
+fishdata/juveniles
+bayesrules/moma
+causaldata/cps_mixtape
+Ecdat/Cracker
+asaur/prostateSurvival
+AER/TravelMode
+mlmRev/egsingle
+DAAG/spam7
+Stat2Data/WordsWithFriends
+wooldridge/happiness
+openintro/piracy
+stevedata/usa_migration
+modeldata/lending_club
+bayesrules/big_word_club
+camerondata/jobless
+Ecdat/VietNamH
+modeldata/check_times
+bayesrules/bikes
+causaldata/abortion
+AER/CPSSW9298
+mlmRev/Gcsemv
+wooldridge/fertil1
+openintro/mlb_teams
+stevedata/fakeHappiness
+fivethirtyeight/mlb_as_play_talent
+modeldata/hotel_rates
+cheap 444 38 39 1.7760270247219383
+expensive 444 1 1 1.1851982173108797
+mix 444 23 24 1.40728089947486
+identity 5 5 5 69
+PASS counts 62 wins 64 extra 28 tasks 0.054193899782135076 balanced 1.4438380572889393 ratio True
