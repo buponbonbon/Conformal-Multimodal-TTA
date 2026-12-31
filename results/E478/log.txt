@@ -1,0 +1,10 @@
+source,seed,pf,bp
+breast,2001,28,30
+breast,2002,29,31
+breast,2003,17,17
+digits,2001,38,40
+digits,2002,43,44
+digits,2003,42,44
+PASS 72 checks, wins 9 ties 63 extra 9
+PASS 2304 paths, wins safe unsafe 150 1161 881
+PASS two clean builds, 164 abstract words, 35 references, 10 embedded-font figures and offline replay
