@@ -1,0 +1,18 @@
+{
+  "cross_validated_predicted_probabilities/amazon_pyx.part1_of_3.npy": "677b5034aa1e5a9a76ed7cb2af2dd9ff8d70faf7005a1cdf3fc1ed0387806a92",
+  "cross_validated_predicted_probabilities/amazon_pyx.part2_of_3.npy": "5204775e0cc680bb5ae5983b0d9e53e07edb3d40c1aa61dadd47e3f1a9aa2ac1",
+  "cross_validated_predicted_probabilities/amazon_pyx.part3_of_3.npy": "e0f32b27337089a61e8ba0a533aa1f7fea763cce59273ec7ecdd5c06f691a859",
+  "cross_validated_predicted_probabilities/caltech256_pyx.npy": "a4c9ec4cd09cd7924e22140fb7cb653d2e4e5c80b5ea9bad8a0c4942cc1317dc",
+  "cross_validated_predicted_probabilities/imagenet_val_set_pyx.part1_of_4.npy": "efa71efb00acb0674fcaa20c8efe59c9c5edf8de76cb3df92ea4ba71f01bb94c",
+  "cross_validated_predicted_probabilities/imagenet_val_set_pyx.part2_of_4.npy": "33fcc4c180eb7cf9dbd1ca611bd0494c404677335813e9c4b908ba5318e5a5c7",
+  "cross_validated_predicted_probabilities/imagenet_val_set_pyx.part3_of_4.npy": "1b392545232caf7864604c4ba86d2237ddf418a7dffc34ef15322c4fbc858c16",
+  "cross_validated_predicted_probabilities/imagenet_val_set_pyx.part4_of_4.npy": "3a88804c2fe49e4d0ef98525841009ca6d20856c5d02dca553a871f2b7094d33",
+  "dataset_indexing/caltech256_index_to_filename.json": "427c27309468dc5bd0dc49673f2b6a36e73f669295530d030b26a208ae192f56",
+  "dataset_indexing/imagenet_val_set_index_to_filepath.json": "3289890d9df0484bacb4b519d460eb8dc2fbd009661f82ee8bbcce96e057f126",
+  "mturk/amazon_mturk.json": "24ddaa631c9b57dcfff0992a22ebfa497939f65b8c12e3facd7f37d431855946",
+  "mturk/caltech256_mturk.json": "36a49d8e2b826d00ef9078ce81954d3f4134c41e07b36a9d8f2633802532bc73",
+  "mturk/imagenet_mturk.json": "79807852426782eb04ae9fcc38454a53eb744bba8ac3213a4d290cfa973995f2",
+  "original_test_labels/amazon_original_labels.npy": "2a4fa64bb0f0797d2a0d51cd6b428489ccc5e85ffe98c5be3a64a6481fbbde4c",
+  "original_test_labels/caltech256_original_labels.npy": "ec788f0425f563b3833e3c8c22afb815beee3775688cfa133322470084548cc6",
+  "original_test_labels/imagenet_val_set_original_labels.npy": "02324a6ea2ebf9613c6bb5879aa945ae649fe3c422eb36164419c8ba3582df4d"
+}

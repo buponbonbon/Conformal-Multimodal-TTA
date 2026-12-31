@@ -63,4 +63,8 @@ def simulate(d,y0,answer,c,b,arm):
         used[i]=True;y[i]=answer[i];cash-=c[i]
         if arm=='safe':assert fast(d,y,used)[0]>=ref
     assert cash>=0
+    if len(y)==64:
+        p=int(y.sum());w=np.vstack([y,y^np.eye(64,dtype=int)[~used]])
+        counts=w.sum(1);verdict=50*d@w.T>counts*(64-counts)
+        assert fast(d,y,used)[0]==int((verdict.all(1)==verdict.any(1)).sum())
     return int(ref),fast(d,y,used)[0],int(used.sum()),blocked
