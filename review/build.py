@@ -1,3 +1,4 @@
+# RUN 450 Align results sections 6.1 to 6.5 with five questions and clarify paired switches.
 # RUN 448 Rebuild five-question article, check layouts, references and updated results.
 # RUN 438 Build both V14 layouts and verify five research questions and RQ6 table.
 # RUN 434 Build V13 in both layouts with 30 citations and scaling evidence.

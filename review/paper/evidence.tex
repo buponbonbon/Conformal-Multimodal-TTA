@@ -22,7 +22,7 @@ The feasible count reached the full-action ceiling in 1,465 positive-budget case
 \chart{.88}{sources}{Individual-bound coverage out of 216 positive-budget cases per source. The difference combines the reserve and offline search. Table~\ref{tab:ablation} separates their contributions.}
 Figure~\ref{fig:sources} reports coverage by source. Each source contributes two panels, three seeds, six uncertainty regimes and six positive budgets. A source can have high exact coverage because many questions are impossible, so \ref{app:data} provides the matching zero counts.
 
-\subsection{What budget is needed for a target number of verdicts?}
+\subsubsection{What budget is needed for a target number of verdicts?}
 A registry may specify a target before asking for funds. Let $G$ be the ordered budget grid including zero and let $L(B)\le C^*(B)\le U(B)$ bracket the retrospective optimum. For any count curve $f$, define
 \[
  b_f(t)=\min\{B\in G:f(B)\ge t\},
@@ -45,7 +45,7 @@ Total & 147 & 30 & 0 & 42 & 12\\\bottomrule
 
 Table~\ref{tab:local11} separates impossibility from positive certification. All 30 additional fixed-plan matches ruled out even one verdict. Upper bounds tightened on all 18 sources, but additional positive matches after offline search arose on only seven. At error caps of 1, 5 and 10, respectively, the reserve tightened 9, 57 and 81 of 1,296 cases per cap. These concentrations are descriptive and do not establish a rule for selecting a future budget.
 
-\subsection{Joint certification with the same feasible plans}
+\subsubsection{Joint certification with the same feasible plans}
 We held all offline plans and individual survivor sets fixed. Table~\ref{tab:joint} compares the joint test with the individual reserve baseline used in Figures~\ref{fig:outcomes} and~\ref{fig:sources}. The earlier group test without reserved purchases added no matches with blind plans. Repeating aggregation with the stronger offline plans and individual masks, but setting $R_j$ empty only in the aggregate inequalities, added 33 matches. All 33 were also closed by the joint reserve test. Neither weighting scheme guarantees dominance across variants. The empty-reserve control gave a smaller upper count in one cell without closing it.
 
 \tabstart{tab:joint}{Joint tests relative to the 2,089 individual matches. Tight counts cases with a smaller upper bound. Control and joint count newly closed cases without and with hidden reserves in aggregation. Reduction sums decreases in upper counts.}
@@ -65,7 +65,7 @@ The larger change concerns planning for a target. Of the same 6,480 queries, 1,3
 
 We checked all 621 tightened cells using 9,929 subset inequalities evaluated at dual prices. This checks the arithmetic conditional on the individual masks. No exclusion contradicted the 3,930 existing small archive optima. On 48 further eight-row instances (seed 421), we counted wins and half ties directly for all binary completions, independent of rank arithmetic. Four comparisons used integer scores from 0 through 4. Binary labels and observation flags were drawn uniformly. Purchase and review costs alternated between $(5,1)$, $(1,5)$ and independent uniform prices from 1 to 5. For $e=1,3$ and $r=0,1$, no violation occurred across 49,152 plan checks and 4,888 integer budget checks.
 
-\subsection{How much tightness is lost without enumeration?}
+\subsubsection{How much tightness is lost without enumeration?}
 On the same 3,888 cases the count relaxation alone closed 2,147 cases compared with 2,155 for the subset procedure. Its upper count was smaller in 243 cases and larger in 357. Neither procedure dominates because the subset procedure tests only two choices of weights. Taking the smaller bound at each budget closed 2,175 cases, including 1,632 positive optima. The summed gap fell from 3,976 to 3,733. All 20 additional matches were positive. Repeating the inversion raised 242 lower endpoints and identified 109 more minimum grid budgets, bringing the total to 1,787 of 6,480. These are exploratory comparisons on a reused grid.
 
 For a scaling test, we used the first panel of every primary source, disclosure seed 383, $(e,r)$ equal to $(1,0)$ or $(10,1)$ and budgets 128, 256, 512 and 768. We retained the ten original pairs and appended the other unordered pairs of the twenty models in lexicographic order, with the smaller index first. The portfolios are nested. We evaluated individual masks in batches of at most twenty. The feasible check used a prefix ranked by summed absolute rank differences per price.

@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E450 DONE · PASS two layouts, 33 references, six figures and appendix cross-references
+
 - E449 DONE · PASS no matching raw hashes in three prior logs. Both, random-only, selective-only, neither 667 32 32 69
 
 - E448 DONE · PASS two layouts, 33 references, six figures and appendix cross-references
@@ -1017,6 +1019,7 @@
 | E447 | DONE | PASS 12 policy contrasts and 800 matched pairs in 47 packages |
 | E448 | DONE | PASS two layouts, 33 references, six figures and appendix cross-references |
 | E449 | DONE | PASS no matching raw hashes in three prior logs. Both, random-only, selective-only, neither 667 32 32 69 |
+| E450 | DONE | PASS two layouts, 33 references, six figures and appendix cross-references |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1090,6 +1093,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E450 · 2026-12-31T09:02:35Z · review · DONE
+
+Base b447220, Python 3.12.14, python review/build.py 450 → results/E450/. Align results sections 6.1 to 6.5 with five questions and clarify paired switches. Theo review/GATES.md.
+
+PASS two layouts, 33 references, six figures and appendix cross-references
+
 
 ### E449 · 2026-12-31T09:02:24Z · review · DONE
 
