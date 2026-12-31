@@ -1,0 +1,2 @@
+['test', 'scale', 'external', 'gridcheck', 'transfer', 'verify', 'stress', 'hard']
+PASS two clean builds, 177 abstract words, 47 references, 11 embedded-font figures and offline replay
