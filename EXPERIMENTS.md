@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E486 DONE · PASS 120 game values via inverse costs, 444 cells and 1110 target queries
+
 - E485 DONE · Screened 7 sources or queries, accessible 5
 
 - E484 DONE · PASS accounting. Efficiency True savings False anytime False
@@ -1134,6 +1136,7 @@
 | E483 | DONE | Screened 10 sources or queries, accessible 9 |
 | E484 | DONE | PASS accounting. Efficiency True savings False anytime False |
 | E485 | DONE | Screened 7 sources or queries, accessible 5 |
+| E486 | DONE | PASS 120 game values via inverse costs, 444 cells and 1110 target queries |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1207,6 +1210,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E486 · 2026-12-31T11:00:56Z · review · DONE
+
+Base 204d83f, Python 3.12.14, python review/verify21.py 486 → results/E486/. Independent inverse-cost recursion over complete scenario partitions, integer rank check. Theo review/GATES.md.
+
+PASS 120 game values via inverse costs, 444 cells and 1110 target queries
+
 
 ### E485 · 2026-12-31T11:00:30Z · review · DONE
 
