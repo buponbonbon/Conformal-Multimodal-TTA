@@ -1,3 +1,4 @@
+# RUN 479 Count abstract body only, excluding trailing LaTeX delimiter, repeat release verification.
 # RUN 478 Portable source rebuild, font and numeric checks from package.
 from pathlib import Path
 import sys,zipfile,tempfile,subprocess,pandas as pd
@@ -8,7 +9,7 @@ with tempfile.TemporaryDirectory() as t:
     root=Path(t)
     with zipfile.ZipFile(d/'source.zip') as src:src.extractall(root)
     front=(root/'front.tex').read_text()
-    n=len(front.split('begin{abstract}')[1].split('end{abstract}')[0].split())
+    n=len(front.split('begin{abstract}')[1].split(chr(92)+'end{abstract}')[0].split())
     assert n<200 and front.count('\\sep')==4 and '\\author{' not in front
     assert (root/'questions.tex').read_text().count('item[')==5
     assert (root/'apa-refs.tex').read_text().count('hangindent')==35
