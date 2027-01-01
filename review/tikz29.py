@@ -1,3 +1,4 @@
+# RUN 537 Rebuild both TikZ figures in neutral gray and verify RGB channels and unchanged manuscript text.
 # RUN 536 Compile TikZ diagrams and check manuscript layout and embedded fonts.
 from pathlib import Path
 import subprocess as sp,sys,tempfile,zipfile,shutil
@@ -24,3 +25,10 @@ with tempfile.TemporaryDirectory() as t:
  with zipfile.ZipFile('results/E535/Review.zip') as old,zipfile.ZipFile(o/'Review.zip','w',8) as z:
     for f in old.namelist():z.writestr(f,(o/f).read_bytes() if (o/f).is_file() else old.read(f))
  print('PASS TikZ figures and main build')
+import fitz
+for n in ['pipeline','system']:
+ with fitz.open(o/(n+'.pdf')) as doc:
+    rgb=doc[0].get_pixmap().samples
+    assert rgb[::3]==rgb[1::3]==rgb[2::3]
+assert sp.check_output(['pdftotext',o/'main.pdf','-'])==sp.check_output(['pdftotext','results/E536/main.pdf','-'])
+print('PASS grayscale TikZ, identical manuscript text')

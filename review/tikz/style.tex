@@ -2,11 +2,11 @@
 \usepackage[T1]{fontenc}
 \usepackage{helvet}
 \usetikzlibrary{arrows.meta,shapes.geometric,shapes.misc}
-\definecolor{ink}{HTML}{193951}
-\definecolor{accent}{HTML}{974312}
+\definecolor{ink}{gray}{0.16}
+\definecolor{accent}{gray}{0.08}
 \tikzset{flow/.style={draw=ink,line width=.65pt,-{Stealth[length=2mm]}},
 box/.style={chamfered rectangle,chamfered rectangle corners={north west,south east},chamfered rectangle xsep=2mm,chamfered rectangle ysep=2mm,draw=ink,fill=ink!5,minimum height=11mm,minimum width=#1mm},
-gate/.style={diamond,aspect=3.7,draw=accent,text=accent,fill=accent!6,inner sep=.6mm},
+gate/.style={diamond,aspect=3.7,draw=accent,text=accent,fill=accent!17,inner sep=.6mm},
 tag/.style={font=\sffamily\bfseries\footnotesize,fill=white,inner sep=1pt}}
 \begin{document}
 \begin{tikzpicture}[x=1mm,y=-1mm,line width=.55pt,ink,every node/.style={align=center,font=\sffamily\small,inner sep=1mm}]
