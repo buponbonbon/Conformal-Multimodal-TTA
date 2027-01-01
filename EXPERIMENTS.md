@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E544b DONE · PASS 974 new exact grid budgets and 7 separation witnesses
+
 - E544 DONE · PASS exact replay, dual rejections 80329 closed 2384 gap 2540
 
 - E543 DONE · PASS 276480 panel-group settings, reusing records
@@ -1398,6 +1400,7 @@
 | E542 | DONE | PASS signed margin tests 145200 |
 | E543 | DONE | PASS 276480 panel-group settings, reusing records |
 | E544 | DONE | PASS exact replay, dual rejections 80329 closed 2384 gap 2540 |
+| E544b | DONE | PASS 974 new exact grid budgets and 7 separation witnesses |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1471,6 +1474,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E544b · 2027-01-01T17:58:09Z · review · DONE
+
+Base ae44d07, Python 3.12.14, python review/inverse30.py 544b → results/E544b/. Audit inverted budgets, weighted threshold separation and per-source sensitivity. Theo review/GATES.md.
+
+PASS 974 new exact grid budgets and 7 separation witnesses
+
 
 ### E544 · 2027-01-01T17:57:02Z · review · DONE
 

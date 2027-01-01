@@ -1,0 +1,5 @@
+identified 2761 old 1787 raised lower 519 lowered feasible 674
+positive sources 18
+ordered sources with strict path benefit 18
+unit sources with strict path benefit 14
+PASS 974 new exact grid budgets and 7 separation witnesses
