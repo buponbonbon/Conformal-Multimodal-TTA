@@ -1,0 +1,24 @@
+Run from the extracted v31 directory on Linux with Python 3.12, NumPy 2.3.5,
+SciPy 1.17.0 and pandas 2.2.3. The first script retrieves the public CIFAR-10H
+raw zip to /tmp/ch.zip if missing and verifies its SHA256. Check source terms
+before retrieval. No worker-level data are included. The scripts reconstruct
+the windows from the same archive. Do not interpret the rows as new cohorts.
+
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+mkdir -p results/Etrial
+python review/time31.py trial
+cmp results/Etrial/time.csv results/E549/time.csv
+python review/queue31.py trial
+cmp results/Etrial/time.csv results/E549d/time.csv
+cmp results/Etrial/final.csv results/E549d/final.csv
+python review/check31.py
+
+E549 is the first response window. E549d contains the corrected second
+and final windows. An earlier tail-index implementation was discarded.
+The checker evaluates all 2,081 label masks per block and reconstructs
+the tables by independent pair counts. Times are in milliseconds.
+The ratio is the maximum of fixedTime/fixedPred and worstTime/adaptivePred.
+Rows 0 through 49 calibrate ranks, rows 50 through 155 are held back.
+For an empirical rank k, sort the calibration ratios and take item k
+using one-based indexing. Multiply this by each predicted time to obtain
+a reserve. Test both time ratios against that common multiplier.

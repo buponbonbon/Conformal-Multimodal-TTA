@@ -1,0 +1,7 @@
+matched main 25
+matched supplementary 22
+[('pipeline', 'Figure_1'), ('system', 'Figure_2'), ('compat', 'Figure_3'), ('outcomes', 'Figure_4'), ('sources', 'Figure_5'), ('switch', 'Figure_6'), ('risk', 'Figure_7'), ('graphical-abstract', 'Figure_S1'), ('grid', 'Figure_S2'), ('packages', 'Figure_S3'), ('timing', 'Figure_S4'), ('forest', 'Figure_S5')]
+replay time matched
+replay queue matched
+replay check matched
+PASS clean rebuild identical text, 52 + 21 references, 12 figures, separate review and author packages
