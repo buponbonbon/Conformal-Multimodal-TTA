@@ -1,3 +1,4 @@
+# RUN 534c Keep the last reference on the preceding spread by tightening bibliography spacing.
 # RUN 534b Group methods, specify mandatory review, compare sensitive blocks and embed fonts.
 # RUN 534 Reframe five decisions and rebuild vector artwork.
 from pathlib import Path
@@ -72,6 +73,7 @@ We now return to the archived comparisons of RQ1. We first vary the tasks and mo
         assert b.count(marker)==1
         b=b.replace(marker,'\\subsection{'+label+'}\n'+marker)
     (d/'main.tex').write_text(a+r'\section{Proposed method}'+b+r'\section{Experimental setup}'+c)
+    edit('apa-refs',lambda s:s.replace(r'\par\smallskip',r'\par\vspace{1pt}'))
     print('final words',len((d/'front.tex').read_text().split('begin{abstract}')[1].split(r'\end{abstract}')[0].split()))
     with zipfile.ZipFile(o/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(d.iterdir()):z.write(p,p.name)
