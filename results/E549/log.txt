@@ -1,0 +1,22 @@
+eligible 10000
+q 1.3377253814147019 test 106 empty 17 changed mandatory 6 followup 0
+block                10865.000000
+stable                 333.000000
+edges                   74.000000
+fixed                  454.000000
+adaptive               424.000000
+largest                431.000000
+mandatoryChanges         6.000000
+fixedChanges            11.000000
+adaptiveChanges          6.000000
+fixedPred           717212.000000
+adaptivePred        681484.000000
+fixedTime           890176.000000
+adaptiveTime        831298.000000
+worstTime           848310.000000
+ratio                  133.189069
+raw both 41 median slack ms -915.75 -861.5
+adjusted both 75 median slack ms 1294.6421636615814 1294.6421636615814
+withheld fixed,adaptive 1 0
+strict time 3 saving 0.06614197641814656 worst strict 2 worst saving 0.047031148896398034
+time gate False coverage gate False
