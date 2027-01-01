@@ -1,0 +1,14 @@
+Dear Editors of Expert Systems with Applications,
+
+Please consider “Bounding the Cost of Model Audits: Certified AUROC Comparisons under a Shared Label Budget” as an Original Paper.
+
+A registry can keep the number of certified comparisons unchanged and still lose the decision that triggered an audit. We ask how much it costs to protect the decisions that matter when the same budget pays for missing labels and checks of existing records.
+
+For a completed archive, the search finds affordable plans and proves which groups of decisions cannot be certified together. It resolves 974 additional minimum budgets on a fixed grid of 6,480 targets. Before answers are known, a switch from purchasing to review improves 31 of 468 simulated cases and ties the rest under confirmation. When one review can change a label and one error can remain outside the batch, we derive the exact trade-off between fees and losses on named decisions. Even with balanced classes, charging separately for the largest fee and the largest loss can nearly double the joint worst-case charge.
+
+We provide an anonymous evidence archive and distinguish the simulated prices and priorities from observed outcomes. Related work includes Goyal on shared label errors and recent manuscripts by Bui and Mai on priced reviews and outcome audits, Kuboyama on selective prediction, Fernández-Barrios and colleagues on F1 ordering, Li on attainable AUC, and Weng and colleagues on rounds and time in exact comparison. We make no priority claim for buying two kinds of evidence, label certificates or adaptive review generally.
+
+The authors report no specific funding and no competing interests.
+
+Sincerely,
+[Corresponding author]
