@@ -1,0 +1,19 @@
+\subsubsection{Can the auditor tell in advance when to adapt?}
+A team must check four specified records. Should it reserve a second review round? Let $C$ be the fixed closure from Theorem~14. If $C=A$, the team can use the fixed batch with no possible increase in review effort. If $C$ strictly contains $A$, confirmation saves work. For a saving on \emph{every} admissible branch, each $A\cup N(i)$ must be a proper subset of $C$. These tests follow from Theorem~15 because every fee is positive. They use the archived labels before any reply arrives. A second change triggers suspension.
+
+Table~\ref{tab:queue31} tests this screen on repeated human judgments from CIFAR-10H (Peterson et al., 2019). We compared the two plans on the same images and replies. For each response window we formed 156 disjoint blocks of 64 images. We reserved 50 for estimating time and scored the other 106. The first four records in each block were mandatory. We protected all ten candidate directions that passed the single-error test, retaining blocks with no eligible direction in the workload. The same images recur across windows.
+
+\tabstart{tab:queue31}{Human response time under compulsory review. Opportunity counts blocks where confirmation can save work. Guaranteed counts blocks with a strict saving on every admissible branch. Seconds sum the recorded response times of requested reviews, including suspended blocks.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Response positions & Opportunity & Guaranteed & Faster & Fixed (s) & Adaptive (s) & Reduction & Suspended (fixed/adaptive)\\
+\midrule
+23 and 24 & 3 & 2 & 3 & 890.2 & 831.3 & 6.6\% & 1/0\\
+45 and 46 & 5 & 1 & 3 & 863.8 & 771.3 & 10.7\% & 2/1\\
+47 and 48 & 4 & 1 & 2 & 793.6 & 781.7 & 1.5\% & 1/1\\
+\bottomrule\end{tabular*}\tabend
+
+The first window missed both adoption criteria, a reduction above 10\% and a strict saving in more than a quarter of blocks. Neither later window met both. In the final window the screen rules out savings in 102 of 106 blocks before collecting a reply. This concentration explains why a large theoretical separation need not justify routine sequential review. These are recorded task times. They omit coordination and waiting between rounds.
+
+\paragraph{How much time should the team reserve?}
+A time estimate for one block and a service target for a queue answer different questions. On the first split a nominal 90\% marginal rule covered only 75 of 106 blocks for both plans together. We then required at least 96 of 106 blocks to fit with probability at least 0.95 over the random split. In the last window the resulting reserve covered all 106 but required 3.71 times the predicted effort. Median unused time exceeded 16 seconds per block for both plans. A team unable to afford this reserve should report the time risk separately. Section~S24 gives the rank calculation and all three replays. Neither time estimate certifies a label or enforces a hard deadline.

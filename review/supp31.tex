@@ -1,0 +1,28 @@
+\section{From individual response times to a queue budget}\label{guide24}
+\subsection{What the team knows}
+Use the raw data and worker ordering of Section~S17. All 10,000 images have 48 qualifying responses. Positions refer to distinct workers sorted by identifier within image, not arrival order. The windows are retrospective. The first, second and third use positions 1--20, 25--44 and 1--20 respectively as history. Encode classes 2 through 7 as one. For offsets 0 through 9 compare the score from the next five votes with that from the following three. Each score is a count. A pair of adjacent positions (23/24, 45/46 or 47/48) provides the initial answer and a withheld repeat. The repeat supplies the recorded milliseconds. Neither answer is an adjudicated ground truth.
+
+Permute images in index order using NumPy default generator seeds 549, 5492 and 5493 respectively. Drop the final 16 images per permutation. Rank within each 64-image block, use margin 0.01, and omit directions unstable to one flip. In the test splits, 17, 40 and 30 blocks had no stable direction. The four mandatory reviews still incur cost. If exactly one mandatory answer changes, request its external neighbors. If two or more change, withhold after the mandatory batch. Count all requested time even if a second change occurs in follow-up. The fixed plan checks the entire closure. A second change in either plan precludes release under this model. A residual error outside the plan remains an assumption.
+
+\subsection{An exact random-split calculation}
+For each plan predict the largest branch sum of per-image historical median times. Replace these medians by the withheld times to obtain its observed counterpart, still taking the maximum over eligible branches. For a fixed plan there is one batch. Define a block score as the larger of the two observed-to-predicted ratios. This protects both plans even if the auditor selects between them. Branch maxima measure provisioning. The main table instead charges the branch taken.
+
+Order statistics are standard in predictive calibration (Lei et al., 2018; Vovk, 2012). For $m$ calibration and $n$ remaining blocks, take a uniform split of a fixed queue. Break score ties at random for the calculation. Let $T$ be the position of the $k$th calibration score in ascending order among all blocks. Exactly $n+k-T$ test scores follow it. The probability of more than $h$ strict overruns is therefore at most
+\[
+\frac{\sum_{t=k}^{k+n-h-1}{t-1\choose k-1}{m+n-t\choose m-k}}{{m+n\choose m}}.
+\]
+Indeed, the numerator places the other calibration positions before and after $t$. Ties can only reduce strict overruns. Choose the smallest $k$ with this bound at most 0.05, abstaining if none exists. This statement conditions on the unordered blocks and randomizes the calibration assignment. It does not cover arbitrary future arrivals, a chosen nonrandom split or new policies tuned on the calibration data.
+
+With $(m,n,h)=(50,106,10)$, ranks 46, 49 and 50 give bounds 0.4405, 0.0573 and 0.0120 respectively. Rank 46 targets one randomly selected block at 90\% marginal coverage. Rank 50 meets the queue target. Multiply each predicted time by the selected calibration score. The following counts use the same 106 test blocks in each row.
+
+\tabstart{tab:reserve31}{Joint time coverage. The first row was the original marginal study. The queue criterion was added afterwards. The final response window was held back for the corrected implementation.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Responses & Unscaled & Rank 46 factor & Covered & Rank 50 factor & Covered & Median spare seconds (fixed/adaptive, rank 50)\\
+\midrule
+23/24 & 41 & 1.338 & 75 & \firstfactor & \firstcovered & \firstspare\\
+45/46 & 37 & 1.876 & 102 & 2.622 & 106 & 9.28/9.28\\
+47/48 & 47 & 2.148 & 103 & 3.712 & 106 & 16.51/16.51\\
+\bottomrule\end{tabular*}\tabend
+
+Table~\ref{tab:reserve31} reports simultaneous coverage. Median spare time is the reserve less the observed worst branch. No inference treats windows as independent populations. The initial queue implementation reversed the tail index and was discarded. We checked the corrected sum against a hypergeometric count and exhaustive allocations for 588 small parameter combinations. In a separate implementation, direct positive-negative pair counts over 973,908 zero-, one- and two-flip configurations reconstructed all 468 block graphs. Component labels, branch masks and aggregate times agreed. The evidence folder contains the three tables and scripts. These checks use the same archive, independently computed endpoints and no new field observations.
