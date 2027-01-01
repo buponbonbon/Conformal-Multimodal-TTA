@@ -1,0 +1,35 @@
+Run from the extracted v30 directory in a fresh Linux environment.
+Python 3.11 or later, g++ with C++17, numpy 2.3.5, pandas 2.2.3,
+scipy 1.17.0, scikit-learn 1.8.0, matplotlib 3.10.8.
+Use the archived E430, E432, E460, E470 and E512c inputs as frozen
+comparators. The v3 reader omits unused historical proof loading.
+The root archive covers earlier studies. No individual data are supplied.
+
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+mkdir -p results/Etrial
+python review/risk30.py
+python review/inverse30.py trial
+cmp results/Etrial/targets.csv results/E544b/targets.csv
+python review/visual30.py
+
+For the score studies, use an isolated disposable machine with clean
+/tmp/bench243 and /tmp/scores244 directories. Check access and licensing
+of each public source before running. Compare paths and SHA256 values to
+results/E243/files.txt before fitting. Upstream data can change.
+python budgetlab/fetch243.py > fetched.txt
+python budgetlab/fit244.py > fitted.txt
+diff results/E244/fit.txt fitted.txt
+The panel loader also checks score and outcome digests on every run.
+Floating point variation across platforms can prevent an exact replay.
+Stop if the manifest differs. With verified scores run the following.
+python review/field30.py trial
+cmp results/Etrial/field.csv results/E543/field.csv
+python review/matched30.py trial
+cmp results/Etrial/field.csv results/E544c/field.csv
+python review/search30.py trial
+cmp results/Etrial/paired.csv results/E541/paired.csv
+python review/check30.py trial
+The final script reruns the search, compares all endpoints to E541 and
+adds a separate rejection test. Compare its last line with E544/log.txt.
+Timings may vary. The release check starts at the score manifest and
+does not test network retrieval or retraining.

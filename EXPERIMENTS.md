@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E546 DONE · PASS archive extraction, 3 exact CSV replays, graph games, plots and 80329 dual checks from cached scores
+
 - E545b DONE · PASS 12 embedded vector figures in bounds, 27 links, main <=25 and abstract <200
 
 - E545 DONE · PASS 12 embedded vector figures in bounds, 27 links, main <=25 and abstract <200
@@ -1410,6 +1412,7 @@
 | E544c | DONE | PASS matched totals and unit replay. Heterogeneity advantage PASS |
 | E545 | DONE | PASS 12 embedded vector figures in bounds, 27 links, main <=25 and abstract <200 |
 | E545b | DONE | PASS 12 embedded vector figures in bounds, 27 links, main <=25 and abstract <200 |
+| E546 | DONE | PASS archive extraction, 3 exact CSV replays, graph games, plots and 80329 dual checks from cached scores |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1483,6 +1486,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E546 · 2027-01-01T18:04:43Z · review · DONE
+
+Base 7ee27d8, Python 3.12.14, python review/replay30.py 546 → results/E546/. Extract anonymous evidence and replay all new numerical checks from hash-matched score caches. Theo review/GATES.md.
+
+PASS archive extraction, 3 exact CSV replays, graph games, plots and 80329 dual checks from cached scores
+
 
 ### E545b · 2027-01-01T18:04:01Z · review · DONE
 

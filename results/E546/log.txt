@@ -1,0 +1,7 @@
+inverse OK
+matched OK
+field OK
+risk OK
+visual OK
+check OK
+PASS archive extraction, 3 exact CSV replays, graph games, plots and 80329 dual checks from cached scores
