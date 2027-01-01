@@ -1,0 +1,3 @@
+4 1920 528
+5 65408 27648
+PASS 65408 games 27648 strict 149863 star checks
