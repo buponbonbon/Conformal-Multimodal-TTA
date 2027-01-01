@@ -7,7 +7,7 @@ ink='#17324A';blue='#275F98';teal='#00766C';gold='#A6551A';grey='#52687C';white=
 ice='#EAF3FC';mint='#E0F4EE';sand='#FFF0DB'
 def start(d,n,h):
  global c,H
- H=h;c=Canvas(str(d/(n+'.pdf')),pagesize=(760,h),invariant=1);c.setTitle(n.capitalize());c.setAuthor('');c.setLineJoin(1)
+ H=h;c=Canvas(str(d/(n+'.pdf')),pagesize=(760,h),invariant=1,initialFontName='R');c.setTitle(n.capitalize());c.setAuthor('');c.setLineJoin(1)
 def pen(k,w=1.35,f=white):
  c.setStrokeColor(k);c.setFillColor(f);c.setLineWidth(w)
 def txt(x,y,s,size=13,k=ink,b=False):

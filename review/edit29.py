@@ -1,3 +1,4 @@
+# RUN 534b Group methods, specify mandatory review, compare sensitive blocks and embed fonts.
 # RUN 534 Reframe five decisions and rebuild vector artwork.
 from pathlib import Path
 import re,zipfile,tempfile,subprocess,sys,fitz
@@ -56,6 +57,22 @@ We now return to the archived comparisons of RQ1. We first vary the tasks and mo
     for name in ['front','supplementary']:
         edit(name,lambda s:s.replace('OpenAI Codex assisted with the drawing code.', 'Drawing code assisted by OpenAI Codex.'))
     (d/'drawings.py').write_text(Path('review/art29.py').read_text()+"\nif __name__=='__main__':\n from pathlib import Path\n make(Path('.'))\n")
+    replace('front','Adaptive review need only complete the neighborhood of the changed record. On balanced data this can reduce the required number of reviews from all records to two.', 'An adaptive policy reviews the required records and any remaining neighbors of a changed record. In a balanced construction with one mandatory record, this reduces the worst-case cost from all records to two at equal prices.')
+    replace('main',r'\section{Problem formulation}',r"""For a Boolean test of whether a direction survives, a minimal set of label flips that changes the answer is a sensitive block in decision tree terminology (Buhrman \& de Wolf, 2002). When every single flip is harmless, each reversing pair is such a block. The audit imposes a further restriction. One change occurs inside the review batch and the other outside, so only pairs crossing the batch boundary matter. This restriction explains the role of connected components below.
+
+\section{Problem formulation}""")
+    replace('apa-refs','1.5em Chlamtáč',r"""1.5em Buhrman, H., \& de Wolf, R. (2002). Complexity measures and decision tree complexity: A survey. \emph{Theoretical Computer Science}, \emph{288}, 21--43. \url{https://doi.org/10.1016/S0304-3975(01)00144-X}\par\smallskip
+\par\noindent\hangindent=1.5em Chlamtáč""")
+    a,b=(d/'main.tex').read_text().split(r'\section{Proposed method}')
+    b,c=b.split(r'\section{Experimental setup}')
+    lower=lambda s:s.replace(r'\subsection{',r'\subsubsection{')
+    b=lower(b)
+    for file in ['guard18','shared','rules']:edit(file,lower)
+    for marker,label in [(r'\subsubsection{Exact evaluation','Choosing between purchase and review'),(r'\input{shared}','Allocating a shared budget across comparisons'),(r'\subsubsection{The cost of matching','Choosing a comparator and verifying the audit'),(r'\subsubsection{When repeat','Responding to corrections'),(r'\subsubsection{Which records','Protecting specified decisions')]:
+        assert b.count(marker)==1
+        b=b.replace(marker,'\\subsection{'+label+'}\n'+marker)
+    (d/'main.tex').write_text(a+r'\section{Proposed method}'+b+r'\section{Experimental setup}'+c)
+    print('final words',len((d/'front.tex').read_text().split('begin{abstract}')[1].split(r'\end{abstract}')[0].split()))
     with zipfile.ZipFile(o/'source.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(d.iterdir()):z.write(p,p.name)
     for name,n in [('main',6),('supplementary',5)]:
