@@ -1,0 +1,7 @@
+eligible 10000
+549/time potential 3 strict worst 2 empty both withheld 0
+eligible 10000
+549d/time potential 5 strict worst 1 empty both withheld 0
+eligible 10000
+549d/final potential 4 strict worst 1 empty both withheld 0
+PASS 468 blocks, 973908 label patterns, 3 aggregate tables, no unsafe eligible branch
