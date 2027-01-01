@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E545 DONE · PASS 12 embedded vector figures in bounds, 27 links, main <=25 and abstract <200
+
 - E544c DONE · PASS matched totals and unit replay. Heterogeneity advantage PASS
 
 - E544b DONE · PASS 974 new exact grid budgets and 7 separation witnesses
@@ -1404,6 +1406,7 @@
 | E544 | DONE | PASS exact replay, dual rejections 80329 closed 2384 gap 2540 |
 | E544b | DONE | PASS 974 new exact grid budgets and 7 separation witnesses |
 | E544c | DONE | PASS matched totals and unit replay. Heterogeneity advantage PASS |
+| E545 | DONE | PASS 12 embedded vector figures in bounds, 27 links, main <=25 and abstract <200 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1477,6 +1480,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E545 · 2027-01-01T18:01:37Z · review · DONE
+
+Base 5070836, Python 3.12.14, python review/build30.py 545 → results/E545/. Integrate verified experiments, reflow method and check final vector artwork. Theo review/GATES.md.
+
+PASS 12 embedded vector figures in bounds, 27 links, main <=25 and abstract <200
+
 
 ### E544c · 2027-01-01T17:59:24Z · review · DONE
 

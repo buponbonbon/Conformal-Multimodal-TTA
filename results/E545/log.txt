@@ -1,0 +1,7 @@
+words 180
+main []
+main 24
+supplementary []
+supplementary 21
+links 27
+PASS 12 embedded vector figures in bounds, 27 links, main <=25 and abstract <200

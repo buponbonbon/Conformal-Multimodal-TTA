@@ -25,13 +25,13 @@ def draw(root):
         a.text(x0,j,str(int(v)) if x0<1000 else f'{v:.2f}',ha='center',va='center',weight='bold' if j==2 else 'normal')
  a.hlines([-.62,5.55],-110,1350,color='.3',lw=.7)
  f.savefig(root/'outcomes.pdf',bbox_inches='tight',pad_inches=.08);plt.close(f)
- b=pd.read_csv('results/E543/field.csv')
+ b=pd.read_csv('results/E544c/field.csv')
  f,a=plt.subplots(figsize=(8.7,3.2))
  for typ,marker,col in [('ordered','o','0.15'),('unit','s','0.48')]:
     s=b[(b.weights==typ)&(b.margin==10)].groupby('penalty')
     for k,ls,title in [('strict_fixed','-','fixed batch'),('strict_uniform','--','common limit')]:
         v=s[k].sum()/92.16
-        a.plot(v.index,v,marker=marker,color=col,ls=ls,lw=1.6,ms=6,label=('Unequal' if typ=='ordered' else 'Equal')+' weights vs. '+title)
+        a.plot(v.index,v,marker=marker,color=col,ls=ls,lw=1.6,ms=6,label=('Ordered' if typ=='ordered' else 'Equal')+' weights vs. '+title)
  a.set(xticks=[1,2,4],ylim=(-3,80),xlabel='Penalty per unit of lost decision weight',ylabel='Strict improvement (%)')
  a.grid(axis='y',color='.87');a.legend(loc='center left',bbox_to_anchor=(1.02,.5),frameon=False,fontsize=9)
  f.savefig(root/'risk.pdf',bbox_inches='tight',pad_inches=.1);plt.close(f)
