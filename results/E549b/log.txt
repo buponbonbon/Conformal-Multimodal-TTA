@@ -1,0 +1,27 @@
+verified splits 588
+eligible 10000
+q 1.8762169680111265 test 106 empty 40 changed mandatory 3 followup 2
+block                10865.000000
+stable                 221.000000
+edges                  106.000000
+fixed                  471.000000
+adaptive               426.000000
+largest                432.000000
+mandatoryChanges         3.000000
+fixedChanges             8.000000
+adaptiveChanges          4.000000
+fixedPred           743450.500000
+adaptivePred        680231.000000
+fixedTime           863808.000000
+adaptiveTime        771308.000000
+worstTime           781930.000000
+ratio                  122.385609
+raw both 37 median slack ms -529.5 -520.5
+adjusted both 102 median slack ms 4804.206536856745 4804.206536856745
+withheld fixed,adaptive 2 1
+strict time 3 saving 0.10708398162554644 worst strict 1 worst saving 0.09478726754093503
+time gate False coverage gate True
+10 0.059218119999841376 0.926515207577888 23 -938.0424776141494 -936.4318804114555
+11 0.03169700257050223 0.9445299214511297 27 -835.4868410397598 -833.4760709369175
+46 6.572895858962682e-25 1.8762169680111265 102 4804.206536856745 4804.206536856745
+queue gate 11 102 106 True
