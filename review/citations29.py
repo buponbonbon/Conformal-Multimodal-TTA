@@ -1,3 +1,4 @@
+# RUN 539b Allow long proceedings URLs to wrap and validate both reference lists.
 # RUN 539 Reconcile both bibliographies, replace preprint links and test both anonymous PDFs.
 import re,sys,tempfile,zipfile,subprocess as sp,shutil,fitz
 from pathlib import Path
@@ -39,6 +40,7 @@ refs.update(dict(
  Cleanlab=r'Cleanlab. (n.d.). \emph{Multiannotator scoring and active learning} [Software documentation]. \url{https://docs.cleanlab.ai/stable/cleanlab/multiannotator.html}',
  Google=r'Google. (n.d.). \emph{CP-SAT solver} [OR-Tools documentation]. \url{https://developers.google.com/optimization/cp/cp_solver}',
  HiGHS=r'HiGHS. (n.d.). \emph{High-performance parallel linear optimization software}. \url{https://highs.dev/}'))
+for n in ["front","supplementary"]:write(n,read(n).replace("xcolor,url,placeins","xcolor,xurl,placeins"))
 for n in ['main','appendix','policies17','position','supplementary']:
  s=read(n).replace('Houlsby et al., 2011','Gal et al., 2017').replace(r'Goh \& Mueller, 2023','Cleanlab, n.d.').replace(r'Goh \& Mueller (2023)','Cleanlab (n.d.)')
  if n=='main':

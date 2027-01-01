@@ -1,0 +1,13 @@
+Chow, Y., Petrik, M., \& Ghavamzadeh, M. (2015). \emph{Robust policy optimization with baseline guarantees}. arXiv. \url{https://arxiv.org/abs/1506.04514}
+
+Duan, H., Zhang, H., Wu, J., Wang, M., Li, Y., Liu, L., \& Huang, H. (2026). \emph{ReHedge: Replay-enhanced Hedge for active learning under audited annotation budgets on imbalanced drifting streams}. arXiv. \url{https://doi.org/10.48550/arXiv.2612.13138}
+
+Fernández-Barrios, R., Pastor-López, I., González-Santocildes, A., \& García Bringas, P. (2026). \emph{When disagreement labels do not identify F1 rankings}. arXiv. \url{https://arxiv.org/abs/2611.01712}
+
+Kuboyama, T. (2026). \emph{{How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction}}. arXiv preprint. \url{https://doi.org/10.48550/arXiv.2609.18622}
+
+Li, P. (2026). \emph{{Certifying Remaining AUC with Selective Verification}}. arXiv preprint. \url{https://doi.org/10.48550/arXiv.2612.01729}
+
+Houlsby, N., Huszár, F., Ghahramani, Z., \& Lengyel, M. (2011). Bayesian active learning for classification and preference learning. \emph{arXiv}. \url{https://doi.org/10.48550/arXiv.1112.5745}
+
+Goh, H. W., \& Mueller, J. (2023). \emph{{ActiveLab}: Active learning with re-labeling by multiple annotators}. \url{https://arxiv.org/abs/2301.11856}
