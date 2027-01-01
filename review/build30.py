@@ -1,3 +1,4 @@
+# RUN 545b Clarify path charges, cite classical linkage and map new evidence to S22.
 # RUN 545 Integrate verified experiments, reflow method and check final vector artwork.
 from pathlib import Path
 import zipfile,re,sys,tempfile,shutil,subprocess as sp,fitz
@@ -81,6 +82,11 @@ Across the same cells, alternating price tests and feasible purchases reduced su
 For a scaling test,""")
 change('rules',r'4 & Count survivors to obtain $U(B)$.',r'4 & Count survivors and tighten with the joint tests and price search when tractable to obtain $U(B)$.')
 change('rules',r'5 & Return',r'5 & Propagate feasible counts forward and upper counts backward. Return')
+change('apa-refs','1.5em Goyal,',r'''1.5em Gower, J. C., \& Ross, G. J. S. (1969). Minimum spanning trees and single linkage cluster analysis. \emph{Applied Statistics, 18}(1), 54--64. \url{https://doi.org/10.2307/2346439}\par\vspace{1pt}
+\par\noindent\hangindent=1.5em Goyal,''')
+change('appendix','E509c &',r'''E541, E544--544b & Price witnesses, independent checks and target budgets (Section S22).\\
+E542--543, E544c & Weighted review, full recursion and matched priorities (Section S22).\\
+E509c &''')
 s=read('supplementary').replace('The 1,713 open','The 1,504 open')
 s=s.replace(r'\medskip\entry{}{References}',r"""\entry{S22}{Price search and weighted review experiments}{guide22}
 \entry{S23}{Proofs for the audit policies and constructions}{guide23}
