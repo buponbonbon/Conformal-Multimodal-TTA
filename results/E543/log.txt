@@ -1,0 +1,30 @@
+package 23 0.0733695652173913 [0.03864734 0.11352657]
+below full 445 wins 31
+           sum  size
+price
+cheap       39   444
+expensive    1   444
+mix         24   444
+b 273 1
+g 240 0
+                strict_zero  strict_fixed  strict_uniform  saving_fixed  saving_uniform
+margin weights
+0      ordered         6817          5064             612         22063             799
+       unit            6817           101              21           104              21
+5      ordered         6840          5056             555         22279             764
+       unit            6840           137              36           142              36
+10     ordered         6815          5092             618         22084             825
+       unit            6815           118              33           125              33
+20     ordered         6848          5073             638         22275             857
+       unit            6848            73              18            74              18
+50     ordered         4707          3564             258         15714             349
+       unit            4707            77              10            82              10
+                 strict_fixed  strict_uniform  saving_fixed  saving_uniform
+weights penalty
+ordered 1                5092             618         22084             825
+        2                6066             455         56386             829
+        4                6576             221        111989             505
+unit    1                 118              33           125              33
+        2                2135              68          2451              69
+        4                3978              77          9839              78
+PASS 276480 panel-group settings, reusing records
