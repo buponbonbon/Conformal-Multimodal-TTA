@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E542 DONE · PASS signed margin tests 145200
+
 - E541 DONE · PASS width at 512 913 from 1555
 
 - E540 DONE · PASS 32 DOI titles mapped, 44 + 19 entries, 11 figures, 25 links and two anonymous builds
@@ -1389,6 +1391,7 @@
 | E539b | DONE | PASS both PDFs, no arXiv, linked guide |
 | E540 | DONE | PASS 32 DOI titles mapped, 44 + 19 entries, 11 figures, 25 links and two anonymous builds |
 | E541 | DONE | PASS width at 512 913 from 1555 |
+| E542 | DONE | PASS signed margin tests 145200 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1462,6 +1465,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E542 · 2027-01-01T17:55:45Z · review · DONE
+
+Base 7a67e3c, Python 3.12.14, python review/risk30.py 542 → results/E542/. Exact branch-specific loss, full decision recursion and direct AUROC checks. Theo review/GATES.md.
+
+PASS signed margin tests 145200
+
 
 ### E541 · 2027-01-01T17:54:33Z · review · DONE
 
