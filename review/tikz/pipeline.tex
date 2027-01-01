@@ -1,0 +1,32 @@
+\input{style.tex}
+\node at (26,1) {\textbf{Paired rankings}};
+\foreach \i/\j in {0/2,1/0,2/4,3/1,4/3}{
+\draw (10+8*\i,6)--(10+8*\j,14);}
+\foreach \i in {0,...,4}{
+\fill (10+8*\i,6) circle(1mm);
+\draw[fill=white] (10+8*\i,14) circle(1mm);}
+\node at (83,1) {\textbf{Label status}};
+\foreach \i/\v in {0/1,1/0,2/?,3/1,4/?,5/0}
+\node[draw,minimum width=6mm,minimum height=7mm,rounded corners=1mm] at (63+8*\i,10){\v};
+\node at (140,1) {\textbf{Audit constraints}};
+\node at (140,10){Budget $B$\\Error limits $e,r$};
+\node[box=94,fill=ink,text=white] (test) at (83,27){\textbf{Test each paired AUROC margin}\\Certify a verdict if all feasible labels agree};
+\foreach \x/\t in {26/48,83/83,140/118}
+\draw[flow] (\x,16)--(\x,19)-|(\t,21.5);
+\node[box=74] (a) at (39,46){\textbf{Before purchase \enspace B+}\\Use only answers already disclosed};
+\node[box=74] (b) at (127,46){\textbf{Completed archive}\\Bound the count using archived labels};
+\foreach \n in {a,b}\draw[flow] (test.south)--(83,36)-|(\n.north);
+\node[gate,minimum width=62mm] (g) at (39,65){\textbf{Does review cover}\\all reply paths?};
+\draw[flow](a)--(g);
+\node[box=36](buy) at (19,85){\textbf{Buy next row}\\Update evidence};
+\node[box=36](rev) at (59,85){\textbf{Verify bundle}\\Preserve count};
+\foreach \n/\x/\v in {buy/19/No,rev/59/Yes}
+\draw[flow](g.south)--(39,76)-|(\n.north) node[pos=.25,tag]{\v};
+\node[box=36](l) at (107,65){\textbf{Feasible plan}\\Lower bound $L$};
+\node[box=36](u) at (147,65){\textbf{Shared budget}\\Upper bound $U$};
+\node[box=74](out) at (127,85){\textbf{Equal bounds prove optimality}\\Otherwise report $[L,U]$};
+\foreach \n in {l,u}{
+\draw[flow](b.south)--(127,55)-|(\n.north);
+\draw[flow](\n.south)--(\n.south |- out.north);}
+\end{tikzpicture}
+\end{document}

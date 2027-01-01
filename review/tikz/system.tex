@@ -1,0 +1,34 @@
+\input{style.tex}
+\foreach \x in {2,1,0}{\draw[fill=white](3+\x,3-\x) rectangle ++(10,12);}
+\foreach \y in {6,9,12}{\draw(5,\y)--(11,\y);}
+\node at (8,19){Packet};
+\node[box=53](a) at (51,10){\textbf{Browser verifier}\\Direct pair counts};
+\node[box=53](b) at (126,10){\textbf{Service verifier}\\Doubled midranks};
+\draw[flow](15,10)--(a);
+\draw[flow](19,10)--(19,-1)-|(b);
+\foreach \i/\v in {0/1,1/3,2/2,3/3}{
+\foreach \j in {1,2,3}{
+\draw[fill=white](39+8*\i,19+2.6*\j) circle(.75mm);
+\ifnum\j>\v\else\fill(39+8*\i,19+2.6*\j) circle(.75mm);\fi}
+\draw[line width=1mm](114+8*\i,27)--++(0,-2*\v);}
+\foreach \x in {51,126}{\draw[flow](\x,15.5)--(\x,20);}
+\node[gate,minimum width=62mm](g) at (83,42){\textbf{Do curves agree}\\at every budget?};
+\draw(51,29)--(51,31)-|(126,29);
+\draw[flow](83,31)--(g.north);
+\node[box=38](reject) at (20,42){\textbf{Reject packet}\\History unchanged};
+\node[box=38](commit) at (146,42){\textbf{Commit event}\\One transaction};
+\draw[flow](g.west)--node[tag]{No}(reject);
+\draw[flow](g.east)--node[tag]{Yes}(commit);
+\node[cylinder,shape border rotate=90,draw,fill=ink!6,minimum width=20mm,minimum height=15mm](db) at (146,65){SQLite};
+\draw[flow](commit)--(db);
+\node at (146,78){Encrypted packet};
+\foreach \x/\i/\v in {60/1/i-2,83/2/i-1,106/3/i}
+\node[regular polygon,regular polygon sides=6,draw,fill=ink!6,minimum size=17mm](h\i) at (\x,65){$\v$};
+\draw[flow](h1)--(h2);\draw[flow](h2)--(h3);
+\draw(h3)--(db);
+\node at (83,79){\textbf{Signed event history}\\Each event binds its predecessor};
+\node[box=43](cp) at (22,65){\textbf{External checkpoint}\\Retain latest event head};
+\draw[flow](h3.north)--(106,53)-|(cp.north);
+\node at (22,79){Check on reopening\\to detect rollback};
+\end{tikzpicture}
+\end{document}
