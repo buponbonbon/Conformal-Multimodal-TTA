@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E535 DONE · PASS two clean builds, 187 abstract words, 48 references, 11 embedded-font figures and offline replay
+
 - E534c DONE · PASS two PDFs, main <=25 pages, 6 + 5 figures
 
 - E534b DONE · PASS two PDFs, main <=25 pages, 6 + 5 figures
@@ -1359,6 +1361,7 @@
 | E534 | DONE | PASS two PDFs, main <=25 pages, 6 + 5 figures |
 | E534b | DONE | PASS two PDFs, main <=25 pages, 6 + 5 figures |
 | E534c | DONE | PASS two PDFs, main <=25 pages, 6 + 5 figures |
+| E535 | DONE | PASS two clean builds, 187 abstract words, 48 references, 11 embedded-font figures and offline replay |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1432,6 +1435,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E535 · 2027-01-01T07:08:11Z · review · DONE
+
+Base 7e0772e, Python 3.12.14, python review/release29.py 535 → results/E535/. Rebuild editorial release and verify unchanged computational evidence. Theo review/GATES.md.
+
+PASS two clean builds, 187 abstract words, 48 references, 11 embedded-font figures and offline replay
+
 
 ### E534c · 2027-01-01T07:07:37Z · review · DONE
 

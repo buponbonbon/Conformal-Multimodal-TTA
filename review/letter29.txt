@@ -1,0 +1,14 @@
+Dear Editors of Expert Systems with Applications,
+
+Please consider “When to buy or verify labels for robust AUROC comparisons under a shared budget” as an Original Paper.
+
+A registry can preserve the number of certified model comparisons while losing the particular decision that prompted an audit. Our paper asks how that distinction changes the choice between purchasing labels and verifying existing records.
+
+When reviews confirm labels, our switching policy improved on a purchase-first reference in 31 of 468 simulated budget cases and tied it in the rest. When a review may change a label, we derive the exact cost of protecting specified decisions under one changed answer and one residual error. In a balanced construction with one compulsory record and equal prices, a fixed plan must review all records while an adaptive plan requires only two. We distinguish this theoretical separation from observed gains.
+
+The work contributes a decision rule for model evaluation and an independently checkable record of its outcomes. We provide the evaluation protocol and computational checks separately.
+
+[Corresponding author to confirm submission declarations.]
+
+Sincerely,
+[Corresponding author]
