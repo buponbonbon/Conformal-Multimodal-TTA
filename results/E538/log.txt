@@ -1,0 +1,4 @@
+20 [0, 25, 3] Supplementary material for
+When to buy or verify labels for robust AUROC comparisons under a shared budget
+
+FAILED AssertionError
