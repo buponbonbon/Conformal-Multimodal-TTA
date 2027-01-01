@@ -1,0 +1,53 @@
+verified splits 588
+eligible 10000
+q 1.8762169680111265 test 106 empty 40 changed mandatory 3 followup 2
+block                10865.000000
+stable                 221.000000
+edges                  106.000000
+fixed                  471.000000
+adaptive               426.000000
+largest                432.000000
+mandatoryChanges         3.000000
+fixedChanges             8.000000
+adaptiveChanges          4.000000
+fixedPred           743450.500000
+adaptivePred        680231.000000
+fixedTime           863808.000000
+adaptiveTime        771308.000000
+worstTime           781930.000000
+ratio                  122.385609
+raw both 37 median slack ms -529.5 -520.5
+adjusted both 102 median slack ms 4804.206536856745 4804.206536856745
+withheld fixed,adaptive 2 1
+strict time 3 saving 0.10708398162554644 worst strict 1 worst saving 0.09478726754093503
+time gate False coverage gate True
+46 0.4404956792927773 1.8762169680111265 102 4804.206536856745 4804.206536856745
+49 0.05729409937835597 2.216146816705687 104 6833.892908390604 6833.892908390604
+50 0.01195344519404549 2.6220290883291946 106 9275.678609435969 9275.678609435969
+queue gate 50 106 106 True
+eligible 10000
+q 2.147605083088954 test 106 empty 30 changed mandatory 11 followup 2
+block                10865.000000
+stable                 323.000000
+edges                   23.000000
+fixed                  433.000000
+adaptive               430.000000
+largest                432.000000
+mandatoryChanges        12.000000
+fixedChanges            14.000000
+adaptiveChanges         12.000000
+fixedPred           695473.500000
+adaptivePred        693481.500000
+fixedTime           793556.000000
+adaptiveTime        781725.000000
+worstTime           792143.000000
+ratio                  119.360329
+raw both 47 median slack ms -186.75 -186.75
+adjusted both 103 median slack ms 6949.930351906158 6939.195747800586
+withheld fixed,adaptive 1 1
+strict time 2 saving 0.014908840711934657 worst strict 1 worst saving 0.001780592673989001
+time gate False coverage gate True
+46 0.4404956792927773 2.147605083088954 103 6949.930351906158 6939.195747800586
+49 0.05729409937835597 3.541577034344633 106 15470.827794673985 15470.827794673985
+50 0.01195344519404549 3.7115396240101552 106 16508.449404582 16508.449404582
+queue gate 50 106 106 True

@@ -1,3 +1,4 @@
+# RUN 549d Restore missing return before using held responses. Same design as E549c.
 # RUN 549c Correct queue tail indexing, verify direct late counts and add final unused response holdback.
 # RUN 549b Test exact finite queue reserve on a disjoint response window after the original time gates failed.
 from math import comb
@@ -8,6 +9,9 @@ def failure(m,n,k,h):
  # k-th calibration item must precede at least h+1 test items
  h=n-h-1
  a=sum(comb(k+h,j)*comb(m+n-k-h,m-j) for j in range(k,m+1))/comb(m+n,m)
+ b=sum(comb(t-1,k-1)*comb(m+n-t,m-k) for t in range(k,k+h+1))/comb(m+n,m)
+ assert abs(a-b)<1e-12
+ return a
 def reserve(m,n):
  return next((k for k in range(1,m+1) if failure(m,n,k,n//10)<=.05),None)
 def window(last=False):
