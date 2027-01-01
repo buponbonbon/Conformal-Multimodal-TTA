@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E532 DONE · PASS two PDFs, main <=25 pages, 6 + 5 figures
+
 - E531 DONE · PASS 3102506 balanced masks and 42 direct checks
 
 - E530 DONE · PASS two clean builds, 175 abstract words, 47 references, 11 embedded-font figures and offline replay
@@ -1341,6 +1343,7 @@
 | E529 | DONE | PASS two PDFs, main <=25 pages, 6 + 5 figures |
 | E530 | DONE | PASS two clean builds, 175 abstract words, 47 references, 11 embedded-font figures and offline replay |
 | E531 | DONE | PASS 3102506 balanced masks and 42 direct checks |
+| E532 | DONE | PASS two PDFs, main <=25 pages, 6 + 5 figures |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1414,6 +1417,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E532 · 2027-01-01T06:56:24Z · review · DONE
+
+Base ead1d47, Python 3.12.14, python review/final28.py 532 → results/E532/. Balanced two-class separation theorem and supplementary checks. Theo review/GATES.md.
+
+PASS two PDFs, main <=25 pages, 6 + 5 figures
+
 
 ### E531 · 2027-01-01T06:56:05Z · review · DONE
 
