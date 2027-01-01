@@ -1,0 +1,46 @@
+exhaustive plans 12096
+Bioresponse_0_10 1.8
+Bioresponse_1_10 4.0
+Diabetes130US_0_10 5.4
+Diabetes130US_1_10 7.1
+Higgs_0_10 8.9
+Higgs_1_10 10.1
+MiniBooNE_0_10 11.6
+MiniBooNE_1_10 13.3
+albert_0_10 15.2
+albert_1_10 15.9
+bank-marketing_0_10 16.9
+bank-marketing_1_10 17.8
+california_0_10 20.0
+california_1_10 21.9
+compas-two-years_0_10 22.8
+compas-two-years_1_10 24.1
+covertype_0_10 25.6
+covertype_1_10 28.3
+credit_0_10 29.8
+credit_1_10 31.6
+default-of-credit-card-clients_0_10 32.4
+default-of-credit-card-clients_1_10 34.1
+electricity_0_10 36.1
+electricity_1_10 38.5
+eye_movements_0_10 40.1
+eye_movements_1_10 40.7
+heloc_0_10 41.5
+heloc_1_10 42.7
+house_16H_0_10 44.5
+house_16H_1_10 46.1
+jannis_0_10 47.6
+jannis_1_10 49.5
+pol_0_10 51.3
+pol_1_10 52.3
+road-safety_0_10 54.4
+road-safety_1_10 55.7
+rows 3888
+128 253 181 28.46 26 46 525
+256 892 668 25.11 101 123 246
+512 1555 913 41.29 325 317 134
+768 849 607 28.5 209 33 319
+1024 170 157 7.65 13 0 526
+1536 14 14 0.0 0 0 634
+PASS width at 512 913 from 1555
+PASS exact replay, dual rejections 80329 closed 2384 gap 2540
