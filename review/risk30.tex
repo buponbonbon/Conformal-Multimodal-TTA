@@ -1,0 +1,20 @@
+\subsubsection{What if different verdicts carry different losses?}
+Suppose a registry can afford a limited number of reviews, yet can tolerate a reversal on a low-priority comparison. Charge a nonnegative weight for each designated direction that is reversed. Keep the one-change and one-residual-error assumptions of Theorem~14. For distinct rows $i,j$, let $w_{ij}$ be the sum of weights reversed by their joint flip. Use the same flip for every comparison. Summing independent worst losses would allow the residual error to occupy several rows.
+
+Let $G_t$ contain precisely the edges with $w_{ij}>t$. Let $S_t$ be the union of its components meeting $A$, $N_t(i)$ its neighborhood and $a_i(t)=c(A\cup N_t(i))$. Use thresholds in $\mathcal T=\{0\}\cup\{w_{ij}:i<j\}$. Set $B\ge c(A)$ and $\lambda\ge0$. An infeasible expenditure above $B$ contributes infinity to any minimization below. We compare a fixed batch, an adaptive plan committing to a common loss limit, and a plan charged for fees and losses on the same path.
+
+\begin{theorem}\label{th:pathprice}
+The optimal fixed worst-case charge, the least sum of separate worst-case fees and loss charges under adaptation, and the least worst-case joint charge, respectively, are
+\begin{align*}
+ F&=\min_{t\in\mathcal T}\{c(S_t)+\lambda t\},\\
+ U&=\min_{t\in\mathcal T}\{\max_{i\in A}a_i(t)+\lambda t\},\\
+ D&=\max_{i\in A}\min_{t\in\mathcal T}\{a_i(t)+\lambda t\}.
+\end{align*}
+Then $D\le U\le F$ and $U\le 2D-c(A)$. The latter bound is sharp even for two paired AUROC decisions on balanced data.
+\end{theorem}
+\begin{proof}
+For a fixed batch, a loss above $t$ is possible exactly when an edge of $G_t$ crosses its boundary. Thus $S_t$ is the cheapest admissible batch. On a path where only mandatory row $i$ changes, every neighbor in $G_t$ must be reviewed to keep loss at most $t$. This proves necessity even for policies reviewing optional records first. Conversely, first complete $A$. On confirmation stop at cost $c(A)$. On change $i$, complete the missing neighbors for the selected threshold. No further reviewed answer can change. A common threshold gives $U$, while independently minimizing the combined charge on each branch gives $D$. The possible terminal losses belong to $\mathcal T$. The first inequalities follow by policy inclusion and the minimax inequality. An optimal joint policy spends at most $D$ and incurs a loss charge at most $D-c(A)$ on every branch. Its separate maxima give the last bound.
+
+Use two disjoint opposite-class edges realized on the same balanced labels by the construction in Corollary~2. Require one endpoint of each at unit price. For integer $M>0$, give the two edges weights $M,2M$ and their optional endpoints prices $2M,M$, respectively. Let $\lambda=1$ and $B=2+3M$. The first branch accepts a loss of $M$, the second pays $M$ to avoid a loss of $2M$. Thus $D=2+M$. Checking thresholds $0,M,2M$ gives $U=2+2M$. The ratio tends to two.
+\end{proof}
+The saving arises because the largest payment and the largest loss need not occur together. A registry subject to separate hard limits must still use the common-limit formulation. Section~S22 details the computation and its cost.

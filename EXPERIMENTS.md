@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E544c DONE · PASS matched totals and unit replay. Heterogeneity advantage PASS
+
 - E544b DONE · PASS 974 new exact grid budgets and 7 separation witnesses
 
 - E544 DONE · PASS exact replay, dual rejections 80329 closed 2384 gap 2540
@@ -1401,6 +1403,7 @@
 | E543 | DONE | PASS 276480 panel-group settings, reusing records |
 | E544 | DONE | PASS exact replay, dual rejections 80329 closed 2384 gap 2540 |
 | E544b | DONE | PASS 974 new exact grid budgets and 7 separation witnesses |
+| E544c | DONE | PASS matched totals and unit replay. Heterogeneity advantage PASS |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1474,6 +1477,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E544c · 2027-01-01T17:59:24Z · review · DONE
+
+Base 83f028f, Python 3.12.14, python review/matched30.py 544c → results/E544c/. Equalize total loss scale and permute priorities. Theo review/GATES.md.
+
+PASS matched totals and unit replay. Heterogeneity advantage PASS
+
 
 ### E544b · 2027-01-01T17:58:09Z · review · DONE
 

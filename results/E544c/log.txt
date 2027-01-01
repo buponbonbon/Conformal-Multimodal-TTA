@@ -1,0 +1,20 @@
+ weights  penalty  strict_fixed  strict_uniform
+ ordered        1          1535             416
+ ordered        2          3237             686
+ ordered        4          4766             766
+shuffle0        1          1482             353
+shuffle0        2          3298             616
+shuffle0        4          4787             709
+shuffle1        1          1388             343
+shuffle1        2          3229             611
+shuffle1        4          4700             681
+shuffle2        1          1475             368
+shuffle2        2          3241             610
+shuffle2        4          4732             695
+shuffle3        1          1425             355
+shuffle3        2          3351             621
+shuffle3        4          4834             689
+    unit        1           118              33
+    unit        2          2135              68
+    unit        4          3978              77
+PASS matched totals and unit replay. Heterogeneity advantage PASS
