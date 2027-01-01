@@ -1,0 +1,5 @@
+Under confirmation, B+ preserves the certified count of a purchase-first policy.
+B+ gained 32 decisions in 468 cases against a purchase-first reference.
+One mandatory review can require a full batch but just two adaptive checks.
+A graph identifies which records must be reviewed together to preserve verdicts.
+With one residual error, all next reviews can be scored in linear time per pair.

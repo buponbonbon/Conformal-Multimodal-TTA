@@ -1,0 +1,4 @@
+[('pipeline', 'Figure_1'), ('system', 'Figure_2'), ('compat', 'Figure_3'), ('outcomes', 'Figure_4'), ('sources', 'Figure_5'), ('switch', 'Figure_6'), ('graphical-abstract', 'Figure_S1'), ('grid', 'Figure_S2'), ('packages', 'Figure_S3'), ('timing', 'Figure_S4'), ('forest', 'Figure_S5')]
+main 23
+supplementary 19
+PASS 32 DOI titles mapped, 44 + 19 entries, 11 figures, 25 links and two anonymous builds
