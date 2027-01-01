@@ -1,0 +1,5 @@
+main 44 absent {'Google', 'HiGHS', 'Pedregosa2011', 'Papadopoulos2016'}
+supplementary 19 absent {'Fisher1981', 'Chlamtáč2018', 'Cicalese2011', 'Bertsekas1997', 'Gupta2011', 'Bernhardt2022', 'Laroche2019', 'Moussa2026', 'Poss2013', 'Glover1965', 'Hara2024', 'Amaldi2003', 'Liu2026', 'Golovin2010', 'DeLong1988', 'Hanley1982', 'Glover1975', 'Begg1983', 'Buhrman2002', 'Satoh2006', 'Jia2024', 'Hellerstein2022', 'Goyal2026', 'Dervovic2025', 'Mann1947', 'Fajri2024', 'Golovin2011', 'La Malfa2021', 'Bertsimas2004'}
+Overfull \hbox (2.94379pt too wide) in paragraph at lines 28--28
+main 23
+FAILED AssertionError
