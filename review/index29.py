@@ -1,3 +1,4 @@
+# RUN 538c Use explicit single-column heading before contents.
 # RUN 538b Place title and guide on same single-column page.
 # RUN 538 Add linked one-page guide and ten cited references, check all destinations.
 import re,sys,zipfile,tempfile,subprocess,fitz,shutil
@@ -21,7 +22,7 @@ with tempfile.TemporaryDirectory() as tmp:
     rows.append(r'\entry{S%d}{%s}{%s}'%(i,t,key))
  refs=[x for x in (d/'apa-refs.tex').read_text().splitlines() if re.search(r'1.5em (Argamon-Engelson|Ash|Goh|Grinsztajn|Houlsby|Kossen|Papadopoulos|Peterson|Sener|Seung),',x)]
  assert len(refs)==10
- s=s.replace(r"\begin{frontmatter}",r"\onecolumn\begin{frontmatter}")
+ s=s.replace(r"\begin{frontmatter}",r"\onecolumn\begin{center}\Large").replace(r"\title{",r"{").replace(r"\end{frontmatter}",r"\end{center}\bigskip")
  guide=r'''
 \pdfbookmark[1]{Contents}{guide}
 {\Large\bfseries Contents}\hfill{\small Page}\par\smallskip
