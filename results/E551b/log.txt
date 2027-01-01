@@ -1,0 +1,6 @@
+words 176
+first 1.5479515114316402 94 2565.7396808347394 2565.7396808347394
+main 25 []
+supplementary 22 []
+links 28
+PASS main and supplement, linked S24 and 4 directly competing preprints
