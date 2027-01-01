@@ -1,16 +1,17 @@
+# RUN 530 Final V28 release with mandatory graph evidence and twelve replays.
 # RUN 527 Final clean builds and all eleven checks.
 # RUN 524 Clean build and exact V28 replay excluding wall times.
 from pathlib import Path
 import sys,zipfile,tempfile,subprocess,pandas as pd
 out=Path('results/E'+sys.argv[1])
-d=Path('results/E526')
+d=Path('results/E529')
 def pdftext(p):return subprocess.check_output(['pdftotext',str(p),'-'])
 with tempfile.TemporaryDirectory() as t:
     root=Path(t)
     with zipfile.ZipFile(d/'source.zip') as src:src.extractall(root)
     front=(root/'front.tex').read_text()
     n=len(front.split('begin{abstract}')[1].split(chr(92)+'end{abstract}')[0].split())
-    assert n==178
+    assert n==175
     assert n<200 and front.count('\\sep')==4 and '\\author{' not in front
     assert (root/'questions.tex').read_text().count('item[')==6
     assert (root/'apa-refs.tex').read_text().count('hangindent')==47
@@ -40,12 +41,12 @@ with tempfile.TemporaryDirectory() as t:
     with zipfile.ZipFile(out/'evidence.zip','w',zipfile.ZIP_DEFLATED) as z:
         with zipfile.ZipFile('results/E519/evidence.zip') as old:
             for name in old.namelist():z.writestr(name,old.read(name))
-        jobs=[('test','520',''),('scale','521','scale'),('external','522','external'),('gridcheck','522b',''),('transfer','522c','transfer'),('verify','522d',''),('stress','522e','sensitivity'),('hard','522f',''),('hold','525','fresh'),('paths','525b','paths'),('block','525c','')]
+        jobs=[('test','520',''),('scale','521','scale'),('external','522','external'),('gridcheck','522b',''),('transfer','522c','transfer'),('verify','522d',''),('stress','522e','sensitivity'),('hard','522f',''),('hold','525','fresh'),('paths','525b','paths'),('block','525c',''),('target','528','')]
         for file in sorted(Path('review').glob('*28.*')):
-            if file.suffix in ('.json','.py') and file.stem not in ('release28','build28','finish28'):z.write(file,'checks/'+file.name)
+            if file.suffix in ('.json','.py') and file.stem not in ('release28','build28','finish28','mandatory28'):z.write(file,'checks/'+file.name)
         for script,run,name in jobs:
             if name:z.write('results/E'+run+'/'+name+'.csv')
-        z.writestr('S21.txt','From the evidence root make results/Etest if absent. Run python checks/hold28.py test, python checks/paths28.py test and python checks/block28.py test in sequence. Budget about 665 MiB for public data downloaded and hash checked under fresh/ or use FRESH_CACHE. Compare fresh.csv to E525 and paths.csv to E525b. The last script checks 64000 subsets.')
+        z.writestr('S21.txt','From the evidence root make results/Etest if absent. Run python checks/hold28.py test, python checks/paths28.py test then python checks/block28.py test and python checks/target28.py test in sequence. Budget about 665 MiB for public data downloaded and hash checked under fresh/ or use FRESH_CACHE. Compare fresh.csv to E525 and paths.csv to E525b. The last two scripts check 64000 subsets and 65408 games respectively.')
         z.writestr('S20.txt','Use Python 3.12 with NumPy and pandas. Run from evidence root. Create results/Etest. The public label-errors data are fetched and checked on first use. Set LABEL_CACHE to a local mirror if desired. Compare CSVs in results/Etest with the listed results (skip timing columns fast and slow).\n'+'\n'.join('python checks/'+s+'28.py test   # E'+k+' '+f for s,k,f in jobs))
     with zipfile.ZipFile(out/'evidence.zip') as z:z.extractall(root/'retest')
     import os
@@ -60,6 +61,8 @@ with tempfile.TemporaryDirectory() as t:
         dest.mkdir()
         proc=subprocess.run([sys.executable,'checks/'+script+'28.py','redo'+run],cwd=wd,env=env,stdout=subprocess.PIPE,check=True,text=True)
         assert 'PASS' in proc.stdout
+        if script in ('target','block'):
+            assert proc.stdout==Path('results/E'+run+'/log.txt').read_text()
         if name:
             a=dest/(name+'.csv');b=Path('results/E'+run+'/'+name+'.csv')
             if name=='scale':
