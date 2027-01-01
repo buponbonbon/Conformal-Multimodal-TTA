@@ -1,0 +1,6 @@
+19 [33, 3, 0]
+For a worked audit, see S3. For the baseline adaptations, see
+S13. For the exhaustive checks of mandatory review costs, see
+S21.
+
+FAILED AssertionError
