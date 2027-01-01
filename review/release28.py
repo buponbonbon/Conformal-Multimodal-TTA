@@ -1,3 +1,4 @@
+# RUN 533b Restore separate internal and evidence archive creation before reading back.
 # RUN 533 Rebuild both documents and verify unchanged evidence plus balanced replay.
 # RUN 530 Final V28 release with mandatory graph evidence and twelve replays.
 # RUN 527 Final clean builds and all eleven checks.
@@ -25,6 +26,21 @@ with tempfile.TemporaryDirectory() as t:
         subprocess.run(['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error',name+'.tex'],cwd=t,stdout=subprocess.DEVNULL,check=True)
         assert pdftext(root/(name+'.pdf'))==pdftext(d/(name+'.pdf'))
     with zipfile.ZipFile(out/'V28.zip','w',zipfile.ZIP_DEFLATED) as z:
+        with zipfile.ZipFile('results/E519/V27.zip') as old:
+            for f in old.namelist():
+                if f.startswith('internal/') and f!='internal/review/GATES.md':z.writestr(f,old.read(f))
+        for f in ['web.zip','audit.html','example.json']:
+            z.write(Path('results/E501c' if f=='web.zip' else 'results/E503b')/f,'demo/'+f)
+        for p in [*Path('review').glob('*28.*'),Path('review/GATES.md'),*Path('results').glob('E52[125]*/*.csv')]:
+            if 'internal/'+str(p) not in z.namelist():z.write(p,'internal/'+str(p))
+        for p in [d/'main.pdf',d/'supplementary.pdf',d/'source.zip',root/'highlights.txt',*pics]:z.write(p,'anonymous/'+p.name)
+    with zipfile.ZipFile(out/'V28.zip') as z:
+        assert z.testzip() is None
+        z.extractall(t)
+    lines=(root/'highlights.txt').read_text().splitlines()
+    assert len(lines)==5 and max(map(len,lines))<=85
+    assert (root/'apa-refs.tex').read_text().count('url{')==47
+    with zipfile.ZipFile(out/'evidence.zip','w',zipfile.ZIP_DEFLATED) as z:
         with zipfile.ZipFile('results/E530/evidence.zip') as old:
             for name in old.namelist():z.writestr(name,old.read(name))
         z.write('review/balanced28.py','checks/balanced28.py')
