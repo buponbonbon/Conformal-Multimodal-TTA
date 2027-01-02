@@ -1,3 +1,4 @@
+# RUN 589b Integrate occurrence audit and qualify terminal uncertainty.
 # RUN 589 Build main and supplementary documents with the complexity boundary and timing controls.
 from pathlib import Path
 import zipfile,sys,tempfile,subprocess as sp,re,fitz,shutil
@@ -8,7 +9,7 @@ zipfile.ZipFile('results/E551b/source.zip').extractall(d)
 def read(n):return (d/(n+'.tex')).read_text()
 def write(n,s):(d/(n+'.tex')).write_text(s)
 def note(k):return Path('review/'+k+'32.tex').read_text()
-a=r"""An audit team can buy missing labels or verify existing ones. Can waiting for a reply make a model comparison defensible when no fixed batch can? We study paired differences in area under the receiver operating characteristic curve (AUROC) under a shared budget. For specified decisions and one possible error outside the batch, we characterize exactly when adaptive review succeeds and give a polynomial algorithm for the cheapest fixed batch or a proof of infeasibility. With two outside errors, both cost problems become NP-hard even for balanced classes and strict rankings. For completed archives, a complementary search identified 974 additional minimum budgets across 6,480 grid queries. We replayed human responses with two possible changes inside the batch and one error outside. On twelve-row blocks, adaptive review reduced requested response time by 60.3\% for lexical decisions and 50.8\% for brightness judgments. On the same images, changing block size from twelve to sixty-four removed a 62.9\% saving. The results show how to screen an archive before committing a team to sequential review."""
+a=r"""An audit team can buy missing labels or verify existing ones. Can waiting for a reply make a model comparison defensible when no fixed batch can? We study paired differences in area under the receiver operating characteristic curve (AUROC) under a shared budget. For specified decisions and one possible error outside the batch, we characterize exactly when adaptive review succeeds and give a polynomial algorithm for the cheapest fixed batch or a proof of infeasibility. With two outside errors, both cost problems become NP-hard even for balanced classes and strict rankings. In a retrospective analysis of 3,060 blocks from 18 sources, 34 admitted only adaptive review and 2,032 admitted neither strategy. We replayed human responses with two possible changes inside the batch and one error outside. On twelve-row blocks, adaptive review reduced requested response time by 60.3\% for lexical decisions and 50.8\% for brightness judgments. On the same images, changing block size from twelve to sixty-four removed a 62.9\% saving. The results show how to screen an archive before committing a team to sequential review."""
 print('words',len(a.split()));assert len(a.split())<200
 write('front',re.sub(r'(?<=\\begin{abstract}\n).*?(?=\n\\end{abstract})',lambda m:a,read('front'),flags=re.S))
 s=read('main')
@@ -27,6 +28,11 @@ s=s.replace('The response-time study found savings in only two to three blocks p
 s=s.replace('Sections S1--S23','Sections S1--S27').replace('The flagged-record study uses','The external response studies use public R package datasets described in Section S26. The flagged-record study uses')
 s=s.replace(r'\paragraph{Limits of the new analyses.}',r'\paragraph{Limits of the new analyses.} The response tasks use proxy scores and repeated judgments. The error caps are assumptions. The recorded time reductions do not establish monetary savings or the reliability of a reviewer.')
 s=s.replace('OpenAI Codex assisted','OpenAI Codex assisted')
+s=s.replace(r'\paragraph{When jointly pricing risk matters.}',r'''\paragraph{How often does adaptation restore feasibility?}
+In a secondary analysis of 3,060 blocks from 18 sources, 716 had no eligible direction and 2,032 admitted no valid policy. Of the 312 remaining blocks, 34 across 14 sources admitted only adaptive review. In nine others, both policies were feasible and adaptation strictly reduced the worst cost. Here we protected directions stable to one flip while allowing two changes inside and one outside (Section~S25). Requiring stability to two flips instead rules out infeasibility because the full batch is then safe.
+
+\paragraph{When jointly pricing risk matters.}''')
+s=s.replace('The response tasks use','The response tasks use')
 write('main',s)
 s=read('questions').replace('If a label changes, how should the auditor balance review fees against losses on specific decisions?', 'When can adaptive review protect named decisions that no fixed batch can preserve, and at what cost?')
 s=s[:s.index('Our contributions')]+r"""We derive two-sided bounds on the cost of reaching a count, a rule for switching from acquisition to review, and feasibility and cost criteria for named decisions. For the last problem, allowing one more residual error changes the computational complexity.
@@ -56,7 +62,7 @@ for n in ['apa-refs','supplementary']:
 (d/'highlights.txt').write_text("""An adaptive audit can protect decisions that no fixed batch can preserve.
 With one outside error, a closure rule finds the cheapest valid fixed batch.
 Two outside errors make both cost problems NP-hard on balanced rankings.
-The archive search identifies 974 more minimum budgets on a fixed grid.
+Only adaptive review was feasible in 34 blocks across 14 sources.
 Time savings on the same images disappear when the audit block size changes.
 """)
 assert max(map(len,(d/'highlights.txt').read_text().splitlines()))<=85

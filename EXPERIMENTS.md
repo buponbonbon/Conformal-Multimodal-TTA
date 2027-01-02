@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E589b DONE · PASS main and supplement, linked S27 and 4 directly competing preprints
+
 - E588 DONE · PASS adaptive-only 34 sources 14
 
 - E589 DONE · PASS main and supplement, linked S27 and 4 directly competing preprints
@@ -1485,6 +1487,7 @@
 | E586b | DONE | PASS rescue, 300 exhaustive oracle comparisons and three malformed inputs |
 | E589 | DONE | PASS main and supplement, linked S27 and 4 directly competing preprints |
 | E588 | DONE | PASS adaptive-only 34 sources 14 |
+| E589b | DONE | PASS main and supplement, linked S27 and 4 directly competing preprints |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1558,6 +1561,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E589b · 2027-01-02T06:59:34Z · review · DONE
+
+Base 800da98, Python 3.12.14, python review/edit32.py 589b → results/E589b/. Integrate occurrence audit and qualify terminal uncertainty. Theo review/GATES.md.
+
+PASS main and supplement, linked S27 and 4 directly competing preprints
+
 
 ### E588 · 2027-01-02T06:59:04Z · review · DONE
 

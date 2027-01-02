@@ -1,7 +1,7 @@
 \subsubsection{When can a second round rescue an impossible audit?}
 Suppose records 1 and 2 must be reviewed and up to two answers can change. Assume that the only inclusion-minimal reversing sets of size at most three are $\{1,2,3\}$ and $\{3,4\}$. With one possible outside error a fixed batch must add 3 to block the triple. It then exposes the pair, whether or not it adds 4. An adaptive team adds 3 only if both mandatory answers change. By then 3 must confirm. Section~S25 constructs these reversals with balanced classes and strict rankings.
 
-Write $k\ge1$ for the inside change cap and $e\ge1$ for the outside cap. Here the caps are separate. Let $\mathcal D$ contain \emph{all} sets of at most $k+e$ flips reversing any named initial direction, including nonminimal sets. Decisions are released only at termination. A policy must complete $A$ on every branch and may not abstain. Prices are positive and additive.
+Write $k\ge1$ for the inside change cap and $e\ge1$ for the outside cap. Here the caps are separate and apply to the terminal batch. A reviewed answer can differ from the archived label. The outside allowance describes unreviewed records and does not replenish the inside cap. Let $\mathcal D$ contain \emph{all} sets of at most $k+e$ flips reversing any named initial direction, including nonminimal sets. Decisions are released only at termination. A policy must complete $A$ on every branch and may not abstain. Prices are positive and additive.
 
 \begin{theorem}\label{th:rescue}
 For $e=1$ adaptive protection is possible exactly when no $D\in\mathcal D$ of size at most $k$ has $|D\setminus A|\le1$. When possible, its minimum worst cost is
