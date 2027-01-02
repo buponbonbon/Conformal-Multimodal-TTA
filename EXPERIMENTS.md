@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E592 FAILED · FAILED ValueError: substring not found
+
 - E591b DONE · PASS 988 image blocks, both Table 9 image rows reproduced
 
 - E591 DONE · PASS 3060 ensemble blocks and 386 primary time blocks
@@ -1497,6 +1499,7 @@
 | E590 | DONE | PASS clean rebuild identical text, 56 + 24 references, 12 figures, separate review and author packages |
 | E591 | DONE | PASS 3060 ensemble blocks and 386 primary time blocks |
 | E591b | DONE | PASS 988 image blocks, both Table 9 image rows reproduced |
+| E592 | FAILED | FAILED ValueError: substring not found |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1570,6 +1573,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E592 · 2027-01-02T07:06:21Z · review · FAILED
+
+Base c2a8541, Python 3.12.14, python review/polish33.py 592 → results/E592/. Integrate independent referee corrections and audit compiled manuscripts. Theo review/GATES.md.
+
+FAILED ValueError: substring not found
+
 
 ### E591b · 2027-01-02T07:04:58Z · review · DONE
 
