@@ -1,0 +1,7 @@
+images 9984
+12 832 115 [    4542 12066008  4481271      822] 0.6286036773720024
+64 156 0 [  1560 834702 834702    115] 0.0
+HOLD uniform transfer
+12 fixed and adaptive compatible 826 822
+64 fixed and adaptive compatible 115 115
+PASS 988 image blocks, both Table 9 image rows reproduced
