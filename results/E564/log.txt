@@ -1,0 +1,44 @@
+Bioresponse_0_10 2.7
+Bioresponse_1_10 7.6
+Diabetes130US_0_10 10.5
+Diabetes130US_1_10 13.4
+Higgs_0_10 16.3
+Higgs_1_10 18.5
+MiniBooNE_0_10 21.0
+MiniBooNE_1_10 23.0
+albert_0_10 26.4
+albert_1_10 27.6
+bank-marketing_0_10 29.2
+bank-marketing_1_10 30.4
+california_0_10 33.7
+california_1_10 37.4
+compas-two-years_0_10 39.0
+compas-two-years_1_10 41.6
+covertype_0_10 44.7
+covertype_1_10 49.7
+credit_0_10 52.2
+credit_1_10 55.9
+default-of-credit-card-clients_0_10 57.6
+default-of-credit-card-clients_1_10 61.3
+electricity_0_10 66.1
+electricity_1_10 71.5
+eye_movements_0_10 74.8
+eye_movements_1_10 76.1
+heloc_0_10 77.5
+heloc_1_10 79.5
+house_16H_0_10 83.2
+house_16H_1_10 86.3
+jannis_0_10 88.7
+jannis_1_10 91.8
+pol_0_10 95.4
+pol_1_10 97.3
+road-safety_0_10 100.9
+road-safety_1_10 103.1
+rows 3888
+128 181 181 0.0 0 0 525
+256 668 661 1.05 4 3 251
+512 913 891 2.41 16 6 144
+768 607 591 2.64 13 3 327
+1024 157 157 0.0 0 0 526
+1536 14 14 0.0 0 0 634
+HOLD width 2495 vs 2540
