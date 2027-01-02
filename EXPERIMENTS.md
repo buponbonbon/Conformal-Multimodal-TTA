@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E572 DONE · HOLD 20% reduction and >=90% coverage throughout
+
 - E568 DONE · PASS 10% time saving on both external sources
 
 - E565 DONE · PASS unrestricted 4636 adaptive infeasible 3851 strict 49 adaptive only 6
@@ -1458,6 +1460,7 @@
 | E564 | DONE | HOLD width 2495 vs 2540 |
 | E565 | DONE | PASS unrestricted 4636 adaptive infeasible 3851 strict 49 adaptive only 6 |
 | E568 | DONE | PASS 10% time saving on both external sources |
+| E572 | DONE | HOLD 20% reduction and >=90% coverage throughout |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1531,6 +1534,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E572 · 2027-01-02T06:53:18Z · review · DONE
+
+Base 26c104e, Python 3.12.14, python review/cal32.py 572 → results/E572/. Compare randomized ranks 49 and 50 at identical queue target on all windows. Theo review/GATES.md.
+
+HOLD 20% reduction and >=90% coverage throughout
+
 
 ### E568 · 2027-01-02T06:53:14Z · review · DONE
 

@@ -1,0 +1,4 @@
+549/time prob49 0.8391267283285032 expected saving 0.05952667006288989 expected coverage 0.8392947134908395
+549d/time prob49 0.8391267283285032 expected saving 0.12989431131406826 expected coverage 0.984167420220217
+549d/final prob49 0.8391267283285032 expected saving 0.03842614285501677 expected coverage 1.0
+HOLD 20% reduction and >=90% coverage throughout
