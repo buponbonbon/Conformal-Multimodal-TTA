@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E565 DONE · PASS unrestricted 4636 adaptive infeasible 3851 strict 49 adaptive only 6
+
 - E564 DONE · HOLD width 2495 vs 2540
 
 - E560 DONE · PASS 3304 strict 666 direct rank tests 126
@@ -1452,6 +1454,7 @@
 | E553 | DONE | Registry results are partial. No time or fee inferred from dataset names. |
 | E560 | DONE | PASS 3304 strict 666 direct rank tests 126 |
 | E564 | DONE | HOLD width 2495 vs 2540 |
+| E565 | DONE | PASS unrestricted 4636 adaptive infeasible 3851 strict 49 adaptive only 6 |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1525,6 +1528,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E565 · 2027-01-02T06:53:09Z · review · DONE
+
+Base b8630f8, Python 3.12.14, python review/free32.py 565 → results/E565/. Test unrestricted reversal families, feasibility, arbitrary-order minimax and fixed closure. Theo review/GATES.md.
+
+PASS unrestricted 4636 adaptive infeasible 3851 strict 49 adaptive only 6
+
 
 ### E564 · 2027-01-02T06:51:16Z · review · DONE
 
