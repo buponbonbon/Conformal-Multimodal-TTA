@@ -1,0 +1,32 @@
+Start in the extracted v32 folder. See v30 and v31 for the earlier analyses.
+Use Python 3.12 with the versions in v31/README.txt plus pyreadr 0.5.9.
+Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1. Inspect the upstream
+terms before retrieval. No individual human-response rows are redistributed.
+The external time script downloads the public R files and checks SHA256.
+
+mkdir -p results/Etrial
+python review/hyper32.py
+python review/free32.py
+python review/field32.py trial
+cmp results/Etrial/external.csv results/E568/external.csv
+python review/verify32.py
+python review/cal32.py
+python review/hold32.py
+
+For the last command first obtain /tmp/ch.zip via the v31 procedure.
+Open review/decision32.html in a browser for an offline illustration with
+a supplied reversal family. This is a planning example, not a certificate
+verifier or an automatic extractor from the source data. The optional
+review/ui32.py test requires Playwright and /usr/bin/chromium.
+
+Then change directory to the sibling v30 folder, prepare its hash-matched
+score caches as described there and run the following.
+mkdir -p results/Etrial
+python review/rescue32.py trial
+cmp results/Etrial/rescue.csv results/E588/rescue.csv
+python review/search32.py trial
+cmp results/Etrial/paired.csv results/E564/paired.csv
+
+The last search was a negative control and is not the recommended algorithm.
+The existing V31 release figures use the original E541 results. The order
+of worker positions is an archive convention, not a prospective experiment.

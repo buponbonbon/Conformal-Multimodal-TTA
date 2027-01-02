@@ -1,0 +1,14 @@
+Dear Editors of Expert Systems with Applications,
+
+Please consider “Bounding the Cost of Model Audits: Certified AUROC Comparisons under a Shared Label Budget” as an Original Paper.
+
+A registry may have no fixed batch that protects its release decisions, even if it can afford every review. We show when waiting for answers restores feasibility. With one possible error outside a batch, we characterize adaptive feasibility and find the cheapest fixed plan in polynomial time. With two outside errors, both cost problems become NP-hard even with balanced classes and strict rankings.
+
+A retrospective analysis identified 34 blocks across 14 sources in which only adaptive review was feasible. In 2,032 of 3,060 blocks neither policy could give the required guarantee. This distinction gives practitioners a reason to test feasibility before committing funds. On human response records, savings depended strongly on how the archive was partitioned. We report the failures alongside the gains and distinguish accumulated response time from financial cost.
+
+The accompanying evidence includes an interactive planning example, independent checks and reproducible aggregate tables. The paper distinguishes the result from existing work on error-tolerant ranking, priced reviews, selective prediction and exact model comparison.
+
+The authors report no specific funding and no competing interests.
+
+Sincerely,
+[Corresponding author]

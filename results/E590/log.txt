@@ -1,0 +1,11 @@
+matched main 25
+matched supplementary 25
+[('pipeline', 'Figure_1'), ('system', 'Figure_2'), ('compat', 'Figure_3'), ('outcomes', 'Figure_4'), ('sources', 'Figure_5'), ('switch', 'Figure_6'), ('risk', 'Figure_7'), ('graphical-abstract', 'Figure_S1'), ('grid', 'Figure_S2'), ('packages', 'Figure_S3'), ('timing', 'Figure_S4'), ('forest', 'Figure_S5')]
+replay rescue PASS adaptive-only 34 sources 14
+replay field PASS 10% time saving on both external sources
+replay free PASS unrestricted 4636 adaptive infeasible 3851 strict 49 adaptive only 6
+replay hyper PASS 3304 strict 666 direct rank tests 126
+replay verify PASS rescue, covers and independent primary response checks
+replay hold HOLD uniform transfer
+replay cal HOLD 20% reduction and >=90% coverage throughout
+PASS clean rebuild identical text, 56 + 24 references, 12 figures, separate review and author packages
