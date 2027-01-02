@@ -1,0 +1,6 @@
+padding checks 768
+word both 44 [398483000 159069000] 0.60081
+word live_both 36 [365217000 125803000] 0.65554
+brightness both 147 [522794000 241820000] 0.53745
+brightness live_both 99 [439221000 158247000] 0.63971
+PASS rescue, covers and independent primary response checks

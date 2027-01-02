@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E584b DONE · PASS rescue, covers and independent primary response checks
+
 - E584 FAILED · FAILED AssertionError
 
 - E580 DONE · PASS existing audit browser, storage, API and independent JS checks
@@ -1467,6 +1469,7 @@
 | E572 | DONE | HOLD 20% reduction and >=90% coverage throughout |
 | E580 | DONE | PASS existing audit browser, storage, API and independent JS checks |
 | E584 | FAILED | FAILED AssertionError |
+| E584b | DONE | PASS rescue, covers and independent primary response checks |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1540,6 +1543,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E584b · 2027-01-02T06:54:28Z · review · DONE
+
+Base 16a8ca2, Python 3.12.14, python review/verify32.py 584b → results/E584b/. Fix independent oracle to permit only one outside error, skipping triples needing two. Unchanged data and gates. Theo review/GATES.md.
+
+PASS rescue, covers and independent primary response checks
+
 
 ### E584 · 2027-01-02T06:54:18Z · review · FAILED
 

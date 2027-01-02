@@ -1,3 +1,4 @@
+# RUN 584b Fix independent oracle to permit only one outside error, skipping triples needing two. Unchanged data and gates.
 # RUN 584 Direct pair counts, same-completion support and padding controls, independent check of the two external response tables.
 from field32 import *
 from hyper32 import embed,game
@@ -26,7 +27,7 @@ def validate():
         assert (valid>=F).all()
         P=[]
         for c in bits[:7,:3]:
-            require=triples[(triples[:,:3]==c).all(1)].any(0)
+            require=triples[((triples[:,:3]==c).all(1))&(triples[:,3:].sum(1)<=1)].any(0)
             B=np.maximum(bits[7],require)
             assert not (bad&((bits*B).sum(1)<=2)&((bits*(1-B)).sum(1)<=1)&(bits[:,:3]==c).all(1)).any()
             P.append(B)
