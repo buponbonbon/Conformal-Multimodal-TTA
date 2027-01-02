@@ -1,0 +1,8 @@
+matched main 25
+matched supplementary 25
+[('pipeline', 'Figure_1'), ('system', 'Figure_2'), ('compat', 'Figure_3'), ('outcomes', 'Figure_4'), ('sources', 'Figure_5'), ('switch', 'Figure_6'), ('risk', 'Figure_7'), ('graphical-abstract', 'Figure_S1'), ('grid', 'Figure_S2'), ('packages', 'Figure_S3'), ('timing', 'Figure_S4'), ('forest', 'Figure_S5')]
+PASS 988 image blocks, both Table 9 image rows reproduced
+PASS 3060 ensemble blocks and 386 primary time blocks
+PASS 10% time saving on both external sources
+Table 9 image and external CSVs byte-identical
+PASS clean rebuild identical text, 56 + 24 references, 12 figures, separate review and author packages
