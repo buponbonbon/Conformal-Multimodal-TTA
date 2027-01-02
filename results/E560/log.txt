@@ -1,0 +1,2 @@
+exhaustive 3240 657
+PASS 3304 strict 666 direct rank tests 126
