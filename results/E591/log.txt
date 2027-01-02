@@ -1,0 +1,5 @@
+brightness 337 sums [1114106000, 827095000, 547965000] strict 148 153 empty 139
+percent 25.761552311898505 50.81572130479506 overhead per block seconds 1.6799436201780416 median saving 0.0
+word 49 sums [443266000, 297136000, 175834000] strict 28 31 empty 10
+percent 32.96666110191172 60.3321707507456 overhead per block seconds 5.457795918367347 median saving 7.593
+PASS 3060 ensemble blocks and 386 primary time blocks
