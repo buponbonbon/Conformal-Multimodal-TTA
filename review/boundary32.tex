@@ -1,0 +1,22 @@
+\subsubsection{When can a second round rescue an impossible audit?}
+Suppose records 1 and 2 must be reviewed and up to two answers can change. Assume that the only inclusion-minimal reversing sets of size at most three are $\{1,2,3\}$ and $\{3,4\}$. With one possible outside error a fixed batch must add 3 to block the triple. It then exposes the pair, whether or not it adds 4. An adaptive team adds 3 only if both mandatory answers change. By then 3 must confirm. Section~S25 constructs these reversals with balanced classes and strict rankings.
+
+Write $k\ge1$ for the inside change cap and $e\ge1$ for the outside cap. Here the caps are separate. Let $\mathcal D$ contain \emph{all} sets of at most $k+e$ flips reversing any named initial direction, including nonminimal sets. Decisions are released only at termination. A policy must complete $A$ on every branch and may not abstain. Prices are positive and additive.
+
+\begin{theorem}\label{th:rescue}
+For $e=1$ adaptive protection is possible exactly when no $D\in\mathcal D$ of size at most $k$ has $|D\setminus A|\le1$. When possible, its minimum worst cost is
+\[
+\max_{C\subseteq A,\ |C|\le k}c(A\cup L(C)),\quad
+L(C)=\{j\notin A:C\cup\{j\}\in\mathcal D\}.
+\]
+For a fixed batch start at $A$ and repeatedly add the sole missing member of each size-$(k+1)$ reversal. Apply the same feasibility test to the resulting closure in place of $A$. Failure rules out every fixed batch. Otherwise the closure is the unique cheapest fixed batch.
+\end{theorem}
+\begin{proof}
+A short reversal meeting the stated test can follow any policy. Answer according to that reversal on queried rows. At termination at most one required change remains outside. Conversely, if the test passes, finish $A$. For its changed set $C$, a nonempty $L(C)$ requires $|C|=k$. Thus every further reply must confirm. Checking $L(C)$ removes every possible remaining reversal. On the path where exactly $C$ changes inside, any policy omitting a member of $L(C)$ permits a reversal. This proves the lower bound even for optional reviews taken first. A size-$(k+1)$ reversal threatens a fixed batch exactly when one member is missing. Every safe superset must include that member. Shorter threats persist under enlargement.
+\end{proof}
+
+The fixed rule is Horn propagation (Dowling \& Gallier, 1984). For paired AUROC, sorting rank changes separately by initial class implements the test without listing the reversal family. The following boundary concerns the exact optimization problem, not just this implementation.
+\begin{theorem}\label{th:boundary}
+With one residual error, fixed optimization and adaptive feasibility are polynomial even for variable $k$. For each fixed $k\ge1$ and $e\ge2$, minimizing either worst-case cost is NP-hard, even on balanced strict rankings stable to every $k+e-1$ flips.
+\end{theorem}
+\emph{Proof.} Section~S25 gives the rank algorithm and a reduction from vertex cover (Karp, 1972). For fixed $k$ the adaptive cost with one outside error is also polynomial by enumerating $C$. In contrast, the optimal next batch after a change can encode a covering problem when two errors can remain outside.

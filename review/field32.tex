@@ -1,0 +1,16 @@
+\subsubsection{Does the saving survive a change of task?}
+We used human decisions on words (Freeman et al., 2010) and brightness (Ratcliff \& Rouder, 1998). Four earlier responses and their latencies generated ten pairs of proxy scores. A fifth response supplied the archived label and a sixth the repeat and its duration. We used blocks of 12, three mandatory rows, at most two changes inside and one outside. To compare feasible plans on equal terms we protected every direction stable to two flips and kept blocks without such directions. Section~S26 details the construction.
+
+\tabstart{tab:human32}{Summed response seconds across requested records, including suspensions. Both caps counts blocks in which the complete repeat vector satisfied the inside and outside limits for both policies. Each policy had to protect the same decisions under its allowed errors.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Task & Blocks & No stable direction & Fixed & Adaptive & Reduction & Both caps\\\midrule
+Words & 49 & 10 & 443.3 & 175.8 & 60.3\% & 44\\
+Brightness & 337 & 139 & 1,114.1 & 548.0 & 50.8\% & 147\\
+Images, 12 rows & 832 & 115 & 12,066.0 & 4,481.3 & 62.9\% & 822\\
+Images, 64 rows & 156 & 0 & 834.7 & 834.7 & 0.0\% & 115\\
+\bottomrule\end{tabular*}\tabend
+
+The time reductions in Table~\ref{tab:human32} exceeded the 10\% criterion on both external tasks. Restricting to blocks with eligible directions and compatible repeats left 36 word and 99 brightness blocks. Reductions were 65.6\% and 64.0\%, respectively. Compatibility is known only afterwards. A large reduction cannot justify the assumed error limits, particularly for brightness.
+
+We then held back two further responses on the same 9,984 CIFAR-10H images. On blocks of 12 we again observed a reduction. On blocks of 64 it disappeared. Repartitioning changes the rankings and the number of compulsory reviews per image. The results support screening each archive before allocating work. They do not justify splitting an audit to manufacture savings.
