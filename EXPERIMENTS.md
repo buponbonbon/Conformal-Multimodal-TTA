@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E592c DONE · PASS main and supplement, linked S27 and 4 directly competing preprints
+
 - E592b DONE · PASS main and supplement, linked S27 and 4 directly competing preprints
 
 - E592 FAILED · FAILED ValueError: substring not found
@@ -1503,6 +1505,7 @@
 | E591b | DONE | PASS 988 image blocks, both Table 9 image rows reproduced |
 | E592 | FAILED | FAILED ValueError: substring not found |
 | E592b | DONE | PASS main and supplement, linked S27 and 4 directly competing preprints |
+| E592c | DONE | PASS main and supplement, linked S27 and 4 directly competing preprints |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1576,6 +1579,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E592c · 2027-01-02T07:07:00Z · review · DONE
+
+Base d055bc9, Python 3.12.14, python review/polish33.py 592c → results/E592c/. Align the lead, comparator table and suspension disclosure with the referee assessment. Theo review/GATES.md.
+
+PASS main and supplement, linked S27 and 4 directly competing preprints
+
 
 ### E592b · 2027-01-02T07:06:33Z · review · DONE
 

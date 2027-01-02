@@ -1,3 +1,4 @@
+# RUN 592c Align the lead, comparator table and suspension disclosure with the referee assessment.
 # RUN 592b Preserve both RQ4 subrows when editing the supplementary roadmap.
 # RUN 592 Integrate independent referee corrections and audit compiled manuscripts.
 import re,sys,shutil,zipfile,tempfile,fitz,subprocess as sp
@@ -12,7 +13,7 @@ def get(n):return (d/(n+'.tex')).read_text()
 def put(n,s):(d/(n+'.tex')).write_text(s)
 def block(s,a,b,t):
  i=s.index(a);j=s.index(b,i+len(a));return s[:i]+t+'\n'+s[j:]
-abstract=r"""Can an audit protect a model selection decision that no fixed set of reviews can defend? We study comparisons of the area under the receiver operating characteristic curve (AUROC) when a registry can purchase missing labels or verify existing ones under a shared budget. For fully labeled archives, we characterize when adaptive review can preserve specified decisions despite one possible error outside the reviewed set. A polynomial algorithm finds the cheapest valid fixed batch or establishes infeasibility. With two outside errors and any fixed positive cap on changes inside the batch, minimizing worst-case cost is NP-hard for both strategies. Across 18 sources, 2,344 of 3,060 blocks contained eligible decisions. Only adaptive review succeeded in 34 blocks, while neither strategy succeeded in 2,032. We separately replayed decisions that both strategies could protect. Adaptive review reduced total requested response time by 60.3\% for word judgments and 50.8\% for brightness judgments. Only 147 of 337 brightness blocks met both strategies' error limits. The feasibility test helps registries decide when to wait for replies and when to withhold certification."""
+abstract=r"""Waiting for a reviewer's reply can protect a model selection decision that no fixed batch of reviews can guarantee. We study comparisons of the area under the receiver operating characteristic curve (AUROC) when a registry can purchase missing labels or verify existing ones under a shared budget. For fully labeled archives, we characterize when adaptive review can preserve specified decisions despite one possible error outside the reviewed set. A polynomial algorithm finds the cheapest valid fixed batch or establishes infeasibility. With two outside errors and any fixed positive cap on changes inside the batch, minimizing worst-case cost is NP-hard for both strategies. Across 18 sources, 2,344 of 3,060 blocks contained eligible decisions. Only adaptive review was feasible in 34 of these blocks. Neither strategy was feasible in 2,032. In separate replays where both strategies were feasible by design, adaptive review reduced the sum of recorded response times for requested checks by 60.3\% for word judgments and 50.8\% for brightness judgments. These totals include suspended audits. Only 147 of 337 brightness blocks met both strategies' error limits. The feasibility test helps registries decide when to wait for replies and when to withhold certification."""
 print('abstract words',len(abstract.split()));assert len(abstract.split())<200
 put('front',block(get('front'),r'\begin{abstract}',r'\end{abstract}',r'\begin{abstract}'+'\n'+abstract))
 s=get('main')
@@ -29,7 +30,7 @@ s=s.replace(r'\subsection{Protecting specified decisions}',r"""\subsection{Prote
 We now assume all labels are available. In this section $A$ denotes the mandatory review set. The inside cap $k$ counts changed replies and the outside cap $e$ counts errors among records left unreviewed. These disjoint limits replace the nested limits of Section~3. We first take $k=e=1$ and then allow multiple changes. Feasibility here asks whether any policy can protect the designated directions before imposing a spending limit. Where a hard budget is specified, we also require each branch to fit it.""")
 s=s.replace('Suppose records 1 and 2','Return to the opening example. Suppose records 1 and 2').replace('Assume that the only inclusion-minimal reversing sets','Assume that the only inclusion-minimal reversing sets')
 s=s.replace(r'\section{Experimental setup}',r"""\section{Experimental design}
-We distinguish three endpoints. Archive optimization measures how tightly we can bound a certified count. Policy comparisons measure what a team can guarantee before learning the replies. Time replays measure the effort requested under recorded responses. The last endpoint alone cannot establish validity.""")
+We distinguish three endpoints. Archive optimization measures how tightly we can bound a certified count. Policy comparisons measure what a team can guarantee before learning the replies. Time replays measure the effort requested under recorded responses. Recorded effort alone cannot establish validity.""")
 s=block(s,r'\paragraph{Computational assistance.}',r'\subsection{Data and disclosure protocol}',r'')
 s=s.replace('We drew 256 stratified test rows',r'\paragraph{Transfer protocol.} We drew 256 stratified test rows')
 s=s.replace(r'\section{Results and discussion}',r"""\subsection{Feasibility and effort for specified decisions}
@@ -71,6 +72,7 @@ q=q[:q.index('We derive two-sided')]+r"""Our main result characterizes when adap
 """
 put('questions',q)
 p=get('position').replace('Four recent preprints delimit the contribution.',r'\subsection{Certificates and acquisition costs}').replace('That objective requires a separate evaluation. ','')
+p=p.replace('Maximize a count at a shared price limit & Reserve possible purchased-row errors before bounding recovery from spending.', 'Certify a count or protect specified decisions & A common budget limits purchases and checks. When labels change, waiting for replies can restore feasibility.')
 put('position',p)
 s=get('supplementary')
 s=block(s,'RQ3 &','RQ4a &',r"""RQ3 & Section S25 tests feasibility on 3,060 blocks. Section S26 compares effort on blocks with a feasible fixed plan. & Error limits apply to the final batch. A time saving alone cannot certify a decision.\\ """.rstrip())
