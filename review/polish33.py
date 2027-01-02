@@ -1,3 +1,4 @@
+# RUN 592b Preserve both RQ4 subrows when editing the supplementary roadmap.
 # RUN 592 Integrate independent referee corrections and audit compiled manuscripts.
 import re,sys,shutil,zipfile,tempfile,fitz,subprocess as sp
 from pathlib import Path
@@ -11,7 +12,7 @@ def get(n):return (d/(n+'.tex')).read_text()
 def put(n,s):(d/(n+'.tex')).write_text(s)
 def block(s,a,b,t):
  i=s.index(a);j=s.index(b,i+len(a));return s[:i]+t+'\n'+s[j:]
-abstract=r"""Can an audit protect a model selection decision that no fixed set of reviews can defend? We study comparisons of the area under the receiver operating characteristic curve (AUROC) when a registry can purchase missing labels or verify existing ones under a shared budget. For fully labeled archives, we characterize when adaptive review can preserve specified decisions despite one possible error outside the reviewed set. A polynomial algorithm finds the cheapest valid fixed batch or establishes infeasibility. With two outside errors and any fixed positive cap on changes inside the batch, minimizing worst-case cost is NP-hard for both strategies. Across 18 sources, 2,344 of 3,060 blocks contained eligible decisions. Only adaptive review succeeded in 34 blocks, while neither strategy succeeded in 2,032. Separate replays restricted to decisions that both strategies could protect reduced summed response time by 60.3\% for word judgments and 50.8\% for brightness judgments under adaptive review. Only 147 of 337 brightness blocks met both strategies' error limits. The feasibility test helps registries decide when to wait for replies and when to withhold certification."""
+abstract=r"""Can an audit protect a model selection decision that no fixed set of reviews can defend? We study comparisons of the area under the receiver operating characteristic curve (AUROC) when a registry can purchase missing labels or verify existing ones under a shared budget. For fully labeled archives, we characterize when adaptive review can preserve specified decisions despite one possible error outside the reviewed set. A polynomial algorithm finds the cheapest valid fixed batch or establishes infeasibility. With two outside errors and any fixed positive cap on changes inside the batch, minimizing worst-case cost is NP-hard for both strategies. Across 18 sources, 2,344 of 3,060 blocks contained eligible decisions. Only adaptive review succeeded in 34 blocks, while neither strategy succeeded in 2,032. We separately replayed decisions that both strategies could protect. Adaptive review reduced total requested response time by 60.3\% for word judgments and 50.8\% for brightness judgments. Only 147 of 337 brightness blocks met both strategies' error limits. The feasibility test helps registries decide when to wait for replies and when to withhold certification."""
 print('abstract words',len(abstract.split()));assert len(abstract.split())<200
 put('front',block(get('front'),r'\begin{abstract}',r'\end{abstract}',r'\begin{abstract}'+'\n'+abstract))
 s=get('main')
@@ -44,7 +45,7 @@ s=s.replace('Both caps counts blocks','The last column counts blocks').replace('
 s=s.replace('Repartitioning changes the rankings and the number of compulsory reviews per image.',r'Repartitioning changes the rankings and reduces the mandatory share from 25\% to 4.7\%.')
 s=block(s,r'\subsection{Practical implications for an audit}',r'\subsection{Limitations}',r"""\section{Discussion}
 \subsection{Choosing a review policy}
-The opening example illustrates why a registry should test feasibility before setting a review budget. If no policy can protect the required decisions, additional spending alone cannot solve the problem. The registry must withhold certification or obtain evidence that justifies different error limits. When both plans are feasible, compare the expected workload with the cost of coordinating another round.
+The opening example illustrates why a registry should test feasibility before setting a review budget. If no policy can protect the required decisions, additional spending alone cannot solve the problem. The registry must withhold certification or obtain evidence that justifies different error limits. When both plans are feasible, compare the potential saving with the cost of coordinating another round.
 
 In the response replays, an additional coordination cost equivalent to 5.46 seconds per word block or 1.68 seconds per brightness block would erase the aggregate saving. In the brightness study the median block saved zero seconds. These descriptive break-even values assume the same overhead on every block (Section~S26). A team should first identify blocks where the fixed closure exceeds the mandatory set.
 
@@ -72,7 +73,7 @@ put('questions',q)
 p=get('position').replace('Four recent preprints delimit the contribution.',r'\subsection{Certificates and acquisition costs}').replace('That objective requires a separate evaluation. ','')
 put('position',p)
 s=get('supplementary')
-s=block(s,'RQ3 &','RQ4 &',r"""RQ3 & Section S25 tests feasibility on 3,060 blocks. Section S26 compares effort on blocks with a feasible fixed plan. & Error limits apply to the final batch. A time saving alone cannot certify a decision.\\ """.rstrip())
+s=block(s,'RQ3 &','RQ4a &',r"""RQ3 & Section S25 tests feasibility on 3,060 blocks. Section S26 compares effort on blocks with a feasible fixed plan. & Error limits apply to the final batch. A time saving alone cannot certify a decision.\\ """.rstrip())
 s=s.replace(r'\subsection{Additional controls that missed their targets}',r"""\subsection{Sensitivity to the reply and coordination costs}
 For each block we also charged the most expensive allowed adaptive branch using the recorded durations, even if that branch was not taken. Summing these maxima gave 297.136 seconds versus 443.266 for fixed review on words, and 827.095 versus 1,114.106 on brightness. These are reductions of 33.0\% and 25.8\% on the observed time vectors. Future response times can differ.
 
@@ -83,7 +84,7 @@ put('supplementary',s)
 (d/'highlights.txt').write_text("""Waiting for a reply can protect decisions that no fixed batch can preserve.
 With one outside error, a closure rule finds the cheapest valid fixed batch.
 Two outside errors make both cost problems NP-hard on balanced rankings.
-Only adaptive review was feasible in 34 of 312 blocks admitting a valid plan.
+Only adaptive review worked in 34 blocks across 14 sources.
 Brightness judgments had lower total review time but zero median block savings.
 """)
 assert max(map(len,(d/'highlights.txt').read_text().splitlines()))<=85
