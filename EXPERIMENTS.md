@@ -2,6 +2,8 @@
 
 ## Tiếp tục từ đây
 
+- E586 FAILED · FAILED   - navigating to "file:///workspace/frontier/review/decision32.html", waiting until "load"
+
 - E585 DONE · HOLD uniform transfer
 
 - E584b DONE · PASS rescue, covers and independent primary response checks
@@ -1473,6 +1475,7 @@
 | E584 | FAILED | FAILED AssertionError |
 | E584b | DONE | PASS rescue, covers and independent primary response checks |
 | E585 | DONE | HOLD uniform transfer |
+| E586 | FAILED | FAILED   - navigating to "file:///workspace/frontier/review/decision32.html", waiting until "load" |
 | E248 | DONE | All 36 DOI titles normalized match after four retries. Six vector figures built. |
 | E115 | DONE | 60 lượt tiêu đề, 57 DOI khác nhau. python decisioncurve/venue_refs.py kiểm 3 bản ghi. ESWA có tiền lệ về đánh giá mô hình và nhiễu nhãn. Chưa xác minh tỷ lệ nhận. |
 | E114 | DONE | Bốn DOI khớp Crossref, bổ sung 60 lượt Europe PMC trùng lặp. Không nhận tính mới cho cấu trúc phủ khoảng hay phân tích quyết định chung. |
@@ -1546,6 +1549,13 @@
 - Nếu âm tính, giữ kết quả. Ưu tiên kiểm tra hiệu chuẩn theo mask. Nếu cơ chế đã có hoặc không hơn fallback, chuyển sang kiểm toán thất bại đa trung tâm khi có bằng chứng tái lập. Mỗi mục tiêu mới cần giao thức và holdout riêng. Nếu không còn đóng góp kiểm chứng được thì dừng.
 
 ## Nhật ký · mới nhất trước
+
+### E586 · 2027-01-02T06:55:52Z · review · FAILED
+
+Base c7199b6, Python 3.12.14, python review/ui32.py 586 → results/E586/. Chromium offline planning logic vs full independent recursion. Theo review/GATES.md.
+
+FAILED   - navigating to "file:///workspace/frontier/review/decision32.html", waiting until "load"
+
 
 ### E585 · 2027-01-02T06:54:57Z · review · DONE
 
